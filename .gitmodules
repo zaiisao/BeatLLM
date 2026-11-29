@@ -1,0 +1,6 @@
+[submodule "external/explore-this"]
+	path = external/explore-this
+	url = https://github.com/CPJKU/explore_this.git
+[submodule "external/beat-this-annotations"]
+	path = external/beat-this-annotations
+	url = https://github.com/CPJKU/beat_this_annotations.git
