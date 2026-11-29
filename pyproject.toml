@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "musicllm"
+version = "0.1.0"
+description = "Reproducible adapters between frozen MIR encoders and frozen language models"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26,<3", "PyYAML>=6,<7", "torch>=2.2"]
+
+[project.optional-dependencies]
+qwen = ["transformers==5.24.1", "accelerate==1.16.0", "tokenizers==0.23.3", "safetensors==0.8.0"]
+explore-this = ["lightning>=2.0", "einops>=0.7"]
+test = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+include = ["musicllm*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
