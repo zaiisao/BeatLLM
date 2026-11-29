@@ -3,7 +3,7 @@ requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "musicllm"
+name = "beatllm"
 version = "0.1.0"
 description = "Reproducible adapters between frozen MIR encoders and frozen language models"
 requires-python = ">=3.10"
@@ -15,7 +15,7 @@ explore-this = ["lightning>=2.0", "einops>=0.7"]
 test = ["pytest>=8"]
 
 [tool.setuptools.packages.find]
-include = ["musicllm*"]
+include = ["beatllm*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

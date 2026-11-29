@@ -2,7 +2,7 @@
 
 Explore This itself lives in a pinned upstream submodule. This module only
 contains the feature hooks and adapter-facing transformations required by the
-historical MusicLLM experiments.
+historical BeatLLM experiments.
 """
 from __future__ import annotations
 
@@ -289,7 +289,7 @@ class ExploreThisEncoder(MusicalFeatureEncoder):
             "grid": FeatureStream(grid, gt, name="grid"),
             "subgrid": FeatureStream(subgrid, st, subgrid_mask, "subgrid"),
         }, frame_rate_hz=frame_rate_hz, duration_s=log_mel.shape[1] / frame_rate_hz,
-           schema_version=f"musicllm.explore_this.{self.feature_version}.v1",
+           schema_version=f"beatllm.explore_this.{self.feature_version}.v1",
            encoder="explore_this", metadata={"native_beat_activation": native.beat_activation,
                                                "feature_version": self.feature_version,
                                                "context_scope": "crop_local"})

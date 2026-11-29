@@ -24,7 +24,7 @@ data:
   development_manifest: /external/manifests/fold0-development.features.jsonl
   cache_root: /external/feature-cache
 paths:
-  output_dir: /external/musicllm-runs/beat-only-fold0
+  output_dir: /external/beatllm-runs/beat-only-fold0
 training:
   seed: 271127
   batch_size: 1

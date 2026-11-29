@@ -10,11 +10,11 @@ from typing import Any
 import torch
 import yaml
 
-from musicllm.data.annotations import RhythmAnnotations
-from musicllm.data.datasets import read_jsonl
-from musicllm.data.features import load_feature_cache, load_legacy_explicit_anchor_cache
-from musicllm.tasks.beat import BeatEvent, excerpt_events
-from musicllm.tasks.rhythm_qa import question_for, response_for
+from beatllm.data.annotations import RhythmAnnotations
+from beatllm.data.datasets import read_jsonl
+from beatllm.data.features import load_feature_cache, load_legacy_explicit_anchor_cache
+from beatllm.tasks.beat import BeatEvent, excerpt_events
+from beatllm.tasks.rhythm_qa import question_for, response_for
 
 
 def load_yaml(path: str | Path) -> dict[str, Any]:

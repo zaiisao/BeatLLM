@@ -9,12 +9,12 @@ from pathlib import Path
 import torch
 
 from _common import load_yaml
-from musicllm.adapters.multistream import FullResolutionRhythmAdapter
-from musicllm.backbones.qwen import load_qwen
-from musicllm.data.features import load_feature_cache
-from musicllm.model import MusicLLM
-from musicllm.representations.temporal import AnchorConfig
-from musicllm.training.checkpoint import load_checkpoint
+from beatllm.adapters.multistream import FullResolutionRhythmAdapter
+from beatllm.backbones.qwen import load_qwen
+from beatllm.data.features import load_feature_cache
+from beatllm.model import BeatLLM
+from beatllm.representations.temporal import AnchorConfig
+from beatllm.training.checkpoint import load_checkpoint
 
 
 def main():
@@ -40,7 +40,7 @@ def main():
                                           int(ac.get("layers", 2))).to(device)
     load_checkpoint(args.checkpoint, adapter=adapter, strict=True, restore_rng=False)
     rc = cfg.get("representation", {})
-    model = MusicLLM(adapter, backbone, AnchorConfig(float(rc.get("frame_rate_hz", 50)),
+    model = BeatLLM(adapter, backbone, AnchorConfig(float(rc.get("frame_rate_hz", 50)),
                           float(rc.get("excerpt_seconds", 5)), int(rc.get("timestamp_decimals", 2)),
                           rc.get("coordinate_version", "v2_crop_relative")))
     features = load_feature_cache(args.features, device=device)

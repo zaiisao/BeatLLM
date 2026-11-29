@@ -45,7 +45,7 @@ def load_qwen(model_id: str = "Qwen/Qwen3.5-9B", revision: str | None = None,
     try:
         from transformers import AutoModelForMultimodalLM, AutoTokenizer
     except ImportError as exc:
-        raise RuntimeError("Install MusicLLM with the [qwen] extra") from exc
+        raise RuntimeError("Install BeatLLM with the [qwen] extra") from exc
     torch_dtype = getattr(torch, dtype)
     tokenizer = AutoTokenizer.from_pretrained(model_id, revision=revision,
                                               local_files_only=local_files_only)

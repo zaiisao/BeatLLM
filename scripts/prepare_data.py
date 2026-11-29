@@ -7,7 +7,7 @@ from collections import Counter
 import json
 from pathlib import Path
 
-from musicllm.data.datasets import SEALED_CORPORA, read_jsonl
+from beatllm.data.datasets import SEALED_CORPORA, read_jsonl
 
 
 def main():

@@ -11,18 +11,18 @@ import time
 import torch
 
 from _common import load_features_for_row, load_yaml, row_question, row_target, target_token_ids, write_jsonl
-from musicllm.adapters.multistream import FullResolutionRhythmAdapter
-from musicllm.backbones.qwen import load_qwen
-from musicllm.data.datasets import SEALED_CORPORA, read_jsonl
-from musicllm.data.sampling import ManifestExampleSampler
-from musicllm.evaluation.runner import evaluate_rows, summarize_rows
-from musicllm.model import MusicLLM
-from musicllm.representations.temporal import AnchorConfig
-from musicllm.representations.semantic import (NumericProbabilityProjection,
+from beatllm.adapters.multistream import FullResolutionRhythmAdapter
+from beatllm.backbones.qwen import load_qwen
+from beatllm.data.datasets import SEALED_CORPORA, read_jsonl
+from beatllm.data.sampling import ManifestExampleSampler
+from beatllm.evaluation.runner import evaluate_rows, summarize_rows
+from beatllm.model import BeatLLM
+from beatllm.representations.temporal import AnchorConfig
+from beatllm.representations.semantic import (NumericProbabilityProjection,
                                                 beat_downbeat_probabilities,
                                                 SemanticTokenIds)
-from musicllm.training.checkpoint import checkpoint_step, load_checkpoint, save_checkpoint
-from musicllm.training.trainer import OptimizationConfig, build_cosine_scheduler
+from beatllm.training.checkpoint import checkpoint_step, load_checkpoint, save_checkpoint
+from beatllm.training.trainer import OptimizationConfig, build_cosine_scheduler
 
 
 def main():
@@ -64,7 +64,7 @@ def main():
                             SemanticTokenIds().one], device=device)
         representatives = backbone.embedding_layer(ids).detach()
         projection.initialize_scale_matched(probs, representatives)
-    model = MusicLLM(adapter, backbone, anchor, semantic_mode=semantic_mode,
+    model = BeatLLM(adapter, backbone, anchor, semantic_mode=semantic_mode,
                      semantic_projection=projection)
     training = cfg["training"]
     accumulation = int(training.get("gradient_accumulation", 1))

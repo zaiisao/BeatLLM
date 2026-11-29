@@ -1,9 +1,9 @@
 from __future__ import annotations
 
-from musicllm.evaluation.metrics import event_metrics, match_events_frames, tolerance_frames
-from musicllm.evaluation.parsing import parse_joint_events, parse_timestamp_list
-from musicllm.evaluation.controls import swap_feature_streams
-from musicllm.evaluation.runner import summarize_rows
+from beatllm.evaluation.metrics import event_metrics, match_events_frames, tolerance_frames
+from beatllm.evaluation.parsing import parse_joint_events, parse_timestamp_list
+from beatllm.evaluation.controls import swap_feature_streams
+from beatllm.evaluation.runner import summarize_rows
 
 
 def test_integer_tolerance_boundaries_and_false_positives():

@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import torch
 
-from musicllm.training.checkpoint import checkpoint_step, load_checkpoint, save_checkpoint
+from beatllm.training.checkpoint import checkpoint_step, load_checkpoint, save_checkpoint
 
 
 class TinySampler:

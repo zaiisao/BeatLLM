@@ -2,9 +2,9 @@ from __future__ import annotations
 
 import torch
 
-from musicllm.adapters.multistream import FullResolutionRhythmAdapter, adapter_parameter_count
-from musicllm.model import MusicLLM
-from musicllm.representations.temporal import AnchorConfig
+from beatllm.adapters.multistream import FullResolutionRhythmAdapter, adapter_parameter_count
+from beatllm.model import BeatLLM
+from beatllm.representations.temporal import AnchorConfig
 
 
 def test_historical_parameter_count_and_checkpoint_shapes():
@@ -21,7 +21,7 @@ def test_historical_parameter_count_and_checkpoint_shapes():
 
 def test_frozen_backbone_and_adapter_gradient(tiny_backbone, tiny_features):
     adapter = FullResolutionRhythmAdapter(1024, 101, 536, 16)
-    model = MusicLLM(adapter, tiny_backbone, AnchorConfig())
+    model = BeatLLM(adapter, tiny_backbone, AnchorConfig())
     ids = torch.tensor([[15, 22, tiny_backbone.eos_token_id]])
     result = model(tiny_features, "list the beats", ids)
     result["loss"].backward()
@@ -32,7 +32,7 @@ def test_frozen_backbone_and_adapter_gradient(tiny_backbone, tiny_features):
 
 def test_ground_truth_metadata_is_rejected(tiny_backbone, tiny_features):
     adapter = FullResolutionRhythmAdapter(1024, 101, 536, 16)
-    model = MusicLLM(adapter, tiny_backbone)
+    model = BeatLLM(adapter, tiny_backbone)
     tiny_features.metadata["beat_times_seconds"] = [0.25]
     try:
         model.build_input(tiny_features, "question")

@@ -10,9 +10,9 @@ from pathlib import Path
 import numpy as np
 import torch
 
-from musicllm.data.datasets import read_jsonl
-from musicllm.data.features import crop_key, read_spectrogram_crop, save_feature_cache
-from musicllm.encoders.explore_this import ExploreThisEncoder
+from beatllm.data.datasets import read_jsonl
+from beatllm.data.features import crop_key, read_spectrogram_crop, save_feature_cache
+from beatllm.encoders.explore_this import ExploreThisEncoder
 
 
 def sha256(path: Path) -> str:

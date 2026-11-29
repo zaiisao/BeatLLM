@@ -6,7 +6,7 @@ import re
 import pytest
 import torch
 
-from musicllm.encoders.base import FeatureStream, MusicalFeatures
+from beatllm.encoders.base import FeatureStream, MusicalFeatures
 
 
 class TinyTokenizer:
@@ -43,7 +43,7 @@ class TinyLM(torch.nn.Module):
 
 @pytest.fixture
 def tiny_backbone():
-    from musicllm.backbones.qwen import QwenBackbone
+    from beatllm.backbones.qwen import QwenBackbone
     lm = TinyLM()
     tokenizer = TinyTokenizer()
     backbone = QwenBackbone(lm, tokenizer, "tiny", "fixture", torch.float32)

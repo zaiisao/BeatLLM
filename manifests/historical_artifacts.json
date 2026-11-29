@@ -1,34 +1,133 @@
 {
-  "schema_version": "musicllm.artifact_provenance.v1",
-  "note": "Paths are references into the preserved historical workspace; files were not copied. Report-derived hashes are marked reported and were not recomputed because the checkpoint files were unavailable in the audited checkpoints directory.",
+  "schema_version": "beatllm.artifact_provenance.v1",
+  "historical_root": "/data/ssd0/jaehoon/codex-home/Documents/Codex/2026-11-25/files-pasted-by-the-user-project",
+  "note": "Artifacts were found in original configured storage and are referenced read-only; no large files copied. Hashes marked verified match historical reports. Measured-only hashes had no prior reported digest for comparison. The report-derived Qwen named-parameter digest is not a file hash and remains unverified.",
+  "inventory_summary": {
+    "checkpoint_like_files": 221,
+    "checkpoint_bytes_approx": 12450000000,
+    "feature_cache_files": 4321,
+    "full_data_fold0_cache_files": 1159,
+    "qwen_snapshot_bytes_approx": 19000000000
+  },
   "artifacts": [
     {
-      "name": "Explore This fold-0 checkpoint used for explicit-anchor work",
-      "historical_path": "checkpoints/explore_this_fold0.ckpt (report reference; not present in audited checkpoints directory)",
+      "name": "Explore This fold-0 checkpoint",
+      "historical_path": "/data/ssd0/jaehoon/codex-home/Documents/Codex/2026-11-25/files-pasted-by-the-user-project/checkpoints/explore_this/fold0",
       "sha256": "fa5373098252b0b216875fc07555b6802dcfde66d2eafbcb4197561cb2e2a9bc7",
-      "hash_status": "reported_not_recomputed",
-      "upstream_commit": "066c36ea8c82661b77938ee88e3e0a10070ce494",
-      "representation": "Explore This V2 crop-local explicit-anchor features"
+      "hash_status": "verified_matches_historical_report",
+      "notes": "fold0 frozen encoder"
     },
     {
-      "name": "V2 DeSTA adapter, 10000 presentations",
-      "historical_path": "checkpoints/explore_this_desta_v2/presentations-10000.pt",
+      "name": "V2 DeSTA adapter 10k",
+      "historical_path": "/data/ssd0/jaehoon/codex-home/Documents/Codex/2026-11-25/files-pasted-by-the-user-project/checkpoints/explore_this_desta_v2/presentations-10000.pt",
       "sha256": "7892d4bdbebce66e449e27b884b16598e79b14e5018775e6870f3436c88f41a3",
-      "hash_status": "reported_not_recomputed",
-      "representation": "Explore This V2; pre-explicit-anchor adapter"
+      "hash_status": "verified_matches_historical_report",
+      "notes": "pre-anchor V2 adapter"
     },
     {
-      "name": "Selected explicit-anchor beat-only adapter, update 1000",
-      "historical_path": "checkpoints/explore_this_explicit_anchor_full_fold0_v1/updates-1000.pt",
+      "name": "Full-data explicit-anchor beat-only update 1000",
+      "historical_path": "/data/ssd0/jaehoon/codex-home/Documents/Codex/2026-11-25/files-pasted-by-the-user-project/checkpoints/explore_this_explicit_anchor_full_fold0_v1/updates-1000.pt",
       "sha256": "96830f3d16db91c0ff82b03ea7c1add1e5e90d32ac17380b6719113480b39304",
-      "hash_status": "reported_not_recomputed",
-      "representation": "V2 Explore This features; 50 Hz crop-relative anchors; beat-only targets"
+      "hash_status": "verified_matches_historical_report",
+      "notes": "selected beat-only adapter"
     },
     {
-      "name": "Qwen3.5-9B model snapshot",
-      "historical_path": "external local Hugging Face model cache (not in repository)",
-      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
-      "hash_status": "revision_reported; local files not hashed"
+      "name": "Explicit-anchor continuation update 3000",
+      "historical_path": "/data/ssd0/jaehoon/codex-home/Documents/Codex/2026-11-25/files-pasted-by-the-user-project/checkpoints/explore_this_explicit_anchor_full_fold0_continuation_v1/updates-3000.pt",
+      "sha256": "d03c9cf2c08a1f220e44cb61b34464d611efd90537c0fb5957005f53f14fda8d",
+      "hash_status": "measured_report_hash_unavailable",
+      "notes": "same adapter; continuation stage"
+    },
+    {
+      "name": "Joint beat-downbeat update 1000",
+      "historical_path": "/data/ssd0/jaehoon/codex-home/Documents/Codex/2026-11-25/files-pasted-by-the-user-project/checkpoints/explore_this_joint_downbeat_language_v1/updates-1000.pt",
+      "sha256": "3b8977f39d0c804205c9a13c3356bda41525e1da82fe281989833d86c539222f",
+      "hash_status": "measured_report_hash_unavailable",
+      "notes": "joint supervision"
+    },
+    {
+      "name": "Explicit-anchor pilot update 250",
+      "historical_path": "/data/ssd0/jaehoon/codex-home/Documents/Codex/2026-11-25/files-pasted-by-the-user-project/checkpoints/explicit_anchor_musical_pilot_v1/updates-250.pt",
+      "sha256": "2e3a153b9f87a8c9822e447077ca74f478c3875d3416996669e43bdc73758f47",
+      "hash_status": "measured_report_hash_unavailable",
+      "notes": "small-set pilot"
+    },
+    {
+      "name": "Explicit-anchor pilot update 500",
+      "historical_path": "/data/ssd0/jaehoon/codex-home/Documents/Codex/2026-11-25/files-pasted-by-the-user-project/checkpoints/explicit_anchor_musical_pilot_v1/updates-500.pt",
+      "sha256": "393d93cc3e3a24b653f46e74f94301c9c7336b1d5ca774719196087ab17e3582",
+      "hash_status": "measured_report_hash_unavailable",
+      "notes": "small-set pilot"
+    },
+    {
+      "name": "Full-data update-1000 saved evaluation",
+      "historical_path": "/data/ssd0/jaehoon/codex-home/Documents/Codex/2026-11-25/files-pasted-by-the-user-project/checkpoints/explore_this_explicit_anchor_full_fold0_v1/evaluation-1000-full-development-170.json",
+      "sha256": "5780fd1a1bd8a41a3674620863e79c380a0659601323c419b833ec8d59b78fab",
+      "hash_status": "measured",
+      "notes": "170-record fixed fold-0 development predictions"
+    },
+    {
+      "name": "Fixed 170-record manifest",
+      "historical_path": "/data/ssd0/jaehoon/codex-home/Documents/Codex/2026-11-25/files-pasted-by-the-user-project/manifests/explore_this_fold0_anchor_full_v1.jsonl",
+      "sha256": "0ddc3a4035ac6a682b2f891bd3ae5886269124c13dd8b7601675b49c7e45be10",
+      "hash_status": "measured",
+      "notes": "development crop selection"
+    },
+    {
+      "name": "Full-data run configuration",
+      "historical_path": "/data/ssd0/jaehoon/codex-home/Documents/Codex/2026-11-25/files-pasted-by-the-user-project/checkpoints/explore_this_explicit_anchor_full_fold0_v1/run_config.json",
+      "sha256": "2336c44610383fb1b7546710502b048b918a23cd28b4b9eb7939f9f9b5a6cef0",
+      "hash_status": "measured",
+      "notes": "historical training config"
+    },
+    {
+      "name": "Qwen3.5-9B local snapshot file: config.json",
+      "historical_path": "/data/ssd0/jaehoon/models/Qwen3.5-9B/config.json",
+      "sha256": "d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05",
+      "hash_status": "measured",
+      "notes": "local Hugging Face snapshot; historical named-parameter digest remains unverified"
+    },
+    {
+      "name": "Qwen3.5-9B local snapshot file: tokenizer_config.json",
+      "historical_path": "/data/ssd0/jaehoon/models/Qwen3.5-9B/tokenizer_config.json",
+      "sha256": "316230d6a809701f4db5ea8f8fc862bc3a6f3229c937c174e674ff3ca0a64ac8",
+      "hash_status": "measured",
+      "notes": "local Hugging Face snapshot; historical named-parameter digest remains unverified"
+    },
+    {
+      "name": "Qwen3.5-9B local snapshot file: model.safetensors.index.json",
+      "historical_path": "/data/ssd0/jaehoon/models/Qwen3.5-9B/model.safetensors.index.json",
+      "sha256": "26d3539b516be613f39563617cb9d33b3f83d401298125be392c80cefb8f7fe5",
+      "hash_status": "measured",
+      "notes": "local Hugging Face snapshot; historical named-parameter digest remains unverified"
+    },
+    {
+      "name": "Qwen3.5-9B local snapshot file: model-00001-of-00004.safetensors",
+      "historical_path": "/data/ssd0/jaehoon/models/Qwen3.5-9B/model.safetensors-00001-of-00004.safetensors",
+      "sha256": "db6f444b43d318c92f360a13a25561a6a65b10c0631b8ed305a426dbaa6c380e",
+      "hash_status": "measured",
+      "notes": "local Hugging Face snapshot; historical named-parameter digest remains unverified"
+    },
+    {
+      "name": "Qwen3.5-9B local snapshot file: model-00002-of-00004.safetensors",
+      "historical_path": "/data/ssd0/jaehoon/models/Qwen3.5-9B/model.safetensors-00002-of-00004.safetensors",
+      "sha256": "31c7d7e2dd5d207840b31cc59083c8f4c4718959149e0358c0364052bb9a0330",
+      "hash_status": "measured",
+      "notes": "local Hugging Face snapshot; historical named-parameter digest remains unverified"
+    },
+    {
+      "name": "Qwen3.5-9B local snapshot file: model-00003-of-00004.safetensors",
+      "historical_path": "/data/ssd0/jaehoon/models/Qwen3.5-9B/model.safetensors-00003-of-00004.safetensors",
+      "sha256": "7ec36ba3a4176a44c3c0876ad80c56a2f70c84bf008d82e9501df642f17dadec",
+      "hash_status": "measured",
+      "notes": "local Hugging Face snapshot; historical named-parameter digest remains unverified"
+    },
+    {
+      "name": "Qwen3.5-9B local snapshot file: model-00004-of-00004.safetensors",
+      "historical_path": "/data/ssd0/jaehoon/models/Qwen3.5-9B/model.safetensors-00004-of-00004.safetensors",
+      "sha256": "b62b0c4cd7e44edee103ee8f4fe225f246d5e768e07bfd5f25b63a8aa1fdd0c6",
+      "hash_status": "measured",
+      "notes": "local Hugging Face snapshot; historical named-parameter digest remains unverified"
     }
   ]
 }

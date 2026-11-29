@@ -1,6 +1,6 @@
-# MusicLLM
+# BeatLLM
 
-MusicLLM is a local research repository for connecting frozen music-information-retrieval encoders to frozen language models through a small trainable adapter. The current reproducibility target is the Explore This → multistream adapter → explicit 50 Hz timestamp anchors → frozen Qwen path.
+BeatLLM is a local research repository for connecting frozen music-information-retrieval encoders to frozen language models through a small trainable adapter. The current reproducibility target is the Explore This → multistream adapter → explicit 50 Hz timestamp anchors → frozen Qwen path.
 
 ## Architecture
 
@@ -11,8 +11,8 @@ The current adapter reproduces the historical 3,139,066-parameter V2 layout. Exa
 ## Clone and install
 
 ```bash
-git clone --recurse-submodules <local-or-authorized-remote-url> MusicLLM
-cd MusicLLM
+git clone --recurse-submodules <local-or-authorized-remote-url> BeatLLM
+cd BeatLLM
 # If submodules were not initialized during clone:
 git submodule update --init --recursive
 python -m venv .venv
@@ -35,15 +35,15 @@ Validate/filter an existing permitted manifest (outputs are never overwritten wi
 
 ```bash
 python scripts/prepare_data.py --input /external/train_dev.jsonl \
-  --output /external/musicllm-manifest.jsonl --split train --split development
+  --output /external/beatllm-manifest.jsonl --split train --split development
 ```
 
 Extract crop-local Explore This features:
 
 ```bash
 python scripts/extract_features.py --manifest /external/train.jsonl \
-  --checkpoint /weights/explore-this-fold0.ckpt --cache /cache/musicllm \
-  --output-manifest /cache/musicllm/train.features.jsonl --feature-version v2
+  --checkpoint /weights/explore-this-fold0.ckpt --cache /cache/beatllm \
+  --output-manifest /cache/beatllm/train.features.jsonl --feature-version v2
 ```
 
 Train or resume from a configuration:

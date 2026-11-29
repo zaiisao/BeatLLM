@@ -3,8 +3,8 @@ from __future__ import annotations
 import torch
 from dataclasses import replace
 
-from musicllm.data.features import crop_features
-from musicllm.representations.temporal import AnchorConfig, interleave_explicit_anchors, timestamp_text
+from beatllm.data.features import crop_features
+from beatllm.representations.temporal import AnchorConfig, interleave_explicit_anchors, timestamp_text
 
 
 class OneTokenTokenizer:
@@ -31,7 +31,7 @@ def test_frame_timestamp_construction_and_anchor_order():
 
 
 def test_quantization_boundaries_and_crop_relative_features(tiny_features):
-    from musicllm.tasks.beat import quantize_time
+    from beatllm.tasks.beat import quantize_time
     assert quantize_time(0.009, 50) == 0
     assert quantize_time(0.010, 50) == 1
     leaky = replace(tiny_features, metadata={"context_scope": "full_recording"})

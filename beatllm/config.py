@@ -9,7 +9,7 @@ import os
 
 def artifact_path(name: str, default: str | None = None) -> Path:
     """Resolve a configured artifact path without embedding host paths."""
-    key = f"MUSICLLM_{name.upper()}"
+    key = f"BEATLLM_{name.upper()}"
     value = os.environ.get(key, default)
     if value is None:
         raise ValueError(f"Set {key} or provide this path in configuration")

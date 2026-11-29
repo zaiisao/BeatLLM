@@ -44,7 +44,7 @@ class MusicalFeatures:
     frame_rate_hz: float
     duration_s: float
     excerpt_start_s: float = 0.0
-    schema_version: str = "musicllm.features.v1"
+    schema_version: str = "beatllm.features.v1"
     encoder: str = "unknown"
     encoder_revision: str | None = None
     metadata: dict[str, Any] = field(default_factory=dict)

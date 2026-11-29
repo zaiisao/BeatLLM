@@ -1,4 +1,4 @@
-schema_version: musicllm.experiment_registry.v1
+schema_version: beatllm.experiment_registry.v1
 historical_workspace: /data/ssd0/jaehoon/codex-home/Documents/Codex/2026-11-25/files-pasted-by-the-user-project
 entries:
   - id: synthetic-numerical-communication

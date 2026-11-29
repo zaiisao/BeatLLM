@@ -22,7 +22,7 @@ class ModelInput:
     question_token_count: int
 
 
-class MusicLLM(nn.Module):
+class BeatLLM(nn.Module):
     """Current Explore This → V2 adapter → timestamp anchors → frozen Qwen."""
 
     def __init__(self, adapter: FullResolutionRhythmAdapter,

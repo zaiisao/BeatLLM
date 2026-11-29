@@ -6,12 +6,12 @@ import zipfile
 import numpy as np
 import pytest
 
-from musicllm.data.annotations import parse_annotation_file
-from musicllm.data.datasets import assert_recording_split_isolation, records_from_rows
-from musicllm.data.features import (load_feature_cache, load_legacy_explicit_anchor_cache,
+from beatllm.data.annotations import parse_annotation_file
+from beatllm.data.datasets import assert_recording_split_isolation, records_from_rows
+from beatllm.data.features import (load_feature_cache, load_legacy_explicit_anchor_cache,
                                     read_spectrogram_crop, save_feature_cache)
-from musicllm.data.sampling import ManifestExampleSampler
-from musicllm.tasks.beat import excerpt_events
+from beatllm.data.sampling import ManifestExampleSampler
+from beatllm.tasks.beat import excerpt_events
 
 
 def test_annotation_parse_does_not_infer_downbeats(tmp_path):
