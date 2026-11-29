@@ -1,7 +1,8 @@
 # Migration audit and implementation plan
 
-Status: source and artifact audit is underway; this document was written before
-the new implementation. The existing experiment workspaces are read-only.
+Status: completed for accessible source, reports, manifests and metadata. The
+existing experiment workspaces were treated as read-only; unavailable weights
+are listed as unresolved rather than presumed present.
 
 ## Scope and locations inspected
 
@@ -12,9 +13,10 @@ Primary experiment workspace:
 This workspace contains the current synthetic, Explore This, AlignBeat, explicit
 anchor, beat-only, beat/downbeat, semantic-mixture, and rhythmic-reasoning
 experiments; reports, scripts, manifests, local feature caches, and checkpoints
-are kept there. It has extensive pre-existing Git changes (428 paths shown by
-`git status --short`) at audit time. No files there were edited by this migration.
-Its `src/` and `scripts/` contain 151 Python files and 18,620 lines in total
+are kept there. It had extensive pre-existing Git changes at audit time (428
+paths in the initial audit; live status is expected to change as research work
+continues). No files there were edited by this migration. Its `src/` and
+`scripts/` contain 143 Python files and 18,620 lines in total
 (excluding vendored upstream code, virtual environments, generated artifacts,
 and Python test files outside those directories). The experiment scripts alone
 are 100+ files and are not a suitable library API.
@@ -177,7 +179,7 @@ state. A model-only checkpoint can reproduce inference but not exact training
 continuation. Missing historical optimizer, RNG, or sampler state will be
 reported rather than fabricated.
 
-## Migration plan
+## Completed migration plan
 
 1. **Audit (this document):** identify canonical source, history, path/version
    evidence, checkpoints, known incompatibilities, and migration dispositions.
@@ -200,6 +202,12 @@ reported rather than fabricated.
    inference regressions if a free device exists. Never train in this migration.
 9. Add reproduction configs, checkpoint/artifact manifests, docs, tests and
    final migration report; commit the new repository in logical Git commits.
+
+The new repository now contains the shared adapter/model, feature and annotation
+interfaces, explicit-anchor and optional semantic components, task templates,
+shared trainer/checkpoint code, evaluator/controls, command-line scripts, CPU
+tests, reproduction configs and documentation. Its status and verification
+limits are summarized in `migration_report.md`.
 
 ## Audit limitations to resolve in the migration report
 

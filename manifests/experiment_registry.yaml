@@ -1,0 +1,75 @@
+schema_version: musicllm.experiment_registry.v1
+historical_workspace: /data/ssd0/jaehoon/codex-home/Documents/Codex/2026-11-25/files-pasted-by-the-user-project
+entries:
+  - id: synthetic-numerical-communication
+    sources: [src/musical_tokens/synthetic.py, scripts/train_event_communication.py, scripts/evaluate_event_communication.py]
+    reports: [reports/stage2a_tinyset*, reports/event_communication_validation_10k_eosmask*]
+    disposition: documented_legacy
+    result_summary: Synthetic event communication established feasibility but did not resolve audio-domain generalization.
+  - id: hierarchical-temporal-representations
+    sources: [scripts/run_tinyset_feasibility.py, scripts/train_unseen_synthetic_temporal_local.py]
+    reports: [reports/tinyset*, reports/unseen_synthetic*]
+    disposition: legacy_recipe
+    result_summary: Tiny-set memorization showed temporal-local resampling can help; it is not evidence of unseen-music performance.
+  - id: semantic-alignment-and-prototypes
+    sources: [src/musical_tokens/teacher.py, src/musical_tokens/teacher_pipeline.py, scripts/train_semantic_alignment.py]
+    reports: [reports/*semantic*, reports/teacher_pipeline_audit.md]
+    disposition: optional_task_and_representation
+    result_summary: Useful teacher/task preparation and representation controls; superiority over neutral baselines remains unestablished.
+  - id: desta-instruction-supervision
+    sources: [scripts/generate_instruction_pool.py, scripts/generate_explore_this_teacher.py, src/musical_tokens/teacher_pipeline.py]
+    reports: [reports/teacher_pipeline_audit.md, reports/explore_this_instruction*]
+    disposition: separate_optional_data_pipeline
+    result_summary: Teacher text is supervision only; student inputs must not receive textual musical metadata.
+  - id: alignbeat-audio
+    sources: [scripts/train_alignbeat_audio_pilot_v2.py, scripts/extract_alignbeat_features.py]
+    reports: [reports/alignbeat_audio_5s_feasibility_v1.md, reports/alignbeat_actual_audio_pilot_v2.md]
+    disposition: documented_legacy
+    result_summary: Negative/diagnostic audio pilot motivates feature-interface separation; AlignBeat itself is not copied into core.
+  - id: explore-this-qwen-v1-v2
+    sources: [src/musical_tokens/explore_this_interface.py, src/musical_tokens/explore_this_interface_v2.py]
+    reports: [reports/explore_this_desta_v2*, reports/architecture_comparison.md]
+    checkpoints: [checkpoints/explore_this_desta_v2/presentations-10000.pt]
+    disposition: core_feature_and_adapter_compatibility
+    result_summary: V2 corrected joint-state marginalization and temporal alignment; V1 remains explicit legacy reproduction mode.
+  - id: explicit-absolute-time-anchors
+    sources: [scripts/run_explicit_anchor_musical_pilot.py, scripts/train_explicit_anchor_full_fold0.py]
+    reports: [reports/explicit_anchor_musical_pilot_v1.md, reports/explore_this_explicit_anchor_full_fold0_v1.md]
+    checkpoints: [checkpoints/explore_this_explicit_anchor_full_fold0_v1/updates-1000.pt]
+    disposition: canonical_architecture
+    result_summary: A 50 Hz native timestamp anchor interleaved with each continuous frame latent enabled audio-conditioned timestamp generation.
+  - id: beat-only-continuation
+    sources: [scripts/continue_explicit_anchor_full_fold0.py]
+    reports: [reports/explore_this_explicit_anchor_full_fold0_continuation_v1.md]
+    disposition: historical_training_recipe
+    result_summary: Additional beat-only exposure did not improve held-out development performance over the selected early checkpoint.
+  - id: joint-beat-downbeat-language-supervision
+    sources: [scripts/train_explore_this_joint_downbeat.py, scripts/write_explore_this_joint_downbeat_report.py]
+    reports: [reports/explore_this_joint_downbeat_report.md, reports/explore_this_joint_downbeat_analysis_v1.json]
+    disposition: configurable_core_tasks
+    result_summary: Beat-only, downbeat-only and typed joint responses share one adapter; preserve annotation availability separately from empty events.
+  - id: probabilistic-semantic-mixtures
+    sources: [src/musical_tokens/explore_this_interface_v2.py, scripts/evaluate_explore_this_semantic_mixtures.py]
+    reports: [reports/*semantic*]
+    disposition: optional_representation
+    result_summary: Preserve exact 280-state posterior marginalization and native embedding mixture; no established superiority claim.
+  - id: counterfactual-grounding-controls
+    sources: [scripts/evaluate_explore_this_desta_controls.py, scripts/evaluate_explore_this_balanced_meter_swaps.py]
+    reports: [reports/explore_this_joint_downbeat_controls_v1.json, reports/*counterfactual*]
+    disposition: reusable_evaluation_controls
+    result_summary: Evaluate donor-target correctness, not merely whether predictions change.
+  - id: precision-insertion-diagnostics
+    sources: [scripts/diagnose_explicit_anchor_decline.py, scripts/analyze_timestamp_encodings.py]
+    reports: [reports/explicit_anchor_pilot_decline_diagnosis.md, reports/explore_this_explicit_anchor_full_fold0_v1.md]
+    disposition: reusable_metrics_and_documented_legacy
+    result_summary: Integer-frame matching, strict/recoverable parsing, duplicate/out-of-range and event insertion reporting remain distinct.
+  - id: coverage-first-continuation
+    sources: [scripts/continue_explicit_anchor_full_fold0.py, manifests/explore_this_fold0_anchor_full_v1.jsonl]
+    reports: [reports/explore_this_explicit_anchor_full_fold0_continuation_v1.md, reports/experiment_readiness.md]
+    disposition: historical_recipe_and_readiness_record
+    result_summary: Treat data coverage and training exposure as sampled quantities; do not equate update count with a complete data pass.
+  - id: cross-llm-rhythmic-reasoning
+    sources: [scripts/run_cross_llm_rhythmic_screen.py, scripts/run_cross_llm_counterfactuals.py]
+    reports: [reports/cross_llm_rhythm_v1/cross_llm_rhythmic_reasoning_report.md]
+    disposition: documented_development_study
+    result_summary: Compare perception, information selection and compositional reasoning using matched textual conditions; annotation-selected crops limit annotation-independent interpretation.

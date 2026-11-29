@@ -1,0 +1,34 @@
+{
+  "schema_version": "musicllm.artifact_provenance.v1",
+  "note": "Paths are references into the preserved historical workspace; files were not copied. Report-derived hashes are marked reported and were not recomputed because the checkpoint files were unavailable in the audited checkpoints directory.",
+  "artifacts": [
+    {
+      "name": "Explore This fold-0 checkpoint used for explicit-anchor work",
+      "historical_path": "checkpoints/explore_this_fold0.ckpt (report reference; not present in audited checkpoints directory)",
+      "sha256": "fa5373098252b0b216875fc07555b6802dcfde66d2eafbcb4197561cb2e2a9bc7",
+      "hash_status": "reported_not_recomputed",
+      "upstream_commit": "066c36ea8c82661b77938ee88e3e0a10070ce494",
+      "representation": "Explore This V2 crop-local explicit-anchor features"
+    },
+    {
+      "name": "V2 DeSTA adapter, 10000 presentations",
+      "historical_path": "checkpoints/explore_this_desta_v2/presentations-10000.pt",
+      "sha256": "7892d4bdbebce66e449e27b884b16598e79b14e5018775e6870f3436c88f41a3",
+      "hash_status": "reported_not_recomputed",
+      "representation": "Explore This V2; pre-explicit-anchor adapter"
+    },
+    {
+      "name": "Selected explicit-anchor beat-only adapter, update 1000",
+      "historical_path": "checkpoints/explore_this_explicit_anchor_full_fold0_v1/updates-1000.pt",
+      "sha256": "96830f3d16db91c0ff82b03ea7c1add1e5e90d32ac17380b6719113480b39304",
+      "hash_status": "reported_not_recomputed",
+      "representation": "V2 Explore This features; 50 Hz crop-relative anchors; beat-only targets"
+    },
+    {
+      "name": "Qwen3.5-9B model snapshot",
+      "historical_path": "external local Hugging Face model cache (not in repository)",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "hash_status": "revision_reported; local files not hashed"
+    }
+  ]
+}
