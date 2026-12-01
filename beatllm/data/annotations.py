@@ -3,7 +3,6 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Sequence
 
 import numpy as np
 
@@ -19,12 +18,11 @@ class RhythmAnnotations:
         return self.positions is not None
 
 
-def parse_annotation_file(path: str | Path, *, delimiter: str | None = None,
-                          downbeat_position: int = 1) -> RhythmAnnotations:
+def parse_annotation_file(path: str | Path, *, delimiter: str | None = None) -> RhythmAnnotations:
     """Parse rows containing seconds and optionally metrical position.
 
     Lines beginning with `#` are ignored. A one-column file means beat-only
-    annotation; a two-or-more-column file means position labels are available.
+    annotation; a two-column file means position labels are available.
     The parser never infers missing downbeats or repairs event timing.
     """
     path = Path(path)
@@ -33,7 +31,7 @@ def parse_annotation_file(path: str | Path, *, delimiter: str | None = None,
         line = raw.strip()
         if not line or line.startswith("#"):
             continue
-        parts = line.replace(",", " ").split(delimiter) if delimiter else line.replace(",", " ").split()
+        parts = line.replace(",", " ").split(delimiter or None)
         try:
             values = [float(part.strip()) for part in parts if part.strip()]
         except ValueError as exc:

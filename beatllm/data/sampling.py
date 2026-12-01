@@ -84,25 +84,31 @@ class ManifestExampleSampler:
         if not self.examples:
             raise ValueError("training manifest contains no examples")
 
+        # Keep the original row order and sorted task/corpus names for exact replay.
+        self._pools = {}
+        for row in self.examples:
+            task = str(row.get("task", "beat_list"))
+            corpus = str(row["corpus"])
+            self._pools.setdefault(task, {}).setdefault(corpus, []).append(row)
+        self._tasks = sorted(self._pools)
+        self._corpora = {task: sorted(pools) for task, pools in self._pools.items()}
+
     def sample(self) -> dict:
-        available_tasks = sorted({str(row.get("task", "beat_list")) for row in self.examples})
-        task = self.rng.choices(available_tasks,
-                                [self.task_weights.get(t, 1.0) for t in available_tasks], k=1)[0]
-        pool = [row for row in self.examples if str(row.get("task", "beat_list")) == task]
-        corpora = sorted({str(row["corpus"]) for row in pool})
-        corpus = self.rng.choices(corpora,
-                                  [self.corpus_weights.get(c, 1.0) for c in corpora], k=1)[0]
-        row = self.rng.choice([x for x in pool if str(x["corpus"]) == corpus])
-        self.presentations += 1
-        self.seen_recordings.add(str(row["recording_id"]))
-        self.seen_crops.add((str(row["recording_id"]), int(row["start_frame"])))
-        return row
+        task = self.rng.choices(
+            self._tasks, [self.task_weights.get(t, 1.0) for t in self._tasks], k=1,
+        )[0]
+        corpora = self._corpora[task]
+        corpus = self.rng.choices(
+            corpora, [self.corpus_weights.get(c, 1.0) for c in corpora], k=1,
+        )[0]
+        return self._record(self.rng.choice(self._pools[task][corpus]))
 
     def sample_index(self, index: int) -> dict:
-        """Replay one predeclared manifest row while tracking exposure state."""
         if not 0 <= index < len(self.examples):
             raise IndexError(f"fixed schedule index {index} outside manifest")
-        row = self.examples[index]
+        return self._record(self.examples[index])
+
+    def _record(self, row: dict) -> dict:
         self.presentations += 1
         self.seen_recordings.add(str(row["recording_id"]))
         self.seen_crops.add((str(row["recording_id"]), int(row["start_frame"])))

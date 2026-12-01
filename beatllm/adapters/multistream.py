@@ -17,7 +17,7 @@ class FullResolutionRhythmAdapter(nn.Module):
 
     def __init__(self, transformer_dim: int = 1024, grid_dim: int = 101,
                  subgrid_dim: int = 536, llm_dim: int = 4096, width: int = 256,
-                 heads: int = 8, layers: int = 2, max_frames: int = 2000):
+                 heads: int = 8, layers: int = 2):
         super().__init__()
         if transformer_dim % 4:
             raise ValueError("transformer_dim must contain four equal upstream feature chunks")
@@ -38,7 +38,6 @@ class FullResolutionRhythmAdapter(nn.Module):
                                            norm_first=True, activation="gelu")
         self.context = nn.TransformerEncoder(block, layers, enable_nested_tensor=False)
         self.output = nn.Sequential(nn.LayerNorm(width), nn.Linear(width, llm_dim))
-        self.max_frames = max_frames
 
     def forward(self, transformer: Tensor, grid: Tensor, subgrid: Tensor,
                 transformer_times: Tensor, grid_times: Tensor, subgrid_times: Tensor,
@@ -47,6 +46,7 @@ class FullResolutionRhythmAdapter(nn.Module):
         times = [transformer_times, grid_times, subgrid_times]
         projections = [self.transformer_proj, self.grid_proj, self.subgrid_proj]
         outputs, coords, masks = [], [], []
+
         for stream_index, (features, timestamps, projection) in enumerate(
             zip(streams, times, projections)
         ):

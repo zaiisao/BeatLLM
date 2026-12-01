@@ -1,4 +1,4 @@
-"""Explicit absolute-time anchors using native language-model token embeddings."""
+"""Interleave musical latents with native timestamp-token embeddings."""
 from __future__ import annotations
 
 from dataclasses import dataclass
@@ -7,6 +7,7 @@ from typing import Callable
 import torch
 from torch import Tensor
 
+
 @dataclass(frozen=True)
 class AnchorConfig:
     frame_rate_hz: float = 50.0
@@ -14,7 +15,7 @@ class AnchorConfig:
     decimals: int = 2
     coordinate_version: str = "v2_crop_relative"
 
-    def validate(self) -> None:
+    def __post_init__(self):
         if self.frame_rate_hz <= 0 or self.duration_s <= 0 or self.decimals < 0:
             raise ValueError("invalid timestamp-anchor configuration")
         if self.coordinate_version not in {"v2_crop_relative", "legacy_record_absolute"}:
@@ -40,72 +41,52 @@ def interleave_explicit_anchors(
     semantic_latents: Tensor | None = None,
     semantic_times_s: Tensor | None = None,
 ) -> Tensor:
-    """Return `[1,L,H]` tokens ordered as anchor, frame latent, then aux.
-
-    This intentionally reproduces the historical per-frame order: for each
-    50-Hz frame, native Qwen embeddings of ``"t: "`` are followed by that
-    frame latent; Grid/Subgrid latents at the same time follow in input stream
-    order. Auxiliary source identities are already encoded by the adapter.
-    """
-    config.validate()
-    if frame_latents.ndim != 2 or auxiliary_latents.ndim != 2:
-        raise ValueError("latents must be [N,H] for one excerpt")
-    if frame_latents.shape[-1] != auxiliary_latents.shape[-1]:
-        raise ValueError("frame and auxiliary latent widths differ")
-    if frame_times_s.ndim != 1 or frame_times_s.numel() != frame_latents.shape[0]:
-        raise ValueError("frame times must match frame latents")
-    if auxiliary_times_s.ndim != 1 or auxiliary_times_s.numel() != auxiliary_latents.shape[0]:
-        raise ValueError("auxiliary times must match auxiliary latents")
-    if semantic_latents is not None:
-        if semantic_times_s is None or semantic_latents.ndim != 2 or semantic_times_s.ndim != 1:
-            raise ValueError("semantic latents and one-dimensional times must be supplied together")
-        if semantic_times_s.numel() != semantic_latents.shape[0] or semantic_latents.shape[-1] != frame_latents.shape[-1]:
-            raise ValueError("semantic positions and embedding widths do not align")
+    """Order by time, then anchor, frame, Grid, Subgrid and semantic slots."""
     expected = round(config.duration_s * config.frame_rate_hz)
-    if frame_latents.shape[0] != expected:
-        raise ValueError(f"expected {expected} frame latents, got {frame_latents.shape[0]}")
-    frame_period = 1.0 / config.frame_rate_hz
-    expected_times = torch.arange(expected, device=frame_times_s.device, dtype=frame_times_s.dtype) * frame_period
+    if frame_latents.shape[0] != expected or frame_times_s.shape != (expected,):
+        raise ValueError(f"expected {expected} frame latents and timestamps")
+    expected_times = torch.arange(expected, device=frame_times_s.device, dtype=frame_times_s.dtype)
+    expected_times = expected_times * (1.0 / config.frame_rate_hz)
     if not torch.allclose(frame_times_s, expected_times, atol=1e-5, rtol=0):
         raise ValueError("frame coordinates must be crop-relative native 50-Hz positions")
+    if auxiliary_times_s.shape != (len(auxiliary_latents),):
+        raise ValueError("auxiliary times must match auxiliary latents")
+
+    # Native embedding lookup is independent for each token. Keep variable-length
+    # timestamp strings intact while avoiding one device transfer per frame.
+    token_groups = [timestamp_token_ids(tokenizer, i, config) for i in range(expected)]
+    token_ids = torch.tensor([token for group in token_groups for token in group],
+                             dtype=torch.long, device=frame_latents.device)
+    anchor_groups = embed_tokens(token_ids).split([len(group) for group in token_groups])
+
+    # Python's sort is stable, preserving Grid before Subgrid on equal times.
+    entries = []
+    for i, time_s in enumerate(frame_times_s.tolist()):
+        entries.append((time_s, 0, anchor_groups[i]))
+        entries.append((time_s, 1, frame_latents[i:i + 1]))
 
     valid_aux = (auxiliary_times_s >= -1e-6) & (auxiliary_times_s < config.duration_s - 1e-9)
-    items: list[tuple[float, int, int, Tensor]] = []
-    for i, time_s in enumerate(frame_times_s.tolist()):
-        ids = torch.tensor(timestamp_token_ids(tokenizer, i, config), dtype=torch.long,
-                           device=frame_latents.device)
-        anchor_embeddings = embed_tokens(ids)
-        for token in anchor_embeddings:
-            items.append((time_s, 0, len(items), token.unsqueeze(0)))
-        items.append((time_s, 1, i, frame_latents[i:i + 1]))
-
-    for i, time_s in enumerate(auxiliary_times_s.tolist()):
-        if valid_aux[i]:
-            # Stable input order preserves Grid before Subgrid on coordinate ties.
-            items.append((time_s, 2, i, auxiliary_latents[i:i + 1]))
+    for i, (time_s, valid) in enumerate(zip(auxiliary_times_s.tolist(), valid_aux.tolist())):
+        if valid:
+            entries.append((time_s, 2, auxiliary_latents[i:i + 1]))
 
     if semantic_latents is not None:
+        if semantic_times_s is None or semantic_times_s.shape != (len(semantic_latents),):
+            raise ValueError("semantic positions must match semantic latents")
         for i, time_s in enumerate(semantic_times_s.tolist()):
             if 0 <= time_s < config.duration_s:
                 frame = round(time_s * config.frame_rate_hz)
                 if abs(frame / config.frame_rate_hz - time_s) > 1e-4:
                     raise ValueError("semantic slots must align to exact 50-Hz timestamp anchors")
-                items.append((time_s, 3, i, semantic_latents[i:i + 1]))
+                entries.append((time_s, 3, semantic_latents[i:i + 1]))
 
-    items.sort(key=lambda item: (item[0], item[1], item[2]))
-    sequence = torch.cat([item[3] for item in items], dim=0)
-    return sequence.unsqueeze(0)
+    entries.sort(key=lambda entry: (entry[0], entry[1]))
+    return torch.cat([entry[2] for entry in entries], dim=0).unsqueeze(0)
 
 
 def compose_question_embeddings(musical_embeddings: Tensor, question_ids: Tensor,
                                 embed_tokens: Callable[[Tensor], Tensor]) -> Tensor:
-    """Append chat-template question embeddings after all musical tokens."""
-    if musical_embeddings.ndim != 3 or question_ids.ndim not in {1, 2}:
-        raise ValueError("expected musical [1,L,H] and question token IDs")
     if question_ids.ndim == 1:
         question_ids = question_ids.unsqueeze(0)
-    if question_ids.shape[0] != musical_embeddings.shape[0]:
-        raise ValueError("question and musical batches differ")
-    q = embed_tokens(question_ids.to(musical_embeddings.device))
-    return torch.cat((musical_embeddings.to(q.dtype), q), dim=1)
-
+    question = embed_tokens(question_ids.to(musical_embeddings.device))
+    return torch.cat((musical_embeddings.to(question.dtype), question), dim=1)

@@ -4,11 +4,10 @@ from __future__ import annotations
 import hashlib
 import json
 from pathlib import Path
-from typing import Mapping
+import zipfile
 
 import numpy as np
 import torch
-from torch import Tensor
 
 from ..encoders.base import FeatureStream, MusicalFeatures
 
@@ -81,17 +80,16 @@ def load_legacy_explicit_anchor_cache(path: str | Path, *, duration_s: float,
     if context_scope != "crop_local":
         raise ValueError("legacy full-context features cannot enter canonical crop-local inference")
     path = Path(path)
-    keys = {"transformer": "transformer", "grid": "grid", "subgrid": "subgrid"}
-    time_keys = {"transformer": "transformer_times", "grid": "grid_times",
-                 "subgrid": "subgrid_times"}
+    names = ("transformer", "grid", "subgrid")
     streams = {}
     with np.load(path, allow_pickle=False) as archive:
-        missing = (set(keys.values()) | set(time_keys.values())) - set(archive.files)
+        required = {key for name in names for key in (name, f"{name}_times")}
+        missing = required - set(archive.files)
         if missing:
             raise ValueError(f"legacy feature cache lacks required arrays: {sorted(missing)}")
-        for name in keys:
-            values = torch.as_tensor(np.array(archive[keys[name]], copy=True), device=device)
-            times = torch.as_tensor(np.array(archive[time_keys[name]], copy=True), device=device)
+        for name in names:
+            values = torch.as_tensor(np.array(archive[name], copy=True), device=device)
+            times = torch.as_tensor(np.array(archive[f"{name}_times"], copy=True), device=device)
             if values.ndim == 2:
                 values = values.unsqueeze(0)
             if times.ndim == 2 and times.shape[0] == 1:
@@ -157,7 +155,6 @@ def read_spectrogram_crop(archive_path: str | Path, member: str, start_frame: in
         array = np.load(path, mmap_mode="r", allow_pickle=False)
         crop = np.asarray(array[start_frame:start_frame + n_frames])
     else:
-        import zipfile
         with zipfile.ZipFile(path) as archive:
             info = archive.getinfo(member)
             with archive.open(info) as stream:

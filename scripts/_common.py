@@ -9,8 +9,6 @@ from typing import Any
 import torch
 import yaml
 
-from beatllm.data.annotations import RhythmAnnotations
-from beatllm.data.datasets import read_jsonl
 from beatllm.data.loading import load_features_for_row
 from beatllm.tasks.beat import BeatEvent, excerpt_events
 from beatllm.tasks.rhythm_qa import question_for, response_for

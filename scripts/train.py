@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 from collections import Counter
 import json
+import math
 from pathlib import Path
 import time
 
@@ -32,6 +33,7 @@ def main():
         raise RuntimeError("training manifest must contain training split rows only")
     if any(row.get("corpus", "").lower() in SEALED_CORPORA for row in rows):
         raise RuntimeError("training manifest references sealed GTZAN")
+
     model = build_model(cfg)
     backbone = model.backbone
     adapter = model.adapter
@@ -47,17 +49,18 @@ def main():
                             SemanticTokenIds().one], device=device)
         representatives = backbone.embedding_layer(ids).detach()
         projection.initialize_scale_matched(probs, representatives)
+
     training = cfg["training"]
     accumulation = int(training.get("gradient_accumulation", 1))
-    opt_cfg = OptimizationConfig(float(training.get("learning_rate", 1e-4)),
+    optimization = OptimizationConfig(float(training.get("learning_rate", 1e-4)),
                                  float(training.get("weight_decay", .01)),
                                  int(training.get("warmup_updates", 30)),
                                  int(training["total_updates"]),
                                  float(training.get("gradient_clip", 1.0)),
                                  accumulation)
-    optimizer = torch.optim.AdamW(model.trainable_parameters(), lr=opt_cfg.learning_rate,
-                                  weight_decay=opt_cfg.weight_decay)
-    scheduler = build_cosine_scheduler(optimizer, opt_cfg)
+    optimizer = torch.optim.AdamW(model.trainable_parameters(), lr=optimization.learning_rate,
+                                  weight_decay=optimization.weight_decay)
+    scheduler = build_cosine_scheduler(optimizer, optimization)
     sampler = ManifestExampleSampler(rows, int(training.get("seed", 271127)),
                                      training.get("corpus_weights", {}),
                                      training.get("task_weights", {}))
@@ -88,9 +91,9 @@ def main():
                                       extra_modules={"projection": projection} if projection is not None else None)
         if resume_mode == "fresh_schedule":
             for group in optimizer.param_groups:
-                group["lr"] = opt_cfg.learning_rate
-                group["initial_lr"] = opt_cfg.learning_rate
-            scheduler = build_cosine_scheduler(optimizer, opt_cfg)
+                group["lr"] = optimization.learning_rate
+                group["initial_lr"] = optimization.learning_rate
+            scheduler = build_cosine_scheduler(optimizer, optimization)
         start_step = checkpoint_step(resume_info)
         if start_step > int(training["total_updates"]):
             raise ValueError("resume checkpoint is beyond requested cumulative update budget")
@@ -110,28 +113,45 @@ def main():
             raise RuntimeError("validation manifest references sealed GTZAN")
     cache_root = cfg["data"].get("cache_root")
     best_score = float("-inf")
+    def validate(step):
+        model.eval()
+        predictions = evaluate_rows(
+            model, dev_rows, cache_root=cache_root,
+            max_new_tokens=int(cfg.get("evaluation", {}).get("max_new_tokens", 256)),
+        )
+        summary = summarize_rows(predictions)
+        summary_path = out / f"validation-{step:06d}.summary.json"
+        write_jsonl(out / f"validation-{step:06d}.jsonl", predictions)
+        summary_path.write_text(json.dumps(summary, indent=2) + "\n")
+
+        task_scores = []
+        for task in summary.get("by_task", {}).values():
+            scores = [task[event]["50"]["f1"] for event in ("beat", "downbeat") if event in task]
+            if scores:
+                task_scores.append(sum(scores) / len(scores))
+        score = sum(task_scores) / len(task_scores) if task_scores else float("nan")
+        return score, summary_path
+
+    def save(path, step, metadata):
+        return save_checkpoint(
+            path, adapter=adapter, step=step, optimizer=optimizer,
+            scheduler=scheduler, sampler=sampler, config=cfg, metadata=metadata,
+            extra_modules={"projection": projection} if projection is not None else None,
+        )
+
+    def save_best(step, score):
+        save(out / "best.pt", step, {
+            "selection_metric": "mean available event F50", "selection_score": score,
+        })
+
     update_start_time = time.monotonic()
     if dev_rows and bool(training.get("evaluate_at_initialization", False)) and start_step == 0:
-        model.eval()
-        initial_rows = evaluate_rows(model, dev_rows, cache_root=cache_root,
-                                     max_new_tokens=int(cfg.get("evaluation", {}).get("max_new_tokens", 256)))
-        initial_summary = summarize_rows(initial_rows)
-        write_jsonl(out / "validation-000000.jsonl", initial_rows)
-        (out / "validation-000000.summary.json").write_text(json.dumps(initial_summary, indent=2) + "\n")
-        initial_task_scores = []
-        for task_rows in initial_summary.get("by_task", {}).values():
-            event_scores = [task_rows[event]["50"]["f1"]
-                            for event in ("beat", "downbeat") if event in task_rows]
-            if event_scores:
-                initial_task_scores.append(sum(event_scores) / len(event_scores))
-        if initial_task_scores:
-            best_score = sum(initial_task_scores) / len(initial_task_scores)
-            save_checkpoint(out / "best.pt", adapter=adapter, step=0,
-                            optimizer=optimizer, scheduler=scheduler, sampler=sampler,
-                            config=cfg, metadata={"selection_metric": "mean available event F50",
-                                                  "selection_score": best_score},
-                            extra_modules={"projection": projection} if projection is not None else None)
+        score, _ = validate(0)
+        if not math.isnan(score):
+            best_score = score
+            save_best(0, score)
         model.train()
+
     for step in range(start_step + 1, int(training["total_updates"]) + 1):
         batch_rows = [sampler.sample() for _ in range(int(training.get("batch_size", 1)) * accumulation)]
         training_examples = []
@@ -149,7 +169,7 @@ def main():
         losses, task_losses, tokens = [], Counter(), 0
 
         for sample_row, (features, question, ids) in zip(batch_rows, training_examples):
-            sample_loss = model(features, question, ids)["loss"]
+            sample_loss = model(features, question, ids)
             loss = sample_loss / len(training_examples)
             if not torch.isfinite(loss):
                 raise FloatingPointError(f"non-finite loss at update {step}")
@@ -159,7 +179,7 @@ def main():
             task_losses[sample_row.get("task", "beat_list")] += loss_value / len(training_examples)
             tokens += int(ids.numel())
 
-        grad_norm = torch.nn.utils.clip_grad_norm_(model.trainable_parameters(), opt_cfg.gradient_clip)
+        grad_norm = torch.nn.utils.clip_grad_norm_(model.trainable_parameters(), optimization.gradient_clip)
         optimizer.step()
         scheduler.step()
 
@@ -180,40 +200,18 @@ def main():
         validation_due = bool(dev_rows and validate_every and
                               (step % validate_every == 0 or step == int(training["total_updates"])))
         if validation_due:
-            model.eval()
-            val_rows = evaluate_rows(model, dev_rows, cache_root=cache_root,
-                                     max_new_tokens=int(cfg.get("evaluation", {}).get("max_new_tokens", 256)))
-            val_summary = summarize_rows(val_rows)
-            write_jsonl(out / f"validation-{step:06d}.jsonl", val_rows)
-            (out / f"validation-{step:06d}.summary.json").write_text(json.dumps(val_summary, indent=2) + "\n")
-            task_f1 = []
-            for task_rows in val_summary.get("by_task", {}).values():
-                event_scores = [task_rows[event]["50"]["f1"]
-                                for event in ("beat", "downbeat") if event in task_rows]
-                if event_scores:
-                    task_f1.append(sum(event_scores) / len(event_scores))
-            score = sum(task_f1) / len(task_f1) if task_f1 else float("nan")
+            score, summary_path = validate(step)
             row["validation_equal_task_F50"] = score
-            row["validation_summary"] = str(out / f"validation-{step:06d}.summary.json")
+            row["validation_summary"] = str(summary_path)
             if score > best_score:
                 best_score = score
-                save_checkpoint(out / "best.pt", adapter=adapter, step=step,
-                                optimizer=optimizer, scheduler=scheduler, sampler=sampler,
-                                config=cfg, metadata={"selection_metric": "mean available event F50",
-                                                      "selection_score": score},
-                                extra_modules={"projection": projection} if projection is not None else None)
+                save_best(step, score)
             model.train()
 
         if step % save_every == 0 or validation_due or step == int(training["total_updates"]):
-            digest = save_checkpoint(out / f"step-{step:06d}.pt", adapter=adapter, step=step,
-                                     optimizer=optimizer, scheduler=scheduler, sampler=sampler,
-                                     config=cfg, metadata={"resume_source": str(resume) if resume else None},
-                                     extra_modules={"projection": projection} if projection is not None else None)
-            row["checkpoint_sha256"] = digest
-            save_checkpoint(out / "latest.pt", adapter=adapter, step=step,
-                            optimizer=optimizer, scheduler=scheduler, sampler=sampler,
-                            config=cfg, metadata={"resume_source": str(resume) if resume else None},
-                            extra_modules={"projection": projection} if projection is not None else None)
+            metadata = {"resume_source": str(resume) if resume else None}
+            row["checkpoint_sha256"] = save(out / f"step-{step:06d}.pt", step, metadata)
+            save(out / "latest.pt", step, metadata)
             write_jsonl(log_path, logs)
         if step % int(training.get("log_every", 10)) == 0 or step == start_step + 1:
             print(json.dumps(row), flush=True)

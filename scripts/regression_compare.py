@@ -177,8 +177,8 @@ def main():
             old_train = backbone.model(inputs_embeds=torch.cat((old_input, backbone.embedding_layer(target_ids)), 1),
                                       attention_mask=torch.ones((1, old_input.shape[1]+target_ids.shape[1]), dtype=torch.long, device=device), return_dict=True)
             old_logits = old_train.logits[:, old_input.shape[1]-1:old_input.shape[1]-1+target_ids.shape[1]]
-            new_out = model(features, "Return every beat time in this five-second excerpt as an ascending comma-separated list of seconds with two decimal places. Return only the list.", target_ids, return_logits=True)
-            logits_max = float((old_logits - new_out["logits"]).abs().max().cpu())
+            _, new_logits = model(features, "Return every beat time in this five-second excerpt as an ascending comma-separated list of seconds with two decimal places. Return only the list.", target_ids, return_logits=True)
+            logits_max = float((old_logits - new_logits).abs().max().cpu())
             old_gen = backbone.model.generate(inputs_embeds=old_input, attention_mask=old_att,
                 max_new_tokens=args.max_new_tokens, eos_token_id=backbone.eos_token_id,
                 pad_token_id=backbone.tokenizer.pad_token_id, do_sample=False)
