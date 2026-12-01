@@ -10,7 +10,7 @@ venv/
 *.tmp
 *.part
 cache/
-data/
+/data/
 datasets/
 artifacts/
 checkpoints/
