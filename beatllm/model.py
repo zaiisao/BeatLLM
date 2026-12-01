@@ -8,7 +8,7 @@ import torch
 from torch import Tensor, nn
 
 from .adapters.multistream import FullResolutionRhythmAdapter
-from .backbones.qwen import QwenBackbone
+from .backbones.qwen import QwenBackbone, generate, load_qwen
 from .encoders.base import MusicalFeatures
 from .representations.temporal import AnchorConfig, compose_question_embeddings, interleave_explicit_anchors
 from .representations.semantic import NumericProbabilityProjection, semantic_slot_embeddings
@@ -57,25 +57,30 @@ class BeatLLM(nn.Module):
             raise ValueError(f"Explore This adapter requires streams {required}")
         if features.batch_size != 1:
             raise ValueError("explicit-anchor assembly currently processes one crop at a time")
-        streams = [features.streams[name] for name in required]
         values, times = [], []
-        for stream in streams:
-            mask = stream.valid[0] if stream.valid is not None else torch.ones(
-                stream.values.shape[1], dtype=torch.bool, device=stream.values.device)
-            val = stream.values[:, mask].float()
-            t = stream.times_s if stream.times_s.ndim == 2 else stream.times_s[None]
-            values.append(val)
-            times.append(t[:, mask].float())
-        subgrid_mask = torch.ones_like(times[2], dtype=torch.bool)
-        latents, coordinates, valid = self.adapter(*values, *times, subgrid_mask=subgrid_mask)
-        n_frame = values[0].shape[1]
-        n_grid = values[1].shape[1]
-        frame_latents = latents[0, :n_frame]
-        auxiliary_latents = latents[0, n_frame:]
-        auxiliary_times = torch.cat((times[1][0], times[2][0]), dim=0)
+
+        for name in required:
+            stream = features.streams[name]
+            mask = stream.valid[0] if stream.valid is not None else slice(None)
+            timestamps = stream.times_s.reshape(1, -1)
+            values.append(stream.values[:, mask].float())
+            times.append(timestamps[:, mask].float())
+
+        latents, _, _ = self.adapter(*values, *times)
+        n_frames = values[0].shape[1]
+        frame_latents = latents[0, :n_frames]
+        auxiliary_latents = latents[0, n_frames:]
+
+        # Coordinates must follow the same stream order as adapter outputs.
+        frame_times, grid_times, subgrid_times = (t[0] for t in times)
+        auxiliary_times = torch.cat((grid_times, subgrid_times))
         posterior = values[2][0, :, :280]
-        subgrid_times = times[2][0]
-        return frame_latents, times[0][0], auxiliary_latents, auxiliary_times, posterior, subgrid_times
+
+        return (
+            frame_latents, frame_times,
+            auxiliary_latents, auxiliary_times,
+            posterior, subgrid_times,
+        )
 
     def build_input(self, features: MusicalFeatures, question: str,
                     *, enable_thinking: bool = False,
@@ -88,7 +93,12 @@ class BeatLLM(nn.Module):
             source = donor_features
         elif condition not in {"actual", "time_only"}:
             raise ValueError(f"unknown musical-input condition {condition!r}")
-        frame, frame_times, auxiliary, auxiliary_times, posterior, subgrid_times = self.adapter_inputs(source)
+        (
+            frame, frame_times,
+            auxiliary, auxiliary_times,
+            posterior, subgrid_times,
+        ) = self.adapter_inputs(source)
+
         if condition == "time_only":
             # Historical control zeros projected musical tokens after the
             # adapter, retaining native timestamp embeddings and layout.
@@ -103,6 +113,7 @@ class BeatLLM(nn.Module):
             if condition == "time_only":
                 semantic = torch.zeros_like(semantic)
             semantic_times = subgrid_times
+
         musical = interleave_explicit_anchors(
             frame, frame_times, auxiliary, auxiliary_times,
             self.backbone.tokenizer, self.backbone.embedding_layer, self.anchor_config,
@@ -119,8 +130,9 @@ class BeatLLM(nn.Module):
                 target_ids: Tensor | None = None, *, enable_thinking: bool = False,
                 target_attention_mask: Tensor | None = None,
                 condition: str = "actual",
-                donor_features: MusicalFeatures | None = None) -> dict[str, Any]:
-        """Training loss is over target tokens only, including supervised EOS."""
+                donor_features: MusicalFeatures | None = None,
+                return_logits: bool = False) -> dict[str, Any]:
+        """Compute response-token loss; expose logits only for diagnostics."""
         prompt = self.build_input(features, question, enable_thinking=enable_thinking,
                                   condition=condition, donor_features=donor_features)
         if target_ids is None:
@@ -151,7 +163,7 @@ class BeatLLM(nn.Module):
                 reduction="none")
             mask = target_attention_mask.to(loss.device).reshape(-1).float()
             loss = (loss * mask).sum() / mask.sum().clamp_min(1)
-        return {"loss": loss, "logits": logits, "outputs": output, "model_input": prompt}
+        return {"loss": loss, "logits": logits} if return_logits else {"loss": loss}
 
     def trainable_parameters(self):
         params = list(self.adapter.parameters())
@@ -167,21 +179,50 @@ class BeatLLM(nn.Module):
                  **generation_kwargs) -> dict[str, Any]:
         prompt = self.build_input(features, question, enable_thinking=enable_thinking,
                                   condition=condition, donor_features=donor_features)
-        generated = self.backbone.model.generate(
-            inputs_embeds=prompt.inputs_embeds, attention_mask=prompt.attention_mask,
-            max_new_tokens=max_new_tokens, eos_token_id=self.backbone.eos_token_id,
-            pad_token_id=self.backbone.tokenizer.pad_token_id,
-            do_sample=False, **generation_kwargs)
-        ids = (generated[0, -max_new_tokens:].tolist() if generated.ndim == 2
-               else generated[-max_new_tokens:].tolist())
-        eos = self.backbone.eos_token_id in ids
-        content = ids[:ids.index(self.backbone.eos_token_id)] if eos else ids
-        return {"raw_token_ids": ids,
-                "raw_text": self.backbone.tokenizer.decode(content, skip_special_tokens=False),
-                "text": self.backbone.tokenizer.decode(content, skip_special_tokens=True).strip(),
-                "eos": eos, "truncated": not eos and len(ids) >= max_new_tokens,
-                "generated_tokens": len(content),
-                "input_tokens": prompt.inputs_embeds.shape[1],
-                "musical_tokens": prompt.musical_token_count,
-                "question_tokens": prompt.question_token_count}
+        result = generate(
+            self.backbone, prompt.inputs_embeds, prompt.attention_mask,
+            max_new_tokens=max_new_tokens, **generation_kwargs,
+        )
+        result.update(
+            input_tokens=prompt.inputs_embeds.shape[1],
+            musical_tokens=prompt.musical_token_count,
+            question_tokens=prompt.question_token_count,
+        )
+        return result
 
+
+def build_model(config: dict) -> BeatLLM:
+    """Construct the same model for training, evaluation, and inference."""
+    model_config = config["model"]
+    backbone = load_qwen(
+        model_config["backbone"], model_config.get("backbone_revision"),
+        model_config.get("dtype", "bfloat16"),
+        model_config.get("device_map", "auto"),
+        local_files_only=bool(model_config.get("local_files_only", False)),
+    )
+    device = backbone.embedding_layer.weight.device
+    hidden_size = int(backbone.model.config.text_config.hidden_size)
+
+    adapter = FullResolutionRhythmAdapter(
+        llm_dim=hidden_size, **config.get("adapter", {}),
+    ).to(device)
+
+    representation = config.get("representation", {})
+    anchors = AnchorConfig(
+        frame_rate_hz=float(representation.get("frame_rate_hz", 50)),
+        duration_s=float(representation.get("excerpt_seconds", 5)),
+        decimals=int(representation.get("timestamp_decimals", 2)),
+        coordinate_version=representation.get("coordinate_version", "v2_crop_relative"),
+    )
+
+    semantic_mode = representation.get("semantic", "none")
+    projection = None
+    if semantic_mode == "numeric":
+        projection = NumericProbabilityProjection(
+            hidden_size, device=device, dtype=torch.float32,
+        )
+
+    return BeatLLM(
+        adapter, backbone, anchors,
+        semantic_mode=semantic_mode, semantic_projection=projection,
+    )

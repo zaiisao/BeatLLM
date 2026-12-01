@@ -25,11 +25,15 @@ class FullResolutionRhythmAdapter(nn.Module):
         self.transformer_layer_dim = transformer_dim // 4
         self.transformer_layer_norms = nn.ModuleList(
             nn.LayerNorm(self.transformer_layer_dim) for _ in range(4))
-        self.transformer_proj = nn.Sequential(nn.LayerNorm(transformer_dim), nn.Linear(transformer_dim, width))
+        self.transformer_proj = nn.Sequential(
+            nn.LayerNorm(transformer_dim), nn.Linear(transformer_dim, width),
+        )
         self.grid_proj = nn.Sequential(nn.LayerNorm(grid_dim), nn.Linear(grid_dim, width))
         self.subgrid_proj = nn.Sequential(nn.LayerNorm(subgrid_dim), nn.Linear(subgrid_dim, width))
+
         self.stream_embedding = nn.Embedding(3, width)
         self.time_projection = nn.Sequential(nn.Linear(32, width), nn.GELU(), nn.Linear(width, width))
+
         block = nn.TransformerEncoderLayer(width, heads, width * 4, batch_first=True,
                                            norm_first=True, activation="gelu")
         self.context = nn.TransformerEncoder(block, layers, enable_nested_tensor=False)
@@ -43,28 +47,41 @@ class FullResolutionRhythmAdapter(nn.Module):
         times = [transformer_times, grid_times, subgrid_times]
         projections = [self.transformer_proj, self.grid_proj, self.subgrid_proj]
         outputs, coords, masks = [], [], []
-        for i, (x, t, projection) in enumerate(zip(streams, times, projections)):
-            if i == 0:
-                chunks = x.split(self.transformer_layer_dim, dim=-1)
+        for stream_index, (features, timestamps, projection) in enumerate(
+            zip(streams, times, projections)
+        ):
+            if stream_index == 0:
+                chunks = features.split(self.transformer_layer_dim, dim=-1)
                 if len(chunks) != 4:
                     raise RuntimeError(f"expected four transformer chunks, got {len(chunks)}")
-                x = torch.cat([norm(chunk) for norm, chunk in zip(self.transformer_layer_norms, chunks)], dim=-1)
-            x = projection(x) + self.stream_embedding.weight[i]
-            t = t.to(device=x.device, dtype=x.dtype)
-            if t.ndim == 1:
-                t = t.unsqueeze(0).expand(x.shape[0], -1)
-            if t.shape != x.shape[:2]:
-                raise ValueError(f"stream {i} times {tuple(t.shape)} do not match features {tuple(x.shape[:2])}")
-            freq = torch.exp(torch.linspace(0, -8, 16, device=x.device, dtype=x.dtype))
-            phase = t.unsqueeze(-1) * freq * (2.0 * torch.pi)
-            pe = torch.cat((phase.sin(), phase.cos()), dim=-1)
-            x = x + self.time_projection(pe)
-            outputs.append(x)
-            coords.append(t)
-            if i == 2 and subgrid_mask is not None:
+                features = torch.cat([
+                    norm(chunk)
+                    for norm, chunk in zip(self.transformer_layer_norms, chunks)
+                ], dim=-1)
+
+            features = projection(features) + self.stream_embedding.weight[stream_index]
+            timestamps = timestamps.to(device=features.device, dtype=features.dtype)
+            if timestamps.ndim == 1:
+                timestamps = timestamps.unsqueeze(0).expand(features.shape[0], -1)
+            if timestamps.shape != features.shape[:2]:
+                raise ValueError(f"stream {stream_index}: timestamps do not match features")
+
+            frequencies = torch.exp(torch.linspace(
+                0, -8, 16, device=features.device, dtype=features.dtype,
+            ))
+            phase = timestamps.unsqueeze(-1) * frequencies * (2.0 * torch.pi)
+            time_encoding = torch.cat((phase.sin(), phase.cos()), dim=-1)
+            features = features + self.time_projection(time_encoding)
+
+            outputs.append(features)
+            coords.append(timestamps)
+            if stream_index == 2 and subgrid_mask is not None:
                 masks.append(subgrid_mask.bool())
             else:
-                masks.append(torch.ones(x.shape[:2], dtype=torch.bool, device=x.device))
+                masks.append(torch.ones(
+                    features.shape[:2], dtype=torch.bool, device=features.device,
+                ))
+
         features = torch.cat(outputs, dim=1)
         valid = torch.cat(masks, dim=1)
         contextual = self.context(features, src_key_padding_mask=~valid)

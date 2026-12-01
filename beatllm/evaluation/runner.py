@@ -10,10 +10,9 @@ import numpy as np
 import torch
 
 from ..data.datasets import SEALED_CORPORA
-from ..data.features import load_feature_cache
+from ..data.loading import load_features_for_row
 from ..evaluation.metrics import event_metrics
 from ..evaluation.parsing import parse_joint_events, parse_timestamp_list
-from ..tasks.beat import BeatEvent
 from ..tasks.rhythm_qa import question_for
 
 
@@ -29,10 +28,7 @@ def evaluate_rows(model, rows: Sequence[dict], *, cache_root: str | Path | None 
             raise RuntimeError("evaluation refuses sealed GTZAN rows")
         if row.get("split") != "development":
             raise RuntimeError("evaluation runner accepts development rows only")
-        feature_path = Path(row["feature_cache"])
-        if not feature_path.is_absolute() and cache_root is not None:
-            feature_path = Path(cache_root) / feature_path
-        features = load_feature_cache(feature_path, device=model_device)
+        features = load_features_for_row(row, cache_root, model_device)
         task = str(row.get("task", "beat_list"))
         question = str(row.get("question") or row.get("instruction") or question_for(task))
         generated = model.generate(features, question, max_new_tokens=max_new_tokens,

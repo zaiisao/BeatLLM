@@ -11,16 +11,11 @@ import time
 import torch
 
 from _common import load_features_for_row, load_yaml, row_question, row_target, target_token_ids, write_jsonl
-from beatllm.adapters.multistream import FullResolutionRhythmAdapter
-from beatllm.backbones.qwen import load_qwen
 from beatllm.data.datasets import SEALED_CORPORA, read_jsonl
 from beatllm.data.sampling import ManifestExampleSampler
 from beatllm.evaluation.runner import evaluate_rows, summarize_rows
-from beatllm.model import BeatLLM
-from beatllm.representations.temporal import AnchorConfig
-from beatllm.representations.semantic import (NumericProbabilityProjection,
-                                                beat_downbeat_probabilities,
-                                                SemanticTokenIds)
+from beatllm.model import build_model
+from beatllm.representations.semantic import beat_downbeat_probabilities, SemanticTokenIds
 from beatllm.training.checkpoint import checkpoint_step, load_checkpoint, save_checkpoint
 from beatllm.training.trainer import OptimizationConfig, build_cosine_scheduler
 
@@ -37,26 +32,14 @@ def main():
         raise RuntimeError("training manifest must contain training split rows only")
     if any(row.get("corpus", "").lower() in SEALED_CORPORA for row in rows):
         raise RuntimeError("training manifest references sealed GTZAN")
-    model_cfg = cfg["model"]
-    backbone = load_qwen(model_cfg["backbone"], model_cfg.get("backbone_revision"),
-                         model_cfg.get("dtype", "bfloat16"), model_cfg.get("device_map", "auto"),
-                         local_files_only=bool(model_cfg.get("local_files_only", False)))
+    model = build_model(cfg)
+    backbone = model.backbone
+    adapter = model.adapter
+    anchor = model.anchor_config
+    projection = model.semantic_projection
     device = backbone.embedding_layer.weight.device
-    adapter_cfg = cfg.get("adapter", {})
-    adapter = FullResolutionRhythmAdapter(
-        int(adapter_cfg.get("transformer_dim", 1024)), int(adapter_cfg.get("grid_dim", 101)),
-        int(adapter_cfg.get("subgrid_dim", 536)), int(backbone.model.config.text_config.hidden_size),
-        int(adapter_cfg.get("width", 256)), int(adapter_cfg.get("heads", 8)),
-        int(adapter_cfg.get("layers", 2))).to(device)
-    anchor_cfg = cfg.get("representation", {})
-    anchor = AnchorConfig(float(anchor_cfg.get("frame_rate_hz", 50)),
-                          float(anchor_cfg.get("excerpt_seconds", 5)),
-                          int(anchor_cfg.get("timestamp_decimals", 2)),
-                          anchor_cfg.get("coordinate_version", "v2_crop_relative"))
-    semantic_mode = anchor_cfg.get("semantic", "none")
-    projection = NumericProbabilityProjection(int(backbone.model.config.text_config.hidden_size),
-                                              device=device, dtype=torch.float32) if semantic_mode == "numeric" else None
-    if semantic_mode == "numeric":
+
+    if projection is not None:
         seed_features = load_features_for_row(rows[0], cfg["data"].get("cache_root"), device)
         probs = beat_downbeat_probabilities(seed_features.streams["subgrid"].values[0, :, :280].float())
         probs = probs[:min(256, len(probs))]
@@ -64,8 +47,6 @@ def main():
                             SemanticTokenIds().one], device=device)
         representatives = backbone.embedding_layer(ids).detach()
         projection.initialize_scale_matched(probs, representatives)
-    model = BeatLLM(adapter, backbone, anchor, semantic_mode=semantic_mode,
-                     semantic_projection=projection)
     training = cfg["training"]
     accumulation = int(training.get("gradient_accumulation", 1))
     opt_cfg = OptimizationConfig(float(training.get("learning_rate", 1e-4)),
@@ -81,6 +62,7 @@ def main():
                                      training.get("corpus_weights", {}),
                                      training.get("task_weights", {}))
     start_step = 0
+
     resume = training.get("resume_checkpoint")
     resume_info = None
     resume_mode = training.get("resume_mode", "exact")
@@ -112,6 +94,7 @@ def main():
         start_step = checkpoint_step(resume_info)
         if start_step > int(training["total_updates"]):
             raise ValueError("resume checkpoint is beyond requested cumulative update budget")
+
     out = Path(cfg["paths"]["output_dir"]).expanduser()
     out.mkdir(parents=True, exist_ok=True)
     log_path = out / "training.jsonl"
@@ -151,31 +134,35 @@ def main():
         model.train()
     for step in range(start_step + 1, int(training["total_updates"]) + 1):
         batch_rows = [sampler.sample() for _ in range(int(training.get("batch_size", 1)) * accumulation)]
-        items = []
+        training_examples = []
         for row in batch_rows:
             features = load_features_for_row(row, cache_root, device)
             events_target = row_target(row, anchor.frame_rate_hz, anchor.decimals)
             ids = target_token_ids(backbone.tokenizer, events_target, device)
-            items.append((features, row_question(row), ids))
+            training_examples.append((features, row_question(row), ids))
+
         # Existing experiments use one example per optimizer update. For a
         # larger batch, average losses and gradients with explicit accumulation.
         model.train()
         backbone.model.eval()
         optimizer.zero_grad(set_to_none=True)
         losses, task_losses, tokens = [], Counter(), 0
-        for sample_row, (features, question, ids) in zip(batch_rows, items):
-            result = model(features, question, ids)
-            loss = result["loss"] / len(items)
+
+        for sample_row, (features, question, ids) in zip(batch_rows, training_examples):
+            sample_loss = model(features, question, ids)["loss"]
+            loss = sample_loss / len(training_examples)
             if not torch.isfinite(loss):
                 raise FloatingPointError(f"non-finite loss at update {step}")
             loss.backward()
-            loss_value = float(result["loss"].detach())
+            loss_value = float(sample_loss.detach())
             losses.append(loss_value)
-            task_losses[sample_row.get("task", "beat_list")] += loss_value / len(items)
+            task_losses[sample_row.get("task", "beat_list")] += loss_value / len(training_examples)
             tokens += int(ids.numel())
+
         grad_norm = torch.nn.utils.clip_grad_norm_(model.trainable_parameters(), opt_cfg.gradient_clip)
         optimizer.step()
         scheduler.step()
+
         row = {"step": step, "loss": sum(losses) / len(losses),
                "loss_by_task": dict(task_losses),
                "gradient_norm": float(grad_norm), "target_tokens": tokens,
@@ -185,10 +172,11 @@ def main():
                "corpus_exposure": dict(Counter(r["corpus"] for r in batch_rows)),
                "task_exposure": dict(Counter(r.get("task", "beat_list") for r in batch_rows)),
                "elapsed_s": time.monotonic() - update_start_time,
-               "updates_per_s": step / max(1e-6, time.monotonic() - update_start_time),
+               "updates_per_s": (step - start_step) / max(1e-6, time.monotonic() - update_start_time),
                "gpu_peak_memory_gib": (torch.cuda.max_memory_allocated(device) / 2**30
                                         if device.type == "cuda" else None)}
         logs.append(row)
+
         validation_due = bool(dev_rows and validate_every and
                               (step % validate_every == 0 or step == int(training["total_updates"])))
         if validation_due:
@@ -215,6 +203,7 @@ def main():
                                                       "selection_score": score},
                                 extra_modules={"projection": projection} if projection is not None else None)
             model.train()
+
         if step % save_every == 0 or validation_due or step == int(training["total_updates"]):
             digest = save_checkpoint(out / f"step-{step:06d}.pt", adapter=adapter, step=step,
                                      optimizer=optimizer, scheduler=scheduler, sampler=sampler,

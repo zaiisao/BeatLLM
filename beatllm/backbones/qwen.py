@@ -74,7 +74,8 @@ def generate(backbone: QwenBackbone, inputs_embeds: torch.Tensor,
            else generated[-max_new_tokens:].tolist())
     eos = backbone.eos_token_id in ids
     content_ids = ids[:ids.index(backbone.eos_token_id)] if eos else ids
-    return {"token_ids": content_ids,
+    return {"raw_token_ids": ids,
+            "raw_text": backbone.tokenizer.decode(content_ids, skip_special_tokens=False),
             "text": backbone.tokenizer.decode(content_ids, skip_special_tokens=True).strip(),
             "eos": eos, "truncated": not eos and len(ids) >= max_new_tokens,
             "generated_tokens": len(content_ids)}

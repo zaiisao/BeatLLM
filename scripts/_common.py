@@ -4,7 +4,6 @@ from __future__ import annotations
 import json
 import os
 from pathlib import Path
-import re
 from typing import Any
 
 import torch
@@ -12,7 +11,7 @@ import yaml
 
 from beatllm.data.annotations import RhythmAnnotations
 from beatllm.data.datasets import read_jsonl
-from beatllm.data.features import load_feature_cache, load_legacy_explicit_anchor_cache
+from beatllm.data.loading import load_features_for_row
 from beatllm.tasks.beat import BeatEvent, excerpt_events
 from beatllm.tasks.rhythm_qa import question_for, response_for
 
@@ -33,24 +32,6 @@ def load_yaml(path: str | Path) -> dict[str, Any]:
 def resolve(path: str | Path, config_path: str | Path) -> Path:
     p = Path(path).expanduser()
     return p if p.is_absolute() else Path(config_path).resolve().parent / p
-
-
-def load_features_for_row(row: dict, cache_root: str | Path | None = None,
-                          device: torch.device | str = "cpu"):
-    path = Path(row["feature_cache"])
-    if not path.is_absolute() and cache_root is not None:
-        path = Path(cache_root) / path
-    if row.get("feature_cache_format") == "legacy_explicit_anchor_npz":
-        required = ("feature_version", "feature_context_scope", "crop_duration_s")
-        missing = [key for key in required if row.get(key) is None]
-        if missing:
-            raise ValueError(f"legacy cache manifest row must declare {missing}")
-        return load_legacy_explicit_anchor_cache(
-            path, duration_s=float(row["crop_duration_s"]),
-            feature_version=str(row["feature_version"]),
-            context_scope=str(row["feature_context_scope"]),
-            recording_id=str(row.get("recording_id", "unknown")), device=device)
-    return load_feature_cache(path, device=device)
 
 
 def row_events(row: dict, frame_rate_hz: float = 50.0) -> tuple[list[BeatEvent], bool]:

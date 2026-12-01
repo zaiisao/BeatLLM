@@ -7,9 +7,6 @@ from typing import Callable
 import torch
 from torch import Tensor
 
-from ..encoders.base import MusicalFeatures
-
-
 @dataclass(frozen=True)
 class AnchorConfig:
     frame_rate_hz: float = 50.0
@@ -71,6 +68,7 @@ def interleave_explicit_anchors(
     expected_times = torch.arange(expected, device=frame_times_s.device, dtype=frame_times_s.dtype) * frame_period
     if not torch.allclose(frame_times_s, expected_times, atol=1e-5, rtol=0):
         raise ValueError("frame coordinates must be crop-relative native 50-Hz positions")
+
     valid_aux = (auxiliary_times_s >= -1e-6) & (auxiliary_times_s < config.duration_s - 1e-9)
     items: list[tuple[float, int, int, Tensor]] = []
     for i, time_s in enumerate(frame_times_s.tolist()):
@@ -80,10 +78,12 @@ def interleave_explicit_anchors(
         for token in anchor_embeddings:
             items.append((time_s, 0, len(items), token.unsqueeze(0)))
         items.append((time_s, 1, i, frame_latents[i:i + 1]))
+
     for i, time_s in enumerate(auxiliary_times_s.tolist()):
         if valid_aux[i]:
             # Stable input order preserves Grid before Subgrid on coordinate ties.
             items.append((time_s, 2, i, auxiliary_latents[i:i + 1]))
+
     if semantic_latents is not None:
         for i, time_s in enumerate(semantic_times_s.tolist()):
             if 0 <= time_s < config.duration_s:
@@ -91,6 +91,7 @@ def interleave_explicit_anchors(
                 if abs(frame / config.frame_rate_hz - time_s) > 1e-4:
                     raise ValueError("semantic slots must align to exact 50-Hz timestamp anchors")
                 items.append((time_s, 3, i, semantic_latents[i:i + 1]))
+
     items.sort(key=lambda item: (item[0], item[1], item[2]))
     sequence = torch.cat([item[3] for item in items], dim=0)
     return sequence.unsqueeze(0)

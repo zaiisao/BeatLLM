@@ -24,6 +24,7 @@ def test_frozen_backbone_and_adapter_gradient(tiny_backbone, tiny_features):
     model = BeatLLM(adapter, tiny_backbone, AnchorConfig())
     ids = torch.tensor([[15, 22, tiny_backbone.eos_token_id]])
     result = model(tiny_features, "list the beats", ids)
+    assert set(result) == {"loss"}
     result["loss"].backward()
     assert result["loss"].isfinite()
     assert any(p.grad is not None and p.grad.abs().sum() > 0 for p in adapter.parameters())
@@ -50,3 +51,15 @@ def test_ground_truth_metadata_is_rejected(tiny_backbone, tiny_features):
     else:
         raise AssertionError("ground truth in stream metadata must not enter student inputs")
 
+
+def test_teacher_forced_logits_are_opt_in(tiny_backbone, tiny_features):
+    adapter = FullResolutionRhythmAdapter(1024, 101, 536, 16)
+    model = BeatLLM(adapter, tiny_backbone).eval()
+    ids = torch.tensor([[15, 22, tiny_backbone.eos_token_id]])
+
+    loss_only = model(tiny_features, "list the beats", ids)
+    diagnostic = model(tiny_features, "list the beats", ids, return_logits=True)
+
+    assert set(diagnostic) == {"loss", "logits"}
+    assert diagnostic["logits"].shape[:2] == ids.shape
+    torch.testing.assert_close(loss_only["loss"], diagnostic["loss"])
