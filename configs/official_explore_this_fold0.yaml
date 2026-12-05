@@ -1,0 +1,8 @@
+# Frozen author-released Explore This fold-0 checkpoint for V2 feature extraction.
+# Download through the official share linked from the pinned Explore This README.
+encoder:
+  checkpoint: ${EXPLORE_THIS_CHECKPOINT}
+  sha256: fa5373098252b0b216875fc07555b6802dcfde66d2eafbcb4197561cb2e2a9bc
+  feature_version: v2
+  upstream_root: external/explore-this
+cache: ${BEATLLM_FEATURE_CACHE}

@@ -1,0 +1,36 @@
+--- a/beatllm/model.py
++++ b/beatllm/model.py
+@@ -171,18 +171,24 @@
+         )
+         attention = torch.cat((prompt.attention_mask, target_mask), dim=1)
+         start = prompt.inputs_embeds.shape[1] - 1
+-        model_kwargs = {"inputs_embeds": sequence, "attention_mask": attention,
+-                        "return_dict": True}
+         if target_only_logits:
+-            output_embeddings = self.backbone.model.get_output_embeddings()
+-            projection_device = output_embeddings.weight.device
++            # Keep the exact full causal input sequence, but project only the
++            # hidden states at positions P-1..P+L-2 through the vocabulary head.
++            hidden_output = self.backbone.model.model(
++                inputs_embeds=sequence, attention_mask=attention, return_dict=True,
++            )
++            hidden = hidden_output.last_hidden_state
+             positions = torch.arange(
+-                start, start + target_ids.shape[1], device=projection_device,
++                start, start + target_ids.shape[1], device=hidden.device,
++            )
++            selected_hidden = hidden.index_select(1, positions)
++            logits = self.backbone.model.lm_head(selected_hidden)
++            output = hidden_output
++        else:
++            output = self.backbone.model(
++                inputs_embeds=sequence, attention_mask=attention, return_dict=True,
+             )
+-            model_kwargs["logits_to_keep"] = positions
+-        output = self.backbone.model(**model_kwargs)
+-        logits = (output.logits if target_only_logits else
+-                  output.logits[:, start:start + target_ids.shape[1], :])
++            logits = output.logits[:, start:start + target_ids.shape[1], :]
+         labels = target_ids.to(logits.device)
+         if target_attention_mask is None:
+             response_loss = torch.nn.functional.cross_entropy(

@@ -1,0 +1,99 @@
+--- a/beatllm/model.py
++++ b/beatllm/model.py
+@@ -154,11 +154,14 @@
+                 donor_features: MusicalFeatures | None = None,
+                 frame_targets: Tensor | None = None,
+                 frame_class_weights: Tensor | None = None,
+-                frame_loss_weight: float = 0.0) -> dict[str, Any]:
++                frame_loss_weight: float = 0.0,
++                target_only_logits: bool = False) -> dict[str, Any]:
+         """Training loss is over target tokens only, including supervised EOS."""
+         prompt = self.build_input(features, question, enable_thinking=enable_thinking,
+                                   condition=condition, donor_features=donor_features)
+         if target_ids is None:
++            if target_only_logits:
++                raise ValueError("target-only logits require target IDs")
+             output = self.backbone.model(inputs_embeds=prompt.inputs_embeds,
+                                          attention_mask=prompt.attention_mask,
+                                          return_dict=True)
+@@ -172,10 +175,19 @@
+         target_mask = (torch.ones_like(target_ids, dtype=prompt.attention_mask.dtype)
+                        if target_attention_mask is None else target_attention_mask.to(prompt.attention_mask.dtype))
+         attention = torch.cat((prompt.attention_mask, target_mask), dim=1)
+-        output = self.backbone.model(inputs_embeds=sequence, attention_mask=attention,
+-                                     return_dict=True)
+         start = prompt.inputs_embeds.shape[1] - 1
+-        logits = output.logits[:, start:start + target_ids.shape[1], :]
++        model_kwargs = {"inputs_embeds": sequence, "attention_mask": attention,
++                        "return_dict": True}
++        if target_only_logits:
++            output_embeddings = self.backbone.model.get_output_embeddings()
++            positions = torch.arange(
++                start, start + target_ids.shape[1],
++                device=output_embeddings.weight.device,
++            )
++            model_kwargs["logits_to_keep"] = positions
++        output = self.backbone.model(**model_kwargs)
++        logits = (output.logits if target_only_logits else
++                  output.logits[:, start:start + target_ids.shape[1], :])
+         labels = target_ids.to(logits.device)
+         if target_attention_mask is None:
+             response_loss = torch.nn.functional.cross_entropy(
+--- a/scripts/train.py
++++ b/scripts/train.py
+@@ -276,6 +276,7 @@
+         checkpointed_layers = prepare_teacher_forcing(backbone.model)
+     accumulation = int(training.get("gradient_accumulation", 1))
+     frame_loss_weight = float(dense_cfg.get("weight", 0.0)) if dense_cfg else 0.0
++    target_only_logits = bool(training.get("target_only_logits", False))
+     frame_class_weights = (torch.tensor(dense_cfg["class_weights"], dtype=torch.float32,
+                                         device=device) if dense_cfg else None)
+
+@@ -543,7 +544,8 @@
+             result = model(features, question, ids,
+                            frame_targets=frame_target,
+                            frame_class_weights=frame_class_weights,
+-                           frame_loss_weight=frame_loss_weight)
++                           frame_loss_weight=frame_loss_weight,
++                           target_only_logits=target_only_logits)
+             pair_rng_after = capture_rng_state(device) if is_preference_row else None
+             reference_response_loss = result["response_loss"]
+             sample_loss = result["loss"]
+@@ -589,7 +591,8 @@
+                     # to a later sequential recomputation below.
+                     with torch.no_grad():
+                         corrupted_result = run_with_replayed_rng(
+-                            lambda: model(features, question, corrupted_ids),
++                            lambda: model(features, question, corrupted_ids,
++                                                 target_only_logits=target_only_logits),
+                             before_forward=pair_rng_before,
+                             after_reference=pair_rng_after,
+                             device=device,
+@@ -604,7 +607,10 @@
+                     # terms below. This avoids holding any Qwen activations
+                     # during scalar loss construction.
+                     with torch.no_grad():
+-                        reference_scoring_result = model(features, question, ids)
++                        reference_scoring_result = model(
++                            features, question, ids,
++                            target_only_logits=target_only_logits,
++                        )
+                         if not torch.equal(
+                             result["model_input"].attention_mask,
+                             reference_scoring_result["model_input"].attention_mask,
+@@ -671,11 +677,13 @@
+                     gold_metrics = model(features, question, ids,
+                                          frame_targets=frame_target,
+                                          frame_class_weights=frame_class_weights,
+-                                         frame_loss_weight=frame_loss_weight)
++                                         frame_loss_weight=frame_loss_weight,
++                                         target_only_logits=target_only_logits)
+                 reference_response_loss = gold_metrics["response_loss"]
+                 del gold_metrics
+                 corrupted_gradient_result = run_with_replayed_rng(
+-                    lambda: model(features, question, corrupted_ids),
++                    lambda: model(features, question, corrupted_ids,
++                                                 target_only_logits=target_only_logits),
+                     before_forward=pair_rng_before,
+                     after_reference=pair_rng_after,
+                     device=device,

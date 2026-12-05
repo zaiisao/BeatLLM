@@ -9,12 +9,13 @@ from __future__ import annotations
 from dataclasses import dataclass
 from pathlib import Path
 import sys
+import inspect
 from typing import Literal
 
 import torch
 from torch import Tensor, nn
 
-from .base import FeatureStream, MusicalFeatures, MusicalFeatureEncoder
+from .base import FeatureStream, MusicalFeatures
 
 
 @dataclass
@@ -36,10 +37,18 @@ class ExploreThisStreams:
     derivative_reliable: Tensor
 
 
+_UPSTREAM_ROOT: Path | None = None
+
+
 def _upstream_import_path(path: Path | None = None) -> None:
-    root = path or Path(__file__).resolve().parents[2] / "external" / "explore-this"
+    global _UPSTREAM_ROOT
+    default_root = Path(__file__).resolve().parents[2] / "external" / "explore-this"
+    root = path or _UPSTREAM_ROOT or default_root
     if not (root / "explore_this").is_dir():
+        if _UPSTREAM_ROOT is not None and str(_UPSTREAM_ROOT) in sys.path:
+            return
         raise FileNotFoundError(f"Explore This submodule not initialized at {root}")
+    _UPSTREAM_ROOT = root
     if str(root) not in sys.path:
         sys.path.insert(0, str(root))
 
@@ -57,7 +66,13 @@ def load_explore_this(checkpoint: str | Path, device: str | torch.device = "cpu"
             "grid_min_freq", "grid_bins_per_octave", "grid_pred_prob_spread",
             "grid_half_crossfade_frames", "subgrid_transformer_layers",
             "max_subgrid_meter", "max_subgrid_downbeat_meter")
-    model = ExploreThis(**{key: h[key] for key in keys}).eval()
+    parameters = inspect.signature(ExploreThis).parameters
+    kwargs = {key: h[key] if key in h else parameters[key].default for key in keys}
+    missing = [key for key, value in kwargs.items()
+               if value is inspect.Parameter.empty]
+    if missing:
+        raise ValueError(f"checkpoint lacks required Explore This architecture settings: {missing}")
+    model = ExploreThis(**kwargs).eval()
     state = {key.removeprefix("model."): value for key, value in ckpt["state_dict"].items()
              if key.startswith("model.")}
     model.load_state_dict(state, strict=True)
@@ -202,23 +217,59 @@ def _v2_beat_features(grid_probabilities: Tensor, grid_frequencies_hz: Tensor,
 
 
 @torch.inference_mode()
+def _forward_with_intermediates(model: nn.Module, spectrogram: Tensor):
+    """Run upstream stages once and capture outputs consumed by BeatLLM."""
+    captured: dict[str, object] = {"transformer_layers": [None] * len(model.transformer_blocks.layers)}
+    handles = []
+
+    for index, layer in enumerate(model.transformer_blocks.layers):
+        def capture_residual(_module, inputs, output, index=index):
+            captured["transformer_layers"][index] = output + inputs[0]
+
+        handles.append(layer[1].register_forward_hook(capture_residual))
+
+    def capture(name):
+        def hook(_module, _inputs, output):
+            captured[name] = output
+        return hook
+
+    handles.extend((
+        model.transformer_blocks.register_forward_hook(capture("pre_grid")),
+        model.grid_block.layers[2].register_forward_hook(capture("grid_head_features")),
+        model.grid_block.layers[-1].register_forward_hook(capture("grid")),
+        model.subgrid_block.transformer.register_forward_hook(capture("subgrid_hidden")),
+        model.subgrid_block.final_projection.register_forward_hook(capture("subgrid_logits")),
+    ))
+    try:
+        # These are the exact stages called by ExploreThis.forward. Calling
+        # them directly keeps the needed native activation without building a
+        # second, larger ModelOutput wrapper that repeats references to outputs.
+        pre_grid = model.pre_grid_forward(spectrogram)
+        grid = model.grid_forward(pre_grid)
+        subgrid = model.subgrid_forward(pre_grid, grid)
+    finally:
+        for handle in handles:
+            handle.remove()
+
+    captured["transformer_layers"] = torch.cat(captured["transformer_layers"], dim=-1)
+    captured["native_beat_activation"] = subgrid.b_activation
+    return captured
+
+
+@torch.inference_mode()
 def extract_streams(model: nn.Module, spectrogram: Tensor, frame_rate_hz: float = 50.0,
-                    version: Literal["v1", "v2"] = "v2") -> ExploreThisStreams:
-    """Extract the historically captured intermediate streams for one crop."""
-    x = model.frontend(spectrogram)
-    layer_outputs = []
-    for attention, feed_forward in model.transformer_blocks.layers:
-        x = attention(x) + x
-        x = feed_forward(x) + x
-        layer_outputs.append(x)
-    layers = torch.cat(layer_outputs, dim=-1)
-    pre_grid = model.transformer_blocks.norm(x)
-    grid_head_features = model.grid_block.layers[:3](pre_grid)
-    grid = model.grid_block(pre_grid)
+                    version: Literal["v1", "v2"] = "v2", *,
+                    intermediates=None) -> ExploreThisStreams:
+    """Extract historical V1/V2 features from a single upstream forward pass."""
+    if intermediates is None:
+        intermediates = _forward_with_intermediates(model, spectrogram)
+    layers = intermediates["transformer_layers"]
+    pre_grid = intermediates["pre_grid"]
+    grid_head_features = intermediates["grid_head_features"]
+    grid = intermediates["grid"]
+    subgrid_hidden = intermediates["subgrid_hidden"]
+    subgrid_logits = intermediates["subgrid_logits"]
     full_grid = torch.cat((grid.mask[..., None].float(), grid.waves), dim=-1)
-    subgrid_input = pre_grid + model.subgrid_block.grid_embedding(full_grid)
-    subgrid_hidden = model.subgrid_block.transformer(subgrid_input)
-    subgrid_logits = model.subgrid_block.final_projection(subgrid_hidden)
     subgrid_probabilities = torch.softmax(subgrid_logits, dim=-1)
     grid_times = (torch.arange(grid.features.shape[1], device=spectrogram.device,
                                dtype=pre_grid.dtype) * model.grid_processor.window_size
@@ -264,7 +315,7 @@ def make_full_resolution_inputs(streams: ExploreThisStreams, frame_rate_hz: floa
             frame_times, streams.subgrid_mask.bool())
 
 
-class ExploreThisEncoder(MusicalFeatureEncoder):
+class ExploreThisEncoder:
     """Thin wrapper for frozen Explore This spectrogram features."""
 
     def __init__(self, checkpoint: str | Path, device: str | torch.device = "cpu",
@@ -281,8 +332,11 @@ class ExploreThisEncoder(MusicalFeatureEncoder):
         if log_mel.ndim != 3 or log_mel.shape[-1] != 128:
             raise ValueError("expected log-mel spectrogram [B,T,128]")
         log_mel = log_mel.to(self.device)
-        native = self.model(log_mel)
-        streams = extract_streams(self.model, log_mel, frame_rate_hz, self.feature_version)
+        intermediates = _forward_with_intermediates(self.model, log_mel)
+        streams = extract_streams(
+            self.model, log_mel, frame_rate_hz, self.feature_version,
+            intermediates=intermediates,
+        )
         transformer, grid, subgrid, ft, gt, st, subgrid_mask = make_full_resolution_inputs(streams, frame_rate_hz)
         features = MusicalFeatures({
             "transformer": FeatureStream(transformer, ft, name="transformer"),
@@ -290,7 +344,7 @@ class ExploreThisEncoder(MusicalFeatureEncoder):
             "subgrid": FeatureStream(subgrid, st, subgrid_mask, "subgrid"),
         }, frame_rate_hz=frame_rate_hz, duration_s=log_mel.shape[1] / frame_rate_hz,
            schema_version=f"beatllm.explore_this.{self.feature_version}.v1",
-           encoder="explore_this", metadata={"native_beat_activation": native.beat_activation,
+           encoder="explore_this", metadata={"native_beat_activation": intermediates["native_beat_activation"],
                                                "feature_version": self.feature_version,
                                                "context_scope": "crop_local"})
         features.validate()

@@ -28,7 +28,7 @@ checkout. Its README describes it as a Beat This fork and documents differences
 from Beat This. It is not a Git submodule in the old project; its origin remote
 is `https://github.com/CPJKU/explore_this.git`.
 
-The separate rhythm research workspace is `/home/jaehoon/measure-this` (also
+The separate rhythm research workspace is `external research artifact` (also
 visible at
 `/data/ssd0/jaehoon/codex-home/worktrees/hierarchical-alignbeat-recovery/measure-this`).
 It contains Measure This annotations, AlignBeat, hierarchical/C-new recovery
@@ -36,7 +36,7 @@ code, and reports. Its upstream annotation submodule is
 `https://github.com/CPJKU/beat_this_annotations.git`, checked out at
 `fd9fcc0896cb78730bae735102c8753ef3a3badd`. The copied Codex worktree has
 unavailable external Git-worktree metadata, so Git operations are performed
-against the original `/home/jaehoon/measure-this` checkout, read-only. Its
+against the original `external research artifact` checkout, read-only. Its
 existing uncommitted AlignBeat and recovery files are preserved.
 
 Other directories under `Documents/Codex/2026-11-25` are chat attachments or
@@ -79,7 +79,7 @@ the initialization V2 adapter is
 `checkpoints/explore_this_desta_v2/presentations-10000.pt` (SHA-256
 `7892d4bdbebce66e449e27b884b16598e79b14e5018775e6870f3436c88f41a3`). The
 frozen Explore This fold-0 weight hash used in the initial anchor pilot is
-`fa5373098252b0b216875fc07555b6802dcfde66d2eafbcb4197561cb2e2a9bc7`.
+`fa5373098252b0b216875fc07555b6802dcfde66d2eafbcb4197561cb2e2a9bc`.
 The local Qwen checkpoint was Qwen3.5-9B; the cross-LLM audit records Hugging
 Face revision `c202236235762e1c871ad0ccb60c8ee5ba337b9a`. Later reports may
 refer to the same local path without recording its immutable revision, which
@@ -101,7 +101,7 @@ training log, config, and checkpoint presence before any claim of completion.
 | Hierarchical temporal representations | tiny-set scripts/reports and temporally local resampling reports | Tiny memorization established feasibility but not generalization. Retain reports and recipes; omit abandoned architectures from core. |
 | Semantic alignment/prototypes | `instructions.py`, teacher pipeline and semantic-mixture scripts/reports | Useful optional representation/task histories. Prototype and hand-constructed semantic conditions are not established superior systems. Preserve only exact supported compatibility logic, not all prototype sweeps. |
 | DeSTA-inspired supervision | `teacher.py`, `teacher_pipeline.py`, instruction generation and audits | Teacher metadata/response cache is a separate data-preparation pathway. Student training inputs must exclude textual musical metadata. Keep task prompt/target templates and cache schemas; no external teacher call is needed by the core. |
-| AlignBeat audio | `/home/jaehoon/measure-this/AlignBeat`, `scripts/train_alignbeat_audio*`, `reports/alignbeat_*` | Separate representation family and negative/diagnostic results. Keep only a generic temporal feature interface in core; do not port AlignBeat itself. |
+| AlignBeat audio | `external research artifact`, `scripts/train_alignbeat_audio*`, `reports/alignbeat_*` | Separate representation family and negative/diagnostic results. Keep only a generic temporal feature interface in core; do not port AlignBeat itself. |
 | Explore This × Qwen | `explore_this_interface.py`, V1/V2 interfaces, DeSTA reports | V1 decoded the 280-class joint state incorrectly when deriving beat marginals. V2 corrected rectangular joint indexing/marginalization and is canonical. Historical V1 cache/results remain compatibility-only. |
 | Full-resolution explicit anchors | `scripts/train_explicit_anchor_full_fold0.py`, `run_explicit_anchor_musical_pilot.py` | Central successful approach. 5-second crops use 250 frame coordinates at 50 Hz and native textual timestamp embeddings; only adapter trains. Pilot crop code explicitly trims auxiliary streams to the crop. |
 | Beat-only generation | full-fold scripts/reports | Best-established language-only beat baseline; exact manifests/checkpointing matter more than creating a second trainer. |
@@ -151,7 +151,7 @@ mask. Most caches use compressed NPZ; training paths write reduced precision
 feature arrays. Cache schema must be explicit and versioned.
 
 The source scripts contain many hardcoded paths under `/data/ssd0/jaehoon/`,
-`/home/jaehoon/`, and local model mounts; these are migration inputs only. The
+`external research artifact`, and local model mounts; these are migration inputs only. The
 new package uses environment/config values for annotations, spectrograms,
 weights, feature caches, model directories, and outputs. Experiment outputs and
 large source datasets are never copied into Git.

@@ -1,0 +1,48 @@
+experiment_id: P5_S1_scale_4000
+phase: Phase V
+model:
+  backbone: Qwen/Qwen3.5-9B
+  backbone_revision: c202236235762e1c871ad0ccb60c8ee5ba337b9a
+  dtype: bfloat16
+  device_map: auto
+  local_files_only: false
+adapter:
+  transformer_dim: 1024
+  grid_dim: 101
+  subgrid_dim: 536
+  width: 256
+  heads: 8
+  layers: 2
+representation:
+  temporal: explicit_anchor
+  coordinate_version: v2_crop_relative
+  frame_rate_hz: 50
+  timestamp_decimals: 2
+  semantic: none
+data:
+  train_manifest: /external/manifests/s1_training.jsonl
+  development_manifest: /external/manifests/development.jsonl
+  cache_root: /external/explore_this_features
+paths:
+  output_dir: /external/runs/s1_reference
+training:
+  seed: 20261215
+  batch_size: 1
+  gradient_accumulation: 1
+  learning_rate: 2.0e-05
+  weight_decay: 0.01
+  warmup_updates: 75
+  total_updates: 6000
+  schedule_updates: 4000
+  gradient_clip: 1.0
+  qwen_activation_checkpointing: true
+  checkpoint_every: 500
+  validate_every: 500
+  evaluate_at_start: true
+  log_every: 10
+  fixed_schedule: true
+  resume_checkpoint: /external/checkpoints/s1_step2000.pt
+  resume_mode: fresh_schedule
+  restore_optimizer_state: true
+evaluation:
+  max_new_tokens: 256

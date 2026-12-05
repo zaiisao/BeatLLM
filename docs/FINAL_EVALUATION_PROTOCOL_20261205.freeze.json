@@ -1,0 +1,18 @@
+{
+  "status": "FROZEN_BEFORE_INDEPENDENT_DATA_ACCESS",
+  "frozen_at": "2026-12-05T13:43:57.071516+09:00",
+  "protocol_path": "research/phase5_final/FINAL_EVALUATION_PROTOCOL_20261205.md",
+  "protocol_sha256": "e11665bae1650a75f60431da2c83baae2bad27f38fd8f129abf5b9ebb715e287",
+  "artifact_manifest_path": "runs/final_characterization/artifact_manifest.json",
+  "artifact_manifest_sha256": "82a9314ca63886039c110d2d965132aeaa2da63a121610d3aecc979c5865dfc0",
+  "candidate_checkpoint": "runs/phase5_final/S1_scale_4000/step-006000.pt",
+  "candidate_sha256": "56eede4d576e82fd23928a604c3eb9f1553d0b0742e7d21b79cac9d65d8b78b2",
+  "development_manifest_sha256": "cc239dd00464cf373d4751af705d05c3f078c00c9c1af2891ac5cbeb72b84667",
+  "continuous_time_metric_sha256": "90af5a45751f6a12b85c755f65a96dbf54acfc6f7b48538c32674262ec5fd62c",
+  "task_aware_qa_scorer_sha256": "b78af59cafb819dc21186873675e4a354e470eac91f449275f2ea99f51f20664",
+  "source_revision": "fa8469c8767b80f05738b932ae5a190d1ca612ff",
+  "independent_data_accessed": false,
+  "confirmation_accessed": false,
+  "gtzan_accessed": false,
+  "policy": "No protocol changes, prompt/threshold tuning, or candidate selection after independent data access."
+}

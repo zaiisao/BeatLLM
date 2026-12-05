@@ -1,83 +1,184 @@
 # BeatLLM
 
-BeatLLM is a local research repository for connecting frozen music-information-retrieval encoders to frozen language models through a small trainable adapter. The current reproducibility target is the Explore This → multistream adapter → explicit 50 Hz timestamp anchors → frozen Qwen path.
+BeatLLM aligns frozen musical features with a frozen language model using a
+small trainable adapter. This repository contains the publication-oriented
+implementation and result documentation. Historical experiments, large
+weights, private manifests, predictions, and caches are separate artifacts;
+none are included in Git.
 
-## Architecture
+## Method and selected model
 
-The adapter consumes crop-local Transformer, Grid and Subgrid features. It produces continuous musical tokens while native Qwen embeddings of each excerpt-relative frame timestamp are interleaved in chronological order. A frozen Qwen model generates beat, downbeat, joint, or supported short-answer responses. Only the adapter (and an optional numerical semantic projection) is trainable. Ground-truth event annotations are targets and never model inputs.
+Frozen Explore This produces Transformer, Grid, and Subgrid representations.
+A trainable V2 multistream adapter maps them to the hidden size of frozen
+Qwen3.5-9B. The adapter interleaves frame-aligned musical states with explicit
+crop-relative timestamp anchors on a 50 Hz grid using the corrected
+`v2_crop_relative` coordinates. Frozen Qwen generates event lists or rhythmic
+answers. Training uses ordinary autoregressive cross-entropy. Annotation
+targets are supervision only and are never supplied as model inputs.
 
-The current adapter reproduces the historical 3,139,066-parameter V2 layout. Exact implementation scope and migration limitations are in [docs/architecture.md](docs/architecture.md), [docs/migration_audit.md](docs/migration_audit.md), and [docs/migration_report.md](docs/migration_report.md).
+The development-selected candidate is S1 step 6,000, SHA-256
+`56eede4d576e82fd23928a604c3eb9f1553d0b0742e7d21b79cac9d65d8b78b2`.
+S1 step 2,000 and C2 are retained as secondary references. The checkpoints
+are not distributed in this repository. See the [result ledger](docs/RESULT_LEDGER_20261205.md),
+[frozen evaluation protocol](docs/FINAL_EVALUATION_PROTOCOL_20261205.md), and
+[current publication handover](docs/PUBLICATION_HANDOVER_20261206.md) for
+checkpoint lineage, verification, and release limitations.
 
-## Clone and install
+## Installation
+
+Use Python 3.10 or later and install the package with the optional inference
+dependencies:
 
 ```bash
-git clone --recurse-submodules <local-or-authorized-remote-url> BeatLLM
-cd BeatLLM
-# If submodules were not initialized during clone:
-git submodule update --init --recursive
 python -m venv .venv
 . .venv/bin/activate
 python -m pip install --upgrade pip
-python -m pip install -e '.[qwen,explore-this,test]'
+python -m pip install -e '.[qwen,explore-this]'
+git submodule update --init --recursive
 ```
 
-The pinned upstream revisions are Explore This `066c36ea8c82661b77938ee88e3e0a10070ce494` and Beat This annotations `fd9fcc0896cb78730bae735102c8753ef3a3badd`. The historical model revision is recorded in `configs/model/qwen3_5_9b.yaml`; local weight hashes and checkpoint paths are tracked in `manifests/historical_artifacts.json` when available. Upstream source is not duplicated or modified.
+For GPU use, install a PyTorch build compatible with the host CUDA driver
+before installing this package. Set `QWEN_SNAPSHOT` to a local copy of the
+pinned Qwen snapshot and set paths in a local config; do not commit weights,
+credentials, private manifests, or machine-specific paths. The validated inference environment used Python 3.11, PyTorch
+2.5.1+cu121, Transformers 5.12.1, Accelerate 1.14.0, Tokenizers 0.22.2,
+Safetensors 0.8.0, NumPy 2.4.4, and PyYAML 6.0.3. The Qwen optional
+dependencies in `pyproject.toml` are pinned to these validated versions.
 
-## External artifacts and data
+The upstream source dependencies are pinned as Git submodules:
 
-Audio, spectrograms, model weights, feature caches, predictions, and checkpoints remain outside Git. Configure their locations in YAML or in manifests using absolute paths, environment-variable expansion in your launch wrapper, or paths relative to a supplied root. Do not put local paths or secrets in committed configs. The official annotation submodule contains annotations from multiple datasets; construct explicit train/development manifests and never pass sealed test/confirmation records. The pipeline rejects GTZAN and non-development evaluation rows.
+* [Explore This](https://github.com/CPJKU/explore_this), source commit
+  `066c36ea8c82661b77938ee88e3e0a10070ce494`.
+* [Beat This annotations](https://github.com/CPJKU/beat_this_annotations),
+  source commit `fd9fcc0896cb78730bae735102c8753ef3a3badd`.
 
-Manifests are JSONL. Required crop fields include `recording_id`, `corpus`, `split`, `fold`, `duration_s`, `start_frame`, `crop_duration_s`, spectrogram path/key, and crop-relative target frame arrays. See `configs/data/example_manifest_schema.json`. Feature caches use a versioned NPZ schema with per-stream values, timestamps, masks, encoder provenance, and crop context scope.
+Their code and annotation licenses remain governed by the upstream license
+files at those commits. The official Explore This code and weights are MIT
+licensed. The public Beat This spectrogram archive is CC BY 4.0; cite and
+attribute it. Original audio datasets have heterogeneous terms; this project
+uses the published spectrograms and annotations and does not redistribute
+source audio. Qwen use is subject to its model card and license. This
+repository does not redistribute upstream weights or datasets.
 
-## Typical commands
+## Data and artifact preparation
 
-Validate/filter an existing permitted manifest (outputs are never overwritten without an explicit flag):
+Use licensed audio/annotations and recording-disjoint train/development
+manifests. The manifest schema is documented in
+`configs/data/example_manifest_schema.json`. For training, rows must identify
+the training split and reference precomputed feature caches. GTZAN is rejected
+by the data preparation path; confirmation and independent evaluation data
+must remain sealed until eligibility and the evaluation protocol are frozen.
 
 ```bash
-python scripts/prepare_data.py --input /external/train_dev.jsonl \
-  --output /external/beatllm-manifest.jsonl --split train --split development
+python scripts/prepare_data.py \
+  --input /path/to/source_manifest.jsonl \
+  --output /path/to/beatllm_manifest.jsonl \
+  --split train --split development
 ```
 
-Extract crop-local Explore This features:
+### Official Explore This features
+
+Use the author-released Explore This cross-validation fold-0 checkpoint from
+the share linked by the pinned [upstream README](https://github.com/CPJKU/explore_this/tree/066c36ea8c82661b77938ee88e3e0a10070ce494).
+Download the fold-0 checkpoint from the official
+[JKU Nextcloud share](https://cloud.cp.jku.at/index.php/s/wAkMA2T6NjxJjTo)
+and set its local path. The expected SHA-256 is
+`fa5373098252b0b216875fc07555b6802dcfde66d2eafbcb4197561cb2e2a9bc`.
+The extraction config `configs/official_explore_this_fold0.yaml` verifies this
+identity before it reads any manifest rows. The selected S1-6000 adapter was
+trained from caches numerically consistent with these official weights.
+
+The feature extractor reads existing `[frames, 128]` log-mel arrays from the
+licensed Beat This spectrogram archives; it does not load waveforms, remake
+spectrograms, or regenerate annotations. Initialize the pinned code and place
+the checkpoint locally:
 
 ```bash
-python scripts/extract_features.py --manifest /external/train.jsonl \
-  --checkpoint /weights/explore-this-fold0.ckpt --cache /cache/beatllm \
-  --output-manifest /cache/beatllm/train.features.jsonl --feature-version v2
+git submodule update --init --recursive
+export EXPLORE_THIS_CHECKPOINT=/path/to/official/fold0.ckpt
+export BEATLLM_FEATURE_CACHE=/path/to/new_feature_cache
+sha256sum "$EXPLORE_THIS_CHECKPOINT"
 ```
 
-Train or resume from a configuration:
+Prepare a JSONL row for each crop. It must identify the published spectrogram
+archive and member, recording ID, crop start in 50 Hz frames, duration, and
+`split: inference`; do not add annotation targets. Example:
+
+```json
+{"recording_id":"corpus/track-id","corpus":"corpus","split":"inference","start_frame":0,"start_s":0.0,"crop_duration_s":5.0,"frame_rate_hz":50,"duration_s":5.0,"spectrogram_archive":"/data/corpus.npz","spectrogram_key":"track-id/track.npy"}
+```
+
+Run V2 feature extraction (the pinned `external/explore-this` source is
+loaded by the encoder):
 
 ```bash
-python scripts/train.py --config configs/experiments/beat_only_fold0.yaml
+python scripts/extract_features.py \
+  --config configs/official_explore_this_fold0.yaml \
+  --manifest /path/to/new_inputs.jsonl \
+  --output-manifest /path/to/new_inputs.features.jsonl
 ```
 
-Evaluate a development manifest, preserving raw generations separately from summaries:
+Set `QWEN_SNAPSHOT` to the local Qwen snapshot at revision
+`c202236235762e1c871ad0ccb60c8ee5ba337b9a`, then generate an answer from any
+saved crop feature file. The input must be a crop-local V2 feature cache with
+frame coordinates matching its duration. The model accepts variable frame
+counts; longer-context accuracy has not been evaluated, and the resulting
+prompt must fit the pinned Qwen snapshot's context limit:
 
 ```bash
-python scripts/evaluate.py --config configs/experiments/beat_only_fold0.yaml \
-  --checkpoint /external/checkpoints/best.pt --manifest /external/dev.features.jsonl \
-  --output /external/evaluation/predictions.jsonl
+export QWEN_SNAPSHOT=/path/to/Qwen3.5-9B/snapshot
+python scripts/inference.py \
+  --config configs/inference_s1_6000.yaml \
+  --checkpoint /path/to/step-006000.pt \
+  --features /path/to/new_feature_cache/<feature-key>.npz \
+  --question "List all beat timestamps in this excerpt in ascending order, in seconds to two decimal places. Return only the list, or NONE if there are no beats."
 ```
 
-Run inference on one manifest:
+The S1 training lineage starts from the recovered D_003 checkpoint, whose
+initialization was a DeSTA V2 adapter. The DeSTA V2 weights, source and exact
+training history were not recovered, so random-initialization-to-S1 training
+is not reproducible from this release. See [the current publication handover](docs/PUBLICATION_HANDOVER_20261206.md) for the verified continuation recipe and its reproducibility limits.
+
+## Inference and scoring
 
 ```bash
-python scripts/inference.py --config configs/experiments/beat_only_fold0.yaml \
-  --checkpoint /external/checkpoints/best.pt --features /external/crop.npz \
-  --question "List all beat timestamps."
+python scripts/evaluate.py \
+  --config /path/to/local_config.yaml \
+  --checkpoint /path/to/adapter_checkpoint.pt \
+  --manifest /path/to/development.jsonl \
+  --output /path/to/predictions.jsonl
 ```
 
-The example configurations deliberately contain placeholder artifact paths and must be edited outside the source manifests before use. The scripts do not launch training automatically.
-
-## Tests and equivalence
+For saved event predictions, use original continuous annotation times and
+crop-relative seconds:
 
 ```bash
-PYTHONPATH=. python -m pytest -q
+python scripts/score_continuous.py \
+  --input /path/to/events.jsonl \
+  --output /path/to/event_scores.json
 ```
 
-CPU unit tests use synthetic features. Full model loading requires the matching Explore This checkpoint, Qwen3.5-9B weights, and compatible CUDA/Transformers dependencies. See [docs/checkpoint_compatibility.md](docs/checkpoint_compatibility.md) for what was and was not verified in this migration. A local adapter tensor equivalence check is exact; full input-to-generated-sequence equivalence remains gated on external weights and a safe inference window.
+This evaluator uses one-to-one continuous-time matching at 20, 50, and 70 ms.
+Historical integer-frame results are separate. QA reporting distinguishes
+strict exact strings from task-aware recoverable correctness; these metrics
+must not be combined. See the frozen protocol and canonical result ledger for
+row eligibility, baselines, uncertainty estimates, and complete artifact
+identities.
 
-## Research history
+## Scope and limitations
 
-The repository records the progression and results in [docs/experimental_history.md](docs/experimental_history.md), with a source/config/checkpoint registry in `manifests/experiment_registry.yaml`. This includes failed continuous timestamp approaches, semantic-mixture uncertainty, temporal anchoring, grounding controls, and the current cross-LLM reasoning question. It does not elevate exploratory findings into settled scientific claims.
+All reported results in this release are development evidence. No independent
+generalization result is available. C_001 is a conventional CNN baseline;
+the current continuous-time common-panel comparison favors C_001 beat F1, so
+the paper must report that result directly. Feature zeroing is an
+inference-time sensitivity control, not a matched architectural ablation.
+Grid values were zeroed while its time coordinates and token slots remained;
+this does not establish that Grid is unnecessary. Held-out paraphrases are
+not unseen-task transfer.
+
+The full research snapshot remains preserved separately from this publication
+repository. The source and checkpoint identities, historical results,
+negative findings, development-only scope, one-crop tensor parity, and
+byte-identical 829-row generation replay are documented in `docs/` and
+`results/parity/`. The selected model was not retrained or modified during
+release preparation.
