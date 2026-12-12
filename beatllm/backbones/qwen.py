@@ -59,10 +59,28 @@ def load_qwen(model_id: str = "Qwen/Qwen3.5-9B", revision: str | None = None,
     return QwenBackbone(model, tokenizer, model_id, revision, torch_dtype)
 
 
+def decode_generation(backbone: QwenBackbone, generated: torch.Tensor,
+                      max_new_tokens: int) -> dict[str, Any]:
+    """Normalize Hugging Face generation output and preserve raw and parsed text."""
+    ids = (generated[0, -max_new_tokens:].tolist() if generated.ndim == 2
+           else generated[-max_new_tokens:].tolist())
+    eos = backbone.eos_token_id in ids
+    content_ids = ids[:ids.index(backbone.eos_token_id)] if eos else ids
+    return {
+        "raw_token_ids": ids,
+        "raw_text": backbone.tokenizer.decode(content_ids, skip_special_tokens=False),
+        "token_ids": content_ids,
+        "text": backbone.tokenizer.decode(content_ids, skip_special_tokens=True).strip(),
+        "eos": eos,
+        "truncated": not eos and len(ids) >= max_new_tokens,
+        "generated_tokens": len(content_ids),
+    }
+
+
 def generate(backbone: QwenBackbone, inputs_embeds: torch.Tensor,
              attention_mask: torch.Tensor | None = None, max_new_tokens: int = 256,
              do_sample: bool = False, **kwargs) -> dict[str, Any]:
-    """Greedy generation with stopping explicitly aligned to tokenizer EOS."""
+    """Generate and decode once, retaining fields used by existing callers."""
     if max_new_tokens <= 0:
         raise ValueError("max_new_tokens must be positive")
     generated = backbone.model.generate(
@@ -70,12 +88,4 @@ def generate(backbone: QwenBackbone, inputs_embeds: torch.Tensor,
         max_new_tokens=max_new_tokens, do_sample=do_sample,
         eos_token_id=backbone.eos_token_id,
         pad_token_id=backbone.tokenizer.pad_token_id, **kwargs)
-    ids = (generated[0, -max_new_tokens:].tolist() if generated.ndim == 2
-           else generated[-max_new_tokens:].tolist())
-    eos = backbone.eos_token_id in ids
-    content_ids = ids[:ids.index(backbone.eos_token_id)] if eos else ids
-    return {"token_ids": content_ids,
-            "text": backbone.tokenizer.decode(content_ids, skip_special_tokens=True).strip(),
-            "eos": eos, "truncated": not eos and len(ids) >= max_new_tokens,
-            "generated_tokens": len(content_ids)}
-
+    return decode_generation(backbone, generated, max_new_tokens)

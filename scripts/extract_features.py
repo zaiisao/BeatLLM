@@ -13,6 +13,7 @@ import torch
 from beatllm.data.datasets import read_jsonl
 from beatllm.data.features import crop_key, read_spectrogram_crop, save_feature_cache
 from beatllm.encoders.explore_this import ExploreThisEncoder
+from _common import load_yaml
 
 
 def sha256(path: Path) -> str:
@@ -25,26 +26,44 @@ def sha256(path: Path) -> str:
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--manifest", required=True, help="train/development crop manifest only")
-    parser.add_argument("--checkpoint", required=True, help="frozen Explore This checkpoint")
-    parser.add_argument("--cache", required=True, help="external cache directory")
+    parser.add_argument("--config", help="optional local feature-extraction YAML")
+    parser.add_argument("--manifest", help="train/development/inference crop manifest")
+    parser.add_argument("--checkpoint", help="frozen Explore This checkpoint")
+    parser.add_argument("--cache", help="external cache directory")
     parser.add_argument("--output-manifest", help="derived manifest path; defaults under cache directory")
+    parser.add_argument("--expected-checkpoint-sha256", help="reject any checkpoint with a different SHA-256")
+    parser.add_argument("--upstream-root", help="pinned Explore This source checkout")
     parser.add_argument("--device", default="cuda")
-    parser.add_argument("--feature-version", choices=("v1", "v2"), default="v2")
+    parser.add_argument("--feature-version", choices=("v1", "v2"))
     parser.add_argument("--force", action="store_true")
     args = parser.parse_args()
+    config = load_yaml(args.config) if args.config else {}
+    encoder_cfg = config.get("encoder", {})
+    args.manifest = args.manifest or config.get("manifest")
+    args.checkpoint = args.checkpoint or encoder_cfg.get("checkpoint")
+    args.cache = args.cache or config.get("cache")
+    args.output_manifest = args.output_manifest or config.get("output_manifest")
+    args.expected_checkpoint_sha256 = (args.expected_checkpoint_sha256 or
+                                       encoder_cfg.get("sha256"))
+    args.upstream_root = args.upstream_root or encoder_cfg.get("upstream_root")
+    args.feature_version = args.feature_version or encoder_cfg.get("feature_version", "v2")
+    missing = [name for name in ("manifest", "checkpoint", "cache") if not getattr(args, name)]
+    if missing:
+        parser.error(f"provide {missing} via CLI or --config")
     device = torch.device(args.device)
     if device.type == "cuda" and not torch.cuda.is_available():
         raise RuntimeError("CUDA requested but unavailable; refusing CPU fallback")
     checkpoint = Path(args.checkpoint).expanduser()
     encoder_hash = sha256(checkpoint)
-    encoder = ExploreThisEncoder(checkpoint, device, args.feature_version)
+    if args.expected_checkpoint_sha256 and encoder_hash != args.expected_checkpoint_sha256:
+        raise RuntimeError(f"Explore This checkpoint SHA-256 mismatch: {encoder_hash}")
+    encoder = ExploreThisEncoder(checkpoint, device, args.feature_version, args.upstream_root)
     cache_root = Path(args.cache).expanduser()
     rows = read_jsonl(args.manifest)
     output = []
     for index, row in enumerate(rows):
-        if row.get("corpus", "").lower() == "gtzan" or row.get("split") not in {"train", "development"}:
-            raise RuntimeError("feature extraction accepts only train/development non-GTZAN rows")
+        if row.get("corpus", "").lower() == "gtzan" or row.get("split") not in {"train", "development", "inference"}:
+            raise RuntimeError("feature extraction accepts only train/development/inference non-GTZAN rows")
         start = int(row["start_frame"])
         fps = float(row.get("frame_rate_hz", 50.0))
         crop_seconds = float(row.get("crop_duration_s", row.get("excerpt_seconds", 5.0)))

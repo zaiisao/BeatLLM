@@ -9,18 +9,19 @@ from typing import Any, Sequence
 import numpy as np
 import torch
 
-from ..data.datasets import SEALED_CORPORA
-from ..data.features import load_feature_cache
+from ..data.datasets import SEALED_CORPORA, model_input_row
+from ..data.features import load_features_for_row
 from ..evaluation.metrics import event_metrics
 from ..evaluation.parsing import parse_joint_events, parse_timestamp_list
-from ..tasks.beat import BeatEvent
-from ..tasks.rhythm_qa import question_for
+from ..tasks import BeatEvent
+from ..tasks import question_for
 
 
 @torch.inference_mode()
 def evaluate_rows(model, rows: Sequence[dict], *, cache_root: str | Path | None = None,
                   max_new_tokens: int = 256, enable_thinking: bool = False,
-                  condition: str = "actual") -> list[dict[str, Any]]:
+                  condition: str = "actual",
+                  donor_features_by_recording: dict[str, Any] | None = None) -> list[dict[str, Any]]:
     """Evaluate preselected rows without consulting labels during generation."""
     outputs = []
     model_device = next(model.adapter.parameters()).device
@@ -29,14 +30,18 @@ def evaluate_rows(model, rows: Sequence[dict], *, cache_root: str | Path | None 
             raise RuntimeError("evaluation refuses sealed GTZAN rows")
         if row.get("split") != "development":
             raise RuntimeError("evaluation runner accepts development rows only")
-        feature_path = Path(row["feature_cache"])
-        if not feature_path.is_absolute() and cache_root is not None:
-            feature_path = Path(cache_root) / feature_path
-        features = load_feature_cache(feature_path, device=model_device)
+        input_row = model_input_row(row)
+        features = load_features_for_row(input_row, cache_root=cache_root, device=model_device)
+        donor = None
+        if condition == "donor":
+            donor = (donor_features_by_recording or {}).get(str(row["recording_id"]))
+            if donor is None:
+                raise ValueError(f"donor condition lacks donor features for {row['recording_id']}")
         task = str(row.get("task", "beat_list"))
-        question = str(row.get("question") or row.get("instruction") or question_for(task))
+        question = str(input_row.get("question") or input_row.get("instruction") or question_for(task))
         generated = model.generate(features, question, max_new_tokens=max_new_tokens,
-                                   enable_thinking=enable_thinking, condition=condition)
+                                   enable_thinking=enable_thinking, condition=condition,
+                                   donor_features=donor)
         frame_rate = features.frame_rate_hz
         target_frames = row.get("target_frames")
         if task not in {"beat_list", "downbeat_list", "joint_list"}:
@@ -111,6 +116,8 @@ def evaluate_rows(model, rows: Sequence[dict], *, cache_root: str | Path | None 
                                          event_metrics(target_downbeats, strict_downbeats,
                                                        frame_rate_hz=frame_rate).items()}
         outputs.append({"recording_id": row["recording_id"], "corpus": row["corpus"],
+                        "start_frame": int(row["start_frame"]),
+                        "feature_cache": str(row["feature_cache"]),
                         "split": row["split"], "task": task, "condition": condition,
                         "frame_rate_hz": frame_rate,
                         "question": question, "raw_response": generated["raw_text"],

@@ -15,6 +15,5 @@ representation:
   temporal: explicit_anchor
   coordinate_version: v2_crop_relative
   frame_rate_hz: 50
-  excerpt_seconds: 5
   timestamp_decimals: 2
   semantic: none

@@ -6,17 +6,14 @@ import argparse
 import json
 from pathlib import Path
 
-import torch
-
 from _common import load_yaml, write_jsonl
 from beatllm.adapters.multistream import FullResolutionRhythmAdapter
 from beatllm.backbones.qwen import load_qwen
 from beatllm.data.datasets import read_jsonl
 from beatllm.evaluation.runner import evaluate_rows, summarize_rows
 from beatllm.model import BeatLLM
-from beatllm.representations.semantic import NumericProbabilityProjection
 from beatllm.representations.temporal import AnchorConfig
-from beatllm.training.checkpoint import load_checkpoint
+from beatllm.training import load_checkpoint
 
 
 def main():
@@ -44,16 +41,20 @@ def main():
                                           int(backbone.model.config.text_config.hidden_size),
                                           int(ac.get("width", 256)), int(ac.get("heads", 8)),
                                           int(ac.get("layers", 2))).to(device)
-    semantic_mode = cfg.get("representation", {}).get("semantic", "none")
-    projection = NumericProbabilityProjection(int(backbone.model.config.text_config.hidden_size),
-                                              device=device, dtype=torch.float32) if semantic_mode == "numeric" else None
-    load_checkpoint(args.checkpoint, adapter=adapter, strict=True, restore_rng=False,
-                    extra_modules={"projection": projection} if projection is not None else None)
     rc = cfg.get("representation", {})
-    model = BeatLLM(adapter, backbone, AnchorConfig(float(rc.get("frame_rate_hz", 50)),
-                          float(rc.get("excerpt_seconds", 5)), int(rc.get("timestamp_decimals", 2)),
-                          rc.get("coordinate_version", "v2_crop_relative")),
-                     semantic_mode=semantic_mode, semantic_projection=projection)
+    semantic_mode = rc.get("semantic", "none")
+    if semantic_mode != "none":
+        raise ValueError(
+            "semantic-projection experiments are archived and are not part of the selected model"
+        )
+    load_checkpoint(args.checkpoint, adapter=adapter, strict=True)
+    model = BeatLLM(adapter, backbone, AnchorConfig(
+                     frame_rate_hz=float(rc.get("frame_rate_hz", 50)),
+                     decimals=int(rc.get("timestamp_decimals", 2)),
+                     coordinate_version=rc.get("coordinate_version", "v2_crop_relative")),
+                     temporal_mode=rc.get("temporal", "explicit_anchor"),
+                     anchor_embedding_mode=rc.get("anchor_embedding_mode", "native"))
+    model.eval()
     output = evaluate_rows(model, rows, cache_root=cfg["data"].get("cache_root"),
                            max_new_tokens=int(cfg.get("evaluation", {}).get("max_new_tokens", 256)),
                            enable_thinking=bool(cfg.get("evaluation", {}).get("enable_thinking", False)))

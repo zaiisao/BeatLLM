@@ -29,9 +29,16 @@ def predict_grid(parameters: dict[str, int]) -> list[int]:
             if parameters["first_frame"] + i * parameters["interval_frames"] < parameters["duration_frames"]]
 
 
-def score_native_beat_mask(activations: Sequence[float], threshold: float = 0.5) -> list[int]:
+def score_native_beat_mask(activations: Sequence[float], threshold: float = 0.5,
+                           min_gap_frames: int = 0, *, inclusive: bool = False) -> list[int]:
     """Historical native local-maximum decoder, distinct from structured Viterbi."""
     a = np.asarray(activations)
-    return [i for i in range(1, len(a) - 1)
-            if a[i] >= a[i - 1] and a[i] > a[i + 1] and a[i] > threshold]
+    above = (lambda value: value >= threshold) if inclusive else (lambda value: value > threshold)
+    candidates = [i for i in range(1, len(a) - 1)
+                  if a[i] >= a[i - 1] and a[i] > a[i + 1] and above(a[i])]
+    kept = []
+    for index in sorted(candidates, key=lambda i: (-a[i], i)):
+        if all(abs(index - other) >= min_gap_frames for other in kept):
+            kept.append(index)
+    return sorted(kept)
 

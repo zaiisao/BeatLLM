@@ -73,10 +73,3 @@ class MusicalFeatures:
     def batch_size(self) -> int:
         return next(iter(self.streams.values())).values.shape[0]
 
-
-class MusicalFeatureEncoder:
-    """Structural protocol for an encoder that returns temporal feature streams."""
-
-    def extract(self, audio_or_spectrogram: Tensor, **kwargs: Any) -> MusicalFeatures:
-        raise NotImplementedError
-
