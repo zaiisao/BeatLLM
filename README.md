@@ -16,13 +16,21 @@ crop-relative timestamp anchors on a 50 Hz grid using the corrected
 answers. Training uses ordinary autoregressive cross-entropy. Annotation
 targets are supervision only and are never supplied as model inputs.
 
-The development-selected candidate is S1 step 6,000, SHA-256
-`56eede4d576e82fd23928a604c3eb9f1553d0b0742e7d21b79cac9d65d8b78b2`.
-S1 step 2,000 and C2 are retained as secondary references. The checkpoints
-are not distributed in this repository. See the [result ledger](docs/RESULT_LEDGER_20261205.md),
-[frozen evaluation protocol](docs/FINAL_EVALUATION_PROTOCOL_20261205.md), and
-[current publication handover](docs/PUBLICATION_HANDOVER_20261206.md) for
-checkpoint lineage, verification, and release limitations.
+The final development-selected candidate for independent evaluation is
+**O2-250**, using the full Transformer, Grid, and Subgrid interface. Its
+adapter checkpoint SHA-256 is
+`36691be227b12124c60fefeb5540b2ab1abe30c06cd650c63712c7355900d35d`.
+O2-250 starts from S1 step 6,000 (SHA-256
+`56eede4d576e82fd23928a604c3eb9f1553d0b0742e7d21b79cac9d65d8b78b2`) and
+continues for 250 updates with a fresh optimizer. The checkpoints are not
+distributed in this repository. O2 has comparable five-second event scores
+to S1 and better event retention on the evaluated 20- and 30-second
+development crops. Its exact ordered beats-per-bar and direct tempo scores
+are weaker than S1. No independent evaluation has been run. See
+[O2-250 model provenance](docs/FINAL_MODEL_PROVENANCE.md), the [result
+ledger](docs/RESULT_LEDGER_20261205.md), the [frozen evaluation
+protocol](docs/FINAL_EVALUATION_PROTOCOL_20261205.md), and the [publication
+handover](docs/PUBLICATION_HANDOVER_20261206.md) for details and limits.
 
 ## Installation
 
@@ -128,8 +136,8 @@ prompt must fit the pinned Qwen snapshot's context limit:
 ```bash
 export QWEN_SNAPSHOT=/path/to/Qwen3.5-9B/snapshot
 python scripts/inference.py \
-  --config configs/inference_s1_6000.yaml \
-  --checkpoint /path/to/step-006000.pt \
+  --config configs/inference_o2_250.yaml \
+  --checkpoint /path/to/o2_step-000250.pt \
   --features /path/to/new_feature_cache/<feature-key>.npz \
   --question "List all beat timestamps in this excerpt in ascending order, in seconds to two decimal places. Return only the list, or NONE if there are no beats."
 ```
