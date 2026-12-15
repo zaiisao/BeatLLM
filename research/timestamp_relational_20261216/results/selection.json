@@ -31,5 +31,16 @@
       "previous": 0.359375,
       "previous_db": 0.625
     }
+  },
+  "sparse256": {
+    "numeric_val_gate": false,
+    "relational_val": {
+      "bar_position": 0.125,
+      "interval": 0.125,
+      "next": 0.515625,
+      "next_db": 0.578125,
+      "previous": 0.453125,
+      "previous_db": 0.546875
+    }
   }
 }

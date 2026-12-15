@@ -1,0 +1,3554 @@
+[
+  {
+    "split": "val",
+    "condition": "shared_k512_magnitude",
+    "task": "compare",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k512_magnitude",
+    "task": "list",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.004629629629629632,
+    "ci95": [
+      -0.013227513227513232,
+      0.022486772486772496
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k512_magnitude",
+    "task": "point",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k512_magnitude",
+    "task": "scalar",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k512_magnitude",
+    "task": "compare",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k512_magnitude",
+    "task": "list",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.004629629629629632,
+    "ci95": [
+      -0.013227513227513232,
+      0.02447089947089948
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k512_magnitude",
+    "task": "point",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k512_magnitude",
+    "task": "scalar",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k256_magnitude",
+    "task": "compare",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k256_magnitude",
+    "task": "list",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.0,
+    "ci95": [
+      -0.022486772486772496,
+      0.021164021164021173
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k256_magnitude",
+    "task": "point",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.041666666666666664,
+    "ci95": [
+      -0.125,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k256_magnitude",
+    "task": "scalar",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k256_magnitude",
+    "task": "compare",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k256_magnitude",
+    "task": "list",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.03141534391534392,
+    "ci95": [
+      -0.07903439153439153,
+      0.004629629629629632
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k256_magnitude",
+    "task": "point",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k256_magnitude",
+    "task": "scalar",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k128_magnitude",
+    "task": "compare",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.08333333333333333,
+    "ci95": [
+      -0.20833333333333334,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k128_magnitude",
+    "task": "list",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.16121031746031747,
+    "ci95": [
+      -0.26240079365079366,
+      -0.07291666666666667
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k128_magnitude",
+    "task": "point",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.08333333333333333,
+    "ci95": [
+      -0.20833333333333334,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k128_magnitude",
+    "task": "scalar",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.2916666666666667,
+    "ci95": [
+      -0.4583333333333333,
+      -0.125
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k128_magnitude",
+    "task": "compare",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.08333333333333333,
+    "ci95": [
+      -0.20833333333333334,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k128_magnitude",
+    "task": "list",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.12265211640211642,
+    "ci95": [
+      -0.2175595238095238,
+      -0.039318783068783066
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k128_magnitude",
+    "task": "point",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.08333333333333333,
+    "ci95": [
+      -0.20833333333333334,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k128_magnitude",
+    "task": "scalar",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.125,
+    "ci95": [
+      -0.25,
+      0.0
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "shared_k512_magnitude",
+    "task": "compare",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "shared_k512_magnitude",
+    "task": "list",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.0,
+    "ci95": [
+      -0.013888888888888895,
+      0.013888888888888895
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "shared_k512_magnitude",
+    "task": "point",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "shared_k512_magnitude",
+    "task": "scalar",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "role_k512_magnitude",
+    "task": "compare",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "role_k512_magnitude",
+    "task": "list",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.0037878787878787893,
+    "ci95": [
+      -0.013888888888888895,
+      0.0025252525252525276
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "role_k512_magnitude",
+    "task": "point",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "role_k512_magnitude",
+    "task": "scalar",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "shared_k256_magnitude",
+    "task": "compare",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "shared_k256_magnitude",
+    "task": "list",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.0037878787878787893,
+    "ci95": [
+      -0.013888888888888895,
+      0.0025252525252525276
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "shared_k256_magnitude",
+    "task": "point",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.08333333333333333,
+    "ci95": [
+      -0.20833333333333334,
+      0.0
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "shared_k256_magnitude",
+    "task": "scalar",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.08333333333333333,
+    "ci95": [
+      -0.20833333333333334,
+      0.0
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "role_k256_magnitude",
+    "task": "compare",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "role_k256_magnitude",
+    "task": "list",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.0037878787878787893,
+    "ci95": [
+      -0.013888888888888895,
+      0.0025252525252525276
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "role_k256_magnitude",
+    "task": "point",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.041666666666666664,
+    "ci95": [
+      -0.125,
+      0.0
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "role_k256_magnitude",
+    "task": "scalar",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "shared_k128_magnitude",
+    "task": "compare",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.20833333333333334,
+    "ci95": [
+      -0.375,
+      -0.041666666666666664
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "shared_k128_magnitude",
+    "task": "list",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.12973184223184223,
+    "ci95": [
+      -0.2581409331409331,
+      -0.026785714285714288
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "shared_k128_magnitude",
+    "task": "point",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.041666666666666664,
+    "ci95": [
+      -0.125,
+      0.0
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "shared_k128_magnitude",
+    "task": "scalar",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.2916666666666667,
+    "ci95": [
+      -0.5,
+      -0.125
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "role_k128_magnitude",
+    "task": "compare",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.16666666666666666,
+    "ci95": [
+      -0.3333333333333333,
+      -0.041666666666666664
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "role_k128_magnitude",
+    "task": "list",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.04724025974025975,
+    "ci95": [
+      -0.1082010582010582,
+      -0.0037878787878787893
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "role_k128_magnitude",
+    "task": "point",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.08333333333333333,
+    "ci95": [
+      -0.20833333333333334,
+      0.0
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "role_k128_magnitude",
+    "task": "scalar",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.20833333333333334,
+    "ci95": [
+      -0.375,
+      -0.08333333333333333
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "shared_k512_magnitude",
+    "task": "compare",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "shared_k512_magnitude",
+    "task": "list",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "shared_k512_magnitude",
+    "task": "point",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.08333333333333333,
+    "ci95": [
+      0.0,
+      0.20833333333333334
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "shared_k512_magnitude",
+    "task": "scalar",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "role_k512_magnitude",
+    "task": "compare",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "role_k512_magnitude",
+    "task": "list",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "role_k512_magnitude",
+    "task": "point",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.08333333333333333,
+    "ci95": [
+      0.0,
+      0.20833333333333334
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "role_k512_magnitude",
+    "task": "scalar",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "shared_k256_magnitude",
+    "task": "compare",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "shared_k256_magnitude",
+    "task": "list",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.0037878787878787893,
+    "ci95": [
+      -0.011363636363636367,
+      0.0
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "shared_k256_magnitude",
+    "task": "point",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.041666666666666664,
+    "ci95": [
+      -0.08333333333333333,
+      0.16666666666666666
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "shared_k256_magnitude",
+    "task": "scalar",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "role_k256_magnitude",
+    "task": "compare",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "role_k256_magnitude",
+    "task": "list",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.0037878787878787893,
+    "ci95": [
+      -0.011363636363636367,
+      0.0
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "role_k256_magnitude",
+    "task": "point",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.041666666666666664,
+    "ci95": [
+      -0.08333333333333333,
+      0.20833333333333334
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "role_k256_magnitude",
+    "task": "scalar",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "shared_k128_magnitude",
+    "task": "compare",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.20833333333333334,
+    "ci95": [
+      -0.375,
+      -0.041666666666666664
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "shared_k128_magnitude",
+    "task": "list",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.07727272727272727,
+    "ci95": [
+      -0.1462121212121212,
+      -0.016666666666666663
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "shared_k128_magnitude",
+    "task": "point",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.08333333333333333,
+    "ci95": [
+      0.0,
+      0.20833333333333334
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "shared_k128_magnitude",
+    "task": "scalar",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.041666666666666664,
+    "ci95": [
+      -0.125,
+      0.0
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "role_k128_magnitude",
+    "task": "compare",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.041666666666666664,
+    "ci95": [
+      -0.125,
+      0.0
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "role_k128_magnitude",
+    "task": "list",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.012121212121212121,
+    "ci95": [
+      -0.03257575757575757,
+      0.0
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "role_k128_magnitude",
+    "task": "point",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.08333333333333333,
+    "ci95": [
+      0.0,
+      0.20833333333333334
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "role_k128_magnitude",
+    "task": "scalar",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.041666666666666664,
+    "ci95": [
+      -0.125,
+      0.0
+    ]
+  },
+  {
+    "split": "dense",
+    "condition": "shared_k512_magnitude",
+    "task": "list",
+    "n": 12,
+    "clusters": 12,
+    "difference": 0.0013888888888888933,
+    "ci95": [
+      0.0,
+      0.00416666666666668
+    ]
+  },
+  {
+    "split": "dense",
+    "condition": "shared_k512_magnitude",
+    "task": "point",
+    "n": 12,
+    "clusters": 12,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "dense",
+    "condition": "role_k512_magnitude",
+    "task": "list",
+    "n": 12,
+    "clusters": 12,
+    "difference": 0.0013888888888888933,
+    "ci95": [
+      0.0,
+      0.00416666666666668
+    ]
+  },
+  {
+    "split": "dense",
+    "condition": "role_k512_magnitude",
+    "task": "point",
+    "n": 12,
+    "clusters": 12,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "dense",
+    "condition": "shared_k256_magnitude",
+    "task": "list",
+    "n": 12,
+    "clusters": 12,
+    "difference": -0.0860655737704918,
+    "ci95": [
+      -0.25,
+      0.0
+    ]
+  },
+  {
+    "split": "dense",
+    "condition": "shared_k256_magnitude",
+    "task": "point",
+    "n": 12,
+    "clusters": 12,
+    "difference": -0.08333333333333333,
+    "ci95": [
+      -0.25,
+      0.0
+    ]
+  },
+  {
+    "split": "dense",
+    "condition": "role_k256_magnitude",
+    "task": "list",
+    "n": 12,
+    "clusters": 12,
+    "difference": -0.08947443067833395,
+    "ci95": [
+      -0.2598267821452365,
+      -0.0007002801120448154
+    ]
+  },
+  {
+    "split": "dense",
+    "condition": "role_k256_magnitude",
+    "task": "point",
+    "n": 12,
+    "clusters": 12,
+    "difference": -0.08333333333333333,
+    "ci95": [
+      -0.25,
+      0.0
+    ]
+  },
+  {
+    "split": "dense",
+    "condition": "shared_k128_magnitude",
+    "task": "list",
+    "n": 12,
+    "clusters": 12,
+    "difference": -0.5069444444444444,
+    "ci95": [
+      -0.7569444444444445,
+      -0.24861111111111112
+    ]
+  },
+  {
+    "split": "dense",
+    "condition": "shared_k128_magnitude",
+    "task": "point",
+    "n": 12,
+    "clusters": 12,
+    "difference": -0.25,
+    "ci95": [
+      -0.5,
+      0.0
+    ]
+  },
+  {
+    "split": "dense",
+    "condition": "role_k128_magnitude",
+    "task": "list",
+    "n": 12,
+    "clusters": 12,
+    "difference": -0.4234078590785908,
+    "ci95": [
+      -0.6815379403794039,
+      -0.16666666666666666
+    ]
+  },
+  {
+    "split": "dense",
+    "condition": "role_k128_magnitude",
+    "task": "point",
+    "n": 12,
+    "clusters": 12,
+    "difference": -0.25,
+    "ci95": [
+      -0.5,
+      0.0
+    ]
+  },
+  {
+    "split": "rel_val",
+    "condition": "sparse256_init",
+    "task": "bar_position",
+    "n": 64,
+    "clusters": 32,
+    "difference": 0.015625,
+    "ci95": [
+      0.0,
+      0.046875
+    ]
+  },
+  {
+    "split": "rel_val",
+    "condition": "sparse256_init",
+    "task": "interval",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.03125,
+    "ci95": [
+      -0.109375,
+      0.03125
+    ]
+  },
+  {
+    "split": "rel_val",
+    "condition": "sparse256_init",
+    "task": "next",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.125,
+    "ci95": [
+      -0.234375,
+      -0.03125
+    ]
+  },
+  {
+    "split": "rel_val",
+    "condition": "sparse256_init",
+    "task": "next_db",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.09375,
+    "ci95": [
+      -0.203125,
+      0.0
+    ]
+  },
+  {
+    "split": "rel_val",
+    "condition": "sparse256_init",
+    "task": "previous",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.015625,
+    "ci95": [
+      -0.109375,
+      0.078125
+    ]
+  },
+  {
+    "split": "rel_val",
+    "condition": "sparse256_init",
+    "task": "previous_db",
+    "n": 64,
+    "clusters": 32,
+    "difference": 0.015625,
+    "ci95": [
+      -0.09375,
+      0.15625
+    ]
+  },
+  {
+    "split": "rel_test",
+    "condition": "sparse256_init",
+    "task": "bar_position",
+    "n": 64,
+    "clusters": 32,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "rel_test",
+    "condition": "sparse256_init",
+    "task": "interval",
+    "n": 64,
+    "clusters": 32,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "rel_test",
+    "condition": "sparse256_init",
+    "task": "next",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.03125,
+    "ci95": [
+      -0.125,
+      0.0625
+    ]
+  },
+  {
+    "split": "rel_test",
+    "condition": "sparse256_init",
+    "task": "next_db",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.03125,
+    "ci95": [
+      -0.09375,
+      0.03125
+    ]
+  },
+  {
+    "split": "rel_test",
+    "condition": "sparse256_init",
+    "task": "previous",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.09375,
+    "ci95": [
+      -0.171875,
+      -0.015625
+    ]
+  },
+  {
+    "split": "rel_test",
+    "condition": "sparse256_init",
+    "task": "previous_db",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.015625,
+    "ci95": [
+      -0.140625,
+      0.09375
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "char",
+    "task": "compare",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.041666666666666664,
+    "ci95": [
+      -0.125,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "char",
+    "task": "list",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.10446428571428572,
+    "ci95": [
+      -0.16749338624338625,
+      -0.05165343915343915
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "char",
+    "task": "point",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.16666666666666666,
+    "ci95": [
+      -0.3333333333333333,
+      -0.041666666666666664
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "char",
+    "task": "scalar",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.041666666666666664,
+    "ci95": [
+      -0.125,
+      0.0
+    ]
+  },
+  {
+    "split": "rel_val",
+    "condition": "char",
+    "task": "bar_position",
+    "n": 64,
+    "clusters": 32,
+    "difference": 0.09375,
+    "ci95": [
+      0.03125,
+      0.15625
+    ]
+  },
+  {
+    "split": "rel_val",
+    "condition": "char",
+    "task": "interval",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.03125,
+    "ci95": [
+      -0.078125,
+      0.0
+    ]
+  },
+  {
+    "split": "rel_val",
+    "condition": "char",
+    "task": "next",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.109375,
+    "ci95": [
+      -0.203125,
+      -0.015625
+    ]
+  },
+  {
+    "split": "rel_val",
+    "condition": "char",
+    "task": "next_db",
+    "n": 64,
+    "clusters": 32,
+    "difference": 0.03125,
+    "ci95": [
+      -0.0625,
+      0.140625
+    ]
+  },
+  {
+    "split": "rel_val",
+    "condition": "char",
+    "task": "previous",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.03125,
+    "ci95": [
+      -0.171875,
+      0.09375
+    ]
+  },
+  {
+    "split": "rel_val",
+    "condition": "char",
+    "task": "previous_db",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.140625,
+    "ci95": [
+      -0.265625,
+      -0.015625
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "char",
+    "task": "compare",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "char",
+    "task": "list",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.24900793650793654,
+    "ci95": [
+      -0.3602513227513227,
+      -0.14973544973544978
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "char",
+    "task": "point",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.16666666666666666,
+    "ci95": [
+      -0.3333333333333333,
+      -0.041666666666666664
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "char",
+    "task": "scalar",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.25,
+    "ci95": [
+      -0.4166666666666667,
+      -0.08333333333333333
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "char",
+    "task": "compare",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "char",
+    "task": "list",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.15557359307359306,
+    "ci95": [
+      -0.27164502164502163,
+      -0.05965909090909091
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "char",
+    "task": "point",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.041666666666666664,
+    "ci95": [
+      -0.25,
+      0.125
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "char",
+    "task": "scalar",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.25,
+    "ci95": [
+      -0.4166666666666667,
+      -0.08333333333333333
+    ]
+  },
+  {
+    "split": "rel_test",
+    "condition": "char",
+    "task": "bar_position",
+    "n": 64,
+    "clusters": 32,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "rel_test",
+    "condition": "char",
+    "task": "interval",
+    "n": 64,
+    "clusters": 32,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "rel_test",
+    "condition": "char",
+    "task": "next",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.0625,
+    "ci95": [
+      -0.1875,
+      0.0625
+    ]
+  },
+  {
+    "split": "rel_test",
+    "condition": "char",
+    "task": "next_db",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.234375,
+    "ci95": [
+      -0.375,
+      -0.09375
+    ]
+  },
+  {
+    "split": "rel_test",
+    "condition": "char",
+    "task": "previous",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.03125,
+    "ci95": [
+      -0.140625,
+      0.0625
+    ]
+  },
+  {
+    "split": "rel_test",
+    "condition": "char",
+    "task": "previous_db",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.078125,
+    "ci95": [
+      -0.1875,
+      0.015625
+    ]
+  },
+  {
+    "split": "rel_ood",
+    "condition": "char",
+    "task": "bar_position",
+    "n": 32,
+    "clusters": 16,
+    "difference": 0.0625,
+    "ci95": [
+      0.0,
+      0.15625
+    ]
+  },
+  {
+    "split": "rel_ood",
+    "condition": "char",
+    "task": "interval",
+    "n": 32,
+    "clusters": 16,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "rel_ood",
+    "condition": "char",
+    "task": "next",
+    "n": 32,
+    "clusters": 16,
+    "difference": -0.1875,
+    "ci95": [
+      -0.375,
+      -0.03125
+    ]
+  },
+  {
+    "split": "rel_ood",
+    "condition": "char",
+    "task": "next_db",
+    "n": 32,
+    "clusters": 16,
+    "difference": -0.21875,
+    "ci95": [
+      -0.4375,
+      -0.03125
+    ]
+  },
+  {
+    "split": "rel_ood",
+    "condition": "char",
+    "task": "previous",
+    "n": 32,
+    "clusters": 16,
+    "difference": 0.125,
+    "ci95": [
+      0.0,
+      0.25
+    ]
+  },
+  {
+    "split": "rel_ood",
+    "condition": "char",
+    "task": "previous_db",
+    "n": 32,
+    "clusters": 16,
+    "difference": -0.1875,
+    "ci95": [
+      -0.375,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role",
+    "task": "compare",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.2916666666666667,
+    "ci95": [
+      -0.5,
+      -0.125
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role",
+    "task": "list",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.3028439153439153,
+    "ci95": [
+      -0.41620370370370363,
+      -0.1898148148148148
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role",
+    "task": "point",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.4583333333333333,
+    "ci95": [
+      -0.6666666666666666,
+      -0.2916666666666667
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role",
+    "task": "scalar",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.25,
+    "ci95": [
+      -0.4583333333333333,
+      -0.08333333333333333
+    ]
+  },
+  {
+    "split": "rel_val",
+    "condition": "role",
+    "task": "bar_position",
+    "n": 64,
+    "clusters": 32,
+    "difference": 0.046875,
+    "ci95": [
+      0.0,
+      0.09375
+    ]
+  },
+  {
+    "split": "rel_val",
+    "condition": "role",
+    "task": "interval",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.015625,
+    "ci95": [
+      -0.109375,
+      0.078125
+    ]
+  },
+  {
+    "split": "rel_val",
+    "condition": "role",
+    "task": "next",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.15625,
+    "ci95": [
+      -0.296875,
+      -0.015625
+    ]
+  },
+  {
+    "split": "rel_val",
+    "condition": "role",
+    "task": "next_db",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.109375,
+    "ci95": [
+      -0.265625,
+      0.046875
+    ]
+  },
+  {
+    "split": "rel_val",
+    "condition": "role",
+    "task": "previous",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.21875,
+    "ci95": [
+      -0.34375,
+      -0.09375
+    ]
+  },
+  {
+    "split": "rel_val",
+    "condition": "role",
+    "task": "previous_db",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.421875,
+    "ci95": [
+      -0.578125,
+      -0.265625
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "role",
+    "task": "compare",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.4166666666666667,
+    "ci95": [
+      -0.625,
+      -0.20833333333333334
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "role",
+    "task": "list",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.4231481481481482,
+    "ci95": [
+      -0.5638888888888889,
+      -0.2835648148148147
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "role",
+    "task": "point",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.4166666666666667,
+    "ci95": [
+      -0.625,
+      -0.20833333333333334
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "role",
+    "task": "scalar",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.4166666666666667,
+    "ci95": [
+      -0.625,
+      -0.20833333333333334
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "role",
+    "task": "compare",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.375,
+    "ci95": [
+      -0.5833333333333334,
+      -0.20833333333333334
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "role",
+    "task": "list",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.3762746512746513,
+    "ci95": [
+      -0.492526455026455,
+      -0.2626683501683502
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "role",
+    "task": "point",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.4166666666666667,
+    "ci95": [
+      -0.625,
+      -0.20833333333333334
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "role",
+    "task": "scalar",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.3333333333333333,
+    "ci95": [
+      -0.5416666666666666,
+      -0.16666666666666666
+    ]
+  },
+  {
+    "split": "rel_test",
+    "condition": "role",
+    "task": "bar_position",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.03125,
+    "ci95": [
+      -0.078125,
+      0.0
+    ]
+  },
+  {
+    "split": "rel_test",
+    "condition": "role",
+    "task": "interval",
+    "n": 64,
+    "clusters": 32,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "rel_test",
+    "condition": "role",
+    "task": "next",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.140625,
+    "ci95": [
+      -0.28125,
+      0.0
+    ]
+  },
+  {
+    "split": "rel_test",
+    "condition": "role",
+    "task": "next_db",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.453125,
+    "ci95": [
+      -0.578125,
+      -0.328125
+    ]
+  },
+  {
+    "split": "rel_test",
+    "condition": "role",
+    "task": "previous",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.328125,
+    "ci95": [
+      -0.453125,
+      -0.203125
+    ]
+  },
+  {
+    "split": "rel_test",
+    "condition": "role",
+    "task": "previous_db",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.28125,
+    "ci95": [
+      -0.453125,
+      -0.109375
+    ]
+  },
+  {
+    "split": "rel_ood",
+    "condition": "role",
+    "task": "bar_position",
+    "n": 32,
+    "clusters": 16,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "rel_ood",
+    "condition": "role",
+    "task": "interval",
+    "n": 32,
+    "clusters": 16,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "rel_ood",
+    "condition": "role",
+    "task": "next",
+    "n": 32,
+    "clusters": 16,
+    "difference": -0.3125,
+    "ci95": [
+      -0.5,
+      -0.09375
+    ]
+  },
+  {
+    "split": "rel_ood",
+    "condition": "role",
+    "task": "next_db",
+    "n": 32,
+    "clusters": 16,
+    "difference": -0.625,
+    "ci95": [
+      -0.78125,
+      -0.46875
+    ]
+  },
+  {
+    "split": "rel_ood",
+    "condition": "role",
+    "task": "previous",
+    "n": 32,
+    "clusters": 16,
+    "difference": 0.0,
+    "ci95": [
+      -0.28125,
+      0.25
+    ]
+  },
+  {
+    "split": "rel_ood",
+    "condition": "role",
+    "task": "previous_db",
+    "n": 32,
+    "clusters": 16,
+    "difference": -0.375,
+    "ci95": [
+      -0.5625,
+      -0.1875
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "complement512",
+    "task": "compare",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "complement512",
+    "task": "list",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.4053571428571429,
+    "ci95": [
+      -0.5726190476190476,
+      -0.2541005291005291
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "complement512",
+    "task": "point",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.25,
+    "ci95": [
+      -0.4166666666666667,
+      -0.08333333333333333
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "complement512",
+    "task": "scalar",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.3333333333333333,
+    "ci95": [
+      -0.5416666666666666,
+      -0.16666666666666666
+    ]
+  },
+  {
+    "split": "rel_val",
+    "condition": "complement512",
+    "task": "bar_position",
+    "n": 64,
+    "clusters": 32,
+    "difference": 0.078125,
+    "ci95": [
+      0.015625,
+      0.140625
+    ]
+  },
+  {
+    "split": "rel_val",
+    "condition": "complement512",
+    "task": "interval",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.0625,
+    "ci95": [
+      -0.140625,
+      0.015625
+    ]
+  },
+  {
+    "split": "rel_val",
+    "condition": "complement512",
+    "task": "next",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.09375,
+    "ci95": [
+      -0.21875,
+      0.03125
+    ]
+  },
+  {
+    "split": "rel_val",
+    "condition": "complement512",
+    "task": "next_db",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.03125,
+    "ci95": [
+      -0.15625,
+      0.09375
+    ]
+  },
+  {
+    "split": "rel_val",
+    "condition": "complement512",
+    "task": "previous",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.1875,
+    "ci95": [
+      -0.296875,
+      -0.078125
+    ]
+  },
+  {
+    "split": "rel_val",
+    "condition": "complement512",
+    "task": "previous_db",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.15625,
+    "ci95": [
+      -0.296875,
+      -0.03125
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "complement512",
+    "task": "compare",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "complement512",
+    "task": "list",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.4245370370370371,
+    "ci95": [
+      -0.5993055555555556,
+      -0.2655092592592592
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "complement512",
+    "task": "point",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.4583333333333333,
+    "ci95": [
+      -0.6666666666666666,
+      -0.25
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "complement512",
+    "task": "scalar",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.375,
+    "ci95": [
+      -0.5833333333333334,
+      -0.16666666666666666
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "complement512",
+    "task": "compare",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.125,
+    "ci95": [
+      -0.2916666666666667,
+      0.0
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "complement512",
+    "task": "list",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.3752976190476191,
+    "ci95": [
+      -0.5095238095238094,
+      -0.25773809523809527
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "complement512",
+    "task": "point",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.20833333333333334,
+    "ci95": [
+      -0.4583333333333333,
+      0.0
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "complement512",
+    "task": "scalar",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.5,
+    "ci95": [
+      -0.7083333333333334,
+      -0.2916666666666667
+    ]
+  },
+  {
+    "split": "rel_test",
+    "condition": "complement512",
+    "task": "bar_position",
+    "n": 64,
+    "clusters": 32,
+    "difference": 0.015625,
+    "ci95": [
+      0.0,
+      0.046875
+    ]
+  },
+  {
+    "split": "rel_test",
+    "condition": "complement512",
+    "task": "interval",
+    "n": 64,
+    "clusters": 32,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "rel_test",
+    "condition": "complement512",
+    "task": "next",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.0625,
+    "ci95": [
+      -0.1875,
+      0.078125
+    ]
+  },
+  {
+    "split": "rel_test",
+    "condition": "complement512",
+    "task": "next_db",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.21875,
+    "ci95": [
+      -0.34375,
+      -0.109375
+    ]
+  },
+  {
+    "split": "rel_test",
+    "condition": "complement512",
+    "task": "previous",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.09375,
+    "ci95": [
+      -0.203125,
+      0.015625
+    ]
+  },
+  {
+    "split": "rel_test",
+    "condition": "complement512",
+    "task": "previous_db",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.125,
+    "ci95": [
+      -0.296875,
+      0.046875
+    ]
+  },
+  {
+    "split": "rel_ood",
+    "condition": "complement512",
+    "task": "bar_position",
+    "n": 32,
+    "clusters": 16,
+    "difference": -0.03125,
+    "ci95": [
+      -0.125,
+      0.0625
+    ]
+  },
+  {
+    "split": "rel_ood",
+    "condition": "complement512",
+    "task": "interval",
+    "n": 32,
+    "clusters": 16,
+    "difference": 0.03125,
+    "ci95": [
+      0.0,
+      0.09375
+    ]
+  },
+  {
+    "split": "rel_ood",
+    "condition": "complement512",
+    "task": "next",
+    "n": 32,
+    "clusters": 16,
+    "difference": -0.125,
+    "ci95": [
+      -0.28125,
+      0.03125
+    ]
+  },
+  {
+    "split": "rel_ood",
+    "condition": "complement512",
+    "task": "next_db",
+    "n": 32,
+    "clusters": 16,
+    "difference": -0.46875,
+    "ci95": [
+      -0.6875,
+      -0.21875
+    ]
+  },
+  {
+    "split": "rel_ood",
+    "condition": "complement512",
+    "task": "previous",
+    "n": 32,
+    "clusters": 16,
+    "difference": 0.0625,
+    "ci95": [
+      -0.125,
+      0.25
+    ]
+  },
+  {
+    "split": "rel_ood",
+    "condition": "complement512",
+    "task": "previous_db",
+    "n": 32,
+    "clusters": 16,
+    "difference": -0.21875,
+    "ci95": [
+      -0.40625,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "sparse256",
+    "task": "compare",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.08333333333333333,
+    "ci95": [
+      -0.20833333333333334,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "sparse256",
+    "task": "list",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.1359457671957672,
+    "ci95": [
+      -0.2115740740740741,
+      -0.0632936507936508
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "sparse256",
+    "task": "point",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.20833333333333334,
+    "ci95": [
+      -0.375,
+      -0.041666666666666664
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "sparse256",
+    "task": "scalar",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.2916666666666667,
+    "ci95": [
+      -0.4583333333333333,
+      -0.125
+    ]
+  },
+  {
+    "split": "rel_val",
+    "condition": "sparse256",
+    "task": "bar_position",
+    "n": 64,
+    "clusters": 32,
+    "difference": 0.078125,
+    "ci95": [
+      0.015625,
+      0.140625
+    ]
+  },
+  {
+    "split": "rel_val",
+    "condition": "sparse256",
+    "task": "interval",
+    "n": 64,
+    "clusters": 32,
+    "difference": 0.046875,
+    "ci95": [
+      -0.0625,
+      0.15625
+    ]
+  },
+  {
+    "split": "rel_val",
+    "condition": "sparse256",
+    "task": "next",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.109375,
+    "ci95": [
+      -0.21875,
+      0.0
+    ]
+  },
+  {
+    "split": "rel_val",
+    "condition": "sparse256",
+    "task": "next_db",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.109375,
+    "ci95": [
+      -0.1875,
+      -0.03125
+    ]
+  },
+  {
+    "split": "rel_val",
+    "condition": "sparse256",
+    "task": "previous",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.09375,
+    "ci95": [
+      -0.21875,
+      0.03125
+    ]
+  },
+  {
+    "split": "rel_val",
+    "condition": "sparse256",
+    "task": "previous_db",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.234375,
+    "ci95": [
+      -0.34375,
+      -0.140625
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "sparse256",
+    "task": "compare",
+    "n": 24,
+    "clusters": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "sparse256",
+    "task": "list",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.2471410533910534,
+    "ci95": [
+      -0.37976190476190474,
+      -0.1303421115921116
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "sparse256",
+    "task": "point",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.08333333333333333,
+    "ci95": [
+      -0.20833333333333334,
+      0.0
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "sparse256",
+    "task": "scalar",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.4166666666666667,
+    "ci95": [
+      -0.625,
+      -0.20833333333333334
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "sparse256",
+    "task": "compare",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.08333333333333333,
+    "ci95": [
+      -0.20833333333333334,
+      0.0
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "sparse256",
+    "task": "list",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.11281565656565656,
+    "ci95": [
+      -0.18512205387205385,
+      -0.053787878787878794
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "sparse256",
+    "task": "point",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.16666666666666666,
+    "ci95": [
+      -0.375,
+      0.0
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "sparse256",
+    "task": "scalar",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.20833333333333334,
+    "ci95": [
+      -0.375,
+      -0.08333333333333333
+    ]
+  },
+  {
+    "split": "rel_test",
+    "condition": "sparse256",
+    "task": "bar_position",
+    "n": 64,
+    "clusters": 32,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "rel_test",
+    "condition": "sparse256",
+    "task": "interval",
+    "n": 64,
+    "clusters": 32,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "rel_test",
+    "condition": "sparse256",
+    "task": "next",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.078125,
+    "ci95": [
+      -0.1875,
+      0.03125
+    ]
+  },
+  {
+    "split": "rel_test",
+    "condition": "sparse256",
+    "task": "next_db",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.25,
+    "ci95": [
+      -0.390625,
+      -0.109375
+    ]
+  },
+  {
+    "split": "rel_test",
+    "condition": "sparse256",
+    "task": "previous",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.09375,
+    "ci95": [
+      -0.21875,
+      0.03125
+    ]
+  },
+  {
+    "split": "rel_test",
+    "condition": "sparse256",
+    "task": "previous_db",
+    "n": 64,
+    "clusters": 32,
+    "difference": -0.109375,
+    "ci95": [
+      -0.265625,
+      0.046875
+    ]
+  },
+  {
+    "split": "rel_ood",
+    "condition": "sparse256",
+    "task": "bar_position",
+    "n": 32,
+    "clusters": 16,
+    "difference": -0.03125,
+    "ci95": [
+      -0.09375,
+      0.0
+    ]
+  },
+  {
+    "split": "rel_ood",
+    "condition": "sparse256",
+    "task": "interval",
+    "n": 32,
+    "clusters": 16,
+    "difference": 0.03125,
+    "ci95": [
+      0.0,
+      0.09375
+    ]
+  },
+  {
+    "split": "rel_ood",
+    "condition": "sparse256",
+    "task": "next",
+    "n": 32,
+    "clusters": 16,
+    "difference": -0.34375,
+    "ci95": [
+      -0.53125,
+      -0.125
+    ]
+  },
+  {
+    "split": "rel_ood",
+    "condition": "sparse256",
+    "task": "next_db",
+    "n": 32,
+    "clusters": 16,
+    "difference": -0.34375,
+    "ci95": [
+      -0.5,
+      -0.1875
+    ]
+  },
+  {
+    "split": "rel_ood",
+    "condition": "sparse256",
+    "task": "previous",
+    "n": 32,
+    "clusters": 16,
+    "difference": 0.0625,
+    "ci95": [
+      -0.09375,
+      0.25
+    ]
+  },
+  {
+    "split": "rel_ood",
+    "condition": "sparse256",
+    "task": "previous_db",
+    "n": 32,
+    "clusters": 16,
+    "difference": -0.25,
+    "ci95": [
+      -0.40625,
+      -0.125
+    ]
+  },
+  {
+    "split": "audio_test",
+    "condition": "audio_time_only",
+    "task": "bar_position",
+    "n": 40,
+    "clusters": 40,
+    "difference": -0.05,
+    "ci95": [
+      -0.175,
+      0.075
+    ]
+  },
+  {
+    "split": "audio_test",
+    "condition": "audio_time_only",
+    "task": "beat_list",
+    "n": 40,
+    "clusters": 40,
+    "difference": -0.14662646605390006,
+    "ci95": [
+      -0.2527869822870116,
+      -0.06
+    ]
+  },
+  {
+    "split": "audio_test",
+    "condition": "audio_time_only",
+    "task": "downbeat_list",
+    "n": 40,
+    "clusters": 40,
+    "difference": -0.034999999999999996,
+    "ci95": [
+      -0.1,
+      0.0
+    ]
+  },
+  {
+    "split": "audio_test",
+    "condition": "audio_time_only",
+    "task": "interval",
+    "n": 40,
+    "clusters": 40,
+    "difference": -0.05,
+    "ci95": [
+      -0.125,
+      0.0
+    ]
+  },
+  {
+    "split": "audio_test",
+    "condition": "audio_time_only",
+    "task": "next",
+    "n": 40,
+    "clusters": 40,
+    "difference": -0.275,
+    "ci95": [
+      -0.45,
+      -0.1
+    ]
+  },
+  {
+    "split": "audio_test",
+    "condition": "audio_time_only",
+    "task": "next_db",
+    "n": 38,
+    "clusters": 38,
+    "difference": -0.3684210526315789,
+    "ci95": [
+      -0.5263157894736842,
+      -0.21052631578947367
+    ]
+  },
+  {
+    "split": "audio_test",
+    "condition": "audio_time_only",
+    "task": "previous",
+    "n": 40,
+    "clusters": 40,
+    "difference": -0.175,
+    "ci95": [
+      -0.35,
+      0.0
+    ]
+  },
+  {
+    "split": "audio_test",
+    "condition": "audio_time_only",
+    "task": "previous_db",
+    "n": 40,
+    "clusters": 40,
+    "difference": -0.325,
+    "ci95": [
+      -0.475,
+      -0.175
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "audio_role",
+    "task": "compare",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.375,
+    "ci95": [
+      -0.5833333333333334,
+      -0.20833333333333334
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "audio_role",
+    "task": "list",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.6256283068783071,
+    "ci95": [
+      -0.7268518518518517,
+      -0.5176587301587302
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "audio_role",
+    "task": "point",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.625,
+    "ci95": [
+      -0.7916666666666666,
+      -0.4166666666666667
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "audio_role",
+    "task": "scalar",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.5833333333333334,
+    "ci95": [
+      -0.7916666666666666,
+      -0.375
+    ]
+  },
+  {
+    "split": "audio_val",
+    "condition": "audio_role",
+    "task": "bar_position",
+    "n": 16,
+    "clusters": 16,
+    "difference": 0.125,
+    "ci95": [
+      -0.125,
+      0.375
+    ]
+  },
+  {
+    "split": "audio_val",
+    "condition": "audio_role",
+    "task": "beat_list",
+    "n": 16,
+    "clusters": 16,
+    "difference": -0.20078879453879453,
+    "ci95": [
+      -0.362210705960706,
+      -0.051167582417582416
+    ]
+  },
+  {
+    "split": "audio_val",
+    "condition": "audio_role",
+    "task": "downbeat_list",
+    "n": 16,
+    "clusters": 16,
+    "difference": -0.041666666666666664,
+    "ci95": [
+      -0.125,
+      0.0
+    ]
+  },
+  {
+    "split": "audio_val",
+    "condition": "audio_role",
+    "task": "interval",
+    "n": 16,
+    "clusters": 16,
+    "difference": -0.1875,
+    "ci95": [
+      -0.375,
+      0.0
+    ]
+  },
+  {
+    "split": "audio_val",
+    "condition": "audio_role",
+    "task": "next",
+    "n": 16,
+    "clusters": 16,
+    "difference": -0.4375,
+    "ci95": [
+      -0.6875,
+      -0.1875
+    ]
+  },
+  {
+    "split": "audio_val",
+    "condition": "audio_role",
+    "task": "next_db",
+    "n": 15,
+    "clusters": 15,
+    "difference": -0.3333333333333333,
+    "ci95": [
+      -0.6,
+      -0.13333333333333333
+    ]
+  },
+  {
+    "split": "audio_val",
+    "condition": "audio_role",
+    "task": "previous",
+    "n": 16,
+    "clusters": 16,
+    "difference": -0.25,
+    "ci95": [
+      -0.5,
+      0.0
+    ]
+  },
+  {
+    "split": "audio_val",
+    "condition": "audio_role",
+    "task": "previous_db",
+    "n": 16,
+    "clusters": 16,
+    "difference": -0.4375,
+    "ci95": [
+      -0.6875,
+      -0.1875
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "audio_role",
+    "task": "compare",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.2916666666666667,
+    "ci95": [
+      -0.4583333333333333,
+      -0.125
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "audio_role",
+    "task": "list",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.45125360750360755,
+    "ci95": [
+      -0.576058201058201,
+      -0.33696488696488697
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "audio_role",
+    "task": "point",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.4583333333333333,
+    "ci95": [
+      -0.6666666666666666,
+      -0.2916666666666667
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "audio_role",
+    "task": "scalar",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.5,
+    "ci95": [
+      -0.7083333333333334,
+      -0.2916666666666667
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "audio_role",
+    "task": "compare",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.20833333333333334,
+    "ci95": [
+      -0.375,
+      -0.08333333333333333
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "audio_role",
+    "task": "list",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.34494949494949495,
+    "ci95": [
+      -0.4658880471380471,
+      -0.23032407407407404
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "audio_role",
+    "task": "point",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.5833333333333334,
+    "ci95": [
+      -0.7916666666666666,
+      -0.375
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "audio_role",
+    "task": "scalar",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.3333333333333333,
+    "ci95": [
+      -0.5416666666666666,
+      -0.16666666666666666
+    ]
+  },
+  {
+    "split": "audio_test",
+    "condition": "audio_role",
+    "task": "bar_position",
+    "n": 40,
+    "clusters": 40,
+    "difference": 0.025,
+    "ci95": [
+      -0.075,
+      0.125
+    ]
+  },
+  {
+    "split": "audio_test",
+    "condition": "audio_role",
+    "task": "beat_list",
+    "n": 40,
+    "clusters": 40,
+    "difference": -0.14662646605390006,
+    "ci95": [
+      -0.2521820216094556,
+      -0.058850574712643676
+    ]
+  },
+  {
+    "split": "audio_test",
+    "condition": "audio_role",
+    "task": "downbeat_list",
+    "n": 40,
+    "clusters": 40,
+    "difference": -0.034999999999999996,
+    "ci95": [
+      -0.095,
+      0.0
+    ]
+  },
+  {
+    "split": "audio_test",
+    "condition": "audio_role",
+    "task": "interval",
+    "n": 40,
+    "clusters": 40,
+    "difference": -0.05,
+    "ci95": [
+      -0.125,
+      0.0
+    ]
+  },
+  {
+    "split": "audio_test",
+    "condition": "audio_role",
+    "task": "next",
+    "n": 40,
+    "clusters": 40,
+    "difference": -0.275,
+    "ci95": [
+      -0.425,
+      -0.125
+    ]
+  },
+  {
+    "split": "audio_test",
+    "condition": "audio_role",
+    "task": "next_db",
+    "n": 38,
+    "clusters": 38,
+    "difference": -0.3684210526315789,
+    "ci95": [
+      -0.5263157894736842,
+      -0.21052631578947367
+    ]
+  },
+  {
+    "split": "audio_test",
+    "condition": "audio_role",
+    "task": "previous",
+    "n": 40,
+    "clusters": 40,
+    "difference": -0.25,
+    "ci95": [
+      -0.4,
+      -0.125
+    ]
+  },
+  {
+    "split": "audio_test",
+    "condition": "audio_role",
+    "task": "previous_db",
+    "n": 40,
+    "clusters": 40,
+    "difference": -0.275,
+    "ci95": [
+      -0.45,
+      -0.1
+    ]
+  },
+  {
+    "split": "audio_test",
+    "condition": "audio_role_time_only",
+    "task": "bar_position",
+    "n": 40,
+    "clusters": 40,
+    "difference": 0.15,
+    "ci95": [
+      -0.025,
+      0.325
+    ]
+  },
+  {
+    "split": "audio_test",
+    "condition": "audio_role_time_only",
+    "task": "beat_list",
+    "n": 40,
+    "clusters": 40,
+    "difference": -0.13412646605390005,
+    "ci95": [
+      -0.24461799660441425,
+      -0.040465949820788535
+    ]
+  },
+  {
+    "split": "audio_test",
+    "condition": "audio_role_time_only",
+    "task": "downbeat_list",
+    "n": 40,
+    "clusters": 40,
+    "difference": -0.026666666666666665,
+    "ci95": [
+      -0.08666666666666667,
+      0.016666666666666666
+    ]
+  },
+  {
+    "split": "audio_test",
+    "condition": "audio_role_time_only",
+    "task": "interval",
+    "n": 40,
+    "clusters": 40,
+    "difference": -0.05,
+    "ci95": [
+      -0.125,
+      0.0
+    ]
+  },
+  {
+    "split": "audio_test",
+    "condition": "audio_role_time_only",
+    "task": "next",
+    "n": 40,
+    "clusters": 40,
+    "difference": -0.3,
+    "ci95": [
+      -0.475,
+      -0.15
+    ]
+  },
+  {
+    "split": "audio_test",
+    "condition": "audio_role_time_only",
+    "task": "next_db",
+    "n": 38,
+    "clusters": 38,
+    "difference": -0.3684210526315789,
+    "ci95": [
+      -0.5263157894736842,
+      -0.23684210526315788
+    ]
+  },
+  {
+    "split": "audio_test",
+    "condition": "audio_role_time_only",
+    "task": "previous",
+    "n": 40,
+    "clusters": 40,
+    "difference": -0.25,
+    "ci95": [
+      -0.425,
+      -0.1
+    ]
+  },
+  {
+    "split": "audio_test",
+    "condition": "audio_role_time_only",
+    "task": "previous_db",
+    "n": 40,
+    "clusters": 40,
+    "difference": -0.325,
+    "ci95": [
+      -0.475,
+      -0.175
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "audio_complement512",
+    "task": "compare",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.25,
+    "ci95": [
+      -0.4166666666666667,
+      -0.08333333333333333
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "audio_complement512",
+    "task": "list",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.39831349206349204,
+    "ci95": [
+      -0.4993055555555555,
+      -0.2990079365079365
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "audio_complement512",
+    "task": "point",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.375,
+    "ci95": [
+      -0.5833333333333334,
+      -0.20833333333333334
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "audio_complement512",
+    "task": "scalar",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.5,
+    "ci95": [
+      -0.7083333333333334,
+      -0.2916666666666667
+    ]
+  },
+  {
+    "split": "audio_val",
+    "condition": "audio_complement512",
+    "task": "bar_position",
+    "n": 16,
+    "clusters": 16,
+    "difference": -0.125,
+    "ci95": [
+      -0.3125,
+      0.0
+    ]
+  },
+  {
+    "split": "audio_val",
+    "condition": "audio_complement512",
+    "task": "beat_list",
+    "n": 16,
+    "clusters": 16,
+    "difference": 0.005820927157134045,
+    "ci95": [
+      -0.2235261146899078,
+      0.2361808450170519
+    ]
+  },
+  {
+    "split": "audio_val",
+    "condition": "audio_complement512",
+    "task": "downbeat_list",
+    "n": 16,
+    "clusters": 16,
+    "difference": -0.041666666666666664,
+    "ci95": [
+      -0.125,
+      0.0
+    ]
+  },
+  {
+    "split": "audio_val",
+    "condition": "audio_complement512",
+    "task": "interval",
+    "n": 16,
+    "clusters": 16,
+    "difference": -0.0625,
+    "ci95": [
+      -0.3125,
+      0.1875
+    ]
+  },
+  {
+    "split": "audio_val",
+    "condition": "audio_complement512",
+    "task": "next",
+    "n": 16,
+    "clusters": 16,
+    "difference": -0.125,
+    "ci95": [
+      -0.4375,
+      0.1875
+    ]
+  },
+  {
+    "split": "audio_val",
+    "condition": "audio_complement512",
+    "task": "next_db",
+    "n": 15,
+    "clusters": 15,
+    "difference": -0.13333333333333333,
+    "ci95": [
+      -0.4666666666666667,
+      0.2
+    ]
+  },
+  {
+    "split": "audio_val",
+    "condition": "audio_complement512",
+    "task": "previous",
+    "n": 16,
+    "clusters": 16,
+    "difference": -0.0625,
+    "ci95": [
+      -0.3125,
+      0.1875
+    ]
+  },
+  {
+    "split": "audio_val",
+    "condition": "audio_complement512",
+    "task": "previous_db",
+    "n": 16,
+    "clusters": 16,
+    "difference": -0.125,
+    "ci95": [
+      -0.375,
+      0.125
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "audio_complement512",
+    "task": "compare",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.25,
+    "ci95": [
+      -0.4166666666666667,
+      -0.08333333333333333
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "audio_complement512",
+    "task": "list",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.3300925925925926,
+    "ci95": [
+      -0.4458333333333333,
+      -0.2275462962962963
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "audio_complement512",
+    "task": "point",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.375,
+    "ci95": [
+      -0.5833333333333334,
+      -0.20833333333333334
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "audio_complement512",
+    "task": "scalar",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.3333333333333333,
+    "ci95": [
+      -0.5416666666666666,
+      -0.16666666666666666
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "audio_complement512",
+    "task": "compare",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.25,
+    "ci95": [
+      -0.4166666666666667,
+      -0.08333333333333333
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "audio_complement512",
+    "task": "list",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.47228535353535367,
+    "ci95": [
+      -0.6092171717171718,
+      -0.33819444444444446
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "audio_complement512",
+    "task": "point",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.2916666666666667,
+    "ci95": [
+      -0.5,
+      -0.125
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "audio_complement512",
+    "task": "scalar",
+    "n": 24,
+    "clusters": 24,
+    "difference": -0.3333333333333333,
+    "ci95": [
+      -0.5416666666666666,
+      -0.16666666666666666
+    ]
+  },
+  {
+    "split": "audio_test",
+    "condition": "audio_complement512",
+    "task": "bar_position",
+    "n": 40,
+    "clusters": 40,
+    "difference": 0.05,
+    "ci95": [
+      -0.075,
+      0.175
+    ]
+  },
+  {
+    "split": "audio_test",
+    "condition": "audio_complement512",
+    "task": "beat_list",
+    "n": 40,
+    "clusters": 40,
+    "difference": 0.03666352453014087,
+    "ci95": [
+      -0.10219650197419802,
+      0.16740809623846456
+    ]
+  },
+  {
+    "split": "audio_test",
+    "condition": "audio_complement512",
+    "task": "downbeat_list",
+    "n": 40,
+    "clusters": 40,
+    "difference": 0.007424242424242422,
+    "ci95": [
+      -0.052575757575757574,
+      0.08242424242424243
+    ]
+  },
+  {
+    "split": "audio_test",
+    "condition": "audio_complement512",
+    "task": "interval",
+    "n": 40,
+    "clusters": 40,
+    "difference": -0.05,
+    "ci95": [
+      -0.125,
+      0.0
+    ]
+  },
+  {
+    "split": "audio_test",
+    "condition": "audio_complement512",
+    "task": "next",
+    "n": 40,
+    "clusters": 40,
+    "difference": -0.2,
+    "ci95": [
+      -0.375,
+      -0.05
+    ]
+  },
+  {
+    "split": "audio_test",
+    "condition": "audio_complement512",
+    "task": "next_db",
+    "n": 38,
+    "clusters": 38,
+    "difference": -0.23684210526315788,
+    "ci95": [
+      -0.39473684210526316,
+      -0.07894736842105263
+    ]
+  },
+  {
+    "split": "audio_test",
+    "condition": "audio_complement512",
+    "task": "previous",
+    "n": 40,
+    "clusters": 40,
+    "difference": -0.125,
+    "ci95": [
+      -0.25,
+      0.0
+    ]
+  },
+  {
+    "split": "audio_test",
+    "condition": "audio_complement512",
+    "task": "previous_db",
+    "n": 40,
+    "clusters": 40,
+    "difference": -0.2,
+    "ci95": [
+      -0.35,
+      -0.075
+    ]
+  },
+  {
+    "split": "audio_test",
+    "condition": "audio_complement512_time_only",
+    "task": "bar_position",
+    "n": 40,
+    "clusters": 40,
+    "difference": 0.05,
+    "ci95": [
+      -0.125,
+      0.225
+    ]
+  },
+  {
+    "split": "audio_test",
+    "condition": "audio_complement512_time_only",
+    "task": "beat_list",
+    "n": 40,
+    "clusters": 40,
+    "difference": -0.14662646605390006,
+    "ci95": [
+      -0.24659735638688857,
+      -0.06042763564454332
+    ]
+  },
+  {
+    "split": "audio_test",
+    "condition": "audio_complement512_time_only",
+    "task": "downbeat_list",
+    "n": 40,
+    "clusters": 40,
+    "difference": -0.034999999999999996,
+    "ci95": [
+      -0.095,
+      0.0
+    ]
+  },
+  {
+    "split": "audio_test",
+    "condition": "audio_complement512_time_only",
+    "task": "interval",
+    "n": 40,
+    "clusters": 40,
+    "difference": -0.05,
+    "ci95": [
+      -0.125,
+      0.0
+    ]
+  },
+  {
+    "split": "audio_test",
+    "condition": "audio_complement512_time_only",
+    "task": "next",
+    "n": 40,
+    "clusters": 40,
+    "difference": -0.25,
+    "ci95": [
+      -0.425,
+      -0.075
+    ]
+  },
+  {
+    "split": "audio_test",
+    "condition": "audio_complement512_time_only",
+    "task": "next_db",
+    "n": 38,
+    "clusters": 38,
+    "difference": -0.34210526315789475,
+    "ci95": [
+      -0.5263157894736842,
+      -0.15789473684210525
+    ]
+  },
+  {
+    "split": "audio_test",
+    "condition": "audio_complement512_time_only",
+    "task": "previous",
+    "n": 40,
+    "clusters": 40,
+    "difference": -0.175,
+    "ci95": [
+      -0.35,
+      0.0
+    ]
+  },
+  {
+    "split": "audio_test",
+    "condition": "audio_complement512_time_only",
+    "task": "previous_db",
+    "n": 40,
+    "clusters": 40,
+    "difference": -0.325,
+    "ci95": [
+      -0.475,
+      -0.175
+    ]
+  }
+]

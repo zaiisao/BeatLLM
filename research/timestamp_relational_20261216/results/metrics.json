@@ -3180,5 +3180,1682 @@
     "seconds": 28.085,
     "n": 192,
     "peak_allocated_gib": 18.002
+  },
+  {
+    "task_primary": {
+      "compare": 0.9166666666666666,
+      "list": 0.8534722222222223,
+      "point": 0.7916666666666666,
+      "scalar": 0.7083333333333334
+    },
+    "task_metrics": {
+      "compare": {
+        "valid": 1.0,
+        "exact": 0.9166666666666666,
+        "recoverable_exact": 0.9166666666666666
+      },
+      "list": {
+        "valid": 1.0,
+        "exact": 0.5416666666666666,
+        "recoverable_exact": 0.5416666666666666,
+        "strict_f0": 0.8451388888888888,
+        "strict_f20": 0.8451388888888888,
+        "strict_f50": 0.8534722222222223,
+        "strict_f70": 0.8638888888888889,
+        "recoverable_f50": 0.8534722222222223,
+        "pred_count": 3.5833333333333335,
+        "ref_count": 3.4166666666666665
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 0.7916666666666666,
+        "recoverable_exact": 0.7916666666666666,
+        "mae_ms": 204.16666666666674,
+        "within20": 0.7916666666666666,
+        "within50": 0.8333333333333334,
+        "within70": 0.8333333333333334
+      },
+      "scalar": {
+        "valid": 1.0,
+        "exact": 0.7083333333333334,
+        "recoverable_exact": 0.7083333333333334,
+        "mae_ms": 2375.0,
+        "within20": 0.7083333333333334,
+        "within50": 0.7083333333333334,
+        "within70": 0.7083333333333334
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 103.57291666666667,
+    "eos_rate": 0.9895833333333334,
+    "cap_rate": 0.010416666666666666,
+    "condition": "sparse256",
+    "split": "val",
+    "seconds": 16.265,
+    "n": 96,
+    "peak_allocated_gib": 17.882
+  },
+  {
+    "task_primary": {
+      "bar_position": 0.125,
+      "interval": 0.125,
+      "next": 0.515625,
+      "next_db": 0.578125,
+      "previous": 0.453125,
+      "previous_db": 0.546875
+    },
+    "task_metrics": {
+      "bar_position": {
+        "valid": 1.0,
+        "exact": 0.125,
+        "recoverable_exact": 0.125,
+        "mae_ms": 1671.875,
+        "within20": 0.125,
+        "within50": 0.125,
+        "within70": 0.125
+      },
+      "interval": {
+        "valid": 1.0,
+        "exact": 0.125,
+        "recoverable_exact": 0.125,
+        "mae_ms": 311.25,
+        "within20": 0.171875,
+        "within50": 0.234375,
+        "within70": 0.296875
+      },
+      "next": {
+        "valid": 1.0,
+        "exact": 0.515625,
+        "recoverable_exact": 0.515625,
+        "mae_ms": 151.25000000000006,
+        "within20": 0.53125,
+        "within50": 0.53125,
+        "within70": 0.53125
+      },
+      "next_db": {
+        "valid": 1.0,
+        "exact": 0.578125,
+        "recoverable_exact": 0.578125,
+        "mae_ms": 371.875,
+        "within20": 0.578125,
+        "within50": 0.578125,
+        "within70": 0.578125
+      },
+      "previous": {
+        "valid": 1.0,
+        "exact": 0.453125,
+        "recoverable_exact": 0.453125,
+        "mae_ms": 188.12499999999994,
+        "within20": 0.453125,
+        "within50": 0.5,
+        "within70": 0.53125
+      },
+      "previous_db": {
+        "valid": 1.0,
+        "exact": 0.546875,
+        "recoverable_exact": 0.546875,
+        "mae_ms": 502.8125,
+        "within20": 0.5625,
+        "within50": 0.578125,
+        "within70": 0.578125
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 265.796875,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "sparse256",
+    "split": "rel_val",
+    "seconds": 55.863,
+    "n": 384,
+    "peak_allocated_gib": 17.999
+  },
+  {
+    "task_primary": {
+      "compare": 1.0,
+      "list": 0.7482293169793169,
+      "point": 0.9166666666666666,
+      "scalar": 0.5833333333333334
+    },
+    "task_metrics": {
+      "compare": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0
+      },
+      "list": {
+        "valid": 0.9583333333333334,
+        "exact": 0.375,
+        "recoverable_exact": 0.375,
+        "strict_f0": 0.7398959836459839,
+        "strict_f20": 0.7398959836459839,
+        "strict_f50": 0.7482293169793169,
+        "strict_f70": 0.7482293169793169,
+        "recoverable_f50": 0.7732293169793171,
+        "pred_count": 3.2916666666666665,
+        "ref_count": 3.375
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 0.9166666666666666,
+        "recoverable_exact": 0.9166666666666666,
+        "mae_ms": 9017.5,
+        "within20": 0.9166666666666666,
+        "within50": 0.9166666666666666,
+        "within70": 0.9166666666666666
+      },
+      "scalar": {
+        "valid": 1.0,
+        "exact": 0.5833333333333334,
+        "recoverable_exact": 0.5833333333333334,
+        "mae_ms": 71321599680.0,
+        "within20": 0.5833333333333334,
+        "within50": 0.5833333333333334,
+        "within70": 0.5833333333333334
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 0.9895833333333334,
+    "mean_input_positions": 106.40625,
+    "eos_rate": 0.9895833333333334,
+    "cap_rate": 0.010416666666666666,
+    "condition": "sparse256",
+    "split": "test",
+    "seconds": 16.001,
+    "n": 96,
+    "peak_allocated_gib": 17.881
+  },
+  {
+    "task_primary": {
+      "compare": 0.9166666666666666,
+      "list": 0.8871843434343435,
+      "point": 0.75,
+      "scalar": 0.7916666666666666
+    },
+    "task_metrics": {
+      "compare": {
+        "valid": 1.0,
+        "exact": 0.9166666666666666,
+        "recoverable_exact": 0.9166666666666666
+      },
+      "list": {
+        "valid": 1.0,
+        "exact": 0.5416666666666666,
+        "recoverable_exact": 0.5416666666666666,
+        "strict_f0": 0.8732954545454547,
+        "strict_f20": 0.8732954545454547,
+        "strict_f50": 0.8871843434343435,
+        "strict_f70": 0.8871843434343435,
+        "recoverable_f50": 0.8871843434343435,
+        "pred_count": 3.875,
+        "ref_count": 3.6666666666666665
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 0.75,
+        "recoverable_exact": 0.75,
+        "mae_ms": 91.66666666666679,
+        "within20": 0.75,
+        "within50": 0.75,
+        "within70": 0.75
+      },
+      "scalar": {
+        "valid": 1.0,
+        "exact": 0.7916666666666666,
+        "recoverable_exact": 0.7916666666666666,
+        "mae_ms": 31940.833333333332,
+        "within20": 0.7916666666666666,
+        "within50": 0.7916666666666666,
+        "within70": 0.7916666666666666
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 107.41666666666667,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "sparse256",
+    "split": "extrapolation",
+    "seconds": 17.271,
+    "n": 96,
+    "peak_allocated_gib": 17.883
+  },
+  {
+    "task_primary": {
+      "bar_position": 0.40625,
+      "interval": 0.0,
+      "next": 0.4375,
+      "next_db": 0.640625,
+      "previous": 0.40625,
+      "previous_db": 0.46875
+    },
+    "task_metrics": {
+      "bar_position": {
+        "valid": 1.0,
+        "exact": 0.40625,
+        "recoverable_exact": 0.40625,
+        "mae_ms": 687.5,
+        "within20": 0.40625,
+        "within50": 0.40625,
+        "within70": 0.40625
+      },
+      "interval": {
+        "valid": 1.0,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "mae_ms": 1827.8125,
+        "within20": 0.015625,
+        "within50": 0.015625,
+        "within70": 0.015625
+      },
+      "next": {
+        "valid": 1.0,
+        "exact": 0.4375,
+        "recoverable_exact": 0.4375,
+        "mae_ms": 269.68749999999994,
+        "within20": 0.4375,
+        "within50": 0.46875,
+        "within70": 0.46875
+      },
+      "next_db": {
+        "valid": 1.0,
+        "exact": 0.640625,
+        "recoverable_exact": 0.640625,
+        "mae_ms": 254.06249999999994,
+        "within20": 0.640625,
+        "within50": 0.65625,
+        "within70": 0.65625
+      },
+      "previous": {
+        "valid": 1.0,
+        "exact": 0.40625,
+        "recoverable_exact": 0.40625,
+        "mae_ms": 214.0625,
+        "within20": 0.4375,
+        "within50": 0.453125,
+        "within70": 0.46875
+      },
+      "previous_db": {
+        "valid": 1.0,
+        "exact": 0.46875,
+        "recoverable_exact": 0.46875,
+        "mae_ms": 488.75,
+        "within20": 0.46875,
+        "within50": 0.46875,
+        "within70": 0.46875
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 268.5572916666667,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "sparse256",
+    "split": "rel_test",
+    "seconds": 55.191,
+    "n": 384,
+    "peak_allocated_gib": 18.001
+  },
+  {
+    "task_primary": {
+      "bar_position": 0.21875,
+      "interval": 0.03125,
+      "next": 0.375,
+      "next_db": 0.59375,
+      "previous": 0.53125,
+      "previous_db": 0.5
+    },
+    "task_metrics": {
+      "bar_position": {
+        "valid": 1.0,
+        "exact": 0.21875,
+        "recoverable_exact": 0.21875,
+        "mae_ms": 1593.75,
+        "within20": 0.21875,
+        "within50": 0.21875,
+        "within70": 0.21875
+      },
+      "interval": {
+        "valid": 1.0,
+        "exact": 0.03125,
+        "recoverable_exact": 0.03125,
+        "mae_ms": 1131.875,
+        "within20": 0.0625,
+        "within50": 0.125,
+        "within70": 0.21875
+      },
+      "next": {
+        "valid": 1.0,
+        "exact": 0.375,
+        "recoverable_exact": 0.375,
+        "mae_ms": 304.3749999999999,
+        "within20": 0.375,
+        "within50": 0.375,
+        "within70": 0.375
+      },
+      "next_db": {
+        "valid": 1.0,
+        "exact": 0.59375,
+        "recoverable_exact": 0.59375,
+        "mae_ms": 811.875,
+        "within20": 0.59375,
+        "within50": 0.59375,
+        "within70": 0.59375
+      },
+      "previous": {
+        "valid": 1.0,
+        "exact": 0.53125,
+        "recoverable_exact": 0.53125,
+        "mae_ms": 233.1249999999999,
+        "within20": 0.53125,
+        "within50": 0.53125,
+        "within70": 0.53125
+      },
+      "previous_db": {
+        "valid": 1.0,
+        "exact": 0.5,
+        "recoverable_exact": 0.5,
+        "mae_ms": 1250.0,
+        "within20": 0.5,
+        "within50": 0.53125,
+        "within70": 0.53125
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 274.7395833333333,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "sparse256",
+    "split": "rel_ood",
+    "seconds": 28.364,
+    "n": 192,
+    "peak_allocated_gib": 18.002
+  },
+  {
+    "task_primary": {
+      "bar_position": 0.125,
+      "beat_list": 0.20078879453879453,
+      "downbeat_list": 0.041666666666666664,
+      "interval": 0.1875,
+      "next": 0.5,
+      "next_db": 0.3333333333333333,
+      "previous": 0.3125,
+      "previous_db": 0.4375
+    },
+    "task_metrics": {
+      "bar_position": {
+        "valid": 1.0,
+        "exact": 0.125,
+        "recoverable_exact": 0.125,
+        "mae_ms": 1187.5,
+        "within20": 0.125,
+        "within50": 0.125,
+        "within70": 0.125
+      },
+      "beat_list": {
+        "valid": 0.3125,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "strict_f0": 0.1380754662004662,
+        "strict_f20": 0.1863084831834832,
+        "strict_f50": 0.20078879453879453,
+        "strict_f70": 0.20078879453879453,
+        "recoverable_f50": 0.6065706497449919,
+        "pred_count": 3.875,
+        "ref_count": 10.0
+      },
+      "downbeat_list": {
+        "valid": 0.0625,
+        "exact": 0.0,
+        "recoverable_exact": 0.0625,
+        "strict_f0": 0.013888888888888888,
+        "strict_f20": 0.041666666666666664,
+        "strict_f50": 0.041666666666666664,
+        "strict_f70": 0.041666666666666664,
+        "recoverable_f50": 0.519047619047619,
+        "pred_count": 0.375,
+        "ref_count": 2.75
+      },
+      "interval": {
+        "valid": 1.0,
+        "exact": 0.1875,
+        "recoverable_exact": 0.1875,
+        "mae_ms": 275.0,
+        "within20": 0.1875,
+        "within50": 0.3125,
+        "within70": 0.375
+      },
+      "next": {
+        "valid": 1.0,
+        "exact": 0.5,
+        "recoverable_exact": 0.5,
+        "mae_ms": 206.25,
+        "within20": 0.5625,
+        "within50": 0.5625,
+        "within70": 0.5625
+      },
+      "next_db": {
+        "valid": 1.0,
+        "exact": 0.3333333333333333,
+        "recoverable_exact": 0.3333333333333333,
+        "mae_ms": 370.66666666666674,
+        "within20": 0.5333333333333333,
+        "within50": 0.5333333333333333,
+        "within70": 0.5333333333333333
+      },
+      "previous": {
+        "valid": 1.0,
+        "exact": 0.3125,
+        "recoverable_exact": 0.3125,
+        "mae_ms": 188.75000000000003,
+        "within20": 0.5,
+        "within50": 0.5,
+        "within70": 0.5
+      },
+      "previous_db": {
+        "valid": 1.0,
+        "exact": 0.4375,
+        "recoverable_exact": 0.4375,
+        "mae_ms": 297.5,
+        "within20": 0.6875,
+        "within50": 0.75,
+        "within70": 0.75
+      }
+    },
+    "by_duration": {
+      "5.0": {
+        "point": null,
+        "list": null
+      }
+    },
+    "strict_valid": 0.7952755905511811,
+    "mean_input_positions": 1557.7007874015749,
+    "eos_rate": null,
+    "cap_rate": null,
+    "condition": "audio_original",
+    "split": "audio_val",
+    "n": 127,
+    "seconds": 139.263
+  },
+  {
+    "task_primary": {
+      "bar_position": 0.125,
+      "beat_list": 0.14662646605390006,
+      "downbeat_list": 0.034999999999999996,
+      "interval": 0.05,
+      "next": 0.325,
+      "next_db": 0.3684210526315789,
+      "previous": 0.325,
+      "previous_db": 0.325
+    },
+    "task_metrics": {
+      "bar_position": {
+        "valid": 1.0,
+        "exact": 0.125,
+        "recoverable_exact": 0.125,
+        "mae_ms": 2325.0,
+        "within20": 0.125,
+        "within50": 0.125,
+        "within70": 0.125
+      },
+      "beat_list": {
+        "valid": 0.25,
+        "exact": 0.0,
+        "recoverable_exact": 0.05,
+        "strict_f0": 0.07013578293441883,
+        "strict_f20": 0.13280900030373127,
+        "strict_f50": 0.14662646605390006,
+        "strict_f70": 0.1521820216094556,
+        "recoverable_f50": 0.6138153734122176,
+        "pred_count": 2.7,
+        "ref_count": 10.15
+      },
+      "downbeat_list": {
+        "valid": 0.075,
+        "exact": 0.0,
+        "recoverable_exact": 0.05,
+        "strict_f0": 0.02,
+        "strict_f20": 0.025,
+        "strict_f50": 0.034999999999999996,
+        "strict_f70": 0.034999999999999996,
+        "recoverable_f50": 0.49785714285714294,
+        "pred_count": 0.275,
+        "ref_count": 2.9
+      },
+      "interval": {
+        "valid": 1.0,
+        "exact": 0.05,
+        "recoverable_exact": 0.05,
+        "mae_ms": 329.0,
+        "within20": 0.1,
+        "within50": 0.1,
+        "within70": 0.175
+      },
+      "next": {
+        "valid": 1.0,
+        "exact": 0.325,
+        "recoverable_exact": 0.325,
+        "mae_ms": 157.5,
+        "within20": 0.55,
+        "within50": 0.575,
+        "within70": 0.575
+      },
+      "next_db": {
+        "valid": 1.0,
+        "exact": 0.3684210526315789,
+        "recoverable_exact": 0.3684210526315789,
+        "mae_ms": 345.2631578947368,
+        "within20": 0.5526315789473685,
+        "within50": 0.6052631578947368,
+        "within70": 0.6052631578947368
+      },
+      "previous": {
+        "valid": 1.0,
+        "exact": 0.325,
+        "recoverable_exact": 0.325,
+        "mae_ms": 138.5,
+        "within20": 0.525,
+        "within50": 0.6,
+        "within70": 0.625
+      },
+      "previous_db": {
+        "valid": 1.0,
+        "exact": 0.325,
+        "recoverable_exact": 0.325,
+        "mae_ms": 341.5,
+        "within20": 0.525,
+        "within50": 0.575,
+        "within70": 0.6
+      }
+    },
+    "by_duration": {
+      "5.0": {
+        "point": null,
+        "list": null
+      }
+    },
+    "strict_valid": 0.789308176100629,
+    "mean_input_positions": 1557.937106918239,
+    "eos_rate": null,
+    "cap_rate": null,
+    "condition": "audio_original",
+    "split": "audio_test",
+    "n": 318,
+    "seconds": 364.532
+  },
+  {
+    "task_primary": {
+      "bar_position": 0.075,
+      "beat_list": 0.0,
+      "downbeat_list": 0.0,
+      "interval": 0.0,
+      "next": 0.05,
+      "next_db": 0.0,
+      "previous": 0.15,
+      "previous_db": 0.0
+    },
+    "task_metrics": {
+      "bar_position": {
+        "valid": 1.0,
+        "exact": 0.075,
+        "recoverable_exact": 0.075,
+        "mae_ms": 7350.0,
+        "within20": 0.075,
+        "within50": 0.075,
+        "within70": 0.075
+      },
+      "beat_list": {
+        "valid": 0.0,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "strict_f0": 0.0,
+        "strict_f20": 0.0,
+        "strict_f50": 0.0,
+        "strict_f70": 0.0,
+        "recoverable_f50": 0.058594316276485495,
+        "pred_count": 0.0,
+        "ref_count": 10.15
+      },
+      "downbeat_list": {
+        "valid": 0.0,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "strict_f0": 0.0,
+        "strict_f20": 0.0,
+        "strict_f50": 0.0,
+        "strict_f70": 0.0,
+        "recoverable_f50": 0.02607142857142857,
+        "pred_count": 0.0,
+        "ref_count": 2.9
+      },
+      "interval": {
+        "valid": 1.0,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "mae_ms": 809.5,
+        "within20": 0.0,
+        "within50": 0.0,
+        "within70": 0.0
+      },
+      "next": {
+        "valid": 1.0,
+        "exact": 0.05,
+        "recoverable_exact": 0.05,
+        "mae_ms": 324.00000000000006,
+        "within20": 0.075,
+        "within50": 0.125,
+        "within70": 0.125
+      },
+      "next_db": {
+        "valid": 1.0,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "mae_ms": 806.3157894736842,
+        "within20": 0.02631578947368421,
+        "within50": 0.02631578947368421,
+        "within70": 0.05263157894736842
+      },
+      "previous": {
+        "valid": 1.0,
+        "exact": 0.15,
+        "recoverable_exact": 0.15,
+        "mae_ms": 223.49999999999994,
+        "within20": 0.2,
+        "within50": 0.225,
+        "within70": 0.275
+      },
+      "previous_db": {
+        "valid": 1.0,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "mae_ms": 697.0,
+        "within20": 0.0,
+        "within50": 0.05,
+        "within70": 0.05
+      }
+    },
+    "by_duration": {
+      "5.0": {
+        "point": null,
+        "list": null
+      }
+    },
+    "strict_valid": 0.7484276729559748,
+    "mean_input_positions": 1557.937106918239,
+    "eos_rate": null,
+    "cap_rate": null,
+    "condition": "audio_time_only",
+    "split": "audio_test",
+    "n": 318,
+    "seconds": 387.841
+  },
+  {
+    "task_primary": {
+      "compare": 0.625,
+      "list": 0.36378968253968247,
+      "point": 0.375,
+      "scalar": 0.4166666666666667
+    },
+    "task_metrics": {
+      "compare": {
+        "valid": 1.0,
+        "exact": 0.625,
+        "recoverable_exact": 0.625
+      },
+      "list": {
+        "valid": 0.9166666666666666,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "strict_f0": 0.25823412698412695,
+        "strict_f20": 0.25823412698412695,
+        "strict_f50": 0.36378968253968247,
+        "strict_f70": 0.37420634920634915,
+        "recoverable_f50": 0.39804894179894174,
+        "pred_count": 3.375,
+        "ref_count": 3.4166666666666665
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 0.375,
+        "recoverable_exact": 0.375,
+        "mae_ms": 14545.0,
+        "within20": 0.375,
+        "within50": 0.4166666666666667,
+        "within70": 0.4166666666666667
+      },
+      "scalar": {
+        "valid": 1.0,
+        "exact": 0.4166666666666667,
+        "recoverable_exact": 0.4166666666666667,
+        "mae_ms": 120436.25,
+        "within20": 0.4166666666666667,
+        "within50": 0.5416666666666666,
+        "within70": 0.5416666666666666
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 0.9791666666666666,
+    "mean_input_positions": 103.57291666666667,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "audio_role",
+    "split": "val",
+    "seconds": 15.894,
+    "n": 96,
+    "peak_allocated_gib": 17.905
+  },
+  {
+    "task_primary": {
+      "bar_position": 0.25,
+      "beat_list": 0.0,
+      "downbeat_list": 0.0,
+      "interval": 0.0,
+      "next": 0.0625,
+      "next_db": 0.0,
+      "previous": 0.0625,
+      "previous_db": 0.0
+    },
+    "task_metrics": {
+      "bar_position": {
+        "valid": 1.0,
+        "exact": 0.25,
+        "recoverable_exact": 0.25,
+        "mae_ms": 1625.0,
+        "within20": 0.25,
+        "within50": 0.25,
+        "within70": 0.25
+      },
+      "beat_list": {
+        "valid": 0.0,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "strict_f0": 0.0,
+        "strict_f20": 0.0,
+        "strict_f50": 0.0,
+        "strict_f70": 0.0,
+        "recoverable_f50": 0.16631325041756923,
+        "pred_count": 0.0,
+        "ref_count": 10.0
+      },
+      "downbeat_list": {
+        "valid": 0.0,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "strict_f0": 0.0,
+        "strict_f20": 0.0,
+        "strict_f50": 0.0,
+        "strict_f70": 0.0,
+        "recoverable_f50": 0.09935966810966812,
+        "pred_count": 0.0,
+        "ref_count": 2.75
+      },
+      "interval": {
+        "valid": 1.0,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "mae_ms": 413.75,
+        "within20": 0.0625,
+        "within50": 0.0625,
+        "within70": 0.0625
+      },
+      "next": {
+        "valid": 1.0,
+        "exact": 0.0625,
+        "recoverable_exact": 0.0625,
+        "mae_ms": 283.74999999999994,
+        "within20": 0.125,
+        "within50": 0.1875,
+        "within70": 0.1875
+      },
+      "next_db": {
+        "valid": 1.0,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "mae_ms": 738.6666666666666,
+        "within20": 0.0,
+        "within50": 0.0,
+        "within70": 0.06666666666666667
+      },
+      "previous": {
+        "valid": 1.0,
+        "exact": 0.0625,
+        "recoverable_exact": 0.0625,
+        "mae_ms": 326.2500000000001,
+        "within20": 0.0625,
+        "within50": 0.1875,
+        "within70": 0.1875
+      },
+      "previous_db": {
+        "valid": 1.0,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "mae_ms": 552.5,
+        "within20": 0.1875,
+        "within50": 0.1875,
+        "within70": 0.1875
+      }
+    },
+    "by_duration": {
+      "5.0": {
+        "point": null,
+        "list": null
+      }
+    },
+    "strict_valid": 0.7480314960629921,
+    "mean_input_positions": 1557.7007874015749,
+    "eos_rate": null,
+    "cap_rate": null,
+    "condition": "audio_role",
+    "split": "audio_val",
+    "n": 127,
+    "seconds": 150.773
+  },
+  {
+    "task_primary": {
+      "compare": 0.7083333333333334,
+      "list": 0.5441167628667628,
+      "point": 0.5416666666666666,
+      "scalar": 0.5
+    },
+    "task_metrics": {
+      "compare": {
+        "valid": 1.0,
+        "exact": 0.7083333333333334,
+        "recoverable_exact": 0.7083333333333334
+      },
+      "list": {
+        "valid": 0.9583333333333334,
+        "exact": 0.125,
+        "recoverable_exact": 0.125,
+        "strict_f0": 0.46633898508898514,
+        "strict_f20": 0.46633898508898514,
+        "strict_f50": 0.5441167628667628,
+        "strict_f70": 0.5441167628667628,
+        "recoverable_f50": 0.5649500962000962,
+        "pred_count": 3.375,
+        "ref_count": 3.375
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 0.5416666666666666,
+        "recoverable_exact": 0.5416666666666666,
+        "mae_ms": 1963.3333333333333,
+        "within20": 0.5416666666666666,
+        "within50": 0.75,
+        "within70": 0.75
+      },
+      "scalar": {
+        "valid": 1.0,
+        "exact": 0.5,
+        "recoverable_exact": 0.5,
+        "mae_ms": 337409.1666666667,
+        "within20": 0.5,
+        "within50": 0.5833333333333334,
+        "within70": 0.5833333333333334
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 0.9895833333333334,
+    "mean_input_positions": 106.40625,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "audio_role",
+    "split": "test",
+    "seconds": 16.107,
+    "n": 96,
+    "peak_allocated_gib": 17.913
+  },
+  {
+    "task_primary": {
+      "compare": 0.7916666666666666,
+      "list": 0.6550505050505049,
+      "point": 0.3333333333333333,
+      "scalar": 0.6666666666666666
+    },
+    "task_metrics": {
+      "compare": {
+        "valid": 1.0,
+        "exact": 0.7916666666666666,
+        "recoverable_exact": 0.7916666666666666
+      },
+      "list": {
+        "valid": 0.9583333333333334,
+        "exact": 0.08333333333333333,
+        "recoverable_exact": 0.08333333333333333,
+        "strict_f0": 0.46807659932659934,
+        "strict_f20": 0.46807659932659934,
+        "strict_f50": 0.6550505050505049,
+        "strict_f70": 0.6550505050505049,
+        "recoverable_f50": 0.6702020202020201,
+        "pred_count": 3.8333333333333335,
+        "ref_count": 3.6666666666666665
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 0.3333333333333333,
+        "recoverable_exact": 0.3333333333333333,
+        "mae_ms": 3860.4166666666665,
+        "within20": 0.3333333333333333,
+        "within50": 0.5416666666666666,
+        "within70": 0.5416666666666666
+      },
+      "scalar": {
+        "valid": 1.0,
+        "exact": 0.6666666666666666,
+        "recoverable_exact": 0.6666666666666666,
+        "mae_ms": 17579.166666666668,
+        "within20": 0.6666666666666666,
+        "within50": 0.75,
+        "within70": 0.75
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 0.9895833333333334,
+    "mean_input_positions": 107.41666666666667,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "audio_role",
+    "split": "extrapolation",
+    "seconds": 17.121,
+    "n": 96,
+    "peak_allocated_gib": 17.914
+  },
+  {
+    "task_primary": {
+      "bar_position": 0.15,
+      "beat_list": 0.0,
+      "downbeat_list": 0.0,
+      "interval": 0.0,
+      "next": 0.05,
+      "next_db": 0.0,
+      "previous": 0.075,
+      "previous_db": 0.05
+    },
+    "task_metrics": {
+      "bar_position": {
+        "valid": 1.0,
+        "exact": 0.15,
+        "recoverable_exact": 0.15,
+        "mae_ms": 1775.0,
+        "within20": 0.15,
+        "within50": 0.15,
+        "within70": 0.15
+      },
+      "beat_list": {
+        "valid": 0.0,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "strict_f0": 0.0,
+        "strict_f20": 0.0,
+        "strict_f50": 0.0,
+        "strict_f70": 0.0,
+        "recoverable_f50": 0.1742076312778182,
+        "pred_count": 0.0,
+        "ref_count": 10.15
+      },
+      "downbeat_list": {
+        "valid": 0.0,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "strict_f0": 0.0,
+        "strict_f20": 0.0,
+        "strict_f50": 0.0,
+        "strict_f70": 0.0,
+        "recoverable_f50": 0.1070472582972583,
+        "pred_count": 0.0,
+        "ref_count": 2.9
+      },
+      "interval": {
+        "valid": 1.0,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "mae_ms": 998.75,
+        "within20": 0.0,
+        "within50": 0.0,
+        "within70": 0.025
+      },
+      "next": {
+        "valid": 1.0,
+        "exact": 0.05,
+        "recoverable_exact": 0.05,
+        "mae_ms": 223.75,
+        "within20": 0.05,
+        "within50": 0.125,
+        "within70": 0.2
+      },
+      "next_db": {
+        "valid": 1.0,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "mae_ms": 641.0526315789474,
+        "within20": 0.02631578947368421,
+        "within50": 0.10526315789473684,
+        "within70": 0.13157894736842105
+      },
+      "previous": {
+        "valid": 1.0,
+        "exact": 0.075,
+        "recoverable_exact": 0.075,
+        "mae_ms": 174.5,
+        "within20": 0.1,
+        "within50": 0.15,
+        "within70": 0.2
+      },
+      "previous_db": {
+        "valid": 1.0,
+        "exact": 0.05,
+        "recoverable_exact": 0.05,
+        "mae_ms": 464.0,
+        "within20": 0.125,
+        "within50": 0.15,
+        "within70": 0.15
+      }
+    },
+    "by_duration": {
+      "5.0": {
+        "point": null,
+        "list": null
+      }
+    },
+    "strict_valid": 0.7484276729559748,
+    "mean_input_positions": 1557.937106918239,
+    "eos_rate": null,
+    "cap_rate": null,
+    "condition": "audio_role",
+    "split": "audio_test",
+    "n": 318,
+    "seconds": 377.261
+  },
+  {
+    "task_primary": {
+      "bar_position": 0.275,
+      "beat_list": 0.0125,
+      "downbeat_list": 0.008333333333333333,
+      "interval": 0.0,
+      "next": 0.025,
+      "next_db": 0.0,
+      "previous": 0.075,
+      "previous_db": 0.0
+    },
+    "task_metrics": {
+      "bar_position": {
+        "valid": 1.0,
+        "exact": 0.275,
+        "recoverable_exact": 0.275,
+        "mae_ms": 1325.0,
+        "within20": 0.275,
+        "within50": 0.275,
+        "within70": 0.275
+      },
+      "beat_list": {
+        "valid": 0.025,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "strict_f0": 0.0125,
+        "strict_f20": 0.0125,
+        "strict_f50": 0.0125,
+        "strict_f70": 0.0125,
+        "recoverable_f50": 0.08600024902206986,
+        "pred_count": 0.2,
+        "ref_count": 10.15
+      },
+      "downbeat_list": {
+        "valid": 0.475,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "strict_f0": 0.0,
+        "strict_f20": 0.0,
+        "strict_f50": 0.008333333333333333,
+        "strict_f70": 0.008333333333333333,
+        "recoverable_f50": 0.03130647130647131,
+        "pred_count": 0.6,
+        "ref_count": 2.9
+      },
+      "interval": {
+        "valid": 1.0,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "mae_ms": 559.5,
+        "within20": 0.0,
+        "within50": 0.025,
+        "within70": 0.025
+      },
+      "next": {
+        "valid": 1.0,
+        "exact": 0.025,
+        "recoverable_exact": 0.025,
+        "mae_ms": 324.00000000000006,
+        "within20": 0.075,
+        "within50": 0.125,
+        "within70": 0.125
+      },
+      "next_db": {
+        "valid": 1.0,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "mae_ms": 849.4736842105264,
+        "within20": 0.02631578947368421,
+        "within50": 0.02631578947368421,
+        "within70": 0.07894736842105263
+      },
+      "previous": {
+        "valid": 1.0,
+        "exact": 0.075,
+        "recoverable_exact": 0.075,
+        "mae_ms": 200.0,
+        "within20": 0.125,
+        "within50": 0.2,
+        "within70": 0.35
+      },
+      "previous_db": {
+        "valid": 1.0,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "mae_ms": 691.0,
+        "within20": 0.025,
+        "within50": 0.05,
+        "within70": 0.075
+      }
+    },
+    "by_duration": {
+      "5.0": {
+        "point": null,
+        "list": null
+      }
+    },
+    "strict_valid": 0.8113207547169812,
+    "mean_input_positions": 1557.937106918239,
+    "eos_rate": null,
+    "cap_rate": null,
+    "condition": "audio_role_time_only",
+    "split": "audio_test",
+    "n": 318,
+    "seconds": 364.164
+  },
+  {
+    "task_primary": {
+      "compare": 0.75,
+      "list": 0.5911044973544973,
+      "point": 0.625,
+      "scalar": 0.5
+    },
+    "task_metrics": {
+      "compare": {
+        "valid": 1.0,
+        "exact": 0.75,
+        "recoverable_exact": 0.75
+      },
+      "list": {
+        "valid": 1.0,
+        "exact": 0.08333333333333333,
+        "recoverable_exact": 0.08333333333333333,
+        "strict_f0": 0.5911044973544973,
+        "strict_f20": 0.5911044973544973,
+        "strict_f50": 0.5911044973544973,
+        "strict_f70": 0.8566137566137567,
+        "recoverable_f50": 0.5911044973544973,
+        "pred_count": 3.4583333333333335,
+        "ref_count": 3.4166666666666665
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 0.625,
+        "recoverable_exact": 0.625,
+        "mae_ms": 243.33333333333363,
+        "within20": 0.625,
+        "within50": 0.625,
+        "within70": 0.9166666666666666
+      },
+      "scalar": {
+        "valid": 1.0,
+        "exact": 0.5,
+        "recoverable_exact": 0.5,
+        "mae_ms": 5042.5,
+        "within20": 0.5,
+        "within50": 0.5,
+        "within70": 0.7083333333333334
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 103.57291666666667,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "audio_complement512",
+    "split": "val",
+    "seconds": 15.651,
+    "n": 96,
+    "peak_allocated_gib": 17.905
+  },
+  {
+    "task_primary": {
+      "bar_position": 0.0,
+      "beat_list": 0.20660972169592862,
+      "downbeat_list": 0.0,
+      "interval": 0.125,
+      "next": 0.375,
+      "next_db": 0.2,
+      "previous": 0.25,
+      "previous_db": 0.3125
+    },
+    "task_metrics": {
+      "bar_position": {
+        "valid": 1.0,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "mae_ms": 1312.5,
+        "within20": 0.0,
+        "within50": 0.0,
+        "within70": 0.0
+      },
+      "beat_list": {
+        "valid": 0.4375,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "strict_f0": 0.11155753968253967,
+        "strict_f20": 0.18670430981853398,
+        "strict_f50": 0.20660972169592862,
+        "strict_f70": 0.25597178802997766,
+        "recoverable_f50": 0.40708229736587265,
+        "pred_count": 5.3125,
+        "ref_count": 10.0
+      },
+      "downbeat_list": {
+        "valid": 0.0625,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "strict_f0": 0.0,
+        "strict_f20": 0.0,
+        "strict_f50": 0.0,
+        "strict_f70": 0.0,
+        "recoverable_f50": 0.24623015873015872,
+        "pred_count": 0.375,
+        "ref_count": 2.75
+      },
+      "interval": {
+        "valid": 1.0,
+        "exact": 0.125,
+        "recoverable_exact": 0.125,
+        "mae_ms": 371.25,
+        "within20": 0.25,
+        "within50": 0.3125,
+        "within70": 0.3125
+      },
+      "next": {
+        "valid": 1.0,
+        "exact": 0.375,
+        "recoverable_exact": 0.375,
+        "mae_ms": 273.74999999999994,
+        "within20": 0.5,
+        "within50": 0.5,
+        "within70": 0.5625
+      },
+      "next_db": {
+        "valid": 1.0,
+        "exact": 0.2,
+        "recoverable_exact": 0.2,
+        "mae_ms": 737.3333333333334,
+        "within20": 0.4,
+        "within50": 0.4,
+        "within70": 0.4
+      },
+      "previous": {
+        "valid": 1.0,
+        "exact": 0.25,
+        "recoverable_exact": 0.25,
+        "mae_ms": 313.75000000000006,
+        "within20": 0.25,
+        "within50": 0.3125,
+        "within70": 0.3125
+      },
+      "previous_db": {
+        "valid": 1.0,
+        "exact": 0.3125,
+        "recoverable_exact": 0.3125,
+        "mae_ms": 377.49999999999994,
+        "within20": 0.375,
+        "within50": 0.5,
+        "within70": 0.5
+      }
+    },
+    "by_duration": {
+      "5.0": {
+        "point": null,
+        "list": null
+      }
+    },
+    "strict_valid": 0.8110236220472441,
+    "mean_input_positions": 1557.7007874015749,
+    "eos_rate": null,
+    "cap_rate": null,
+    "condition": "audio_complement512",
+    "split": "audio_val",
+    "n": 127,
+    "seconds": 144.33
+  },
+  {
+    "task_primary": {
+      "compare": 0.75,
+      "list": 0.6652777777777777,
+      "point": 0.625,
+      "scalar": 0.6666666666666666
+    },
+    "task_metrics": {
+      "compare": {
+        "valid": 1.0,
+        "exact": 0.75,
+        "recoverable_exact": 0.75
+      },
+      "list": {
+        "valid": 0.9166666666666666,
+        "exact": 0.20833333333333334,
+        "recoverable_exact": 0.20833333333333334,
+        "strict_f0": 0.6652777777777777,
+        "strict_f20": 0.6652777777777777,
+        "strict_f50": 0.6652777777777777,
+        "strict_f70": 0.8222222222222223,
+        "recoverable_f50": 0.6819444444444445,
+        "pred_count": 3.2916666666666665,
+        "ref_count": 3.375
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 0.625,
+        "recoverable_exact": 0.625,
+        "mae_ms": 102.91666666666687,
+        "within20": 0.6666666666666666,
+        "within50": 0.6666666666666666,
+        "within70": 0.8333333333333334
+      },
+      "scalar": {
+        "valid": 1.0,
+        "exact": 0.6666666666666666,
+        "recoverable_exact": 0.6666666666666666,
+        "mae_ms": 6510.833333333333,
+        "within20": 0.6666666666666666,
+        "within50": 0.6666666666666666,
+        "within70": 0.75
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 0.9791666666666666,
+    "mean_input_positions": 106.40625,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "audio_complement512",
+    "split": "test",
+    "seconds": 15.955,
+    "n": 96,
+    "peak_allocated_gib": 17.913
+  },
+  {
+    "task_primary": {
+      "compare": 0.75,
+      "list": 0.5277146464646464,
+      "point": 0.625,
+      "scalar": 0.6666666666666666
+    },
+    "task_metrics": {
+      "compare": {
+        "valid": 1.0,
+        "exact": 0.75,
+        "recoverable_exact": 0.75
+      },
+      "list": {
+        "valid": 0.9166666666666666,
+        "exact": 0.20833333333333334,
+        "recoverable_exact": 0.20833333333333334,
+        "strict_f0": 0.5277146464646464,
+        "strict_f20": 0.5277146464646464,
+        "strict_f50": 0.5277146464646464,
+        "strict_f70": 0.6429924242424242,
+        "recoverable_f50": 0.5763257575757574,
+        "pred_count": 3.625,
+        "ref_count": 3.6666666666666665
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 0.625,
+        "recoverable_exact": 0.625,
+        "mae_ms": 570.8333333333336,
+        "within20": 0.625,
+        "within50": 0.625,
+        "within70": 0.875
+      },
+      "scalar": {
+        "valid": 1.0,
+        "exact": 0.6666666666666666,
+        "recoverable_exact": 0.6666666666666666,
+        "mae_ms": 1461.6666666666663,
+        "within20": 0.6666666666666666,
+        "within50": 0.6666666666666666,
+        "within70": 0.8333333333333334
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 0.9791666666666666,
+    "mean_input_positions": 107.41666666666667,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "audio_complement512",
+    "split": "extrapolation",
+    "seconds": 16.221,
+    "n": 96,
+    "peak_allocated_gib": 17.914
+  },
+  {
+    "task_primary": {
+      "bar_position": 0.175,
+      "beat_list": 0.1832899905840409,
+      "downbeat_list": 0.04242424242424242,
+      "interval": 0.0,
+      "next": 0.125,
+      "next_db": 0.13157894736842105,
+      "previous": 0.2,
+      "previous_db": 0.125
+    },
+    "task_metrics": {
+      "bar_position": {
+        "valid": 1.0,
+        "exact": 0.175,
+        "recoverable_exact": 0.175,
+        "mae_ms": 1300.0,
+        "within20": 0.175,
+        "within50": 0.175,
+        "within70": 0.175
+      },
+      "beat_list": {
+        "valid": 0.45,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "strict_f0": 0.08079561772768293,
+        "strict_f20": 0.1472998864852412,
+        "strict_f50": 0.1832899905840409,
+        "strict_f70": 0.20233960763365796,
+        "recoverable_f50": 0.4266408129887081,
+        "pred_count": 5.075,
+        "ref_count": 10.15
+      },
+      "downbeat_list": {
+        "valid": 0.075,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "strict_f0": 0.0125,
+        "strict_f20": 0.033712121212121214,
+        "strict_f50": 0.04242424242424242,
+        "strict_f70": 0.04242424242424242,
+        "recoverable_f50": 0.23474567099567095,
+        "pred_count": 0.45,
+        "ref_count": 2.9
+      },
+      "interval": {
+        "valid": 1.0,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "mae_ms": 1499.0,
+        "within20": 0.0,
+        "within50": 0.025,
+        "within70": 0.05
+      },
+      "next": {
+        "valid": 1.0,
+        "exact": 0.125,
+        "recoverable_exact": 0.125,
+        "mae_ms": 189.50000000000003,
+        "within20": 0.4,
+        "within50": 0.475,
+        "within70": 0.475
+      },
+      "next_db": {
+        "valid": 1.0,
+        "exact": 0.13157894736842105,
+        "recoverable_exact": 0.13157894736842105,
+        "mae_ms": 722.1052631578947,
+        "within20": 0.2894736842105263,
+        "within50": 0.2894736842105263,
+        "within70": 0.3157894736842105
+      },
+      "previous": {
+        "valid": 1.0,
+        "exact": 0.2,
+        "recoverable_exact": 0.2,
+        "mae_ms": 195.50000000000006,
+        "within20": 0.35,
+        "within50": 0.375,
+        "within70": 0.4
+      },
+      "previous_db": {
+        "valid": 1.0,
+        "exact": 0.125,
+        "recoverable_exact": 0.125,
+        "mae_ms": 931.5,
+        "within20": 0.325,
+        "within50": 0.375,
+        "within70": 0.4
+      }
+    },
+    "by_duration": {
+      "5.0": {
+        "point": null,
+        "list": null
+      }
+    },
+    "strict_valid": 0.8144654088050315,
+    "mean_input_positions": 1557.937106918239,
+    "eos_rate": null,
+    "cap_rate": null,
+    "condition": "audio_complement512",
+    "split": "audio_test",
+    "n": 318,
+    "seconds": 357.661
+  },
+  {
+    "task_primary": {
+      "bar_position": 0.175,
+      "beat_list": 0.0,
+      "downbeat_list": 0.0,
+      "interval": 0.0,
+      "next": 0.075,
+      "next_db": 0.02631578947368421,
+      "previous": 0.15,
+      "previous_db": 0.0
+    },
+    "task_metrics": {
+      "bar_position": {
+        "valid": 1.0,
+        "exact": 0.175,
+        "recoverable_exact": 0.175,
+        "mae_ms": 1825.0,
+        "within20": 0.175,
+        "within50": 0.175,
+        "within70": 0.175
+      },
+      "beat_list": {
+        "valid": 0.0,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "strict_f0": 0.0,
+        "strict_f20": 0.0,
+        "strict_f50": 0.0,
+        "strict_f70": 0.0,
+        "recoverable_f50": 0.07398473358656292,
+        "pred_count": 0.0,
+        "ref_count": 10.15
+      },
+      "downbeat_list": {
+        "valid": 0.0,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "strict_f0": 0.0,
+        "strict_f20": 0.0,
+        "strict_f50": 0.0,
+        "strict_f70": 0.0,
+        "recoverable_f50": 0.023293650793650793,
+        "pred_count": 0.0,
+        "ref_count": 2.9
+      },
+      "interval": {
+        "valid": 1.0,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "mae_ms": 660.75,
+        "within20": 0.025,
+        "within50": 0.025,
+        "within70": 0.05
+      },
+      "next": {
+        "valid": 1.0,
+        "exact": 0.075,
+        "recoverable_exact": 0.075,
+        "mae_ms": 387.5,
+        "within20": 0.1,
+        "within50": 0.125,
+        "within70": 0.125
+      },
+      "next_db": {
+        "valid": 1.0,
+        "exact": 0.02631578947368421,
+        "recoverable_exact": 0.02631578947368421,
+        "mae_ms": 834.2105263157896,
+        "within20": 0.02631578947368421,
+        "within50": 0.02631578947368421,
+        "within70": 0.07894736842105263
+      },
+      "previous": {
+        "valid": 1.0,
+        "exact": 0.15,
+        "recoverable_exact": 0.15,
+        "mae_ms": 223.49999999999994,
+        "within20": 0.2,
+        "within50": 0.225,
+        "within70": 0.275
+      },
+      "previous_db": {
+        "valid": 1.0,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "mae_ms": 674.5,
+        "within20": 0.0,
+        "within50": 0.025,
+        "within70": 0.05
+      }
+    },
+    "by_duration": {
+      "5.0": {
+        "point": null,
+        "list": null
+      }
+    },
+    "strict_valid": 0.7484276729559748,
+    "mean_input_positions": 1557.937106918239,
+    "eos_rate": null,
+    "cap_rate": null,
+    "condition": "audio_complement512_time_only",
+    "split": "audio_test",
+    "n": 318,
+    "seconds": 378.393
   }
 ]

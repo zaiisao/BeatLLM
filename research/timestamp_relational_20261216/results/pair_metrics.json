@@ -628,5 +628,131 @@
     "task": "previous_db",
     "n_pairs": 16,
     "both_correct": 0.3125
+  },
+  {
+    "condition": "sparse256",
+    "split": "rel_val",
+    "task": "bar_position",
+    "n_pairs": 32,
+    "both_correct": 0.03125
+  },
+  {
+    "condition": "sparse256",
+    "split": "rel_val",
+    "task": "interval",
+    "n_pairs": 32,
+    "both_correct": 0.0
+  },
+  {
+    "condition": "sparse256",
+    "split": "rel_val",
+    "task": "next",
+    "n_pairs": 32,
+    "both_correct": 0.21875
+  },
+  {
+    "condition": "sparse256",
+    "split": "rel_val",
+    "task": "next_db",
+    "n_pairs": 32,
+    "both_correct": 0.46875
+  },
+  {
+    "condition": "sparse256",
+    "split": "rel_val",
+    "task": "previous",
+    "n_pairs": 32,
+    "both_correct": 0.21875
+  },
+  {
+    "condition": "sparse256",
+    "split": "rel_val",
+    "task": "previous_db",
+    "n_pairs": 32,
+    "both_correct": 0.34375
+  },
+  {
+    "condition": "sparse256",
+    "split": "rel_test",
+    "task": "bar_position",
+    "n_pairs": 32,
+    "both_correct": 0.0
+  },
+  {
+    "condition": "sparse256",
+    "split": "rel_test",
+    "task": "interval",
+    "n_pairs": 32,
+    "both_correct": 0.0
+  },
+  {
+    "condition": "sparse256",
+    "split": "rel_test",
+    "task": "next",
+    "n_pairs": 32,
+    "both_correct": 0.28125
+  },
+  {
+    "condition": "sparse256",
+    "split": "rel_test",
+    "task": "next_db",
+    "n_pairs": 32,
+    "both_correct": 0.5
+  },
+  {
+    "condition": "sparse256",
+    "split": "rel_test",
+    "task": "previous",
+    "n_pairs": 32,
+    "both_correct": 0.1875
+  },
+  {
+    "condition": "sparse256",
+    "split": "rel_test",
+    "task": "previous_db",
+    "n_pairs": 32,
+    "both_correct": 0.25
+  },
+  {
+    "condition": "sparse256",
+    "split": "rel_ood",
+    "task": "bar_position",
+    "n_pairs": 16,
+    "both_correct": 0.0
+  },
+  {
+    "condition": "sparse256",
+    "split": "rel_ood",
+    "task": "interval",
+    "n_pairs": 16,
+    "both_correct": 0.0
+  },
+  {
+    "condition": "sparse256",
+    "split": "rel_ood",
+    "task": "next",
+    "n_pairs": 16,
+    "both_correct": 0.1875
+  },
+  {
+    "condition": "sparse256",
+    "split": "rel_ood",
+    "task": "next_db",
+    "n_pairs": 16,
+    "both_correct": 0.4375
+  },
+  {
+    "condition": "sparse256",
+    "split": "rel_ood",
+    "task": "previous",
+    "n_pairs": 16,
+    "both_correct": 0.25
+  },
+  {
+    "condition": "sparse256",
+    "split": "rel_ood",
+    "task": "previous_db",
+    "n_pairs": 16,
+    "both_correct": 0.25
   }
 ]

@@ -85,3 +85,37 @@ sparse256 100 0.028163131326436996
 sparse256 120 1.103801965713501
 sparse256 140 0.00945643987506628
 sparse256 160 0.04154204949736595
+sparse256 val compare=0.917 list=0.853 point=0.792 scalar=0.708
+sparse256 rel_val bar_position=0.125 interval=0.125 next=0.516 next_db=0.578 previous=0.453 previous_db=0.547
+sparse256 test compare=1.000 list=0.748 point=0.917 scalar=0.583
+sparse256 extrapolation compare=0.917 list=0.887 point=0.750 scalar=0.792
+sparse256 rel_test bar_position=0.406 interval=0.000 next=0.438 next_db=0.641 previous=0.406 previous_db=0.469
+sparse256 rel_ood bar_position=0.219 interval=0.031 next=0.375 next_db=0.594 previous=0.531 previous_db=0.500
+audio_original audio_val {'bar_position': 0.125, 'beat_list': 0.20078879453879453, 'downbeat_list': 0.041666666666666664, 'interval': 0.1875, 'next': 0.5, 'next_db': 0.3333333333333333, 'previous': 0.3125, 'previous_db': 0.4375}
+audio_original audio_test {'bar_position': 0.125, 'beat_list': 0.14662646605390006, 'downbeat_list': 0.034999999999999996, 'interval': 0.05, 'next': 0.325, 'next_db': 0.3684210526315789, 'previous': 0.325, 'previous_db': 0.325}
+audio_time_only audio_test {'bar_position': 0.075, 'beat_list': 0.0, 'downbeat_list': 0.0, 'interval': 0.0, 'next': 0.05, 'next_db': 0.0, 'previous': 0.15, 'previous_db': 0.0}
+audio role 20 1.2557857036590576
+audio role 40 0.5810710787773132
+audio role 60 1.2215369939804077
+audio role 80 0.8544126749038696
+audio role 100 0.9053727984428406
+audio role 120 2.309288501739502
+audio_role val compare=0.625 list=0.364 point=0.375 scalar=0.417
+audio_role audio_val {'bar_position': 0.25, 'beat_list': 0.0, 'downbeat_list': 0.0, 'interval': 0.0, 'next': 0.0625, 'next_db': 0.0, 'previous': 0.0625, 'previous_db': 0.0}
+audio_role test compare=0.708 list=0.544 point=0.542 scalar=0.500
+audio_role extrapolation compare=0.792 list=0.655 point=0.333 scalar=0.667
+audio_role audio_test {'bar_position': 0.15, 'beat_list': 0.0, 'downbeat_list': 0.0, 'interval': 0.0, 'next': 0.05, 'next_db': 0.0, 'previous': 0.075, 'previous_db': 0.05}
+audio_role_time_only audio_test {'bar_position': 0.275, 'beat_list': 0.0125, 'downbeat_list': 0.008333333333333333, 'interval': 0.0, 'next': 0.025, 'next_db': 0.0, 'previous': 0.075, 'previous_db': 0.0}
+audio complement512 20 2.5954365730285645
+audio complement512 40 1.2854825258255005
+audio complement512 60 0.39487847685813904
+audio complement512 80 0.630409836769104
+audio complement512 100 0.6065540313720703
+audio complement512 120 1.8091411590576172
+audio_complement512 val compare=0.750 list=0.591 point=0.625 scalar=0.500
+audio_complement512 audio_val {'bar_position': 0.0, 'beat_list': 0.20660972169592862, 'downbeat_list': 0.0, 'interval': 0.125, 'next': 0.375, 'next_db': 0.2, 'previous': 0.25, 'previous_db': 0.3125}
+audio_complement512 test compare=0.750 list=0.665 point=0.625 scalar=0.667
+audio_complement512 extrapolation compare=0.750 list=0.528 point=0.625 scalar=0.667
+audio_complement512 audio_test {'bar_position': 0.175, 'beat_list': 0.1832899905840409, 'downbeat_list': 0.04242424242424242, 'interval': 0.0, 'next': 0.125, 'next_db': 0.13157894736842105, 'previous': 0.2, 'previous_db': 0.125}
+audio_complement512_time_only audio_test {'bar_position': 0.175, 'beat_list': 0.0, 'downbeat_list': 0.0, 'interval': 0.0, 'next': 0.075, 'next_db': 0.02631578947368421, 'previous': 0.15, 'previous_db': 0.0}
+Finished /home/sogang/jaehoon/BeatLLM/research/timestamp_relational_20261216/results
