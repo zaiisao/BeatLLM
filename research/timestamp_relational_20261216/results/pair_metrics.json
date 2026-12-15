@@ -1,0 +1,632 @@
+[
+  {
+    "condition": "baseline",
+    "split": "rel_val",
+    "task": "bar_position",
+    "n_pairs": 32,
+    "both_correct": 0.0
+  },
+  {
+    "condition": "baseline",
+    "split": "rel_val",
+    "task": "interval",
+    "n_pairs": 32,
+    "both_correct": 0.0
+  },
+  {
+    "condition": "baseline",
+    "split": "rel_val",
+    "task": "next",
+    "n_pairs": 32,
+    "both_correct": 0.34375
+  },
+  {
+    "condition": "baseline",
+    "split": "rel_val",
+    "task": "next_db",
+    "n_pairs": 32,
+    "both_correct": 0.65625
+  },
+  {
+    "condition": "baseline",
+    "split": "rel_val",
+    "task": "previous",
+    "n_pairs": 32,
+    "both_correct": 0.3125
+  },
+  {
+    "condition": "baseline",
+    "split": "rel_val",
+    "task": "previous_db",
+    "n_pairs": 32,
+    "both_correct": 0.6875
+  },
+  {
+    "condition": "baseline",
+    "split": "rel_test",
+    "task": "bar_position",
+    "n_pairs": 32,
+    "both_correct": 0.0
+  },
+  {
+    "condition": "baseline",
+    "split": "rel_test",
+    "task": "interval",
+    "n_pairs": 32,
+    "both_correct": 0.0
+  },
+  {
+    "condition": "baseline",
+    "split": "rel_test",
+    "task": "next",
+    "n_pairs": 32,
+    "both_correct": 0.34375
+  },
+  {
+    "condition": "baseline",
+    "split": "rel_test",
+    "task": "next_db",
+    "n_pairs": 32,
+    "both_correct": 0.78125
+  },
+  {
+    "condition": "baseline",
+    "split": "rel_test",
+    "task": "previous",
+    "n_pairs": 32,
+    "both_correct": 0.25
+  },
+  {
+    "condition": "baseline",
+    "split": "rel_test",
+    "task": "previous_db",
+    "n_pairs": 32,
+    "both_correct": 0.46875
+  },
+  {
+    "condition": "baseline",
+    "split": "rel_ood",
+    "task": "bar_position",
+    "n_pairs": 16,
+    "both_correct": 0.0
+  },
+  {
+    "condition": "baseline",
+    "split": "rel_ood",
+    "task": "interval",
+    "n_pairs": 16,
+    "both_correct": 0.0
+  },
+  {
+    "condition": "baseline",
+    "split": "rel_ood",
+    "task": "next",
+    "n_pairs": 16,
+    "both_correct": 0.5625
+  },
+  {
+    "condition": "baseline",
+    "split": "rel_ood",
+    "task": "next_db",
+    "n_pairs": 16,
+    "both_correct": 0.875
+  },
+  {
+    "condition": "baseline",
+    "split": "rel_ood",
+    "task": "previous",
+    "n_pairs": 16,
+    "both_correct": 0.1875
+  },
+  {
+    "condition": "baseline",
+    "split": "rel_ood",
+    "task": "previous_db",
+    "n_pairs": 16,
+    "both_correct": 0.625
+  },
+  {
+    "condition": "baseline",
+    "split": "rel_dense",
+    "task": "bar_position",
+    "n_pairs": 3,
+    "both_correct": 0.0
+  },
+  {
+    "condition": "baseline",
+    "split": "rel_dense",
+    "task": "interval",
+    "n_pairs": 3,
+    "both_correct": 0.0
+  },
+  {
+    "condition": "baseline",
+    "split": "rel_dense",
+    "task": "next",
+    "n_pairs": 3,
+    "both_correct": 0.6666666666666666
+  },
+  {
+    "condition": "baseline",
+    "split": "rel_dense",
+    "task": "next_db",
+    "n_pairs": 3,
+    "both_correct": 0.6666666666666666
+  },
+  {
+    "condition": "baseline",
+    "split": "rel_dense",
+    "task": "previous",
+    "n_pairs": 3,
+    "both_correct": 0.3333333333333333
+  },
+  {
+    "condition": "baseline",
+    "split": "rel_dense",
+    "task": "previous_db",
+    "n_pairs": 3,
+    "both_correct": 0.3333333333333333
+  },
+  {
+    "condition": "sparse256_init",
+    "split": "rel_val",
+    "task": "bar_position",
+    "n_pairs": 32,
+    "both_correct": 0.0
+  },
+  {
+    "condition": "sparse256_init",
+    "split": "rel_val",
+    "task": "interval",
+    "n_pairs": 32,
+    "both_correct": 0.0
+  },
+  {
+    "condition": "sparse256_init",
+    "split": "rel_val",
+    "task": "next",
+    "n_pairs": 32,
+    "both_correct": 0.25
+  },
+  {
+    "condition": "sparse256_init",
+    "split": "rel_val",
+    "task": "next_db",
+    "n_pairs": 32,
+    "both_correct": 0.5625
+  },
+  {
+    "condition": "sparse256_init",
+    "split": "rel_val",
+    "task": "previous",
+    "n_pairs": 32,
+    "both_correct": 0.28125
+  },
+  {
+    "condition": "sparse256_init",
+    "split": "rel_val",
+    "task": "previous_db",
+    "n_pairs": 32,
+    "both_correct": 0.6875
+  },
+  {
+    "condition": "sparse256_init",
+    "split": "rel_test",
+    "task": "bar_position",
+    "n_pairs": 32,
+    "both_correct": 0.0
+  },
+  {
+    "condition": "sparse256_init",
+    "split": "rel_test",
+    "task": "interval",
+    "n_pairs": 32,
+    "both_correct": 0.0
+  },
+  {
+    "condition": "sparse256_init",
+    "split": "rel_test",
+    "task": "next",
+    "n_pairs": 32,
+    "both_correct": 0.28125
+  },
+  {
+    "condition": "sparse256_init",
+    "split": "rel_test",
+    "task": "next_db",
+    "n_pairs": 32,
+    "both_correct": 0.75
+  },
+  {
+    "condition": "sparse256_init",
+    "split": "rel_test",
+    "task": "previous",
+    "n_pairs": 32,
+    "both_correct": 0.1875
+  },
+  {
+    "condition": "sparse256_init",
+    "split": "rel_test",
+    "task": "previous_db",
+    "n_pairs": 32,
+    "both_correct": 0.4375
+  },
+  {
+    "condition": "char",
+    "split": "rel_val",
+    "task": "bar_position",
+    "n_pairs": 32,
+    "both_correct": 0.03125
+  },
+  {
+    "condition": "char",
+    "split": "rel_val",
+    "task": "interval",
+    "n_pairs": 32,
+    "both_correct": 0.0
+  },
+  {
+    "condition": "char",
+    "split": "rel_val",
+    "task": "next",
+    "n_pairs": 32,
+    "both_correct": 0.21875
+  },
+  {
+    "condition": "char",
+    "split": "rel_val",
+    "task": "next_db",
+    "n_pairs": 32,
+    "both_correct": 0.6875
+  },
+  {
+    "condition": "char",
+    "split": "rel_val",
+    "task": "previous",
+    "n_pairs": 32,
+    "both_correct": 0.3125
+  },
+  {
+    "condition": "char",
+    "split": "rel_val",
+    "task": "previous_db",
+    "n_pairs": 32,
+    "both_correct": 0.53125
+  },
+  {
+    "condition": "char",
+    "split": "rel_test",
+    "task": "bar_position",
+    "n_pairs": 32,
+    "both_correct": 0.0
+  },
+  {
+    "condition": "char",
+    "split": "rel_test",
+    "task": "interval",
+    "n_pairs": 32,
+    "both_correct": 0.0
+  },
+  {
+    "condition": "char",
+    "split": "rel_test",
+    "task": "next",
+    "n_pairs": 32,
+    "both_correct": 0.25
+  },
+  {
+    "condition": "char",
+    "split": "rel_test",
+    "task": "next_db",
+    "n_pairs": 32,
+    "both_correct": 0.5
+  },
+  {
+    "condition": "char",
+    "split": "rel_test",
+    "task": "previous",
+    "n_pairs": 32,
+    "both_correct": 0.1875
+  },
+  {
+    "condition": "char",
+    "split": "rel_test",
+    "task": "previous_db",
+    "n_pairs": 32,
+    "both_correct": 0.34375
+  },
+  {
+    "condition": "char",
+    "split": "rel_ood",
+    "task": "bar_position",
+    "n_pairs": 16,
+    "both_correct": 0.0625
+  },
+  {
+    "condition": "char",
+    "split": "rel_ood",
+    "task": "interval",
+    "n_pairs": 16,
+    "both_correct": 0.0
+  },
+  {
+    "condition": "char",
+    "split": "rel_ood",
+    "task": "next",
+    "n_pairs": 16,
+    "both_correct": 0.3125
+  },
+  {
+    "condition": "char",
+    "split": "rel_ood",
+    "task": "next_db",
+    "n_pairs": 16,
+    "both_correct": 0.5625
+  },
+  {
+    "condition": "char",
+    "split": "rel_ood",
+    "task": "previous",
+    "n_pairs": 16,
+    "both_correct": 0.25
+  },
+  {
+    "condition": "char",
+    "split": "rel_ood",
+    "task": "previous_db",
+    "n_pairs": 16,
+    "both_correct": 0.3125
+  },
+  {
+    "condition": "role",
+    "split": "rel_val",
+    "task": "bar_position",
+    "n_pairs": 32,
+    "both_correct": 0.03125
+  },
+  {
+    "condition": "role",
+    "split": "rel_val",
+    "task": "interval",
+    "n_pairs": 32,
+    "both_correct": 0.0
+  },
+  {
+    "condition": "role",
+    "split": "rel_val",
+    "task": "next",
+    "n_pairs": 32,
+    "both_correct": 0.1875
+  },
+  {
+    "condition": "role",
+    "split": "rel_val",
+    "task": "next_db",
+    "n_pairs": 32,
+    "both_correct": 0.40625
+  },
+  {
+    "condition": "role",
+    "split": "rel_val",
+    "task": "previous",
+    "n_pairs": 32,
+    "both_correct": 0.09375
+  },
+  {
+    "condition": "role",
+    "split": "rel_val",
+    "task": "previous_db",
+    "n_pairs": 32,
+    "both_correct": 0.21875
+  },
+  {
+    "condition": "role",
+    "split": "rel_test",
+    "task": "bar_position",
+    "n_pairs": 32,
+    "both_correct": 0.0
+  },
+  {
+    "condition": "role",
+    "split": "rel_test",
+    "task": "interval",
+    "n_pairs": 32,
+    "both_correct": 0.0
+  },
+  {
+    "condition": "role",
+    "split": "rel_test",
+    "task": "next",
+    "n_pairs": 32,
+    "both_correct": 0.1875
+  },
+  {
+    "condition": "role",
+    "split": "rel_test",
+    "task": "next_db",
+    "n_pairs": 32,
+    "both_correct": 0.1875
+  },
+  {
+    "condition": "role",
+    "split": "rel_test",
+    "task": "previous",
+    "n_pairs": 32,
+    "both_correct": 0.0
+  },
+  {
+    "condition": "role",
+    "split": "rel_test",
+    "task": "previous_db",
+    "n_pairs": 32,
+    "both_correct": 0.1875
+  },
+  {
+    "condition": "role",
+    "split": "rel_ood",
+    "task": "bar_position",
+    "n_pairs": 16,
+    "both_correct": 0.0
+  },
+  {
+    "condition": "role",
+    "split": "rel_ood",
+    "task": "interval",
+    "n_pairs": 16,
+    "both_correct": 0.0
+  },
+  {
+    "condition": "role",
+    "split": "rel_ood",
+    "task": "next",
+    "n_pairs": 16,
+    "both_correct": 0.125
+  },
+  {
+    "condition": "role",
+    "split": "rel_ood",
+    "task": "next_db",
+    "n_pairs": 16,
+    "both_correct": 0.125
+  },
+  {
+    "condition": "role",
+    "split": "rel_ood",
+    "task": "previous",
+    "n_pairs": 16,
+    "both_correct": 0.25
+  },
+  {
+    "condition": "role",
+    "split": "rel_ood",
+    "task": "previous_db",
+    "n_pairs": 16,
+    "both_correct": 0.25
+  },
+  {
+    "condition": "complement512",
+    "split": "rel_val",
+    "task": "bar_position",
+    "n_pairs": 32,
+    "both_correct": 0.0
+  },
+  {
+    "condition": "complement512",
+    "split": "rel_val",
+    "task": "interval",
+    "n_pairs": 32,
+    "both_correct": 0.0
+  },
+  {
+    "condition": "complement512",
+    "split": "rel_val",
+    "task": "next",
+    "n_pairs": 32,
+    "both_correct": 0.375
+  },
+  {
+    "condition": "complement512",
+    "split": "rel_val",
+    "task": "next_db",
+    "n_pairs": 32,
+    "both_correct": 0.5625
+  },
+  {
+    "condition": "complement512",
+    "split": "rel_val",
+    "task": "previous",
+    "n_pairs": 32,
+    "both_correct": 0.15625
+  },
+  {
+    "condition": "complement512",
+    "split": "rel_val",
+    "task": "previous_db",
+    "n_pairs": 32,
+    "both_correct": 0.46875
+  },
+  {
+    "condition": "complement512",
+    "split": "rel_test",
+    "task": "bar_position",
+    "n_pairs": 32,
+    "both_correct": 0.0
+  },
+  {
+    "condition": "complement512",
+    "split": "rel_test",
+    "task": "interval",
+    "n_pairs": 32,
+    "both_correct": 0.0
+  },
+  {
+    "condition": "complement512",
+    "split": "rel_test",
+    "task": "next",
+    "n_pairs": 32,
+    "both_correct": 0.25
+  },
+  {
+    "condition": "complement512",
+    "split": "rel_test",
+    "task": "next_db",
+    "n_pairs": 32,
+    "both_correct": 0.53125
+  },
+  {
+    "condition": "complement512",
+    "split": "rel_test",
+    "task": "previous",
+    "n_pairs": 32,
+    "both_correct": 0.1875
+  },
+  {
+    "condition": "complement512",
+    "split": "rel_test",
+    "task": "previous_db",
+    "n_pairs": 32,
+    "both_correct": 0.34375
+  },
+  {
+    "condition": "complement512",
+    "split": "rel_ood",
+    "task": "bar_position",
+    "n_pairs": 16,
+    "both_correct": 0.0
+  },
+  {
+    "condition": "complement512",
+    "split": "rel_ood",
+    "task": "interval",
+    "n_pairs": 16,
+    "both_correct": 0.0
+  },
+  {
+    "condition": "complement512",
+    "split": "rel_ood",
+    "task": "next",
+    "n_pairs": 16,
+    "both_correct": 0.375
+  },
+  {
+    "condition": "complement512",
+    "split": "rel_ood",
+    "task": "next_db",
+    "n_pairs": 16,
+    "both_correct": 0.375
+  },
+  {
+    "condition": "complement512",
+    "split": "rel_ood",
+    "task": "previous",
+    "n_pairs": 16,
+    "both_correct": 0.25
+  },
+  {
+    "condition": "complement512",
+    "split": "rel_ood",
+    "task": "previous_db",
+    "n_pairs": 16,
+    "both_correct": 0.3125
+  }
+]

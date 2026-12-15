@@ -1,0 +1,87 @@
+[transformers] The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d
+Loading weights:   0%|          | 0/760 [00:00<?, ?it/s]Loading weights: 100%|██████████| 760/760 [00:00<00:00, 11827.30it/s]
+Loaded Qwen3_5ForConditionalGeneration, width=4096, frozen, device=cuda:0
+baseline val compare=1.000 list=0.989 point=1.000 scalar=1.000
+shared_k512_magnitude val compare=1.000 list=0.994 point=1.000 scalar=1.000
+role_k512_magnitude val compare=1.000 list=0.994 point=1.000 scalar=1.000
+shared_k256_magnitude val compare=1.000 list=0.989 point=0.958 scalar=1.000
+role_k256_magnitude val compare=1.000 list=0.958 point=1.000 scalar=1.000
+shared_k128_magnitude val compare=0.917 list=0.828 point=0.917 scalar=0.708
+role_k128_magnitude val compare=0.917 list=0.867 point=0.917 scalar=0.875
+baseline test compare=1.000 list=0.995 point=1.000 scalar=1.000
+shared_k512_magnitude test compare=1.000 list=0.995 point=1.000 scalar=1.000
+role_k512_magnitude test compare=1.000 list=0.992 point=1.000 scalar=1.000
+shared_k256_magnitude test compare=1.000 list=0.992 point=0.917 scalar=0.917
+role_k256_magnitude test compare=1.000 list=0.992 point=0.958 scalar=1.000
+shared_k128_magnitude test compare=0.792 list=0.866 point=0.958 scalar=0.708
+role_k128_magnitude test compare=0.833 list=0.948 point=0.917 scalar=0.792
+baseline extrapolation compare=1.000 list=1.000 point=0.917 scalar=1.000
+shared_k512_magnitude extrapolation compare=1.000 list=1.000 point=1.000 scalar=1.000
+role_k512_magnitude extrapolation compare=1.000 list=1.000 point=1.000 scalar=1.000
+shared_k256_magnitude extrapolation compare=1.000 list=0.996 point=0.958 scalar=1.000
+role_k256_magnitude extrapolation compare=1.000 list=0.996 point=0.958 scalar=1.000
+shared_k128_magnitude extrapolation compare=0.792 list=0.923 point=1.000 scalar=0.958
+role_k128_magnitude extrapolation compare=0.958 list=0.988 point=1.000 scalar=0.958
+baseline dense list=0.999 point=1.000
+shared_k512_magnitude dense list=1.000 point=1.000
+role_k512_magnitude dense list=1.000 point=1.000
+shared_k256_magnitude dense list=0.913 point=0.917
+role_k256_magnitude dense list=0.909 point=0.917
+shared_k128_magnitude dense list=0.492 point=0.750
+role_k128_magnitude dense list=0.575 point=0.750
+baseline rel_val bar_position=0.047 interval=0.078 next=0.625 next_db=0.688 previous=0.547 previous_db=0.781
+baseline rel_test bar_position=0.406 interval=0.000 next=0.516 next_db=0.891 previous=0.500 previous_db=0.578
+baseline rel_ood bar_position=0.250 interval=0.000 next=0.719 next_db=0.938 previous=0.469 previous_db=0.750
+baseline rel_dense bar_position=0.167 interval=0.000 next=0.833 next_db=0.833 previous=0.500 previous_db=0.500
+sparse256_init rel_val bar_position=0.062 interval=0.047 next=0.500 next_db=0.594 previous=0.531 previous_db=0.797
+sparse256_init rel_test bar_position=0.406 interval=0.000 next=0.484 next_db=0.859 previous=0.406 previous_db=0.562
+char 20 0.7786111235618591
+char 40 0.47916021943092346
+char 60 0.9442107081413269
+char 80 0.8002974390983582
+char 100 0.03868401050567627
+char 120 1.1027507781982422
+char 140 0.698990523815155
+char 160 0.10490119457244873
+char val compare=0.958 list=0.885 point=0.833 scalar=0.958
+char rel_val bar_position=0.141 interval=0.047 next=0.516 next_db=0.719 previous=0.516 previous_db=0.641
+char test compare=1.000 list=0.746 point=0.833 scalar=0.750
+char extrapolation compare=1.000 list=0.844 point=0.875 scalar=0.750
+char rel_test bar_position=0.406 interval=0.000 next=0.453 next_db=0.656 previous=0.469 previous_db=0.500
+char rel_ood bar_position=0.312 interval=0.000 next=0.531 next_db=0.719 previous=0.594 previous_db=0.562
+role 20 0.1492265909910202
+role 40 0.9463596343994141
+role 60 1.2803735733032227
+role 80 0.5511651635169983
+role 100 0.9092807769775391
+role 120 0.9928150177001953
+role 140 0.9166253209114075
+role 160 0.12985080480575562
+role val compare=0.708 list=0.687 point=0.542 scalar=0.750
+role rel_val bar_position=0.094 interval=0.062 next=0.469 next_db=0.578 previous=0.328 previous_db=0.359
+role test compare=0.583 list=0.572 point=0.583 scalar=0.583
+role extrapolation compare=0.625 list=0.624 point=0.500 scalar=0.667
+role rel_test bar_position=0.375 interval=0.000 next=0.375 next_db=0.438 previous=0.172 previous_db=0.297
+role rel_ood bar_position=0.250 interval=0.000 next=0.406 next_db=0.312 previous=0.469 previous_db=0.375
+complement512 20 0.6285484433174133
+complement512 40 0.0505150742828846
+complement512 60 1.4696248769760132
+complement512 80 0.3654077351093292
+complement512 100 0.06174324080348015
+complement512 120 1.1372634172439575
+complement512 140 0.10442277044057846
+complement512 160 0.04773743823170662
+complement512 val compare=1.000 list=0.584 point=0.750 scalar=0.667
+complement512 rel_val bar_position=0.125 interval=0.016 next=0.531 next_db=0.656 previous=0.359 previous_db=0.625
+complement512 test compare=1.000 list=0.571 point=0.542 scalar=0.625
+complement512 extrapolation compare=0.875 list=0.625 point=0.708 scalar=0.500
+complement512 rel_test bar_position=0.422 interval=0.000 next=0.453 next_db=0.672 previous=0.406 previous_db=0.453
+complement512 rel_ood bar_position=0.219 interval=0.031 next=0.594 next_db=0.469 previous=0.531 previous_db=0.531
+sparse256 20 0.44784969091415405
+sparse256 40 0.008567433804273605
+sparse256 60 1.2341985702514648
+sparse256 80 0.692075788974762
+sparse256 100 0.028163131326436996
+sparse256 120 1.103801965713501
+sparse256 140 0.00945643987506628
+sparse256 160 0.04154204949736595

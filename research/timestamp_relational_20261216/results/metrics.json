@@ -1,0 +1,3184 @@
+[
+  {
+    "task_primary": {
+      "compare": 1.0,
+      "list": 0.9894179894179894,
+      "point": 1.0,
+      "scalar": 1.0
+    },
+    "task_metrics": {
+      "compare": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0
+      },
+      "list": {
+        "valid": 1.0,
+        "exact": 0.9166666666666666,
+        "recoverable_exact": 0.9166666666666666,
+        "strict_f0": 0.9894179894179894,
+        "strict_f20": 0.9894179894179894,
+        "strict_f50": 0.9894179894179894,
+        "strict_f70": 0.9894179894179894,
+        "recoverable_f50": 0.9894179894179894,
+        "pred_count": 3.4166666666666665,
+        "ref_count": 3.4166666666666665
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0,
+        "mae_ms": 0.0,
+        "within20": 1.0,
+        "within50": 1.0,
+        "within70": 1.0
+      },
+      "scalar": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0,
+        "mae_ms": 0.0,
+        "within20": 1.0,
+        "within50": 1.0,
+        "within70": 1.0
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 103.57291666666667,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "baseline",
+    "split": "val",
+    "seconds": 15.903,
+    "n": 96,
+    "peak_allocated_gib": 17.862
+  },
+  {
+    "task_primary": {
+      "compare": 1.0,
+      "list": 0.9940476190476191,
+      "point": 1.0,
+      "scalar": 1.0
+    },
+    "task_metrics": {
+      "compare": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0
+      },
+      "list": {
+        "valid": 1.0,
+        "exact": 0.9583333333333334,
+        "recoverable_exact": 0.9583333333333334,
+        "strict_f0": 0.9940476190476191,
+        "strict_f20": 0.9940476190476191,
+        "strict_f50": 0.9940476190476191,
+        "strict_f70": 0.9940476190476191,
+        "recoverable_f50": 0.9940476190476191,
+        "pred_count": 3.375,
+        "ref_count": 3.4166666666666665
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0,
+        "mae_ms": 0.0,
+        "within20": 1.0,
+        "within50": 1.0,
+        "within70": 1.0
+      },
+      "scalar": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0,
+        "mae_ms": 0.0,
+        "within20": 1.0,
+        "within50": 1.0,
+        "within70": 1.0
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 103.57291666666667,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "shared_k512_magnitude",
+    "split": "val",
+    "seconds": 15.401,
+    "n": 96,
+    "peak_allocated_gib": 17.862
+  },
+  {
+    "task_primary": {
+      "compare": 1.0,
+      "list": 0.9940476190476191,
+      "point": 1.0,
+      "scalar": 1.0
+    },
+    "task_metrics": {
+      "compare": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0
+      },
+      "list": {
+        "valid": 1.0,
+        "exact": 0.9583333333333334,
+        "recoverable_exact": 0.9583333333333334,
+        "strict_f0": 0.9940476190476191,
+        "strict_f20": 0.9940476190476191,
+        "strict_f50": 0.9940476190476191,
+        "strict_f70": 0.9940476190476191,
+        "recoverable_f50": 0.9940476190476191,
+        "pred_count": 3.375,
+        "ref_count": 3.4166666666666665
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0,
+        "mae_ms": 0.0,
+        "within20": 1.0,
+        "within50": 1.0,
+        "within70": 1.0
+      },
+      "scalar": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0,
+        "mae_ms": 0.0,
+        "within20": 1.0,
+        "within50": 1.0,
+        "within70": 1.0
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 103.57291666666667,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "role_k512_magnitude",
+    "split": "val",
+    "seconds": 15.495,
+    "n": 96,
+    "peak_allocated_gib": 17.862
+  },
+  {
+    "task_primary": {
+      "compare": 1.0,
+      "list": 0.9894179894179894,
+      "point": 0.9583333333333334,
+      "scalar": 1.0
+    },
+    "task_metrics": {
+      "compare": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0
+      },
+      "list": {
+        "valid": 1.0,
+        "exact": 0.9166666666666666,
+        "recoverable_exact": 0.9166666666666666,
+        "strict_f0": 0.9894179894179894,
+        "strict_f20": 0.9894179894179894,
+        "strict_f50": 0.9894179894179894,
+        "strict_f70": 0.9894179894179894,
+        "recoverable_f50": 0.9894179894179894,
+        "pred_count": 3.4166666666666665,
+        "ref_count": 3.4166666666666665
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 0.9583333333333334,
+        "recoverable_exact": 0.9583333333333334,
+        "mae_ms": 416.6666666666667,
+        "within20": 0.9583333333333334,
+        "within50": 0.9583333333333334,
+        "within70": 0.9583333333333334
+      },
+      "scalar": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0,
+        "mae_ms": 0.0,
+        "within20": 1.0,
+        "within50": 1.0,
+        "within70": 1.0
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 103.57291666666667,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "shared_k256_magnitude",
+    "split": "val",
+    "seconds": 15.677,
+    "n": 96,
+    "peak_allocated_gib": 17.862
+  },
+  {
+    "task_primary": {
+      "compare": 1.0,
+      "list": 0.9580026455026456,
+      "point": 1.0,
+      "scalar": 1.0
+    },
+    "task_metrics": {
+      "compare": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0
+      },
+      "list": {
+        "valid": 1.0,
+        "exact": 0.7916666666666666,
+        "recoverable_exact": 0.7916666666666666,
+        "strict_f0": 0.9580026455026456,
+        "strict_f20": 0.9580026455026456,
+        "strict_f50": 0.9580026455026456,
+        "strict_f70": 0.9580026455026456,
+        "recoverable_f50": 0.9580026455026456,
+        "pred_count": 3.4166666666666665,
+        "ref_count": 3.4166666666666665
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0,
+        "mae_ms": 0.0,
+        "within20": 1.0,
+        "within50": 1.0,
+        "within70": 1.0
+      },
+      "scalar": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0,
+        "mae_ms": 0.0,
+        "within20": 1.0,
+        "within50": 1.0,
+        "within70": 1.0
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 103.57291666666667,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "role_k256_magnitude",
+    "split": "val",
+    "seconds": 15.924,
+    "n": 96,
+    "peak_allocated_gib": 17.862
+  },
+  {
+    "task_primary": {
+      "compare": 0.9166666666666666,
+      "list": 0.828207671957672,
+      "point": 0.9166666666666666,
+      "scalar": 0.7083333333333334
+    },
+    "task_metrics": {
+      "compare": {
+        "valid": 1.0,
+        "exact": 0.9166666666666666,
+        "recoverable_exact": 0.9166666666666666
+      },
+      "list": {
+        "valid": 0.9583333333333334,
+        "exact": 0.5833333333333334,
+        "recoverable_exact": 0.5833333333333334,
+        "strict_f0": 0.828207671957672,
+        "strict_f20": 0.828207671957672,
+        "strict_f50": 0.828207671957672,
+        "strict_f70": 0.828207671957672,
+        "recoverable_f50": 0.859457671957672,
+        "pred_count": 3.5,
+        "ref_count": 3.4166666666666665
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 0.9166666666666666,
+        "recoverable_exact": 0.9166666666666666,
+        "mae_ms": 1250.0,
+        "within20": 0.9166666666666666,
+        "within50": 0.9166666666666666,
+        "within70": 0.9166666666666666
+      },
+      "scalar": {
+        "valid": 1.0,
+        "exact": 0.7083333333333334,
+        "recoverable_exact": 0.7083333333333334,
+        "mae_ms": 13583.333333333334,
+        "within20": 0.7083333333333334,
+        "within50": 0.7083333333333334,
+        "within70": 0.7083333333333334
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 0.9895833333333334,
+    "mean_input_positions": 103.57291666666667,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "shared_k128_magnitude",
+    "split": "val",
+    "seconds": 16.117,
+    "n": 96,
+    "peak_allocated_gib": 17.862
+  },
+  {
+    "task_primary": {
+      "compare": 0.9166666666666666,
+      "list": 0.8667658730158729,
+      "point": 0.9166666666666666,
+      "scalar": 0.875
+    },
+    "task_metrics": {
+      "compare": {
+        "valid": 1.0,
+        "exact": 0.9166666666666666,
+        "recoverable_exact": 0.9166666666666666
+      },
+      "list": {
+        "valid": 1.0,
+        "exact": 0.7083333333333334,
+        "recoverable_exact": 0.7083333333333334,
+        "strict_f0": 0.8667658730158729,
+        "strict_f20": 0.8667658730158729,
+        "strict_f50": 0.8667658730158729,
+        "strict_f70": 0.8667658730158729,
+        "recoverable_f50": 0.8667658730158729,
+        "pred_count": 3.5416666666666665,
+        "ref_count": 3.4166666666666665
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 0.9166666666666666,
+        "recoverable_exact": 0.9166666666666666,
+        "mae_ms": 1250.0,
+        "within20": 0.9166666666666666,
+        "within50": 0.9166666666666666,
+        "within70": 0.9166666666666666
+      },
+      "scalar": {
+        "valid": 1.0,
+        "exact": 0.875,
+        "recoverable_exact": 0.875,
+        "mae_ms": 2916.6666666666665,
+        "within20": 0.875,
+        "within50": 0.875,
+        "within70": 0.875
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 103.57291666666667,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "role_k128_magnitude",
+    "split": "val",
+    "seconds": 16.381,
+    "n": 96,
+    "peak_allocated_gib": 17.862
+  },
+  {
+    "task_primary": {
+      "compare": 1.0,
+      "list": 0.9953703703703703,
+      "point": 1.0,
+      "scalar": 1.0
+    },
+    "task_metrics": {
+      "compare": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0
+      },
+      "list": {
+        "valid": 1.0,
+        "exact": 0.9583333333333334,
+        "recoverable_exact": 0.9583333333333334,
+        "strict_f0": 0.9953703703703703,
+        "strict_f20": 0.9953703703703703,
+        "strict_f50": 0.9953703703703703,
+        "strict_f70": 0.9953703703703703,
+        "recoverable_f50": 0.9953703703703703,
+        "pred_count": 3.3333333333333335,
+        "ref_count": 3.375
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0,
+        "mae_ms": 0.0,
+        "within20": 1.0,
+        "within50": 1.0,
+        "within70": 1.0
+      },
+      "scalar": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0,
+        "mae_ms": 0.0,
+        "within20": 1.0,
+        "within50": 1.0,
+        "within70": 1.0
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 106.40625,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "baseline",
+    "split": "test",
+    "seconds": 15.863,
+    "n": 96,
+    "peak_allocated_gib": 17.862
+  },
+  {
+    "task_primary": {
+      "compare": 1.0,
+      "list": 0.9953703703703703,
+      "point": 1.0,
+      "scalar": 1.0
+    },
+    "task_metrics": {
+      "compare": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0
+      },
+      "list": {
+        "valid": 1.0,
+        "exact": 0.9583333333333334,
+        "recoverable_exact": 0.9583333333333334,
+        "strict_f0": 0.9953703703703703,
+        "strict_f20": 0.9953703703703703,
+        "strict_f50": 0.9953703703703703,
+        "strict_f70": 0.9953703703703703,
+        "recoverable_f50": 0.9953703703703703,
+        "pred_count": 3.4166666666666665,
+        "ref_count": 3.375
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0,
+        "mae_ms": 0.0,
+        "within20": 1.0,
+        "within50": 1.0,
+        "within70": 1.0
+      },
+      "scalar": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0,
+        "mae_ms": 0.0,
+        "within20": 1.0,
+        "within50": 1.0,
+        "within70": 1.0
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 106.40625,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "shared_k512_magnitude",
+    "split": "test",
+    "seconds": 16.159,
+    "n": 96,
+    "peak_allocated_gib": 17.862
+  },
+  {
+    "task_primary": {
+      "compare": 1.0,
+      "list": 0.9915824915824917,
+      "point": 1.0,
+      "scalar": 1.0
+    },
+    "task_metrics": {
+      "compare": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0
+      },
+      "list": {
+        "valid": 1.0,
+        "exact": 0.9166666666666666,
+        "recoverable_exact": 0.9166666666666666,
+        "strict_f0": 0.9915824915824917,
+        "strict_f20": 0.9915824915824917,
+        "strict_f50": 0.9915824915824917,
+        "strict_f70": 0.9915824915824917,
+        "recoverable_f50": 0.9915824915824917,
+        "pred_count": 3.4583333333333335,
+        "ref_count": 3.375
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0,
+        "mae_ms": 0.0,
+        "within20": 1.0,
+        "within50": 1.0,
+        "within70": 1.0
+      },
+      "scalar": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0,
+        "mae_ms": 0.0,
+        "within20": 1.0,
+        "within50": 1.0,
+        "within70": 1.0
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 106.40625,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "role_k512_magnitude",
+    "split": "test",
+    "seconds": 16.383,
+    "n": 96,
+    "peak_allocated_gib": 17.862
+  },
+  {
+    "task_primary": {
+      "compare": 1.0,
+      "list": 0.9915824915824917,
+      "point": 0.9166666666666666,
+      "scalar": 0.9166666666666666
+    },
+    "task_metrics": {
+      "compare": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0
+      },
+      "list": {
+        "valid": 1.0,
+        "exact": 0.9166666666666666,
+        "recoverable_exact": 0.9166666666666666,
+        "strict_f0": 0.9915824915824917,
+        "strict_f20": 0.9915824915824917,
+        "strict_f50": 0.9915824915824917,
+        "strict_f70": 0.9915824915824917,
+        "recoverable_f50": 0.9915824915824917,
+        "pred_count": 3.4583333333333335,
+        "ref_count": 3.375
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 0.9166666666666666,
+        "recoverable_exact": 0.9166666666666666,
+        "mae_ms": 583.3333333333334,
+        "within20": 0.9166666666666666,
+        "within50": 0.9166666666666666,
+        "within70": 0.9166666666666666
+      },
+      "scalar": {
+        "valid": 1.0,
+        "exact": 0.9166666666666666,
+        "recoverable_exact": 0.9166666666666666,
+        "mae_ms": 833.3333333333334,
+        "within20": 0.9166666666666666,
+        "within50": 0.9166666666666666,
+        "within70": 0.9166666666666666
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 106.40625,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "shared_k256_magnitude",
+    "split": "test",
+    "seconds": 16.395,
+    "n": 96,
+    "peak_allocated_gib": 17.862
+  },
+  {
+    "task_primary": {
+      "compare": 1.0,
+      "list": 0.9915824915824917,
+      "point": 0.9583333333333334,
+      "scalar": 1.0
+    },
+    "task_metrics": {
+      "compare": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0
+      },
+      "list": {
+        "valid": 1.0,
+        "exact": 0.9166666666666666,
+        "recoverable_exact": 0.9166666666666666,
+        "strict_f0": 0.9915824915824917,
+        "strict_f20": 0.9915824915824917,
+        "strict_f50": 0.9915824915824917,
+        "strict_f70": 0.9915824915824917,
+        "recoverable_f50": 0.9915824915824917,
+        "pred_count": 3.4583333333333335,
+        "ref_count": 3.375
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 0.9583333333333334,
+        "recoverable_exact": 0.9583333333333334,
+        "mae_ms": 166.66666666666666,
+        "within20": 0.9583333333333334,
+        "within50": 0.9583333333333334,
+        "within70": 0.9583333333333334
+      },
+      "scalar": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0,
+        "mae_ms": 0.0,
+        "within20": 1.0,
+        "within50": 1.0,
+        "within70": 1.0
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 106.40625,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "role_k256_magnitude",
+    "split": "test",
+    "seconds": 16.364,
+    "n": 96,
+    "peak_allocated_gib": 17.862
+  },
+  {
+    "task_primary": {
+      "compare": 0.7916666666666666,
+      "list": 0.8656385281385282,
+      "point": 0.9583333333333334,
+      "scalar": 0.7083333333333334
+    },
+    "task_metrics": {
+      "compare": {
+        "valid": 1.0,
+        "exact": 0.7916666666666666,
+        "recoverable_exact": 0.7916666666666666
+      },
+      "list": {
+        "valid": 0.9166666666666666,
+        "exact": 0.7083333333333334,
+        "recoverable_exact": 0.7083333333333334,
+        "strict_f0": 0.8656385281385282,
+        "strict_f20": 0.8656385281385282,
+        "strict_f50": 0.8656385281385282,
+        "strict_f70": 0.8656385281385282,
+        "recoverable_f50": 0.9142496392496393,
+        "pred_count": 3.4166666666666665,
+        "ref_count": 3.375
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 0.9583333333333334,
+        "recoverable_exact": 0.9583333333333334,
+        "mae_ms": 416.6666666666667,
+        "within20": 0.9583333333333334,
+        "within50": 0.9583333333333334,
+        "within70": 0.9583333333333334
+      },
+      "scalar": {
+        "valid": 1.0,
+        "exact": 0.7083333333333334,
+        "recoverable_exact": 0.7083333333333334,
+        "mae_ms": 8666.666666666666,
+        "within20": 0.7083333333333334,
+        "within50": 0.7083333333333334,
+        "within70": 0.7083333333333334
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 0.9791666666666666,
+    "mean_input_positions": 106.40625,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "shared_k128_magnitude",
+    "split": "test",
+    "seconds": 16.641,
+    "n": 96,
+    "peak_allocated_gib": 17.862
+  },
+  {
+    "task_primary": {
+      "compare": 0.8333333333333334,
+      "list": 0.9481301106301107,
+      "point": 0.9166666666666666,
+      "scalar": 0.7916666666666666
+    },
+    "task_metrics": {
+      "compare": {
+        "valid": 1.0,
+        "exact": 0.8333333333333334,
+        "recoverable_exact": 0.8333333333333334
+      },
+      "list": {
+        "valid": 1.0,
+        "exact": 0.7916666666666666,
+        "recoverable_exact": 0.7916666666666666,
+        "strict_f0": 0.9481301106301107,
+        "strict_f20": 0.9481301106301107,
+        "strict_f50": 0.9481301106301107,
+        "strict_f70": 0.9481301106301107,
+        "recoverable_f50": 0.9481301106301107,
+        "pred_count": 3.4166666666666665,
+        "ref_count": 3.375
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 0.9166666666666666,
+        "recoverable_exact": 0.9166666666666666,
+        "mae_ms": 500.0,
+        "within20": 0.9166666666666666,
+        "within50": 0.9166666666666666,
+        "within70": 0.9166666666666666
+      },
+      "scalar": {
+        "valid": 1.0,
+        "exact": 0.7916666666666666,
+        "recoverable_exact": 0.7916666666666666,
+        "mae_ms": 7166.666666666667,
+        "within20": 0.7916666666666666,
+        "within50": 0.7916666666666666,
+        "within70": 0.7916666666666666
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 106.40625,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "role_k128_magnitude",
+    "split": "test",
+    "seconds": 16.4,
+    "n": 96,
+    "peak_allocated_gib": 17.862
+  },
+  {
+    "task_primary": {
+      "compare": 1.0,
+      "list": 1.0,
+      "point": 0.9166666666666666,
+      "scalar": 1.0
+    },
+    "task_metrics": {
+      "compare": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0
+      },
+      "list": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0,
+        "strict_f0": 1.0,
+        "strict_f20": 1.0,
+        "strict_f50": 1.0,
+        "strict_f70": 1.0,
+        "recoverable_f50": 1.0,
+        "pred_count": 3.6666666666666665,
+        "ref_count": 3.6666666666666665
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 0.9166666666666666,
+        "recoverable_exact": 0.9166666666666666,
+        "mae_ms": 821.6666666666666,
+        "within20": 0.9166666666666666,
+        "within50": 0.9166666666666666,
+        "within70": 0.9166666666666666
+      },
+      "scalar": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0,
+        "mae_ms": 0.0,
+        "within20": 1.0,
+        "within50": 1.0,
+        "within70": 1.0
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 107.41666666666667,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "baseline",
+    "split": "extrapolation",
+    "seconds": 16.473,
+    "n": 96,
+    "peak_allocated_gib": 17.862
+  },
+  {
+    "task_primary": {
+      "compare": 1.0,
+      "list": 1.0,
+      "point": 1.0,
+      "scalar": 1.0
+    },
+    "task_metrics": {
+      "compare": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0
+      },
+      "list": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0,
+        "strict_f0": 1.0,
+        "strict_f20": 1.0,
+        "strict_f50": 1.0,
+        "strict_f70": 1.0,
+        "recoverable_f50": 1.0,
+        "pred_count": 3.6666666666666665,
+        "ref_count": 3.6666666666666665
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0,
+        "mae_ms": 0.0,
+        "within20": 1.0,
+        "within50": 1.0,
+        "within70": 1.0
+      },
+      "scalar": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0,
+        "mae_ms": 0.0,
+        "within20": 1.0,
+        "within50": 1.0,
+        "within70": 1.0
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 107.41666666666667,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "shared_k512_magnitude",
+    "split": "extrapolation",
+    "seconds": 16.251,
+    "n": 96,
+    "peak_allocated_gib": 17.862
+  },
+  {
+    "task_primary": {
+      "compare": 1.0,
+      "list": 1.0,
+      "point": 1.0,
+      "scalar": 1.0
+    },
+    "task_metrics": {
+      "compare": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0
+      },
+      "list": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0,
+        "strict_f0": 1.0,
+        "strict_f20": 1.0,
+        "strict_f50": 1.0,
+        "strict_f70": 1.0,
+        "recoverable_f50": 1.0,
+        "pred_count": 3.6666666666666665,
+        "ref_count": 3.6666666666666665
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0,
+        "mae_ms": 0.0,
+        "within20": 1.0,
+        "within50": 1.0,
+        "within70": 1.0
+      },
+      "scalar": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0,
+        "mae_ms": 0.0,
+        "within20": 1.0,
+        "within50": 1.0,
+        "within70": 1.0
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 107.41666666666667,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "role_k512_magnitude",
+    "split": "extrapolation",
+    "seconds": 16.252,
+    "n": 96,
+    "peak_allocated_gib": 17.862
+  },
+  {
+    "task_primary": {
+      "compare": 1.0,
+      "list": 0.9962121212121212,
+      "point": 0.9583333333333334,
+      "scalar": 1.0
+    },
+    "task_metrics": {
+      "compare": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0
+      },
+      "list": {
+        "valid": 1.0,
+        "exact": 0.9583333333333334,
+        "recoverable_exact": 0.9583333333333334,
+        "strict_f0": 0.9962121212121212,
+        "strict_f20": 0.9962121212121212,
+        "strict_f50": 0.9962121212121212,
+        "strict_f70": 0.9962121212121212,
+        "recoverable_f50": 0.9962121212121212,
+        "pred_count": 3.7083333333333335,
+        "ref_count": 3.6666666666666665
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 0.9583333333333334,
+        "recoverable_exact": 0.9583333333333334,
+        "mae_ms": 0.8333333333331675,
+        "within20": 1.0,
+        "within50": 1.0,
+        "within70": 1.0
+      },
+      "scalar": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0,
+        "mae_ms": 0.0,
+        "within20": 1.0,
+        "within50": 1.0,
+        "within70": 1.0
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 107.41666666666667,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "shared_k256_magnitude",
+    "split": "extrapolation",
+    "seconds": 16.563,
+    "n": 96,
+    "peak_allocated_gib": 17.862
+  },
+  {
+    "task_primary": {
+      "compare": 1.0,
+      "list": 0.9962121212121212,
+      "point": 0.9583333333333334,
+      "scalar": 1.0
+    },
+    "task_metrics": {
+      "compare": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0
+      },
+      "list": {
+        "valid": 1.0,
+        "exact": 0.9583333333333334,
+        "recoverable_exact": 0.9583333333333334,
+        "strict_f0": 0.9962121212121212,
+        "strict_f20": 0.9962121212121212,
+        "strict_f50": 0.9962121212121212,
+        "strict_f70": 0.9962121212121212,
+        "recoverable_f50": 0.9962121212121212,
+        "pred_count": 3.7083333333333335,
+        "ref_count": 3.6666666666666665
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 0.9583333333333334,
+        "recoverable_exact": 0.9583333333333334,
+        "mae_ms": 0.8333333333331675,
+        "within20": 1.0,
+        "within50": 1.0,
+        "within70": 1.0
+      },
+      "scalar": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0,
+        "mae_ms": 0.0,
+        "within20": 1.0,
+        "within50": 1.0,
+        "within70": 1.0
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 107.41666666666667,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "role_k256_magnitude",
+    "split": "extrapolation",
+    "seconds": 16.513,
+    "n": 96,
+    "peak_allocated_gib": 17.862
+  },
+  {
+    "task_primary": {
+      "compare": 0.7916666666666666,
+      "list": 0.9227272727272727,
+      "point": 1.0,
+      "scalar": 0.9583333333333334
+    },
+    "task_metrics": {
+      "compare": {
+        "valid": 1.0,
+        "exact": 0.7916666666666666,
+        "recoverable_exact": 0.7916666666666666
+      },
+      "list": {
+        "valid": 1.0,
+        "exact": 0.7916666666666666,
+        "recoverable_exact": 0.7916666666666666,
+        "strict_f0": 0.9151515151515152,
+        "strict_f20": 0.9151515151515152,
+        "strict_f50": 0.9227272727272727,
+        "strict_f70": 0.937878787878788,
+        "recoverable_f50": 0.9227272727272727,
+        "pred_count": 3.7083333333333335,
+        "ref_count": 3.6666666666666665
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0,
+        "mae_ms": 0.0,
+        "within20": 1.0,
+        "within50": 1.0,
+        "within70": 1.0
+      },
+      "scalar": {
+        "valid": 1.0,
+        "exact": 0.9583333333333334,
+        "recoverable_exact": 0.9583333333333334,
+        "mae_ms": 83.33333333333333,
+        "within20": 0.9583333333333334,
+        "within50": 0.9583333333333334,
+        "within70": 0.9583333333333334
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 107.41666666666667,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "shared_k128_magnitude",
+    "split": "extrapolation",
+    "seconds": 16.363,
+    "n": 96,
+    "peak_allocated_gib": 17.862
+  },
+  {
+    "task_primary": {
+      "compare": 0.9583333333333334,
+      "list": 0.9878787878787879,
+      "point": 1.0,
+      "scalar": 0.9583333333333334
+    },
+    "task_metrics": {
+      "compare": {
+        "valid": 1.0,
+        "exact": 0.9583333333333334,
+        "recoverable_exact": 0.9583333333333334
+      },
+      "list": {
+        "valid": 1.0,
+        "exact": 0.9166666666666666,
+        "recoverable_exact": 0.9166666666666666,
+        "strict_f0": 0.9878787878787879,
+        "strict_f20": 0.9878787878787879,
+        "strict_f50": 0.9878787878787879,
+        "strict_f70": 0.9878787878787879,
+        "recoverable_f50": 0.9878787878787879,
+        "pred_count": 3.7083333333333335,
+        "ref_count": 3.6666666666666665
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0,
+        "mae_ms": 0.0,
+        "within20": 1.0,
+        "within50": 1.0,
+        "within70": 1.0
+      },
+      "scalar": {
+        "valid": 1.0,
+        "exact": 0.9583333333333334,
+        "recoverable_exact": 0.9583333333333334,
+        "mae_ms": 83.33333333333333,
+        "within20": 0.9583333333333334,
+        "within50": 0.9583333333333334,
+        "within70": 0.9583333333333334
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 107.41666666666667,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "role_k128_magnitude",
+    "split": "extrapolation",
+    "seconds": 16.498,
+    "n": 96,
+    "peak_allocated_gib": 17.862
+  },
+  {
+    "task_primary": {
+      "list": 0.998611111111111,
+      "point": 1.0
+    },
+    "task_metrics": {
+      "list": {
+        "valid": 1.0,
+        "exact": 0.9166666666666666,
+        "recoverable_exact": 0.9166666666666666,
+        "strict_f0": 0.998611111111111,
+        "strict_f20": 0.998611111111111,
+        "strict_f50": 0.998611111111111,
+        "strict_f70": 0.998611111111111,
+        "recoverable_f50": 0.998611111111111,
+        "pred_count": 32.5,
+        "ref_count": 32.5
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0,
+        "mae_ms": 0.0,
+        "within20": 1.0,
+        "within50": 1.0,
+        "within70": 1.0
+      }
+    },
+    "by_duration": {
+      "5.0": {
+        "point": 1.0,
+        "list": 1.0
+      },
+      "10.0": {
+        "point": 1.0,
+        "list": 1.0
+      },
+      "20.0": {
+        "point": 1.0,
+        "list": 1.0
+      },
+      "30.0": {
+        "point": 1.0,
+        "list": 0.9944444444444445
+      }
+    },
+    "strict_valid": 1.0,
+    "mean_input_positions": 6140.75,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "baseline",
+    "split": "dense",
+    "seconds": 134.785,
+    "n": 24,
+    "peak_allocated_gib": 20.381
+  },
+  {
+    "task_primary": {
+      "list": 1.0,
+      "point": 1.0
+    },
+    "task_metrics": {
+      "list": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0,
+        "strict_f0": 1.0,
+        "strict_f20": 1.0,
+        "strict_f50": 1.0,
+        "strict_f70": 1.0,
+        "recoverable_f50": 1.0,
+        "pred_count": 32.5,
+        "ref_count": 32.5
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0,
+        "mae_ms": 0.0,
+        "within20": 1.0,
+        "within50": 1.0,
+        "within70": 1.0
+      }
+    },
+    "by_duration": {
+      "5.0": {
+        "point": 1.0,
+        "list": 1.0
+      },
+      "10.0": {
+        "point": 1.0,
+        "list": 1.0
+      },
+      "20.0": {
+        "point": 1.0,
+        "list": 1.0
+      },
+      "30.0": {
+        "point": 1.0,
+        "list": 1.0
+      }
+    },
+    "strict_valid": 1.0,
+    "mean_input_positions": 6140.75,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "shared_k512_magnitude",
+    "split": "dense",
+    "seconds": 134.196,
+    "n": 24,
+    "peak_allocated_gib": 20.381
+  },
+  {
+    "task_primary": {
+      "list": 1.0,
+      "point": 1.0
+    },
+    "task_metrics": {
+      "list": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0,
+        "strict_f0": 1.0,
+        "strict_f20": 1.0,
+        "strict_f50": 1.0,
+        "strict_f70": 1.0,
+        "recoverable_f50": 1.0,
+        "pred_count": 32.5,
+        "ref_count": 32.5
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0,
+        "mae_ms": 0.0,
+        "within20": 1.0,
+        "within50": 1.0,
+        "within70": 1.0
+      }
+    },
+    "by_duration": {
+      "5.0": {
+        "point": 1.0,
+        "list": 1.0
+      },
+      "10.0": {
+        "point": 1.0,
+        "list": 1.0
+      },
+      "20.0": {
+        "point": 1.0,
+        "list": 1.0
+      },
+      "30.0": {
+        "point": 1.0,
+        "list": 1.0
+      }
+    },
+    "strict_valid": 1.0,
+    "mean_input_positions": 6140.75,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "role_k512_magnitude",
+    "split": "dense",
+    "seconds": 134.808,
+    "n": 24,
+    "peak_allocated_gib": 20.381
+  },
+  {
+    "task_primary": {
+      "list": 0.9125455373406193,
+      "point": 0.9166666666666666
+    },
+    "task_metrics": {
+      "list": {
+        "valid": 0.9166666666666666,
+        "exact": 0.6666666666666666,
+        "recoverable_exact": 0.6666666666666666,
+        "strict_f0": 0.9049749544626593,
+        "strict_f20": 0.9111794171220401,
+        "strict_f50": 0.9125455373406193,
+        "strict_f70": 0.9139116575591985,
+        "recoverable_f50": 0.985227241601271,
+        "pred_count": 27.666666666666668,
+        "ref_count": 32.5
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 0.9166666666666666,
+        "recoverable_exact": 0.9166666666666666,
+        "mae_ms": 7500.0,
+        "within20": 0.9166666666666666,
+        "within50": 0.9166666666666666,
+        "within70": 0.9166666666666666
+      }
+    },
+    "by_duration": {
+      "5.0": {
+        "point": 1.0,
+        "list": 1.0
+      },
+      "10.0": {
+        "point": 1.0,
+        "list": 1.0
+      },
+      "20.0": {
+        "point": 0.6666666666666666,
+        "list": 1.0
+      },
+      "30.0": {
+        "point": 1.0,
+        "list": 0.6501821493624772
+      }
+    },
+    "strict_valid": 0.9583333333333334,
+    "mean_input_positions": 6140.75,
+    "eos_rate": 0.9583333333333334,
+    "cap_rate": 0.041666666666666664,
+    "condition": "shared_k256_magnitude",
+    "split": "dense",
+    "seconds": 139.464,
+    "n": 24,
+    "peak_allocated_gib": 20.381
+  },
+  {
+    "task_primary": {
+      "list": 0.9091366804327771,
+      "point": 0.9166666666666666
+    },
+    "task_metrics": {
+      "list": {
+        "valid": 0.9166666666666666,
+        "exact": 0.5,
+        "recoverable_exact": 0.5,
+        "strict_f0": 0.9049700137661105,
+        "strict_f20": 0.9091366804327771,
+        "strict_f50": 0.9091366804327771,
+        "strict_f70": 0.9091366804327771,
+        "recoverable_f50": 0.9403866804327771,
+        "pred_count": 27.25,
+        "ref_count": 32.5
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 0.9166666666666666,
+        "recoverable_exact": 0.9166666666666666,
+        "mae_ms": 7500.0,
+        "within20": 0.9166666666666666,
+        "within50": 0.9166666666666666,
+        "within70": 0.9166666666666666
+      }
+    },
+    "by_duration": {
+      "5.0": {
+        "point": 1.0,
+        "list": 0.9824561403508771
+      },
+      "10.0": {
+        "point": 1.0,
+        "list": 1.0
+      },
+      "20.0": {
+        "point": 0.6666666666666666,
+        "list": 0.9957805907172995
+      },
+      "30.0": {
+        "point": 1.0,
+        "list": 0.6583099906629318
+      }
+    },
+    "strict_valid": 0.9583333333333334,
+    "mean_input_positions": 6140.75,
+    "eos_rate": 0.9583333333333334,
+    "cap_rate": 0.041666666666666664,
+    "condition": "role_k256_magnitude",
+    "split": "dense",
+    "seconds": 139.666,
+    "n": 24,
+    "peak_allocated_gib": 20.381
+  },
+  {
+    "task_primary": {
+      "list": 0.4916666666666667,
+      "point": 0.75
+    },
+    "task_metrics": {
+      "list": {
+        "valid": 0.5,
+        "exact": 0.4166666666666667,
+        "recoverable_exact": 0.4166666666666667,
+        "strict_f0": 0.4916666666666667,
+        "strict_f20": 0.4916666666666667,
+        "strict_f50": 0.4916666666666667,
+        "strict_f70": 0.4916666666666667,
+        "recoverable_f50": 0.8139513829820787,
+        "pred_count": 7.5,
+        "ref_count": 32.5
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 0.75,
+        "recoverable_exact": 0.75,
+        "mae_ms": 30000.0,
+        "within20": 0.75,
+        "within50": 0.75,
+        "within70": 0.75
+      }
+    },
+    "by_duration": {
+      "5.0": {
+        "point": 1.0,
+        "list": 0.9666666666666667
+      },
+      "10.0": {
+        "point": 1.0,
+        "list": 1.0
+      },
+      "20.0": {
+        "point": 0.3333333333333333,
+        "list": 0.0
+      },
+      "30.0": {
+        "point": 0.6666666666666666,
+        "list": 0.0
+      }
+    },
+    "strict_valid": 0.75,
+    "mean_input_positions": 6140.75,
+    "eos_rate": 0.75,
+    "cap_rate": 0.25,
+    "condition": "shared_k128_magnitude",
+    "split": "dense",
+    "seconds": 152.852,
+    "n": 24,
+    "peak_allocated_gib": 20.381
+  },
+  {
+    "task_primary": {
+      "list": 0.5752032520325203,
+      "point": 0.75
+    },
+    "task_metrics": {
+      "list": {
+        "valid": 0.5833333333333334,
+        "exact": 0.5,
+        "recoverable_exact": 0.5,
+        "strict_f0": 0.5752032520325203,
+        "strict_f20": 0.5752032520325203,
+        "strict_f50": 0.5752032520325203,
+        "strict_f70": 0.5752032520325203,
+        "recoverable_f50": 0.7879562206010347,
+        "pred_count": 11.0,
+        "ref_count": 32.5
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 0.75,
+        "recoverable_exact": 0.75,
+        "mae_ms": 30000.0,
+        "within20": 0.75,
+        "within50": 0.75,
+        "within70": 0.75
+      }
+    },
+    "by_duration": {
+      "5.0": {
+        "point": 1.0,
+        "list": 1.0
+      },
+      "10.0": {
+        "point": 1.0,
+        "list": 1.0
+      },
+      "20.0": {
+        "point": 0.3333333333333333,
+        "list": 0.3008130081300813
+      },
+      "30.0": {
+        "point": 0.6666666666666666,
+        "list": 0.0
+      }
+    },
+    "strict_valid": 0.7916666666666666,
+    "mean_input_positions": 6140.75,
+    "eos_rate": 0.7916666666666666,
+    "cap_rate": 0.20833333333333334,
+    "condition": "role_k128_magnitude",
+    "split": "dense",
+    "seconds": 148.97,
+    "n": 24,
+    "peak_allocated_gib": 20.381
+  },
+  {
+    "task_primary": {
+      "bar_position": 0.046875,
+      "interval": 0.078125,
+      "next": 0.625,
+      "next_db": 0.6875,
+      "previous": 0.546875,
+      "previous_db": 0.78125
+    },
+    "task_metrics": {
+      "bar_position": {
+        "valid": 1.0,
+        "exact": 0.046875,
+        "recoverable_exact": 0.046875,
+        "mae_ms": 1984.375,
+        "within20": 0.046875,
+        "within50": 0.046875,
+        "within70": 0.046875
+      },
+      "interval": {
+        "valid": 1.0,
+        "exact": 0.078125,
+        "recoverable_exact": 0.078125,
+        "mae_ms": 1097.5,
+        "within20": 0.125,
+        "within50": 0.125,
+        "within70": 0.171875
+      },
+      "next": {
+        "valid": 1.0,
+        "exact": 0.625,
+        "recoverable_exact": 0.625,
+        "mae_ms": 130.3125,
+        "within20": 0.625,
+        "within50": 0.625,
+        "within70": 0.625
+      },
+      "next_db": {
+        "valid": 1.0,
+        "exact": 0.6875,
+        "recoverable_exact": 0.6875,
+        "mae_ms": 326.25,
+        "within20": 0.703125,
+        "within50": 0.703125,
+        "within70": 0.703125
+      },
+      "previous": {
+        "valid": 1.0,
+        "exact": 0.546875,
+        "recoverable_exact": 0.546875,
+        "mae_ms": 181.875,
+        "within20": 0.546875,
+        "within50": 0.546875,
+        "within70": 0.546875
+      },
+      "previous_db": {
+        "valid": 1.0,
+        "exact": 0.78125,
+        "recoverable_exact": 0.78125,
+        "mae_ms": 361.5625,
+        "within20": 0.78125,
+        "within50": 0.78125,
+        "within70": 0.78125
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 265.796875,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "baseline",
+    "split": "rel_val",
+    "seconds": 54.61,
+    "n": 384,
+    "peak_allocated_gib": 17.974
+  },
+  {
+    "task_primary": {
+      "bar_position": 0.40625,
+      "interval": 0.0,
+      "next": 0.515625,
+      "next_db": 0.890625,
+      "previous": 0.5,
+      "previous_db": 0.578125
+    },
+    "task_metrics": {
+      "bar_position": {
+        "valid": 1.0,
+        "exact": 0.40625,
+        "recoverable_exact": 0.40625,
+        "mae_ms": 687.5,
+        "within20": 0.40625,
+        "within50": 0.40625,
+        "within70": 0.40625
+      },
+      "interval": {
+        "valid": 1.0,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "mae_ms": 1753.4375,
+        "within20": 0.0,
+        "within50": 0.046875,
+        "within70": 0.078125
+      },
+      "next": {
+        "valid": 1.0,
+        "exact": 0.515625,
+        "recoverable_exact": 0.515625,
+        "mae_ms": 194.0625,
+        "within20": 0.515625,
+        "within50": 0.515625,
+        "within70": 0.53125
+      },
+      "next_db": {
+        "valid": 1.0,
+        "exact": 0.890625,
+        "recoverable_exact": 0.890625,
+        "mae_ms": 65.31249999999999,
+        "within20": 0.890625,
+        "within50": 0.890625,
+        "within70": 0.890625
+      },
+      "previous": {
+        "valid": 1.0,
+        "exact": 0.5,
+        "recoverable_exact": 0.5,
+        "mae_ms": 207.5,
+        "within20": 0.5,
+        "within50": 0.5,
+        "within70": 0.515625
+      },
+      "previous_db": {
+        "valid": 1.0,
+        "exact": 0.578125,
+        "recoverable_exact": 0.578125,
+        "mae_ms": 500.9375,
+        "within20": 0.578125,
+        "within50": 0.578125,
+        "within70": 0.578125
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 268.5572916666667,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "baseline",
+    "split": "rel_test",
+    "seconds": 54.992,
+    "n": 384,
+    "peak_allocated_gib": 17.976
+  },
+  {
+    "task_primary": {
+      "bar_position": 0.25,
+      "interval": 0.0,
+      "next": 0.71875,
+      "next_db": 0.9375,
+      "previous": 0.46875,
+      "previous_db": 0.75
+    },
+    "task_metrics": {
+      "bar_position": {
+        "valid": 1.0,
+        "exact": 0.25,
+        "recoverable_exact": 0.25,
+        "mae_ms": 1531.25,
+        "within20": 0.25,
+        "within50": 0.25,
+        "within70": 0.25
+      },
+      "interval": {
+        "valid": 1.0,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "mae_ms": 2770.625,
+        "within20": 0.0625,
+        "within50": 0.0625,
+        "within70": 0.09375
+      },
+      "next": {
+        "valid": 1.0,
+        "exact": 0.71875,
+        "recoverable_exact": 0.71875,
+        "mae_ms": 178.75000000000003,
+        "within20": 0.71875,
+        "within50": 0.71875,
+        "within70": 0.71875
+      },
+      "next_db": {
+        "valid": 1.0,
+        "exact": 0.9375,
+        "recoverable_exact": 0.9375,
+        "mae_ms": 249.37499999999997,
+        "within20": 0.9375,
+        "within50": 0.9375,
+        "within70": 0.9375
+      },
+      "previous": {
+        "valid": 1.0,
+        "exact": 0.46875,
+        "recoverable_exact": 0.46875,
+        "mae_ms": 464.99999999999994,
+        "within20": 0.46875,
+        "within50": 0.46875,
+        "within70": 0.46875
+      },
+      "previous_db": {
+        "valid": 1.0,
+        "exact": 0.75,
+        "recoverable_exact": 0.75,
+        "mae_ms": 1045.625,
+        "within20": 0.75,
+        "within50": 0.75,
+        "within70": 0.75
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 274.7395833333333,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "baseline",
+    "split": "rel_ood",
+    "seconds": 28.344,
+    "n": 192,
+    "peak_allocated_gib": 17.979
+  },
+  {
+    "task_primary": {
+      "bar_position": 0.16666666666666666,
+      "interval": 0.0,
+      "next": 0.8333333333333334,
+      "next_db": 0.8333333333333334,
+      "previous": 0.5,
+      "previous_db": 0.5
+    },
+    "task_metrics": {
+      "bar_position": {
+        "valid": 1.0,
+        "exact": 0.16666666666666666,
+        "recoverable_exact": 0.16666666666666666,
+        "mae_ms": 1333.3333333333333,
+        "within20": 0.16666666666666666,
+        "within50": 0.16666666666666666,
+        "within70": 0.16666666666666666
+      },
+      "interval": {
+        "valid": 1.0,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "mae_ms": 443.3333333333333,
+        "within20": 0.0,
+        "within50": 0.0,
+        "within70": 0.0
+      },
+      "next": {
+        "valid": 1.0,
+        "exact": 0.8333333333333334,
+        "recoverable_exact": 0.8333333333333334,
+        "mae_ms": 70.00000000000003,
+        "within20": 0.8333333333333334,
+        "within50": 0.8333333333333334,
+        "within70": 0.8333333333333334
+      },
+      "next_db": {
+        "valid": 1.0,
+        "exact": 0.8333333333333334,
+        "recoverable_exact": 0.8333333333333334,
+        "mae_ms": 333.3333333333333,
+        "within20": 0.8333333333333334,
+        "within50": 0.8333333333333334,
+        "within70": 0.8333333333333334
+      },
+      "previous": {
+        "valid": 1.0,
+        "exact": 0.5,
+        "recoverable_exact": 0.5,
+        "mae_ms": 260.00000000000006,
+        "within20": 0.5,
+        "within50": 0.5,
+        "within70": 0.5
+      },
+      "previous_db": {
+        "valid": 1.0,
+        "exact": 0.5,
+        "recoverable_exact": 0.5,
+        "mae_ms": 416.6666666666665,
+        "within20": 0.5,
+        "within50": 0.5,
+        "within70": 0.5
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 2665.1666666666665,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "baseline",
+    "split": "rel_dense",
+    "seconds": 36.276,
+    "n": 36,
+    "peak_allocated_gib": 18.489
+  },
+  {
+    "task_primary": {
+      "bar_position": 0.0625,
+      "interval": 0.046875,
+      "next": 0.5,
+      "next_db": 0.59375,
+      "previous": 0.53125,
+      "previous_db": 0.796875
+    },
+    "task_metrics": {
+      "bar_position": {
+        "valid": 1.0,
+        "exact": 0.0625,
+        "recoverable_exact": 0.0625,
+        "mae_ms": 1921.875,
+        "within20": 0.0625,
+        "within50": 0.0625,
+        "within70": 0.0625
+      },
+      "interval": {
+        "valid": 1.0,
+        "exact": 0.046875,
+        "recoverable_exact": 0.046875,
+        "mae_ms": 607.8125,
+        "within20": 0.15625,
+        "within50": 0.234375,
+        "within70": 0.296875
+      },
+      "next": {
+        "valid": 1.0,
+        "exact": 0.5,
+        "recoverable_exact": 0.5,
+        "mae_ms": 181.5625,
+        "within20": 0.5,
+        "within50": 0.515625,
+        "within70": 0.515625
+      },
+      "next_db": {
+        "valid": 1.0,
+        "exact": 0.59375,
+        "recoverable_exact": 0.59375,
+        "mae_ms": 479.0625,
+        "within20": 0.59375,
+        "within50": 0.59375,
+        "within70": 0.59375
+      },
+      "previous": {
+        "valid": 1.0,
+        "exact": 0.53125,
+        "recoverable_exact": 0.53125,
+        "mae_ms": 197.1875,
+        "within20": 0.546875,
+        "within50": 0.5625,
+        "within70": 0.5625
+      },
+      "previous_db": {
+        "valid": 1.0,
+        "exact": 0.796875,
+        "recoverable_exact": 0.796875,
+        "mae_ms": 330.0,
+        "within20": 0.796875,
+        "within50": 0.796875,
+        "within70": 0.796875
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 265.796875,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "sparse256_init",
+    "split": "rel_val",
+    "seconds": 54.833,
+    "n": 384,
+    "peak_allocated_gib": 17.979
+  },
+  {
+    "task_primary": {
+      "bar_position": 0.40625,
+      "interval": 0.0,
+      "next": 0.484375,
+      "next_db": 0.859375,
+      "previous": 0.40625,
+      "previous_db": 0.5625
+    },
+    "task_metrics": {
+      "bar_position": {
+        "valid": 0.984375,
+        "exact": 0.40625,
+        "recoverable_exact": 0.40625,
+        "mae_ms": 682.5396825396825,
+        "within20": 0.40625,
+        "within50": 0.40625,
+        "within70": 0.40625
+      },
+      "interval": {
+        "valid": 1.0,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "mae_ms": 2035.9375,
+        "within20": 0.0,
+        "within50": 0.0,
+        "within70": 0.0
+      },
+      "next": {
+        "valid": 1.0,
+        "exact": 0.484375,
+        "recoverable_exact": 0.484375,
+        "mae_ms": 214.375,
+        "within20": 0.484375,
+        "within50": 0.484375,
+        "within70": 0.5
+      },
+      "next_db": {
+        "valid": 1.0,
+        "exact": 0.859375,
+        "recoverable_exact": 0.859375,
+        "mae_ms": 131.24999999999997,
+        "within20": 0.859375,
+        "within50": 0.859375,
+        "within70": 0.859375
+      },
+      "previous": {
+        "valid": 1.0,
+        "exact": 0.40625,
+        "recoverable_exact": 0.40625,
+        "mae_ms": 309.6875,
+        "within20": 0.421875,
+        "within50": 0.421875,
+        "within70": 0.4375
+      },
+      "previous_db": {
+        "valid": 1.0,
+        "exact": 0.5625,
+        "recoverable_exact": 0.5625,
+        "mae_ms": 416.5625,
+        "within20": 0.5625,
+        "within50": 0.5625,
+        "within70": 0.5625
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 0.9973958333333334,
+    "mean_input_positions": 268.5572916666667,
+    "eos_rate": 0.9973958333333334,
+    "cap_rate": 0.0026041666666666665,
+    "condition": "sparse256_init",
+    "split": "rel_test",
+    "seconds": 55.458,
+    "n": 384,
+    "peak_allocated_gib": 17.982
+  },
+  {
+    "task_primary": {
+      "compare": 0.9583333333333334,
+      "list": 0.884953703703704,
+      "point": 0.8333333333333334,
+      "scalar": 0.9583333333333334
+    },
+    "task_metrics": {
+      "compare": {
+        "valid": 1.0,
+        "exact": 0.9583333333333334,
+        "recoverable_exact": 0.9583333333333334
+      },
+      "list": {
+        "valid": 1.0,
+        "exact": 0.5833333333333334,
+        "recoverable_exact": 0.5833333333333334,
+        "strict_f0": 0.884953703703704,
+        "strict_f20": 0.884953703703704,
+        "strict_f50": 0.884953703703704,
+        "strict_f70": 0.884953703703704,
+        "recoverable_f50": 0.884953703703704,
+        "pred_count": 3.4583333333333335,
+        "ref_count": 3.4166666666666665
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 0.8333333333333334,
+        "recoverable_exact": 0.8333333333333334,
+        "mae_ms": 312.5,
+        "within20": 0.8333333333333334,
+        "within50": 0.8333333333333334,
+        "within70": 0.8333333333333334
+      },
+      "scalar": {
+        "valid": 1.0,
+        "exact": 0.9583333333333334,
+        "recoverable_exact": 0.9583333333333334,
+        "mae_ms": 833.3333333333334,
+        "within20": 0.9583333333333334,
+        "within50": 0.9583333333333334,
+        "within70": 0.9583333333333334
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 103.57291666666667,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "char",
+    "split": "val",
+    "seconds": 16.271,
+    "n": 96,
+    "peak_allocated_gib": 17.875
+  },
+  {
+    "task_primary": {
+      "bar_position": 0.140625,
+      "interval": 0.046875,
+      "next": 0.515625,
+      "next_db": 0.71875,
+      "previous": 0.515625,
+      "previous_db": 0.640625
+    },
+    "task_metrics": {
+      "bar_position": {
+        "valid": 1.0,
+        "exact": 0.140625,
+        "recoverable_exact": 0.140625,
+        "mae_ms": 1515.625,
+        "within20": 0.140625,
+        "within50": 0.140625,
+        "within70": 0.140625
+      },
+      "interval": {
+        "valid": 1.0,
+        "exact": 0.046875,
+        "recoverable_exact": 0.046875,
+        "mae_ms": 1064.0625,
+        "within20": 0.140625,
+        "within50": 0.1875,
+        "within70": 0.234375
+      },
+      "next": {
+        "valid": 1.0,
+        "exact": 0.515625,
+        "recoverable_exact": 0.515625,
+        "mae_ms": 163.75,
+        "within20": 0.515625,
+        "within50": 0.53125,
+        "within70": 0.53125
+      },
+      "next_db": {
+        "valid": 1.0,
+        "exact": 0.71875,
+        "recoverable_exact": 0.71875,
+        "mae_ms": 278.4375,
+        "within20": 0.71875,
+        "within50": 0.71875,
+        "within70": 0.71875
+      },
+      "previous": {
+        "valid": 1.0,
+        "exact": 0.515625,
+        "recoverable_exact": 0.515625,
+        "mae_ms": 167.5,
+        "within20": 0.515625,
+        "within50": 0.515625,
+        "within70": 0.515625
+      },
+      "previous_db": {
+        "valid": 1.0,
+        "exact": 0.640625,
+        "recoverable_exact": 0.640625,
+        "mae_ms": 404.0625,
+        "within20": 0.65625,
+        "within50": 0.671875,
+        "within70": 0.671875
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 265.796875,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "char",
+    "split": "rel_val",
+    "seconds": 55.702,
+    "n": 384,
+    "peak_allocated_gib": 17.993
+  },
+  {
+    "task_primary": {
+      "compare": 1.0,
+      "list": 0.746362433862434,
+      "point": 0.8333333333333334,
+      "scalar": 0.75
+    },
+    "task_metrics": {
+      "compare": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0
+      },
+      "list": {
+        "valid": 0.9583333333333334,
+        "exact": 0.3333333333333333,
+        "recoverable_exact": 0.3333333333333333,
+        "strict_f0": 0.746362433862434,
+        "strict_f20": 0.746362433862434,
+        "strict_f50": 0.746362433862434,
+        "strict_f70": 0.746362433862434,
+        "recoverable_f50": 0.7655932030932031,
+        "pred_count": 3.0,
+        "ref_count": 3.375
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 0.8333333333333334,
+        "recoverable_exact": 0.8333333333333334,
+        "mae_ms": 960.8333333333334,
+        "within20": 0.8333333333333334,
+        "within50": 0.8333333333333334,
+        "within70": 0.8333333333333334
+      },
+      "scalar": {
+        "valid": 1.0,
+        "exact": 0.75,
+        "recoverable_exact": 0.75,
+        "mae_ms": 79453.33333333333,
+        "within20": 0.75,
+        "within50": 0.75,
+        "within70": 0.75
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 0.9895833333333334,
+    "mean_input_positions": 106.40625,
+    "eos_rate": 0.9895833333333334,
+    "cap_rate": 0.010416666666666666,
+    "condition": "char",
+    "split": "test",
+    "seconds": 17.471,
+    "n": 96,
+    "peak_allocated_gib": 17.875
+  },
+  {
+    "task_primary": {
+      "compare": 1.0,
+      "list": 0.844426406926407,
+      "point": 0.875,
+      "scalar": 0.75
+    },
+    "task_metrics": {
+      "compare": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0
+      },
+      "list": {
+        "valid": 0.9583333333333334,
+        "exact": 0.625,
+        "recoverable_exact": 0.625,
+        "strict_f0": 0.844426406926407,
+        "strict_f20": 0.844426406926407,
+        "strict_f50": 0.844426406926407,
+        "strict_f70": 0.844426406926407,
+        "recoverable_f50": 0.8652597402597403,
+        "pred_count": 3.6666666666666665,
+        "ref_count": 3.6666666666666665
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 0.875,
+        "recoverable_exact": 0.875,
+        "mae_ms": 974.9999999999999,
+        "within20": 0.875,
+        "within50": 0.875,
+        "within70": 0.875
+      },
+      "scalar": {
+        "valid": 1.0,
+        "exact": 0.75,
+        "recoverable_exact": 0.75,
+        "mae_ms": 7726.666666666667,
+        "within20": 0.75,
+        "within50": 0.75,
+        "within70": 0.75
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 0.9895833333333334,
+    "mean_input_positions": 107.41666666666667,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "char",
+    "split": "extrapolation",
+    "seconds": 16.583,
+    "n": 96,
+    "peak_allocated_gib": 17.875
+  },
+  {
+    "task_primary": {
+      "bar_position": 0.40625,
+      "interval": 0.0,
+      "next": 0.453125,
+      "next_db": 0.65625,
+      "previous": 0.46875,
+      "previous_db": 0.5
+    },
+    "task_metrics": {
+      "bar_position": {
+        "valid": 1.0,
+        "exact": 0.40625,
+        "recoverable_exact": 0.40625,
+        "mae_ms": 687.5,
+        "within20": 0.40625,
+        "within50": 0.40625,
+        "within70": 0.40625
+      },
+      "interval": {
+        "valid": 1.0,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "mae_ms": 2387.1875,
+        "within20": 0.0,
+        "within50": 0.0,
+        "within70": 0.0
+      },
+      "next": {
+        "valid": 1.0,
+        "exact": 0.453125,
+        "recoverable_exact": 0.453125,
+        "mae_ms": 321.25,
+        "within20": 0.453125,
+        "within50": 0.453125,
+        "within70": 0.453125
+      },
+      "next_db": {
+        "valid": 1.0,
+        "exact": 0.65625,
+        "recoverable_exact": 0.65625,
+        "mae_ms": 320.93749999999994,
+        "within20": 0.65625,
+        "within50": 0.65625,
+        "within70": 0.65625
+      },
+      "previous": {
+        "valid": 1.0,
+        "exact": 0.46875,
+        "recoverable_exact": 0.46875,
+        "mae_ms": 189.6875,
+        "within20": 0.46875,
+        "within50": 0.46875,
+        "within70": 0.484375
+      },
+      "previous_db": {
+        "valid": 1.0,
+        "exact": 0.5,
+        "recoverable_exact": 0.5,
+        "mae_ms": 616.25,
+        "within20": 0.5,
+        "within50": 0.5,
+        "within70": 0.5
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 268.5572916666667,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "char",
+    "split": "rel_test",
+    "seconds": 55.151,
+    "n": 384,
+    "peak_allocated_gib": 17.995
+  },
+  {
+    "task_primary": {
+      "bar_position": 0.3125,
+      "interval": 0.0,
+      "next": 0.53125,
+      "next_db": 0.71875,
+      "previous": 0.59375,
+      "previous_db": 0.5625
+    },
+    "task_metrics": {
+      "bar_position": {
+        "valid": 1.0,
+        "exact": 0.3125,
+        "recoverable_exact": 0.3125,
+        "mae_ms": 1375.0,
+        "within20": 0.3125,
+        "within50": 0.3125,
+        "within70": 0.3125
+      },
+      "interval": {
+        "valid": 1.0,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "mae_ms": 1437.5,
+        "within20": 0.03125,
+        "within50": 0.0625,
+        "within70": 0.15625
+      },
+      "next": {
+        "valid": 1.0,
+        "exact": 0.53125,
+        "recoverable_exact": 0.53125,
+        "mae_ms": 266.875,
+        "within20": 0.53125,
+        "within50": 0.53125,
+        "within70": 0.5625
+      },
+      "next_db": {
+        "valid": 1.0,
+        "exact": 0.71875,
+        "recoverable_exact": 0.71875,
+        "mae_ms": 490.0,
+        "within20": 0.71875,
+        "within50": 0.71875,
+        "within70": 0.71875
+      },
+      "previous": {
+        "valid": 1.0,
+        "exact": 0.59375,
+        "recoverable_exact": 0.59375,
+        "mae_ms": 174.99999999999991,
+        "within20": 0.59375,
+        "within50": 0.625,
+        "within70": 0.625
+      },
+      "previous_db": {
+        "valid": 1.0,
+        "exact": 0.5625,
+        "recoverable_exact": 0.5625,
+        "mae_ms": 910.625,
+        "within20": 0.5625,
+        "within50": 0.5625,
+        "within70": 0.5625
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 274.7395833333333,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "char",
+    "split": "rel_ood",
+    "seconds": 28.333,
+    "n": 192,
+    "peak_allocated_gib": 17.995
+  },
+  {
+    "task_primary": {
+      "compare": 0.7083333333333334,
+      "list": 0.6865740740740739,
+      "point": 0.5416666666666666,
+      "scalar": 0.75
+    },
+    "task_metrics": {
+      "compare": {
+        "valid": 1.0,
+        "exact": 0.7083333333333334,
+        "recoverable_exact": 0.7083333333333334
+      },
+      "list": {
+        "valid": 1.0,
+        "exact": 0.20833333333333334,
+        "recoverable_exact": 0.20833333333333334,
+        "strict_f0": 0.5196759259259259,
+        "strict_f20": 0.5810185185185185,
+        "strict_f50": 0.6865740740740739,
+        "strict_f70": 0.7490740740740742,
+        "recoverable_f50": 0.6865740740740739,
+        "pred_count": 3.625,
+        "ref_count": 3.4166666666666665
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 0.5416666666666666,
+        "recoverable_exact": 0.5416666666666666,
+        "mae_ms": 20927.5,
+        "within20": 0.5416666666666666,
+        "within50": 0.625,
+        "within70": 0.7083333333333334
+      },
+      "scalar": {
+        "valid": 1.0,
+        "exact": 0.75,
+        "recoverable_exact": 0.75,
+        "mae_ms": 1773.333333333333,
+        "within20": 0.75,
+        "within50": 0.7916666666666666,
+        "within70": 0.875
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 103.57291666666667,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "role",
+    "split": "val",
+    "seconds": 16.583,
+    "n": 96,
+    "peak_allocated_gib": 17.881
+  },
+  {
+    "task_primary": {
+      "bar_position": 0.09375,
+      "interval": 0.0625,
+      "next": 0.46875,
+      "next_db": 0.578125,
+      "previous": 0.328125,
+      "previous_db": 0.359375
+    },
+    "task_metrics": {
+      "bar_position": {
+        "valid": 1.0,
+        "exact": 0.09375,
+        "recoverable_exact": 0.09375,
+        "mae_ms": 1781.25,
+        "within20": 0.09375,
+        "within50": 0.09375,
+        "within70": 0.09375
+      },
+      "interval": {
+        "valid": 1.0,
+        "exact": 0.0625,
+        "recoverable_exact": 0.0625,
+        "mae_ms": 644.6875,
+        "within20": 0.15625,
+        "within50": 0.25,
+        "within70": 0.328125
+      },
+      "next": {
+        "valid": 1.0,
+        "exact": 0.46875,
+        "recoverable_exact": 0.46875,
+        "mae_ms": 201.87500000000003,
+        "within20": 0.5,
+        "within50": 0.515625,
+        "within70": 0.53125
+      },
+      "next_db": {
+        "valid": 1.0,
+        "exact": 0.578125,
+        "recoverable_exact": 0.578125,
+        "mae_ms": 385.0,
+        "within20": 0.59375,
+        "within50": 0.625,
+        "within70": 0.640625
+      },
+      "previous": {
+        "valid": 1.0,
+        "exact": 0.328125,
+        "recoverable_exact": 0.328125,
+        "mae_ms": 221.87500000000003,
+        "within20": 0.34375,
+        "within50": 0.375,
+        "within70": 0.390625
+      },
+      "previous_db": {
+        "valid": 1.0,
+        "exact": 0.359375,
+        "recoverable_exact": 0.359375,
+        "mae_ms": 821.875,
+        "within20": 0.359375,
+        "within50": 0.375,
+        "within70": 0.390625
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 265.796875,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "role",
+    "split": "rel_val",
+    "seconds": 55.955,
+    "n": 384,
+    "peak_allocated_gib": 17.999
+  },
+  {
+    "task_primary": {
+      "compare": 0.5833333333333334,
+      "list": 0.5722222222222223,
+      "point": 0.5833333333333334,
+      "scalar": 0.5833333333333334
+    },
+    "task_metrics": {
+      "compare": {
+        "valid": 1.0,
+        "exact": 0.5833333333333334,
+        "recoverable_exact": 0.5833333333333334
+      },
+      "list": {
+        "valid": 0.8333333333333334,
+        "exact": 0.20833333333333334,
+        "recoverable_exact": 0.20833333333333334,
+        "strict_f0": 0.5444444444444445,
+        "strict_f20": 0.5444444444444445,
+        "strict_f50": 0.5722222222222223,
+        "strict_f70": 0.5930555555555556,
+        "recoverable_f50": 0.6347222222222223,
+        "pred_count": 3.1666666666666665,
+        "ref_count": 3.375
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 0.5833333333333334,
+        "recoverable_exact": 0.5833333333333334,
+        "mae_ms": 19973.333333333332,
+        "within20": 0.5833333333333334,
+        "within50": 0.6666666666666666,
+        "within70": 0.7916666666666666
+      },
+      "scalar": {
+        "valid": 1.0,
+        "exact": 0.5833333333333334,
+        "recoverable_exact": 0.5833333333333334,
+        "mae_ms": 3355.0,
+        "within20": 0.5833333333333334,
+        "within50": 0.6666666666666666,
+        "within70": 0.75
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 0.9583333333333334,
+    "mean_input_positions": 106.40625,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "role",
+    "split": "test",
+    "seconds": 15.481,
+    "n": 96,
+    "peak_allocated_gib": 17.881
+  },
+  {
+    "task_primary": {
+      "compare": 0.625,
+      "list": 0.6237253487253487,
+      "point": 0.5,
+      "scalar": 0.6666666666666666
+    },
+    "task_metrics": {
+      "compare": {
+        "valid": 1.0,
+        "exact": 0.625,
+        "recoverable_exact": 0.625
+      },
+      "list": {
+        "valid": 0.9583333333333334,
+        "exact": 0.20833333333333334,
+        "recoverable_exact": 0.20833333333333334,
+        "strict_f0": 0.6005772005772005,
+        "strict_f20": 0.6098364598364598,
+        "strict_f50": 0.6237253487253487,
+        "strict_f70": 0.6459475709475709,
+        "recoverable_f50": 0.6320586820586821,
+        "pred_count": 3.4166666666666665,
+        "ref_count": 3.6666666666666665
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 0.5,
+        "recoverable_exact": 0.5,
+        "mae_ms": 2977.5,
+        "within20": 0.5416666666666666,
+        "within50": 0.625,
+        "within70": 0.75
+      },
+      "scalar": {
+        "valid": 1.0,
+        "exact": 0.6666666666666666,
+        "recoverable_exact": 0.6666666666666666,
+        "mae_ms": 7839.166666666667,
+        "within20": 0.6666666666666666,
+        "within50": 0.7083333333333334,
+        "within70": 0.7083333333333334
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 0.9895833333333334,
+    "mean_input_positions": 107.41666666666667,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "role",
+    "split": "extrapolation",
+    "seconds": 16.365,
+    "n": 96,
+    "peak_allocated_gib": 17.881
+  },
+  {
+    "task_primary": {
+      "bar_position": 0.375,
+      "interval": 0.0,
+      "next": 0.375,
+      "next_db": 0.4375,
+      "previous": 0.171875,
+      "previous_db": 0.296875
+    },
+    "task_metrics": {
+      "bar_position": {
+        "valid": 1.0,
+        "exact": 0.375,
+        "recoverable_exact": 0.375,
+        "mae_ms": 781.25,
+        "within20": 0.375,
+        "within50": 0.375,
+        "within70": 0.375
+      },
+      "interval": {
+        "valid": 1.0,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "mae_ms": 1398.4375,
+        "within20": 0.015625,
+        "within50": 0.09375,
+        "within70": 0.09375
+      },
+      "next": {
+        "valid": 1.0,
+        "exact": 0.375,
+        "recoverable_exact": 0.375,
+        "mae_ms": 199.68750000000003,
+        "within20": 0.421875,
+        "within50": 0.46875,
+        "within70": 0.484375
+      },
+      "next_db": {
+        "valid": 1.0,
+        "exact": 0.4375,
+        "recoverable_exact": 0.4375,
+        "mae_ms": 573.4375,
+        "within20": 0.4375,
+        "within50": 0.4375,
+        "within70": 0.46875
+      },
+      "previous": {
+        "valid": 1.0,
+        "exact": 0.171875,
+        "recoverable_exact": 0.171875,
+        "mae_ms": 471.5625,
+        "within20": 0.1875,
+        "within50": 0.203125,
+        "within70": 0.25
+      },
+      "previous_db": {
+        "valid": 1.0,
+        "exact": 0.296875,
+        "recoverable_exact": 0.296875,
+        "mae_ms": 686.5625,
+        "within20": 0.296875,
+        "within50": 0.34375,
+        "within70": 0.359375
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 268.5572916666667,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "role",
+    "split": "rel_test",
+    "seconds": 55.459,
+    "n": 384,
+    "peak_allocated_gib": 18.001
+  },
+  {
+    "task_primary": {
+      "bar_position": 0.25,
+      "interval": 0.0,
+      "next": 0.40625,
+      "next_db": 0.3125,
+      "previous": 0.46875,
+      "previous_db": 0.375
+    },
+    "task_metrics": {
+      "bar_position": {
+        "valid": 1.0,
+        "exact": 0.25,
+        "recoverable_exact": 0.25,
+        "mae_ms": 1531.25,
+        "within20": 0.25,
+        "within50": 0.25,
+        "within70": 0.25
+      },
+      "interval": {
+        "valid": 1.0,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "mae_ms": 1640.625,
+        "within20": 0.0,
+        "within50": 0.03125,
+        "within70": 0.09375
+      },
+      "next": {
+        "valid": 1.0,
+        "exact": 0.40625,
+        "recoverable_exact": 0.40625,
+        "mae_ms": 436.8749999999999,
+        "within20": 0.40625,
+        "within50": 0.4375,
+        "within70": 0.4375
+      },
+      "next_db": {
+        "valid": 1.0,
+        "exact": 0.3125,
+        "recoverable_exact": 0.3125,
+        "mae_ms": 1184.375,
+        "within20": 0.34375,
+        "within50": 0.34375,
+        "within70": 0.4375
+      },
+      "previous": {
+        "valid": 1.0,
+        "exact": 0.46875,
+        "recoverable_exact": 0.46875,
+        "mae_ms": 218.75,
+        "within20": 0.53125,
+        "within50": 0.53125,
+        "within70": 0.5625
+      },
+      "previous_db": {
+        "valid": 1.0,
+        "exact": 0.375,
+        "recoverable_exact": 0.375,
+        "mae_ms": 1651.25,
+        "within20": 0.375,
+        "within50": 0.375,
+        "within70": 0.40625
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 274.7395833333333,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "role",
+    "split": "rel_ood",
+    "seconds": 28.586,
+    "n": 192,
+    "peak_allocated_gib": 18.002
+  },
+  {
+    "task_primary": {
+      "compare": 1.0,
+      "list": 0.5840608465608467,
+      "point": 0.75,
+      "scalar": 0.6666666666666666
+    },
+    "task_metrics": {
+      "compare": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0
+      },
+      "list": {
+        "valid": 0.7916666666666666,
+        "exact": 0.2916666666666667,
+        "recoverable_exact": 0.2916666666666667,
+        "strict_f0": 0.5840608465608467,
+        "strict_f20": 0.5840608465608467,
+        "strict_f50": 0.5840608465608467,
+        "strict_f70": 0.5840608465608467,
+        "recoverable_f50": 0.717857142857143,
+        "pred_count": 3.5833333333333335,
+        "ref_count": 3.4166666666666665
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 0.75,
+        "recoverable_exact": 0.75,
+        "mae_ms": 1586.6666666666667,
+        "within20": 0.75,
+        "within50": 0.75,
+        "within70": 0.75
+      },
+      "scalar": {
+        "valid": 1.0,
+        "exact": 0.6666666666666666,
+        "recoverable_exact": 0.6666666666666666,
+        "mae_ms": 3581.6666666666665,
+        "within20": 0.6666666666666666,
+        "within50": 0.6666666666666666,
+        "within70": 0.6666666666666666
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 0.9479166666666666,
+    "mean_input_positions": 103.57291666666667,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "complement512",
+    "split": "val",
+    "seconds": 16.413,
+    "n": 96,
+    "peak_allocated_gib": 17.881
+  },
+  {
+    "task_primary": {
+      "bar_position": 0.125,
+      "interval": 0.015625,
+      "next": 0.53125,
+      "next_db": 0.65625,
+      "previous": 0.359375,
+      "previous_db": 0.625
+    },
+    "task_metrics": {
+      "bar_position": {
+        "valid": 1.0,
+        "exact": 0.125,
+        "recoverable_exact": 0.125,
+        "mae_ms": 1734.375,
+        "within20": 0.125,
+        "within50": 0.125,
+        "within70": 0.125
+      },
+      "interval": {
+        "valid": 1.0,
+        "exact": 0.015625,
+        "recoverable_exact": 0.015625,
+        "mae_ms": 1038.4375,
+        "within20": 0.09375,
+        "within50": 0.171875,
+        "within70": 0.21875
+      },
+      "next": {
+        "valid": 1.0,
+        "exact": 0.53125,
+        "recoverable_exact": 0.53125,
+        "mae_ms": 182.50000000000003,
+        "within20": 0.546875,
+        "within50": 0.546875,
+        "within70": 0.59375
+      },
+      "next_db": {
+        "valid": 1.0,
+        "exact": 0.65625,
+        "recoverable_exact": 0.65625,
+        "mae_ms": 292.8125,
+        "within20": 0.65625,
+        "within50": 0.65625,
+        "within70": 0.65625
+      },
+      "previous": {
+        "valid": 1.0,
+        "exact": 0.359375,
+        "recoverable_exact": 0.359375,
+        "mae_ms": 257.8125,
+        "within20": 0.375,
+        "within50": 0.390625,
+        "within70": 0.40625
+      },
+      "previous_db": {
+        "valid": 1.0,
+        "exact": 0.625,
+        "recoverable_exact": 0.625,
+        "mae_ms": 414.375,
+        "within20": 0.640625,
+        "within50": 0.65625,
+        "within70": 0.65625
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 265.796875,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "complement512",
+    "split": "rel_val",
+    "seconds": 56.627,
+    "n": 384,
+    "peak_allocated_gib": 17.999
+  },
+  {
+    "task_primary": {
+      "compare": 1.0,
+      "list": 0.5708333333333332,
+      "point": 0.5416666666666666,
+      "scalar": 0.625
+    },
+    "task_metrics": {
+      "compare": {
+        "valid": 1.0,
+        "exact": 1.0,
+        "recoverable_exact": 1.0
+      },
+      "list": {
+        "valid": 0.875,
+        "exact": 0.3333333333333333,
+        "recoverable_exact": 0.3333333333333333,
+        "strict_f0": 0.5708333333333332,
+        "strict_f20": 0.5708333333333332,
+        "strict_f50": 0.5708333333333332,
+        "strict_f70": 0.5708333333333332,
+        "recoverable_f50": 0.6370791245791245,
+        "pred_count": 3.5416666666666665,
+        "ref_count": 3.375
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 0.5416666666666666,
+        "recoverable_exact": 0.5416666666666666,
+        "mae_ms": 2890.0,
+        "within20": 0.5416666666666666,
+        "within50": 0.5416666666666666,
+        "within70": 0.5416666666666666
+      },
+      "scalar": {
+        "valid": 1.0,
+        "exact": 0.625,
+        "recoverable_exact": 0.625,
+        "mae_ms": 6629.166666666667,
+        "within20": 0.625,
+        "within50": 0.625,
+        "within70": 0.625
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 0.96875,
+    "mean_input_positions": 106.40625,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "complement512",
+    "split": "test",
+    "seconds": 16.478,
+    "n": 96,
+    "peak_allocated_gib": 17.881
+  },
+  {
+    "task_primary": {
+      "compare": 0.875,
+      "list": 0.624702380952381,
+      "point": 0.7083333333333334,
+      "scalar": 0.5
+    },
+    "task_metrics": {
+      "compare": {
+        "valid": 1.0,
+        "exact": 0.875,
+        "recoverable_exact": 0.875
+      },
+      "list": {
+        "valid": 0.9166666666666666,
+        "exact": 0.20833333333333334,
+        "recoverable_exact": 0.20833333333333334,
+        "strict_f0": 0.6163690476190476,
+        "strict_f20": 0.624702380952381,
+        "strict_f50": 0.624702380952381,
+        "strict_f70": 0.624702380952381,
+        "recoverable_f50": 0.6524801587301589,
+        "pred_count": 3.7916666666666665,
+        "ref_count": 3.6666666666666665
+      },
+      "point": {
+        "valid": 1.0,
+        "exact": 0.7083333333333334,
+        "recoverable_exact": 0.7083333333333334,
+        "mae_ms": 1616.6666666666667,
+        "within20": 0.7083333333333334,
+        "within50": 0.7083333333333334,
+        "within70": 0.7083333333333334
+      },
+      "scalar": {
+        "valid": 1.0,
+        "exact": 0.5,
+        "recoverable_exact": 0.5,
+        "mae_ms": 10753.333333333334,
+        "within20": 0.5,
+        "within50": 0.5,
+        "within70": 0.5
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 0.9791666666666666,
+    "mean_input_positions": 107.41666666666667,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "complement512",
+    "split": "extrapolation",
+    "seconds": 17.034,
+    "n": 96,
+    "peak_allocated_gib": 17.881
+  },
+  {
+    "task_primary": {
+      "bar_position": 0.421875,
+      "interval": 0.0,
+      "next": 0.453125,
+      "next_db": 0.671875,
+      "previous": 0.40625,
+      "previous_db": 0.453125
+    },
+    "task_metrics": {
+      "bar_position": {
+        "valid": 1.0,
+        "exact": 0.421875,
+        "recoverable_exact": 0.421875,
+        "mae_ms": 687.5,
+        "within20": 0.421875,
+        "within50": 0.421875,
+        "within70": 0.421875
+      },
+      "interval": {
+        "valid": 1.0,
+        "exact": 0.0,
+        "recoverable_exact": 0.0,
+        "mae_ms": 2282.1875,
+        "within20": 0.0,
+        "within50": 0.0,
+        "within70": 0.015625
+      },
+      "next": {
+        "valid": 1.0,
+        "exact": 0.453125,
+        "recoverable_exact": 0.453125,
+        "mae_ms": 253.75,
+        "within20": 0.453125,
+        "within50": 0.453125,
+        "within70": 0.46875
+      },
+      "next_db": {
+        "valid": 1.0,
+        "exact": 0.671875,
+        "recoverable_exact": 0.671875,
+        "mae_ms": 370.31249999999994,
+        "within20": 0.671875,
+        "within50": 0.671875,
+        "within70": 0.671875
+      },
+      "previous": {
+        "valid": 1.0,
+        "exact": 0.40625,
+        "recoverable_exact": 0.40625,
+        "mae_ms": 358.125,
+        "within20": 0.421875,
+        "within50": 0.4375,
+        "within70": 0.453125
+      },
+      "previous_db": {
+        "valid": 1.0,
+        "exact": 0.453125,
+        "recoverable_exact": 0.453125,
+        "mae_ms": 584.0625,
+        "within20": 0.453125,
+        "within50": 0.453125,
+        "within70": 0.453125
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 268.5572916666667,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "complement512",
+    "split": "rel_test",
+    "seconds": 54.905,
+    "n": 384,
+    "peak_allocated_gib": 18.001
+  },
+  {
+    "task_primary": {
+      "bar_position": 0.21875,
+      "interval": 0.03125,
+      "next": 0.59375,
+      "next_db": 0.46875,
+      "previous": 0.53125,
+      "previous_db": 0.53125
+    },
+    "task_metrics": {
+      "bar_position": {
+        "valid": 1.0,
+        "exact": 0.21875,
+        "recoverable_exact": 0.21875,
+        "mae_ms": 1500.0,
+        "within20": 0.21875,
+        "within50": 0.21875,
+        "within70": 0.21875
+      },
+      "interval": {
+        "valid": 1.0,
+        "exact": 0.03125,
+        "recoverable_exact": 0.03125,
+        "mae_ms": 3478.125,
+        "within20": 0.03125,
+        "within50": 0.03125,
+        "within70": 0.0625
+      },
+      "next": {
+        "valid": 1.0,
+        "exact": 0.59375,
+        "recoverable_exact": 0.59375,
+        "mae_ms": 213.75,
+        "within20": 0.59375,
+        "within50": 0.59375,
+        "within70": 0.59375
+      },
+      "next_db": {
+        "valid": 1.0,
+        "exact": 0.46875,
+        "recoverable_exact": 0.46875,
+        "mae_ms": 1176.875,
+        "within20": 0.5,
+        "within50": 0.5,
+        "within70": 0.53125
+      },
+      "previous": {
+        "valid": 1.0,
+        "exact": 0.53125,
+        "recoverable_exact": 0.53125,
+        "mae_ms": 207.49999999999997,
+        "within20": 0.53125,
+        "within50": 0.53125,
+        "within70": 0.53125
+      },
+      "previous_db": {
+        "valid": 1.0,
+        "exact": 0.53125,
+        "recoverable_exact": 0.53125,
+        "mae_ms": 1392.5,
+        "within20": 0.53125,
+        "within50": 0.53125,
+        "within70": 0.53125
+      }
+    },
+    "by_duration": {},
+    "strict_valid": 1.0,
+    "mean_input_positions": 274.7395833333333,
+    "eos_rate": 1.0,
+    "cap_rate": 0.0,
+    "condition": "complement512",
+    "split": "rel_ood",
+    "seconds": 28.085,
+    "n": 192,
+    "peak_allocated_gib": 18.002
+  }
+]

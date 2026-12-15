@@ -1,0 +1,35 @@
+{
+  "char": {
+    "numeric_val_gate": false,
+    "relational_val": {
+      "bar_position": 0.140625,
+      "interval": 0.046875,
+      "next": 0.515625,
+      "next_db": 0.71875,
+      "previous": 0.515625,
+      "previous_db": 0.640625
+    }
+  },
+  "role": {
+    "numeric_val_gate": false,
+    "relational_val": {
+      "bar_position": 0.09375,
+      "interval": 0.0625,
+      "next": 0.46875,
+      "next_db": 0.578125,
+      "previous": 0.328125,
+      "previous_db": 0.359375
+    }
+  },
+  "complement512": {
+    "numeric_val_gate": false,
+    "relational_val": {
+      "bar_position": 0.125,
+      "interval": 0.015625,
+      "next": 0.53125,
+      "next_db": 0.65625,
+      "previous": 0.359375,
+      "previous_db": 0.625
+    }
+  }
+}
