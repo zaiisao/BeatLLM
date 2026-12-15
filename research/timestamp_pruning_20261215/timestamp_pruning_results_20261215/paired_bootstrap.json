@@ -1,0 +1,3610 @@
+[
+  {
+    "split": "val",
+    "condition": "shared_k3072",
+    "task": "scalar",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k3072",
+    "task": "point",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k3072",
+    "task": "list",
+    "n": 24,
+    "difference": 0.005952380952380955,
+    "ci95": [
+      0.0,
+      0.017857142857142863
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k3072",
+    "task": "compare",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k3072_random0",
+    "task": "scalar",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k3072_random0",
+    "task": "point",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k3072_random0",
+    "task": "list",
+    "n": 24,
+    "difference": 0.005952380952380955,
+    "ci95": [
+      0.0,
+      0.017857142857142863
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k3072_random0",
+    "task": "compare",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k3072_random1",
+    "task": "scalar",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k3072_random1",
+    "task": "point",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k3072_random1",
+    "task": "list",
+    "n": 24,
+    "difference": 0.004629629629629632,
+    "ci95": [
+      0.0,
+      0.013888888888888895
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k3072_random1",
+    "task": "compare",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k3072_magnitude",
+    "task": "scalar",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k3072_magnitude",
+    "task": "point",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k3072_magnitude",
+    "task": "list",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k3072_magnitude",
+    "task": "compare",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k2048",
+    "task": "scalar",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k2048",
+    "task": "point",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k2048",
+    "task": "list",
+    "n": 24,
+    "difference": -0.0013227513227513227,
+    "ci95": [
+      -0.017857142857142863,
+      0.013888888888888895
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k2048",
+    "task": "compare",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k2048_random0",
+    "task": "scalar",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k2048_random0",
+    "task": "point",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k2048_random0",
+    "task": "list",
+    "n": 24,
+    "difference": -0.007275132275132277,
+    "ci95": [
+      -0.02513227513227514,
+      0.009259259259259264
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k2048_random0",
+    "task": "compare",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k2048_random1",
+    "task": "scalar",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k2048_random1",
+    "task": "point",
+    "n": 24,
+    "difference": -0.041666666666666664,
+    "ci95": [
+      -0.125,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k2048_random1",
+    "task": "list",
+    "n": 24,
+    "difference": -0.036342592592592586,
+    "ci95": [
+      -0.07248677248677247,
+      -0.0074074074074074
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k2048_random1",
+    "task": "compare",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k2048_magnitude",
+    "task": "scalar",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k2048_magnitude",
+    "task": "point",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k2048_magnitude",
+    "task": "list",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k2048_magnitude",
+    "task": "compare",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k1024",
+    "task": "scalar",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k1024",
+    "task": "point",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k1024",
+    "task": "list",
+    "n": 24,
+    "difference": 0.004629629629629632,
+    "ci95": [
+      -0.013227513227513232,
+      0.02447089947089948
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k1024",
+    "task": "compare",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k1024_random0",
+    "task": "scalar",
+    "n": 24,
+    "difference": -0.4583333333333333,
+    "ci95": [
+      -0.6666666666666666,
+      -0.25
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k1024_random0",
+    "task": "point",
+    "n": 24,
+    "difference": -0.20833333333333334,
+    "ci95": [
+      -0.375,
+      -0.041666666666666664
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k1024_random0",
+    "task": "list",
+    "n": 24,
+    "difference": -0.43303571428571436,
+    "ci95": [
+      -0.5935515873015872,
+      -0.2770833333333333
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k1024_random0",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.25,
+    "ci95": [
+      -0.4166666666666667,
+      -0.08333333333333333
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k1024_random1",
+    "task": "scalar",
+    "n": 24,
+    "difference": -0.25,
+    "ci95": [
+      -0.4166666666666667,
+      -0.08333333333333333
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k1024_random1",
+    "task": "point",
+    "n": 24,
+    "difference": -0.20833333333333334,
+    "ci95": [
+      -0.375,
+      -0.041666666666666664
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k1024_random1",
+    "task": "list",
+    "n": 24,
+    "difference": -0.09060846560846562,
+    "ci95": [
+      -0.15641534391534392,
+      -0.035052910052910065
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k1024_random1",
+    "task": "compare",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k1024_magnitude",
+    "task": "scalar",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k1024_magnitude",
+    "task": "point",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k1024_magnitude",
+    "task": "list",
+    "n": 24,
+    "difference": 0.005952380952380955,
+    "ci95": [
+      0.0,
+      0.017857142857142863
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k1024_magnitude",
+    "task": "compare",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k512",
+    "task": "scalar",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k512",
+    "task": "point",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k512",
+    "task": "list",
+    "n": 24,
+    "difference": -0.026190476190476195,
+    "ci95": [
+      -0.05701058201058201,
+      0.0009259259259259319
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k512",
+    "task": "compare",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k512_random0",
+    "task": "scalar",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k512_random0",
+    "task": "point",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k512_random0",
+    "task": "list",
+    "n": 24,
+    "difference": -0.9775132275132276,
+    "ci95": [
+      -1.0,
+      -0.9464285714285713
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k512_random0",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.5,
+    "ci95": [
+      -0.7083333333333334,
+      -0.2916666666666667
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k512_random1",
+    "task": "scalar",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k512_random1",
+    "task": "point",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k512_random1",
+    "task": "list",
+    "n": 24,
+    "difference": -0.9894179894179894,
+    "ci95": [
+      -1.0,
+      -0.9742063492063492
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k512_random1",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.4166666666666667,
+    "ci95": [
+      -0.625,
+      -0.20833333333333334
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k512_magnitude",
+    "task": "scalar",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k512_magnitude",
+    "task": "point",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k512_magnitude",
+    "task": "list",
+    "n": 24,
+    "difference": 0.004629629629629632,
+    "ci95": [
+      -0.013227513227513232,
+      0.022486772486772496
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k512_magnitude",
+    "task": "compare",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k256",
+    "task": "scalar",
+    "n": 24,
+    "difference": -0.7083333333333334,
+    "ci95": [
+      -0.875,
+      -0.5416666666666666
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k256",
+    "task": "point",
+    "n": 24,
+    "difference": -0.5,
+    "ci95": [
+      -0.6666666666666666,
+      -0.2916666666666667
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k256",
+    "task": "list",
+    "n": 24,
+    "difference": -0.7763197450697451,
+    "ci95": [
+      -0.8714225589225589,
+      -0.671792328042328
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k256",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.5,
+    "ci95": [
+      -0.7083333333333334,
+      -0.2916666666666667
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k256_random0",
+    "task": "scalar",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k256_random0",
+    "task": "point",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k256_random0",
+    "task": "list",
+    "n": 24,
+    "difference": -0.9894179894179894,
+    "ci95": [
+      -1.0,
+      -0.9742063492063492
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k256_random0",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.4166666666666667,
+    "ci95": [
+      -0.625,
+      -0.25
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k256_random1",
+    "task": "scalar",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k256_random1",
+    "task": "point",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k256_random1",
+    "task": "list",
+    "n": 24,
+    "difference": -0.9894179894179894,
+    "ci95": [
+      -1.0,
+      -0.9742063492063493
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k256_random1",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.625,
+    "ci95": [
+      -0.7916666666666666,
+      -0.4166666666666667
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k256_magnitude",
+    "task": "scalar",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k256_magnitude",
+    "task": "point",
+    "n": 24,
+    "difference": -0.041666666666666664,
+    "ci95": [
+      -0.125,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k256_magnitude",
+    "task": "list",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      -0.021164021164021173,
+      0.021164021164021173
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k256_magnitude",
+    "task": "compare",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k128",
+    "task": "scalar",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k128",
+    "task": "point",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k128",
+    "task": "list",
+    "n": 24,
+    "difference": -0.9894179894179894,
+    "ci95": [
+      -1.0,
+      -0.972883597883598
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k128",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.5,
+    "ci95": [
+      -0.7083333333333334,
+      -0.2916666666666667
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k128_random0",
+    "task": "scalar",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k128_random0",
+    "task": "point",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k128_random0",
+    "task": "list",
+    "n": 24,
+    "difference": -0.9894179894179894,
+    "ci95": [
+      -1.0,
+      -0.9742063492063492
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k128_random0",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.5416666666666666,
+    "ci95": [
+      -0.75,
+      -0.3333333333333333
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k128_random1",
+    "task": "scalar",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k128_random1",
+    "task": "point",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k128_random1",
+    "task": "list",
+    "n": 24,
+    "difference": -0.9894179894179894,
+    "ci95": [
+      -1.0,
+      -0.972883597883598
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k128_random1",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.5416666666666666,
+    "ci95": [
+      -0.75,
+      -0.375
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k128_magnitude",
+    "task": "scalar",
+    "n": 24,
+    "difference": -0.2916666666666667,
+    "ci95": [
+      -0.5,
+      -0.125
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k128_magnitude",
+    "task": "point",
+    "n": 24,
+    "difference": -0.08333333333333333,
+    "ci95": [
+      -0.20833333333333334,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k128_magnitude",
+    "task": "list",
+    "n": 24,
+    "difference": -0.16121031746031747,
+    "ci95": [
+      -0.26339285714285715,
+      -0.07341269841269842
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k128_magnitude",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.08333333333333333,
+    "ci95": [
+      -0.20833333333333334,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k64",
+    "task": "scalar",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k64",
+    "task": "point",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k64",
+    "task": "list",
+    "n": 24,
+    "difference": -0.9894179894179894,
+    "ci95": [
+      -1.0,
+      -0.972883597883598
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k64",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.4583333333333333,
+    "ci95": [
+      -0.6666666666666666,
+      -0.25
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k64_random0",
+    "task": "scalar",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k64_random0",
+    "task": "point",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k64_random0",
+    "task": "list",
+    "n": 24,
+    "difference": -0.9790013227513228,
+    "ci95": [
+      -1.0,
+      -0.9522156084656085
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k64_random0",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.625,
+    "ci95": [
+      -0.7916666666666666,
+      -0.4166666666666667
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k64_random1",
+    "task": "scalar",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k64_random1",
+    "task": "point",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k64_random1",
+    "task": "list",
+    "n": 24,
+    "difference": -0.9801587301587302,
+    "ci95": [
+      -1.0,
+      -0.957010582010582
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k64_random1",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.5,
+    "ci95": [
+      -0.7083333333333334,
+      -0.2916666666666667
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k64_magnitude",
+    "task": "scalar",
+    "n": 24,
+    "difference": -0.7083333333333334,
+    "ci95": [
+      -0.875,
+      -0.5
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k64_magnitude",
+    "task": "point",
+    "n": 24,
+    "difference": -0.16666666666666666,
+    "ci95": [
+      -0.3333333333333333,
+      -0.041666666666666664
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k64_magnitude",
+    "task": "list",
+    "n": 24,
+    "difference": -0.3410714285714285,
+    "ci95": [
+      -0.46249999999999997,
+      -0.2218915343915344
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k64_magnitude",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.375,
+    "ci95": [
+      -0.5833333333333334,
+      -0.20833333333333334
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k32",
+    "task": "scalar",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k32",
+    "task": "point",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k32",
+    "task": "list",
+    "n": 24,
+    "difference": -0.9727513227513228,
+    "ci95": [
+      -1.0,
+      -0.9347883597883598
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k32",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.375,
+    "ci95": [
+      -0.5833333333333334,
+      -0.20833333333333334
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k32_random0",
+    "task": "scalar",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k32_random0",
+    "task": "point",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k32_random0",
+    "task": "list",
+    "n": 24,
+    "difference": -0.9894179894179894,
+    "ci95": [
+      -1.0,
+      -0.972883597883598
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k32_random0",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.5416666666666666,
+    "ci95": [
+      -0.75,
+      -0.3333333333333333
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k32_random1",
+    "task": "scalar",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k32_random1",
+    "task": "point",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k32_random1",
+    "task": "list",
+    "n": 24,
+    "difference": -0.9801587301587301,
+    "ci95": [
+      -1.0,
+      -0.9556878306878307
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k32_random1",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.5416666666666666,
+    "ci95": [
+      -0.75,
+      -0.3333333333333333
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k32_magnitude",
+    "task": "scalar",
+    "n": 24,
+    "difference": -0.8333333333333334,
+    "ci95": [
+      -0.9583333333333334,
+      -0.6666666666666666
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k32_magnitude",
+    "task": "point",
+    "n": 24,
+    "difference": -0.625,
+    "ci95": [
+      -0.7916666666666666,
+      -0.4166666666666667
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k32_magnitude",
+    "task": "list",
+    "n": 24,
+    "difference": -0.7011784511784512,
+    "ci95": [
+      -0.8079004329004329,
+      -0.587121212121212
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "shared_k32_magnitude",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.625,
+    "ci95": [
+      -0.7916666666666666,
+      -0.4166666666666667
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k3072",
+    "task": "scalar",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k3072",
+    "task": "point",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k3072",
+    "task": "list",
+    "n": 24,
+    "difference": 0.010582010582010587,
+    "ci95": [
+      0.0,
+      0.025793650793650803
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k3072",
+    "task": "compare",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k3072_random0",
+    "task": "scalar",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k3072_random0",
+    "task": "point",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k3072_random0",
+    "task": "list",
+    "n": 24,
+    "difference": 0.004629629629629632,
+    "ci95": [
+      0.0,
+      0.013888888888888895
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k3072_random0",
+    "task": "compare",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k3072_random1",
+    "task": "scalar",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k3072_random1",
+    "task": "point",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k3072_random1",
+    "task": "list",
+    "n": 24,
+    "difference": 0.005952380952380955,
+    "ci95": [
+      0.0,
+      0.017857142857142863
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k3072_random1",
+    "task": "compare",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k3072_magnitude",
+    "task": "scalar",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k3072_magnitude",
+    "task": "point",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k3072_magnitude",
+    "task": "list",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k3072_magnitude",
+    "task": "compare",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k2048",
+    "task": "scalar",
+    "n": 24,
+    "difference": -0.08333333333333333,
+    "ci95": [
+      -0.20833333333333334,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k2048",
+    "task": "point",
+    "n": 24,
+    "difference": -0.041666666666666664,
+    "ci95": [
+      -0.125,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k2048",
+    "task": "list",
+    "n": 24,
+    "difference": -0.014120370370370366,
+    "ci95": [
+      -0.043287037037037034,
+      0.009259259259259264
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k2048",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.20833333333333334,
+    "ci95": [
+      -0.375,
+      -0.041666666666666664
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k2048_random0",
+    "task": "scalar",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k2048_random0",
+    "task": "point",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k2048_random0",
+    "task": "list",
+    "n": 24,
+    "difference": 0.0022486772486772547,
+    "ci95": [
+      -0.0111111111111111,
+      0.017857142857142863
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k2048_random0",
+    "task": "compare",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k2048_random1",
+    "task": "scalar",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k2048_random1",
+    "task": "point",
+    "n": 24,
+    "difference": -0.041666666666666664,
+    "ci95": [
+      -0.125,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k2048_random1",
+    "task": "list",
+    "n": 24,
+    "difference": -0.010582010582010587,
+    "ci95": [
+      -0.030423280423280435,
+      0.009259259259259264
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k2048_random1",
+    "task": "compare",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k2048_magnitude",
+    "task": "scalar",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k2048_magnitude",
+    "task": "point",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k2048_magnitude",
+    "task": "list",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k2048_magnitude",
+    "task": "compare",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k1024",
+    "task": "scalar",
+    "n": 24,
+    "difference": -0.3333333333333333,
+    "ci95": [
+      -0.5416666666666666,
+      -0.16666666666666666
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k1024",
+    "task": "point",
+    "n": 24,
+    "difference": -0.5,
+    "ci95": [
+      -0.7083333333333334,
+      -0.2916666666666667
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k1024",
+    "task": "list",
+    "n": 24,
+    "difference": -0.5386574074074074,
+    "ci95": [
+      -0.6912037037037037,
+      -0.3898148148148148
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k1024",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.375,
+    "ci95": [
+      -0.5833333333333334,
+      -0.20833333333333334
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k1024_random0",
+    "task": "scalar",
+    "n": 24,
+    "difference": -0.9166666666666666,
+    "ci95": [
+      -1.0,
+      -0.7916666666666666
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k1024_random0",
+    "task": "point",
+    "n": 24,
+    "difference": -0.3333333333333333,
+    "ci95": [
+      -0.5416666666666666,
+      -0.16666666666666666
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k1024_random0",
+    "task": "list",
+    "n": 24,
+    "difference": -0.7419312169312168,
+    "ci95": [
+      -0.8666666666666666,
+      -0.6159391534391534
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k1024_random0",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.3333333333333333,
+    "ci95": [
+      -0.5416666666666666,
+      -0.125
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k1024_random1",
+    "task": "scalar",
+    "n": 24,
+    "difference": -0.5416666666666666,
+    "ci95": [
+      -0.75,
+      -0.3333333333333333
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k1024_random1",
+    "task": "point",
+    "n": 24,
+    "difference": -0.041666666666666664,
+    "ci95": [
+      -0.125,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k1024_random1",
+    "task": "list",
+    "n": 24,
+    "difference": -0.33203162578162576,
+    "ci95": [
+      -0.491588504088504,
+      -0.18912938912938912
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k1024_random1",
+    "task": "compare",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k1024_magnitude",
+    "task": "scalar",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k1024_magnitude",
+    "task": "point",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k1024_magnitude",
+    "task": "list",
+    "n": 24,
+    "difference": 0.005952380952380955,
+    "ci95": [
+      0.0,
+      0.017857142857142863
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k1024_magnitude",
+    "task": "compare",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k512",
+    "task": "scalar",
+    "n": 24,
+    "difference": -0.375,
+    "ci95": [
+      -0.5833333333333334,
+      -0.20833333333333334
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k512",
+    "task": "point",
+    "n": 24,
+    "difference": -0.5,
+    "ci95": [
+      -0.7083333333333334,
+      -0.2916666666666667
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k512",
+    "task": "list",
+    "n": 24,
+    "difference": -0.36487794612794605,
+    "ci95": [
+      -0.4914983164983165,
+      -0.2556186868686869
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k512",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.5,
+    "ci95": [
+      -0.7083333333333334,
+      -0.2916666666666667
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k512_random0",
+    "task": "scalar",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k512_random0",
+    "task": "point",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k512_random0",
+    "task": "list",
+    "n": 24,
+    "difference": -0.9894179894179894,
+    "ci95": [
+      -1.0,
+      -0.972883597883598
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k512_random0",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.3333333333333333,
+    "ci95": [
+      -0.5416666666666666,
+      -0.16666666666666666
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k512_random1",
+    "task": "scalar",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k512_random1",
+    "task": "point",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k512_random1",
+    "task": "list",
+    "n": 24,
+    "difference": -0.9790013227513228,
+    "ci95": [
+      -1.0,
+      -0.9522156084656085
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k512_random1",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.4166666666666667,
+    "ci95": [
+      -0.625,
+      -0.20833333333333334
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k512_magnitude",
+    "task": "scalar",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k512_magnitude",
+    "task": "point",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k512_magnitude",
+    "task": "list",
+    "n": 24,
+    "difference": 0.004629629629629632,
+    "ci95": [
+      -0.013227513227513232,
+      0.022486772486772496
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k512_magnitude",
+    "task": "compare",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k256",
+    "task": "scalar",
+    "n": 24,
+    "difference": -0.6666666666666666,
+    "ci95": [
+      -0.8333333333333334,
+      -0.5
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k256",
+    "task": "point",
+    "n": 24,
+    "difference": -0.625,
+    "ci95": [
+      -0.7916666666666666,
+      -0.4166666666666667
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k256",
+    "task": "list",
+    "n": 24,
+    "difference": -0.796825396825397,
+    "ci95": [
+      -0.8965277777777779,
+      -0.6888888888888888
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k256",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.5416666666666666,
+    "ci95": [
+      -0.75,
+      -0.3333333333333333
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k256_random0",
+    "task": "scalar",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k256_random0",
+    "task": "point",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k256_random0",
+    "task": "list",
+    "n": 24,
+    "difference": -0.9727513227513228,
+    "ci95": [
+      -1.0,
+      -0.9334656084656086
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k256_random0",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.5833333333333334,
+    "ci95": [
+      -0.7916666666666666,
+      -0.375
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k256_random1",
+    "task": "scalar",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k256_random1",
+    "task": "point",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k256_random1",
+    "task": "list",
+    "n": 24,
+    "difference": -0.9894179894179894,
+    "ci95": [
+      -1.0,
+      -0.972883597883598
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k256_random1",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.5416666666666666,
+    "ci95": [
+      -0.75,
+      -0.3333333333333333
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k256_magnitude",
+    "task": "scalar",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k256_magnitude",
+    "task": "point",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k256_magnitude",
+    "task": "list",
+    "n": 24,
+    "difference": -0.03141534391534392,
+    "ci95": [
+      -0.07903439153439153,
+      0.003306878306878309
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k256_magnitude",
+    "task": "compare",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k128",
+    "task": "scalar",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k128",
+    "task": "point",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k128",
+    "task": "list",
+    "n": 24,
+    "difference": -0.9894179894179894,
+    "ci95": [
+      -1.0,
+      -0.972883597883598
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k128",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.4583333333333333,
+    "ci95": [
+      -0.6666666666666666,
+      -0.25
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k128_random0",
+    "task": "scalar",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k128_random0",
+    "task": "point",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k128_random0",
+    "task": "list",
+    "n": 24,
+    "difference": -0.982473544973545,
+    "ci95": [
+      -1.0,
+      -0.9626322751322752
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k128_random0",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.7083333333333334,
+    "ci95": [
+      -0.875,
+      -0.5416666666666666
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k128_random1",
+    "task": "scalar",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k128_random1",
+    "task": "point",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k128_random1",
+    "task": "list",
+    "n": 24,
+    "difference": -0.9810846560846561,
+    "ci95": [
+      -1.0,
+      -0.9564814814814815
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k128_random1",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.4583333333333333,
+    "ci95": [
+      -0.6666666666666666,
+      -0.25
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k128_magnitude",
+    "task": "scalar",
+    "n": 24,
+    "difference": -0.125,
+    "ci95": [
+      -0.25,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k128_magnitude",
+    "task": "point",
+    "n": 24,
+    "difference": -0.08333333333333333,
+    "ci95": [
+      -0.20833333333333334,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k128_magnitude",
+    "task": "list",
+    "n": 24,
+    "difference": -0.12265211640211642,
+    "ci95": [
+      -0.21772486772486774,
+      -0.0367063492063492
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k128_magnitude",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.08333333333333333,
+    "ci95": [
+      -0.20833333333333334,
+      0.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k64",
+    "task": "scalar",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k64",
+    "task": "point",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k64",
+    "task": "list",
+    "n": 24,
+    "difference": -0.9775132275132274,
+    "ci95": [
+      -1.0,
+      -0.9490740740740741
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k64",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.5416666666666666,
+    "ci95": [
+      -0.75,
+      -0.3333333333333333
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k64_random0",
+    "task": "scalar",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k64_random0",
+    "task": "point",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k64_random0",
+    "task": "list",
+    "n": 24,
+    "difference": -0.9894179894179894,
+    "ci95": [
+      -1.0,
+      -0.972883597883598
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k64_random0",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.4583333333333333,
+    "ci95": [
+      -0.6666666666666666,
+      -0.25
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k64_random1",
+    "task": "scalar",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k64_random1",
+    "task": "point",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k64_random1",
+    "task": "list",
+    "n": 24,
+    "difference": -0.9790013227513228,
+    "ci95": [
+      -1.0,
+      -0.9522156084656085
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k64_random1",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.5833333333333334,
+    "ci95": [
+      -0.7916666666666666,
+      -0.375
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k64_magnitude",
+    "task": "scalar",
+    "n": 24,
+    "difference": -0.5416666666666666,
+    "ci95": [
+      -0.75,
+      -0.3333333333333333
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k64_magnitude",
+    "task": "point",
+    "n": 24,
+    "difference": -0.16666666666666666,
+    "ci95": [
+      -0.3333333333333333,
+      -0.041666666666666664
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k64_magnitude",
+    "task": "list",
+    "n": 24,
+    "difference": -0.3988095238095239,
+    "ci95": [
+      -0.5349867724867724,
+      -0.255952380952381
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k64_magnitude",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.2916666666666667,
+    "ci95": [
+      -0.5,
+      -0.125
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k32",
+    "task": "scalar",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k32",
+    "task": "point",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k32",
+    "task": "list",
+    "n": 24,
+    "difference": -0.9894179894179894,
+    "ci95": [
+      -1.0,
+      -0.9742063492063493
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k32",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.5833333333333334,
+    "ci95": [
+      -0.75,
+      -0.375
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k32_random0",
+    "task": "scalar",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k32_random0",
+    "task": "point",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k32_random0",
+    "task": "list",
+    "n": 24,
+    "difference": -0.9894179894179894,
+    "ci95": [
+      -1.0,
+      -0.972883597883598
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k32_random0",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.5833333333333334,
+    "ci95": [
+      -0.7916666666666666,
+      -0.375
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k32_random1",
+    "task": "scalar",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k32_random1",
+    "task": "point",
+    "n": 24,
+    "difference": -1.0,
+    "ci95": [
+      -1.0,
+      -1.0
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k32_random1",
+    "task": "list",
+    "n": 24,
+    "difference": -0.9894179894179894,
+    "ci95": [
+      -1.0,
+      -0.972883597883598
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k32_random1",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.5833333333333334,
+    "ci95": [
+      -0.7916666666666666,
+      -0.375
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k32_magnitude",
+    "task": "scalar",
+    "n": 24,
+    "difference": -0.875,
+    "ci95": [
+      -1.0,
+      -0.7083333333333334
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k32_magnitude",
+    "task": "point",
+    "n": 24,
+    "difference": -0.7083333333333334,
+    "ci95": [
+      -0.875,
+      -0.5416666666666666
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k32_magnitude",
+    "task": "list",
+    "n": 24,
+    "difference": -0.7673611111111112,
+    "ci95": [
+      -0.8528439153439153,
+      -0.6749338624338624
+    ]
+  },
+  {
+    "split": "val",
+    "condition": "role_k32_magnitude",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.5416666666666666,
+    "ci95": [
+      -0.75,
+      -0.3333333333333333
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "shared_k1024",
+    "task": "scalar",
+    "n": 24,
+    "difference": -0.041666666666666664,
+    "ci95": [
+      -0.125,
+      0.0
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "shared_k1024",
+    "task": "point",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "shared_k1024",
+    "task": "list",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      -0.013888888888888895,
+      0.013888888888888895
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "shared_k1024",
+    "task": "compare",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "shared_k1024_random0",
+    "task": "scalar",
+    "n": 24,
+    "difference": -0.3333333333333333,
+    "ci95": [
+      -0.5416666666666666,
+      -0.16666666666666666
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "shared_k1024_random0",
+    "task": "point",
+    "n": 24,
+    "difference": -0.3333333333333333,
+    "ci95": [
+      -0.5416666666666666,
+      -0.16666666666666666
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "shared_k1024_random0",
+    "task": "list",
+    "n": 24,
+    "difference": -0.4395412457912458,
+    "ci95": [
+      -0.5868055555555556,
+      -0.28912037037037036
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "shared_k1024_random0",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.25,
+    "ci95": [
+      -0.4166666666666667,
+      -0.08333333333333333
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "shared_k1024_random1",
+    "task": "scalar",
+    "n": 24,
+    "difference": -0.5416666666666666,
+    "ci95": [
+      -0.75,
+      -0.3333333333333333
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "shared_k1024_random1",
+    "task": "point",
+    "n": 24,
+    "difference": -0.16666666666666666,
+    "ci95": [
+      -0.3333333333333333,
+      -0.041666666666666664
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "shared_k1024_random1",
+    "task": "list",
+    "n": 24,
+    "difference": -0.15943061568061567,
+    "ci95": [
+      -0.26557840307840314,
+      -0.07049062049062048
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "shared_k1024_random1",
+    "task": "compare",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "shared_k1024_magnitude",
+    "task": "scalar",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "shared_k1024_magnitude",
+    "task": "point",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "shared_k1024_magnitude",
+    "task": "list",
+    "n": 24,
+    "difference": 0.004629629629629632,
+    "ci95": [
+      0.0,
+      0.013888888888888895
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "shared_k1024_magnitude",
+    "task": "compare",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "role_k3072",
+    "task": "scalar",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "role_k3072",
+    "task": "point",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "role_k3072",
+    "task": "list",
+    "n": 24,
+    "difference": 0.004629629629629632,
+    "ci95": [
+      0.0,
+      0.013888888888888895
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "role_k3072",
+    "task": "compare",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "role_k3072_random0",
+    "task": "scalar",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "role_k3072_random0",
+    "task": "point",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "role_k3072_random0",
+    "task": "list",
+    "n": 24,
+    "difference": 0.004629629629629632,
+    "ci95": [
+      0.0,
+      0.013888888888888895
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "role_k3072_random0",
+    "task": "compare",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "role_k3072_random1",
+    "task": "scalar",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "role_k3072_random1",
+    "task": "point",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "role_k3072_random1",
+    "task": "list",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      -0.013888888888888895,
+      0.013888888888888895
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "role_k3072_random1",
+    "task": "compare",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "role_k3072_magnitude",
+    "task": "scalar",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "role_k3072_magnitude",
+    "task": "point",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "role_k3072_magnitude",
+    "task": "list",
+    "n": 24,
+    "difference": 0.004629629629629632,
+    "ci95": [
+      0.0,
+      0.013888888888888895
+    ]
+  },
+  {
+    "split": "test",
+    "condition": "role_k3072_magnitude",
+    "task": "compare",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "shared_k1024",
+    "task": "scalar",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "shared_k1024",
+    "task": "point",
+    "n": 24,
+    "difference": 0.08333333333333333,
+    "ci95": [
+      0.0,
+      0.20833333333333334
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "shared_k1024",
+    "task": "list",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "shared_k1024",
+    "task": "compare",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "shared_k1024_random0",
+    "task": "scalar",
+    "n": 24,
+    "difference": -0.3333333333333333,
+    "ci95": [
+      -0.5416666666666666,
+      -0.16666666666666666
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "shared_k1024_random0",
+    "task": "point",
+    "n": 24,
+    "difference": -0.3333333333333333,
+    "ci95": [
+      -0.5416666666666666,
+      -0.125
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "shared_k1024_random0",
+    "task": "list",
+    "n": 24,
+    "difference": -0.48872655122655123,
+    "ci95": [
+      -0.6724386724386724,
+      -0.3131313131313131
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "shared_k1024_random0",
+    "task": "compare",
+    "n": 24,
+    "difference": -0.2916666666666667,
+    "ci95": [
+      -0.5,
+      -0.125
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "shared_k1024_random1",
+    "task": "scalar",
+    "n": 24,
+    "difference": -0.4166666666666667,
+    "ci95": [
+      -0.625,
+      -0.20833333333333334
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "shared_k1024_random1",
+    "task": "point",
+    "n": 24,
+    "difference": 0.041666666666666664,
+    "ci95": [
+      -0.08333333333333333,
+      0.20833333333333334
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "shared_k1024_random1",
+    "task": "list",
+    "n": 24,
+    "difference": -0.03897306397306398,
+    "ci95": [
+      -0.0861952861952862,
+      -0.004629629629629632
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "shared_k1024_random1",
+    "task": "compare",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "shared_k1024_magnitude",
+    "task": "scalar",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "shared_k1024_magnitude",
+    "task": "point",
+    "n": 24,
+    "difference": 0.041666666666666664,
+    "ci95": [
+      0.0,
+      0.125
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "shared_k1024_magnitude",
+    "task": "list",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "shared_k1024_magnitude",
+    "task": "compare",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "role_k3072",
+    "task": "scalar",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "role_k3072",
+    "task": "point",
+    "n": 24,
+    "difference": 0.08333333333333333,
+    "ci95": [
+      0.0,
+      0.20833333333333334
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "role_k3072",
+    "task": "list",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "role_k3072",
+    "task": "compare",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "role_k3072_random0",
+    "task": "scalar",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "role_k3072_random0",
+    "task": "point",
+    "n": 24,
+    "difference": 0.041666666666666664,
+    "ci95": [
+      0.0,
+      0.125
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "role_k3072_random0",
+    "task": "list",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "role_k3072_random0",
+    "task": "compare",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "role_k3072_random1",
+    "task": "scalar",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "role_k3072_random1",
+    "task": "point",
+    "n": 24,
+    "difference": 0.08333333333333333,
+    "ci95": [
+      0.0,
+      0.20833333333333334
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "role_k3072_random1",
+    "task": "list",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "role_k3072_random1",
+    "task": "compare",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "role_k3072_magnitude",
+    "task": "scalar",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "role_k3072_magnitude",
+    "task": "point",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "role_k3072_magnitude",
+    "task": "list",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "extrapolation",
+    "condition": "role_k3072_magnitude",
+    "task": "compare",
+    "n": 24,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "dense",
+    "condition": "shared_k1024",
+    "task": "point",
+    "n": 12,
+    "difference": -0.08333333333333333,
+    "ci95": [
+      -0.25,
+      0.0
+    ]
+  },
+  {
+    "split": "dense",
+    "condition": "shared_k1024",
+    "task": "list",
+    "n": 12,
+    "difference": 0.0013888888888888933,
+    "ci95": [
+      0.0,
+      0.00416666666666668
+    ]
+  },
+  {
+    "split": "dense",
+    "condition": "shared_k1024_random0",
+    "task": "point",
+    "n": 12,
+    "difference": -0.8333333333333334,
+    "ci95": [
+      -1.0,
+      -0.5833333333333334
+    ]
+  },
+  {
+    "split": "dense",
+    "condition": "shared_k1024_random0",
+    "task": "list",
+    "n": 12,
+    "difference": -0.3838802298731734,
+    "ci95": [
+      -0.6317434777364213,
+      -0.15008680555555554
+    ]
+  },
+  {
+    "split": "dense",
+    "condition": "role_k3072",
+    "task": "point",
+    "n": 12,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "dense",
+    "condition": "role_k3072",
+    "task": "list",
+    "n": 12,
+    "difference": -0.0021125116713351932,
+    "ci95": [
+      -0.00633753501400558,
+      0.0
+    ]
+  },
+  {
+    "split": "dense",
+    "condition": "role_k3072_random0",
+    "task": "point",
+    "n": 12,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "split": "dense",
+    "condition": "role_k3072_random0",
+    "task": "list",
+    "n": 12,
+    "difference": 0.0013888888888888933,
+    "ci95": [
+      0.0,
+      0.00416666666666668
+    ]
+  }
+]

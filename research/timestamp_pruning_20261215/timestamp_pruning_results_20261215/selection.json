@@ -1,0 +1,33 @@
+{
+  "baseline_gate": true,
+  "selection": {
+    "shared": {
+      "condition": "shared_k1024",
+      "k": 1024,
+      "passed_val_gate": true
+    },
+    "role": {
+      "condition": "role_k3072",
+      "k": 3072,
+      "passed_val_gate": true
+    }
+  },
+  "training_seconds": {
+    "shared_k3072": 34.34,
+    "shared_k2048": 34.827,
+    "shared_k1024": 32.427,
+    "shared_k512": 33.804,
+    "shared_k256": 32.436,
+    "shared_k128": 32.922,
+    "shared_k64": 32.54,
+    "shared_k32": 33.41,
+    "role_k3072": 31.023,
+    "role_k2048": 33.803,
+    "role_k1024": 34.158,
+    "role_k512": 33.332,
+    "role_k256": 33.704,
+    "role_k128": 31.4,
+    "role_k64": 32.152,
+    "role_k32": 31.253
+  }
+}
