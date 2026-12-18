@@ -225,3 +225,24 @@ def compose_question_embeddings(musical_embeddings: Tensor, question_ids: Tensor
         raise ValueError("question and musical batches differ")
     question_embeddings = embed_tokens(question_ids.to(musical_embeddings.device))
     return torch.cat((musical_embeddings.to(question_embeddings.dtype), question_embeddings), dim=1)
+
+
+def compose_question_first_embeddings(
+    musical_embeddings: Tensor,
+    prefix_ids: Tensor,
+    suffix_ids: Tensor,
+    embed_tokens: Callable[[Tensor], Tensor],
+) -> Tensor:
+    """Place user question embeddings before musical tokens inside the chat template."""
+    if musical_embeddings.ndim != 3:
+        raise ValueError("expected musical [1,L,H]")
+    if prefix_ids.ndim == 1:
+        prefix_ids = prefix_ids.unsqueeze(0)
+    if suffix_ids.ndim == 1:
+        suffix_ids = suffix_ids.unsqueeze(0)
+    prefix_embeds = embed_tokens(prefix_ids.to(musical_embeddings.device))
+    suffix_embeds = embed_tokens(suffix_ids.to(musical_embeddings.device))
+    return torch.cat(
+        (prefix_embeds, musical_embeddings.to(prefix_embeds.dtype), suffix_embeds),
+        dim=1,
+    )

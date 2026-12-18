@@ -1,0 +1,43 @@
+{
+  "seed": 20261218,
+  "train_rows": 250,
+  "train_unique_recordings": 142,
+  "train_tasks": {
+    "next_downbeat": 25,
+    "joint_list": 25,
+    "beats_per_complete_bar": 25,
+    "overall_tempo": 25,
+    "previous_downbeat": 25,
+    "beat_list": 25,
+    "downbeat_list": 25,
+    "first_after": 25,
+    "last_before": 25,
+    "nearest_downbeat": 25
+  },
+  "train_durations_s": {
+    "30": 40,
+    "10": 41,
+    "15": 41,
+    "5": 46,
+    "20": 41,
+    "25": 41
+  },
+  "eval_rows": 600,
+  "eval_unique_recordings": 55,
+  "eval_tasks": {
+    "first_after": 120,
+    "last_before": 120,
+    "next_downbeat": 120,
+    "previous_downbeat": 120,
+    "nearest_downbeat": 120
+  },
+  "eval_durations_s": {
+    "5": 150,
+    "10": 150,
+    "20": 150,
+    "30": 150
+  },
+  "eval_none_targets": 86,
+  "eval_held_out_formulations": 200,
+  "train_dev_recording_overlap": 0
+}

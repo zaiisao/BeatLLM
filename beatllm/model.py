@@ -8,6 +8,7 @@ import torch
 from torch import Tensor, nn
 
 from .adapters.multistream import FullResolutionRhythmAdapter
+from .adapters.retrieval import ResidualCrossAttentionRetriever
 from .backbones.qwen import QwenBackbone, generate as qwen_generate
 from .encoders.base import MusicalFeatures
 from .evaluation.controls import neutralize_features
@@ -15,6 +16,7 @@ from .representations.temporal import (
     AnchorConfig,
     chronological_latents_only,
     compose_question_embeddings,
+    compose_question_first_embeddings,
     interleave_explicit_anchors,
 )
 
@@ -33,11 +35,17 @@ class BeatLLM(nn.Module):
     def __init__(self, adapter: FullResolutionRhythmAdapter, backbone: QwenBackbone,
                  anchor_config: AnchorConfig = AnchorConfig(),
                  temporal_mode: str = "explicit_anchor",
-                 anchor_embedding_mode: str = "native"):
+                 anchor_embedding_mode: str = "native",
+                 retriever: ResidualCrossAttentionRetriever | None = None,
+                 question_conditioned: bool = True,
+                 question_first: bool = False):
         super().__init__()
         self.adapter = adapter
         self.backbone = backbone
         self.anchor_config = anchor_config
+        self.retriever = retriever
+        self.question_conditioned = bool(question_conditioned)
+        self.question_first = bool(question_first)
         if temporal_mode not in {"explicit_anchor", "chronological_latents"}:
             raise ValueError(f"unsupported temporal input mode {temporal_mode!r}")
         self.temporal_mode = temporal_mode
@@ -51,7 +59,8 @@ class BeatLLM(nn.Module):
             self.neutral_anchor_token_id = int(zero_ids[0])
         self.backbone.freeze()
 
-    def adapter_inputs(self, features: MusicalFeatures):
+    def adapter_inputs(self, features: MusicalFeatures,
+                       question_embeds: Tensor | None = None):
         features.validate()
         forbidden = {
             "beat_times_seconds", "beat_times_s", "beat_values", "beat_positions",
@@ -90,16 +99,45 @@ class BeatLLM(nn.Module):
             times.append(coordinates[:, mask].float())
 
         subgrid_mask = torch.ones_like(times[2], dtype=torch.bool)
-        latents, _, _ = self.adapter(*values, *times, subgrid_mask=subgrid_mask)
+        post_context_fn = None
+        if self.retriever is not None:
+            if question_embeds is None:
+                raise ValueError("retriever requires question_embeds")
+            def post_context_fn(contextual: Tensor, valid: Tensor) -> Tensor:
+                out, _ = self.retriever(contextual, valid, question_embeds)
+                return out
+        latents, _, _ = self.adapter(
+            *values, *times, subgrid_mask=subgrid_mask, post_context_fn=post_context_fn,
+        )
         frame_count = values[0].shape[1]
         frame_latents = latents[0, :frame_count]
         auxiliary_latents = latents[0, frame_count:]
         auxiliary_times = torch.cat((times[1][0], times[2][0]))
         return frame_latents, times[0][0], auxiliary_latents, auxiliary_times
 
+    def _retriever_question_embeds(self, question: str, device: torch.device,
+                                   *, retrieval_question: str | None = None,
+                                   null_question_retrieval: bool = False) -> Tensor | None:
+        if self.retriever is None:
+            return None
+        llm_dim = int(self.backbone.embedding_layer.weight.shape[1])
+        if not self.question_conditioned or null_question_retrieval:
+            return torch.zeros(1, 1, llm_dim, device=device,
+                               dtype=self.backbone.embedding_layer.weight.dtype)
+        q_text = question if retrieval_question is None else retrieval_question
+        q_ids = self.backbone.tokenizer(q_text, add_special_tokens=False)["input_ids"]
+        if not q_ids:
+            return torch.zeros(1, 1, llm_dim, device=device,
+                               dtype=self.backbone.embedding_layer.weight.dtype)
+        q_tensor = torch.tensor(q_ids, dtype=torch.long, device=device).unsqueeze(0)
+        with torch.no_grad():
+            return self.backbone.embedding_layer(q_tensor)
+
     def build_input(self, features: MusicalFeatures, question: str, *,
                     enable_thinking: bool = False, condition: str = "actual",
-                    donor_features: MusicalFeatures | None = None) -> ModelInput:
+                    donor_features: MusicalFeatures | None = None,
+                    retrieval_question: str | None = None,
+                    null_question_retrieval: bool = False) -> ModelInput:
         if condition == "donor":
             if donor_features is None:
                 raise ValueError("donor condition requires donor_features")
@@ -111,7 +149,14 @@ class BeatLLM(nn.Module):
         else:
             raise ValueError(f"unknown musical-input condition {condition!r}")
 
-        frame, frame_times, auxiliary, auxiliary_times = self.adapter_inputs(source)
+        q_embeds = self._retriever_question_embeds(
+            question, features.streams["transformer"].values.device,
+            retrieval_question=retrieval_question,
+            null_question_retrieval=null_question_retrieval,
+        )
+        frame, frame_times, auxiliary, auxiliary_times = self.adapter_inputs(
+            source, question_embeds=q_embeds,
+        )
         if condition == "time_only":
             frame, auxiliary = torch.zeros_like(frame), torch.zeros_like(auxiliary)
         if self.temporal_mode == "explicit_anchor":
@@ -124,26 +169,52 @@ class BeatLLM(nn.Module):
             musical = chronological_latents_only(
                 frame, frame_times, auxiliary, auxiliary_times, self.anchor_config,
             )
-        question_ids = self.backbone.chat_ids(
-            [{"role": "user", "content": question}],
-            enable_thinking=enable_thinking, add_generation_prompt=True,
-        )
-        combined = compose_question_embeddings(
-            musical, question_ids, self.backbone.embedding_layer,
-        )
+        if self.question_first:
+            sentinel = "<<<BEATLLM_MUSICAL_SEQUENCE>>>"
+            rendered = self.backbone.tokenizer.apply_chat_template(
+                [{"role": "user", "content": f"{question}\n{sentinel}"}],
+                tokenize=False, add_generation_prompt=True,
+                enable_thinking=enable_thinking,
+            )
+            pre_text, post_text = rendered.split(sentinel)
+            prefix_ids = torch.as_tensor(
+                self.backbone.tokenizer(pre_text, add_special_tokens=False)["input_ids"],
+                dtype=torch.long,
+            )
+            suffix_ids = torch.as_tensor(
+                self.backbone.tokenizer(post_text, add_special_tokens=False)["input_ids"],
+                dtype=torch.long,
+            )
+            combined = compose_question_first_embeddings(
+                musical, prefix_ids, suffix_ids, self.backbone.embedding_layer,
+            )
+            q_token_count = int(prefix_ids.numel() + suffix_ids.numel())
+        else:
+            question_ids = self.backbone.chat_ids(
+                [{"role": "user", "content": question}],
+                enable_thinking=enable_thinking, add_generation_prompt=True,
+            )
+            combined = compose_question_embeddings(
+                musical, question_ids, self.backbone.embedding_layer,
+            )
+            q_token_count = int(question_ids.numel())
         mask = torch.ones(combined.shape[:2], dtype=torch.long, device=combined.device)
-        return ModelInput(combined, mask, musical.shape[1], question_ids.numel())
+        return ModelInput(combined, mask, musical.shape[1], q_token_count)
 
     def forward(self, features: MusicalFeatures, question: str,
                 target_ids: Tensor | None = None, *, enable_thinking: bool = False,
                 target_attention_mask: Tensor | None = None,
                 condition: str = "actual",
                 donor_features: MusicalFeatures | None = None,
-                target_only_logits: bool = False) -> dict[str, Any]:
+                target_only_logits: bool = False,
+                retrieval_question: str | None = None,
+                null_question_retrieval: bool = False) -> dict[str, Any]:
         """Return prompt output or ordinary autoregressive cross-entropy."""
         prompt = self.build_input(
             features, question, enable_thinking=enable_thinking,
             condition=condition, donor_features=donor_features,
+            retrieval_question=retrieval_question,
+            null_question_retrieval=null_question_retrieval,
         )
         if target_ids is None:
             if target_only_logits:
@@ -203,10 +274,14 @@ class BeatLLM(nn.Module):
                  max_new_tokens: int = 256, enable_thinking: bool = False,
                  condition: str = "actual",
                  donor_features: MusicalFeatures | None = None,
+                 retrieval_question: str | None = None,
+                 null_question_retrieval: bool = False,
                  **generation_kwargs) -> dict[str, Any]:
         prompt = self.build_input(
             features, question, enable_thinking=enable_thinking,
             condition=condition, donor_features=donor_features,
+            retrieval_question=retrieval_question,
+            null_question_retrieval=null_question_retrieval,
         )
         generated = qwen_generate(
             self.backbone, prompt.inputs_embeds,

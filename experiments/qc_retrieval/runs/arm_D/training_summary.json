@@ -1,0 +1,18 @@
+{
+  "arm": "D",
+  "base_checkpoint": "/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/continuation_optimizer_audit/runs/O2/step-000250.pt",
+  "base_checkpoint_sha256": "36691be227b12124c60fefeb5540b2ab1abe30c06cd650c63712c7355900d35d",
+  "final_checkpoint": "experiments/qc_retrieval/runs/arm_D/step-000250.pt",
+  "final_checkpoint_sha256": "c3084787d918f9d9b7dc731d02f4162712d8b75bf7f2c274be027db523ba50b3",
+  "adapter_params": 3139066,
+  "retriever_params": 0,
+  "total_trainable_params": 3139066,
+  "updates": 250,
+  "runtime_s": 1354.175123793073,
+  "updates_per_s": 0.1846142316510325,
+  "peak_allocated_gib": 23.409550666809082,
+  "peak_reserved_gib": 24.025390625,
+  "final_alpha": null,
+  "mean_loss_first25": 0.8265531070530414,
+  "mean_loss_last25": 0.6273260331153869
+}

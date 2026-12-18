@@ -37,7 +37,8 @@ class FullResolutionRhythmAdapter(nn.Module):
 
     def forward(self, transformer: Tensor, grid: Tensor, subgrid: Tensor,
                 transformer_times: Tensor, grid_times: Tensor, subgrid_times: Tensor,
-                subgrid_mask: Tensor | None = None) -> tuple[Tensor, Tensor, Tensor]:
+                subgrid_mask: Tensor | None = None,
+                post_context_fn=None) -> tuple[Tensor, Tensor, Tensor]:
         streams = [transformer, grid, subgrid]
         times = [transformer_times, grid_times, subgrid_times]
         projections = [self.transformer_proj, self.grid_proj, self.subgrid_proj]
@@ -67,4 +68,6 @@ class FullResolutionRhythmAdapter(nn.Module):
         features = torch.cat(outputs, dim=1)
         valid = torch.cat(masks, dim=1)
         contextual = self.context(features, src_key_padding_mask=~valid)
+        if post_context_fn is not None:
+            contextual = post_context_fn(contextual, valid)
         return self.output(contextual), torch.cat(coords, dim=1), valid
