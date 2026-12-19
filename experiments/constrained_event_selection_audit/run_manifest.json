@@ -1,0 +1,56 @@
+{
+  "source_branch": "research/matched-evidence-audit",
+  "source_commit": "68d51a8c523b365642dd59f88bc0803febd3a5e1",
+  "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "device": "host GPU 2, cuda:0, RTX A6000",
+  "dtype": "bfloat16",
+  "batch_size": 8,
+  "seed": 20261219,
+  "bootstrap_seed": 20261218,
+  "bootstrap_resamples": 10000,
+  "generation": "greedy",
+  "caps": {
+    "A": 64,
+    "B64": 64,
+    "B256": 256,
+    "C": 64,
+    "D": 64,
+    "D_constrained": 64
+  },
+  "completed_conditions": {
+    "gt": [
+      "A",
+      "B64",
+      "B256",
+      "C",
+      "D",
+      "D_constrained",
+      "E",
+      "F",
+      "D_random",
+      "E_random"
+    ],
+    "native": [
+      "A",
+      "B64",
+      "C",
+      "F"
+    ],
+    "o2": [
+      "A",
+      "B64",
+      "C",
+      "F"
+    ]
+  },
+  "candidate_scoring": "mean token log probability including EOS, unnormalized sums saved",
+  "random_subset": "3 per task and duration, seed 20261219",
+  "stage2_gate": "C, D_constrained or E: >=5 percentage point gain over A and paired 95% CI lower bound > 0",
+  "verification": "cached versus full teacher forcing on 3 rows, maximum absolute log probability difference 0.1112 (bfloat16)",
+  "runtime_fixes": [
+    "Handle tokenizer BatchEncoding",
+    "Capture EOS in per-row logits processor",
+    "Use cache reorder_cache for Qwen linear attention state",
+    "Parse optional colon in saved O2 event text"
+  ]
+}

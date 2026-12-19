@@ -1,0 +1,4 @@
+{
+  "oracle_w50": 0.6133333333333333,
+  "interpretation": "F applies deterministic retrieval to the supplied list and scores against original GT targets."
+}

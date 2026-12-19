@@ -1,0 +1,16 @@
+{
+  "model": "/disk3/hf_cache/mir_llm_embedding_poc_v2/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "device": "cuda:0",
+  "batch_size": 8,
+  "seed": 20261219,
+  "evidence": "native",
+  "conditions": "F,A,B64,C",
+  "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "temperature": "greedy",
+  "original_cap": 64,
+  "large_cap": 256,
+  "bootstrap_seed": 20261218,
+  "bootstrap_resamples": 10000,
+  "likelihood": "mean token log probability including EOS; sums also saved",
+  "random_id_subset": "3 seeded rows per task and duration, 60 total; per-row ID permutation"
+}

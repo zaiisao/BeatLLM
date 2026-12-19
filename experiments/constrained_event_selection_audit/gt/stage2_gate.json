@@ -1,0 +1,6 @@
+{
+  "rule": "At least 5 percentage points w50 improvement over A and paired 95% CI lower bound > 0 for C, D_constrained or E.",
+  "successful": [
+    "C"
+  ]
+}

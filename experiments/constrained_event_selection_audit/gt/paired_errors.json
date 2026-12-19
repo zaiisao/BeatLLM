@@ -1,0 +1,56 @@
+{
+  "B256-A": {
+    "both_correct": 296,
+    "only_condition_correct": 77,
+    "only_A_correct": 34,
+    "both_wrong": 193
+  },
+  "B64-A": {
+    "both_correct": 296,
+    "only_condition_correct": 77,
+    "only_A_correct": 34,
+    "both_wrong": 193
+  },
+  "C-A": {
+    "both_correct": 300,
+    "only_condition_correct": 79,
+    "only_A_correct": 30,
+    "both_wrong": 191
+  },
+  "D-A": {
+    "both_correct": 160,
+    "only_condition_correct": 58,
+    "only_A_correct": 170,
+    "both_wrong": 212
+  },
+  "D_constrained-A": {
+    "both_correct": 197,
+    "only_condition_correct": 81,
+    "only_A_correct": 133,
+    "both_wrong": 189
+  },
+  "D_random-A": {
+    "both_correct": 17,
+    "only_condition_correct": 6,
+    "only_A_correct": 12,
+    "both_wrong": 25
+  },
+  "E-A": {
+    "both_correct": 219,
+    "only_condition_correct": 84,
+    "only_A_correct": 111,
+    "both_wrong": 186
+  },
+  "E_random-A": {
+    "both_correct": 18,
+    "only_condition_correct": 8,
+    "only_A_correct": 11,
+    "both_wrong": 23
+  },
+  "F-A": {
+    "both_correct": 330,
+    "only_condition_correct": 270,
+    "only_A_correct": 0,
+    "both_wrong": 0
+  }
+}
