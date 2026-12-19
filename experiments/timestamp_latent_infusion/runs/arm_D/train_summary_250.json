@@ -1,0 +1,13 @@
+{
+  "arm": "D",
+  "updates": 250,
+  "trainable_params": 3139066,
+  "residual_scale": 0.0032,
+  "total_seconds": 889.012020755792,
+  "throughput_upd_per_s": 0.2812110457038173,
+  "peak_gpu_gib": 22.830204486846924,
+  "loss_first25": 1.2028967716544867,
+  "loss_last25": 1.1729325449466705,
+  "final_ckpt": "experiments/timestamp_latent_infusion/runs/arm_D/step-000250.pt",
+  "final_ckpt_sha256": "a4bc07e5ba09e3e0fae855f52c5601c251e30bba7bc809790fa49b93b0a87147"
+}

@@ -1,0 +1,13 @@
+{
+  "arm": "B",
+  "updates": 250,
+  "trainable_params": 3139066,
+  "residual_scale": 0.0032,
+  "total_seconds": 1037.4010132269468,
+  "throughput_upd_per_s": 0.24098684772087148,
+  "peak_gpu_gib": 24.027175426483154,
+  "loss_first25": 0.5496950493380427,
+  "loss_last25": 0.4263278162479401,
+  "final_ckpt": "experiments/timestamp_latent_infusion/runs/arm_B/step-000250.pt",
+  "final_ckpt_sha256": "31aa3d3541698b7f65ee39fe7d40121a34baef75d4f7fc6edfaf9500aec1a3cd"
+}

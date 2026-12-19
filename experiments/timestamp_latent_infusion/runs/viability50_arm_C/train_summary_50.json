@@ -1,0 +1,13 @@
+{
+  "arm": "C",
+  "updates": 50,
+  "trainable_params": 3139066,
+  "residual_scale": 0.0032,
+  "total_seconds": 338.70784031180665,
+  "throughput_upd_per_s": 0.14761984828568228,
+  "peak_gpu_gib": 22.929349422454834,
+  "loss_first25": 1.2569082459807397,
+  "loss_last25": 1.068969453573227,
+  "final_ckpt": "experiments/timestamp_latent_infusion/runs/viability50_arm_C/step-000050.pt",
+  "final_ckpt_sha256": "5ec307702c75e246083c5ab25551cc83bac099e6029a14f9ca484235caa72d27"
+}

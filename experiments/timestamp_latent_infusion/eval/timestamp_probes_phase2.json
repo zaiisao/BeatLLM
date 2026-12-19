@@ -1,0 +1,58 @@
+{
+  "arm_A_no_infusion": {
+    "overall": 0.75,
+    "scalar": 0.45,
+    "point": 1.0,
+    "compare": 0.8,
+    "list": 0.9
+  },
+  "arm_B_no_infusion": {
+    "overall": 0.8166666666666667,
+    "scalar": 0.7,
+    "point": 1.0,
+    "compare": 0.8,
+    "list": 0.8
+  },
+  "arm_C_no_infusion": {
+    "overall": 0.8166666666666667,
+    "scalar": 0.7,
+    "point": 1.0,
+    "compare": 0.8,
+    "list": 0.8
+  },
+  "arm_C_with_infusion": {
+    "overall": 0.8333333333333334,
+    "scalar": 0.75,
+    "point": 1.0,
+    "compare": 0.8666666666666667,
+    "list": 0.7
+  },
+  "arm_D_no_infusion": {
+    "overall": 0.75,
+    "scalar": 0.45,
+    "point": 1.0,
+    "compare": 0.8,
+    "list": 0.9
+  },
+  "arm_D_with_infusion": {
+    "overall": 0.8333333333333334,
+    "scalar": 0.7,
+    "point": 1.0,
+    "compare": 0.8,
+    "list": 0.9
+  },
+  "arm_E_no_infusion": {
+    "overall": 0.26666666666666666,
+    "scalar": 0.25,
+    "point": 0.13333333333333333,
+    "compare": 0.6,
+    "list": 0.0
+  },
+  "arm_E_with_infusion": {
+    "overall": 0.4166666666666667,
+    "scalar": 0.45,
+    "point": 0.3333333333333333,
+    "compare": 0.7333333333333333,
+    "list": 0.0
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "learned": {
+    "source_path": "/home/sogang/jaehoon/BeatLLM/research/timestamp_pruning_20261215/timestamp_pruning_results_20261215/shared_k1024.pt",
+    "sha256": "2117d63df77bf824ac89dea9fc90924d3adc45984c142c7c7efdc1f02c65595b",
+    "mode": "shared",
+    "k": 1024,
+    "d": 4096
+  },
+  "random_seed": 20261219,
+  "random_k": 1024
+}
