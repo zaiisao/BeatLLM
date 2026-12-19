@@ -1,0 +1,20 @@
+{
+  "native_R1": {
+    "n": 600,
+    "within_50ms": 0.48,
+    "exact_match": 0.25,
+    "strict_valid": 0.8616666666666667
+  },
+  "o2_text_R1": {
+    "n": 600,
+    "within_50ms": 0.475,
+    "exact_match": 0.30333333333333334,
+    "strict_valid": 0.86
+  },
+  "o2_continuous_pilot100": {
+    "n": 100,
+    "direct_w50": 0.5,
+    "r1_zero_shot_w50": 0.4,
+    "r1_minus_direct": -0.09999999999999998
+  }
+}
