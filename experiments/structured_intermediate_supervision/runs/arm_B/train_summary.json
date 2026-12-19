@@ -1,0 +1,16 @@
+{
+  "arm": "B",
+  "updates": 250,
+  "trainable_params": 3139066,
+  "loss_weighting": "0.5 * token_mean(interm) + 0.5 * token_mean(ans) for structured relational; token_mean(ans) otherwise",
+  "total_target_tokens": 36866,
+  "total_seconds": 1399.1838779258542,
+  "throughput_upd_per_s": 0.17867558649303422,
+  "peak_gpu_gib": 24.976011276245117,
+  "loss_first25": 0.2675841211527586,
+  "loss_last25": 0.21645045936107635,
+  "mean_interm_loss": 0.1758441734611988,
+  "mean_ans_loss": 0.16114204010707908,
+  "final_ckpt": "experiments/structured_intermediate_supervision/runs/arm_B/step-000250.pt",
+  "final_ckpt_sha256": "4d734b568f433ef8a7973c61125971c1780c1dc3adf2d165f01b7cc1d6417e7e"
+}
