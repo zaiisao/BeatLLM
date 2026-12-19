@@ -1,0 +1,100 @@
+{
+  "layer_indices": {
+    "R5": 0,
+    "R6": 8,
+    "R7": 16,
+    "R8": 24,
+    "R9": 32
+  },
+  "num_qwen_layers": 32,
+  "train_crops": 24,
+  "dev_crops": 24,
+  "train_frames": 6000,
+  "dev_frames": 6000,
+  "representations": {
+    "R0_T": {
+      "dim": 1024,
+      "dtype": "float16"
+    },
+    "R0_G": {
+      "dim": 101,
+      "dtype": "float16"
+    },
+    "R0_S": {
+      "dim": 536,
+      "dtype": "float16"
+    },
+    "R0_All": {
+      "dim": 1661,
+      "dtype": "float16"
+    },
+    "R1_T": {
+      "dim": 256,
+      "dtype": "float16"
+    },
+    "R1_G": {
+      "dim": 256,
+      "dtype": "float16"
+    },
+    "R1_S": {
+      "dim": 256,
+      "dtype": "float16"
+    },
+    "R2": {
+      "dim": 256,
+      "dtype": "float16"
+    },
+    "R3_L0": {
+      "dim": 256,
+      "dtype": "float16"
+    },
+    "R3_L1": {
+      "dim": 256,
+      "dtype": "float16"
+    },
+    "R4": {
+      "dim": 4096,
+      "dtype": "float16"
+    },
+    "R5": {
+      "dim": 4096,
+      "dtype": "float16"
+    },
+    "R6": {
+      "dim": 4096,
+      "dtype": "float16"
+    },
+    "R7": {
+      "dim": 4096,
+      "dtype": "float16"
+    },
+    "R8": {
+      "dim": 4096,
+      "dtype": "float16"
+    },
+    "R9": {
+      "dim": 4096,
+      "dtype": "float16"
+    },
+    "ts_R5": {
+      "dim": 4096,
+      "dtype": "float16"
+    },
+    "ts_R6": {
+      "dim": 4096,
+      "dtype": "float16"
+    },
+    "ts_R7": {
+      "dim": 4096,
+      "dtype": "float16"
+    },
+    "ts_R8": {
+      "dim": 4096,
+      "dtype": "float16"
+    },
+    "ts_R9": {
+      "dim": 4096,
+      "dtype": "float16"
+    }
+  }
+}

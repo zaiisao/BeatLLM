@@ -1,0 +1,36 @@
+{
+  "checkpoint": "O2-250 (step-000250.pt)",
+  "checkpoint_sha256": "36691be227b12124c60fefeb5540b2ab1abe30c06cd650c63712c7355900d35d",
+  "branch": "research/representation-comprehension-audit",
+  "num_qwen_layers": 32,
+  "extraction_layer_indices": {"R5": 0, "R6": 8, "R7": 16, "R8": 24, "R9": 32},
+  "probe_summary_p1_pca64": {
+    "R0_T": {"beat_f1": 0.400, "downbeat_f1": 0.172, "joint_acc": 0.511, "meter_acc": 0.583},
+    "R0_G": {"beat_f1": 0.235, "downbeat_f1": 0.069, "joint_acc": 0.438, "meter_acc": 0.542},
+    "R0_S": {"beat_f1": 0.239, "downbeat_f1": 0.111, "joint_acc": 0.385, "meter_acc": 0.667},
+    "R4": {"beat_f1": 0.356, "downbeat_f1": 0.144, "joint_acc": 0.597, "meter_acc": 0.583},
+    "R7_mid": {"beat_f1": 0.473, "downbeat_f1": 0.166, "joint_acc": 0.650, "meter_acc": 0.625},
+    "R8_late": {"beat_f1": 0.417, "downbeat_f1": 0.128, "joint_acc": 0.610, "meter_acc": 0.708},
+    "ts_R5_input": {"beat_f1": 0.232, "downbeat_f1": 0.000, "joint_acc": 0.869, "meter_acc": 0.667},
+    "ts_R6_early": {"beat_f1": 0.393, "downbeat_f1": 0.146, "joint_acc": 0.679, "meter_acc": 0.500},
+    "ts_R9_final": {"beat_f1": 0.316, "downbeat_f1": 0.114, "joint_acc": 0.492, "meter_acc": 0.750},
+    "ctrl_random": {"beat_f1": 0.201, "downbeat_f1": 0.063, "joint_acc": 0.600, "meter_acc": 0.500},
+    "ctrl_temporal_shuffled_R4": {"beat_f1": 0.201, "downbeat_f1": 0.062, "joint_acc": 0.308, "meter_acc": 0.292}
+  },
+  "scale_sweep_optimal": {"scale": 1.0, "beat_f50": 0.703, "db_f50": 0.500, "rel_w50": 0.467},
+  "temporal_shift_0_5s": {"unshifted_beat_f50": 0.212, "shifted_beat_f50": 0.634},
+  "stream_dominance": {
+    "transformer": "Dominant (zero_T: beat 0.703->0.144, shuffle_T: db 0.500->0.050)",
+    "subgrid": "Secondary/downbeat-contributing (zero_S: beat 0.703->0.548, shuffle_S: db 0.500->0.250)",
+    "grid": "Nearly unused (zero_G: beat 0.680, donor_G: beat 0.703, shuffle_G: beat 0.703)"
+  },
+  "geometry_highlights": {
+    "R4_rms": 0.7663,
+    "tok_timestamp_rms": 0.0102,
+    "R4_anisotropy": 0.954,
+    "R2_to_R4_effective_rank": [26.5, 12.7],
+    "R6_mus_vs_ts_rms": [1.2109, 0.2781],
+    "R8_mus_vs_ts_rms": [1.1270, 1.1268]
+  },
+  "notes": "matplotlib not installed in beatllm-extended-duration environment; figures omitted and replaced with full CSV/JSON outputs and Markdown tables."
+}

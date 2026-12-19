@@ -1,0 +1,53 @@
+{
+  "individual_vs_joint_consistency": {
+    "5s": {
+      "n_recordings": 59,
+      "beat_agreement_f50": 0.9036863303454563,
+      "downbeat_agreement_f50": 0.6392152104016512,
+      "beat_total_abs_count_diff": 53,
+      "downbeat_total_abs_count_diff": 105,
+      "joint_downbeat_subset_of_beats_rate": 1.0
+    },
+    "10s": {
+      "n_recordings": 59,
+      "beat_agreement_f50": 0.8642182558026249,
+      "downbeat_agreement_f50": 0.662256471234537,
+      "beat_total_abs_count_diff": 131,
+      "downbeat_total_abs_count_diff": 111,
+      "joint_downbeat_subset_of_beats_rate": 1.0
+    },
+    "20s": {
+      "n_recordings": 59,
+      "beat_agreement_f50": 0.7799257451515491,
+      "downbeat_agreement_f50": 0.610035907460448,
+      "beat_total_abs_count_diff": 441,
+      "downbeat_total_abs_count_diff": 237,
+      "joint_downbeat_subset_of_beats_rate": 1.0
+    },
+    "30s": {
+      "n_recordings": 59,
+      "beat_agreement_f50": 0.675965291925505,
+      "downbeat_agreement_f50": 0.604200368088795,
+      "beat_total_abs_count_diff": 919,
+      "downbeat_total_abs_count_diff": 353,
+      "joint_downbeat_subset_of_beats_rate": 1.0
+    }
+  },
+  "meter_confusion_matrix": {
+    "2": {
+      "4": 36,
+      "2": 7,
+      "3": 1
+    },
+    "3": {
+      "2": 1,
+      "4": 8,
+      "3": 3
+    },
+    "4": {
+      "4": 158,
+      "2": 6,
+      "3": 3
+    }
+  }
+}
