@@ -1,0 +1,13 @@
+{
+  "rule": "One common recording per duration, assigned corpus ASAP/Ballroom/GuitarSet/Candombe; minimum salted SHA256, distinct recordings. One row per task by salted hash.",
+  "rows": 40,
+  "recordings": 4,
+  "sha256": "5a3831fd0e545e7a36fc309f64327818040916202df056f721638ab3135b9911",
+  "source_rel_sha256": "1972f76bd78aeb2ff22342dade3c8252c0926a784a2b7ebb5f24c765c252073d",
+  "tracking_sources": {
+    "5": "916841b36c537657223d9817f18d7f48ed7e82cf927914bc3cc3bfb78576dfcc",
+    "10": "645604ecc1017acd0a8b73d777e07faa3d389c28239678c7a90963c67ee067a6",
+    "20": "b3ba5aa661ed62c4ef3143166e3966d1232e333b510def375be86f76582c584d",
+    "30": "b7581878471b93c6ae815845c13e3a846ad35315b77f016a19f89f3c6131c08e"
+  }
+}

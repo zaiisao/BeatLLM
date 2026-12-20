@@ -1,0 +1,13 @@
+{
+  "sha256": "fe417a6314410a729f27bdf2f4db74a051e4cb36079b06c76ddf16583dc63608",
+  "counts": {
+    "canonical5_official_features": 829,
+    "duration10": 292,
+    "duration20": 295,
+    "duration30": 295,
+    "relational": 600
+  },
+  "official_source_sha256": "68016944aa64ff28fa0e34240cf029bd5095d3fcb76e4247e8fe2972e91588db",
+  "legacy_row_source_sha256": "892bbb2de2b1261fa2c62d5f05b78de93a2ca89641b3e14e38739ff7ce2cc550",
+  "note": "Official fold-0 features; all 829 ordered recording/crop/task/question/target keys match dev_829. Historical published manifest byte hash differs from these cache-rewritten files."
+}

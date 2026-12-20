@@ -1,0 +1,38 @@
+{
+  "n": 600,
+  "previous_accuracy": 0.49333333333333335,
+  "next_accuracy": 0.48833333333333334,
+  "both_accuracy": 0.28,
+  "answer_consistency": 0.8666666666666667,
+  "answer_correct_given_both": 0.9107142857142857,
+  "not_derivable_from_strict_neighbors": 2,
+  "reference_equals_event": 14,
+  "annotation_target_mismatches": 0,
+  "A": {
+    "updates": 250,
+    "relational": 125,
+    "tracking": 75,
+    "tempo_and_meter": 50,
+    "tokens": 14885,
+    "clipped_fraction": 0.872,
+    "mean_relational_answer_loss": 0.5568160221517319
+  },
+  "B": {
+    "updates": 250,
+    "relational": 125,
+    "tracking": 75,
+    "tempo_and_meter": 50,
+    "tokens": 36866,
+    "clipped_fraction": 0.696,
+    "mean_relational_answer_loss": 0.04449228729243623
+  },
+  "C": {
+    "updates": 250,
+    "relational": 125,
+    "tracking": 75,
+    "tempo_and_meter": 50,
+    "tokens": 18154,
+    "clipped_fraction": 0.896,
+    "mean_relational_answer_loss": 0.061790763709461315
+  }
+}

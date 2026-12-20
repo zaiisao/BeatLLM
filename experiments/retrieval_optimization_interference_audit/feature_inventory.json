@@ -1,0 +1,98 @@
+[
+  {
+    "group": "update",
+    "recording_id": "candombe/proyecto.1992_lobo_06",
+    "path": "/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/extended_duration_training/features/ace9ba12e4f021438510f3d1d976c73965ae6d625dd44f44ad31955295b0113b.npz",
+    "declared_sha256": "653357efe166a8c530e37a8e064fa383667a2e9ba8b01a4321962b032305e225",
+    "actual_sha256": "653357efe166a8c530e37a8e064fa383667a2e9ba8b01a4321962b032305e225",
+    "match": true
+  },
+  {
+    "group": "update",
+    "recording_id": "asap/Beethoven_Piano_Sonatas_4-1_LeeE02M",
+    "path": "/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/extended_duration_training/features/010c23d94a51c59165a8d07284efb47651e121ab015ee896123a8b5ef01ebf5c.npz",
+    "declared_sha256": "8a7640785bbe24ade801a0f8d7585d7ec29193633671f278cc7f6b708db1b694",
+    "actual_sha256": "8a7640785bbe24ade801a0f8d7585d7ec29193633671f278cc7f6b708db1b694",
+    "match": true
+  },
+  {
+    "group": "update",
+    "recording_id": "candombe/zavala.muniz.2014_55",
+    "path": "/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/extended_duration_training/features/5717d034b059ce0389daf36d4b6cd877654563b65bdf3d7b54f6d78ed4830ab2.npz",
+    "declared_sha256": "27062ab15f719a1f1108d68e312e84f77f74fa71f1a2f74e02d78753476463c8",
+    "actual_sha256": "27062ab15f719a1f1108d68e312e84f77f74fa71f1a2f74e02d78753476463c8",
+    "match": true
+  },
+  {
+    "group": "update",
+    "recording_id": "ballroom/ballroom_Media-105408",
+    "path": "/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/extended_duration_training/features/411fa758568b59d1a19313afcec619878c671498b80e31963dec0f2ca7972206.npz",
+    "declared_sha256": "529299d330108ebd5fa44b7e5ec352234b5f4963994de02c986fcbdf91dc92f3",
+    "actual_sha256": "529299d330108ebd5fa44b7e5ec352234b5f4963994de02c986fcbdf91dc92f3",
+    "match": true
+  },
+  {
+    "group": "update",
+    "recording_id": "candombe/zavala.muniz.2014_52",
+    "path": "/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/extended_duration_training/features/d56f67532dd17f5068780cf6716898bb9364f6eadb56640eace6cd8c584b04eb.npz",
+    "declared_sha256": "46d3866077dee7669a639d99d8a2b63fd16fea707c9b8a42b2bc9695fe5d3253",
+    "actual_sha256": "46d3866077dee7669a639d99d8a2b63fd16fea707c9b8a42b2bc9695fe5d3253",
+    "match": true
+  },
+  {
+    "group": "update",
+    "recording_id": "guitarset/05_Rock1-90-C#_comp_mix",
+    "path": "/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/extended_duration_training/features/45b6da0be81d273c9395fb4062e1ecfc29c7c19fd00241ab115995913eb79bd6.npz",
+    "declared_sha256": "02f2f8403511396c837c17bb279fb934ecb1033b575d56ab758e9cf1bb107104",
+    "actual_sha256": "02f2f8403511396c837c17bb279fb934ecb1033b575d56ab758e9cf1bb107104",
+    "match": true
+  },
+  {
+    "group": "update",
+    "recording_id": "asap/Chopin_Etudes_op_10_8_KyykhynenT09M",
+    "path": "/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/extended_duration_training/features/8199a3dbf170cb1ff21a004d70ec60a2c73fd3e4bb7ab92c63cb2ccfdc5cdd93.npz",
+    "declared_sha256": "e6495298614dfaa823c52bea30ecce74f5e11bd128e84a69f86790eece47b9d6",
+    "actual_sha256": "e6495298614dfaa823c52bea30ecce74f5e11bd128e84a69f86790eece47b9d6",
+    "match": true
+  },
+  {
+    "group": "update",
+    "recording_id": "guitarset/04_SS3-84-Bb_comp_mix",
+    "path": "/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/extended_duration_training/features/d2e0bd4287d9ef8f7c3e6bb0191aa22ac756923a19b3159788f5cef701eff18f.npz",
+    "declared_sha256": "330d5001f839df4118d36426f197fff942c9d6138aca729b16e489b35ebbe875",
+    "actual_sha256": "330d5001f839df4118d36426f197fff942c9d6138aca729b16e489b35ebbe875",
+    "match": true
+  },
+  {
+    "group": "evaluation",
+    "recording_id": "asap/Beethoven_Piano_Sonatas_21-1_no_repeat_RichardsonC02M",
+    "path": "/disk3/jaehoon/BeatLLM-migration/artifacts/explore_this_author_fold0_v2/9a06e9ad442e160760fce4f2e207588fd7cad1c870a2d449b49374a23cf16aa8.npz",
+    "declared_sha256": "b4d46060cac1c78d01f98cf1c0ecfdc57bd37f3b4f00bb7b4bd35bf21d1db364",
+    "actual_sha256": "b4d46060cac1c78d01f98cf1c0ecfdc57bd37f3b4f00bb7b4bd35bf21d1db364",
+    "match": true
+  },
+  {
+    "group": "evaluation",
+    "recording_id": "ballroom/ballroom_Media-105119",
+    "path": "/disk3/jaehoon/BeatLLM-migration/artifacts/long_context_official/features/10s/d8e993fd0bc46778d974f2d8aa71d150006441f3af4eb408e38cefc652bfd3c1.npz",
+    "declared_sha256": "56c55b1b1b95bd46238299f321891052844344ec321fa9891be808e17bbaa70f",
+    "actual_sha256": "56c55b1b1b95bd46238299f321891052844344ec321fa9891be808e17bbaa70f",
+    "match": true
+  },
+  {
+    "group": "evaluation",
+    "recording_id": "candombe/proyecto.1992_lobo_01",
+    "path": "/disk3/jaehoon/BeatLLM-migration/artifacts/long_context_official/features/30s/887a90ad08afd3d5af8eb3f47cf51a0b3046c641f3bfa6d5b93208b2b8b5912f.npz",
+    "declared_sha256": "1b4082956f4484b18c169c4c2c7fd3cad98c6238416dda60f5bd64821543327c",
+    "actual_sha256": "1b4082956f4484b18c169c4c2c7fd3cad98c6238416dda60f5bd64821543327c",
+    "match": true
+  },
+  {
+    "group": "evaluation",
+    "recording_id": "guitarset/01_SS2-107-Ab_comp_mix",
+    "path": "/disk3/jaehoon/BeatLLM-migration/artifacts/long_context_official/features/20s/9b1cb99acc7377545ffecf3ec98501d6df59b8d30c26ecd327c2b9957ed4c1f5.npz",
+    "declared_sha256": "c4940e7335445a76c3e7d5f87e86486a51b22aced85919868a5f433183811b19",
+    "actual_sha256": "c4940e7335445a76c3e7d5f87e86486a51b22aced85919868a5f433183811b19",
+    "match": true
+  }
+]

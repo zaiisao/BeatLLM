@@ -1,0 +1,117 @@
+{
+  "checkpoints": [
+    {
+      "label": "O2",
+      "path": "/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/continuation_optimizer_audit/runs/O2/step-000250.pt",
+      "sha256": "36691be227b12124c60fefeb5540b2ab1abe30c06cd650c63712c7355900d35d",
+      "bytes": 37769792
+    },
+    {
+      "label": "A:50",
+      "path": "/disk3/jaehoon/BeatLLM-paper-release/experiments/structured_intermediate_supervision/runs/arm_A/step-000050.pt",
+      "sha256": "792fae5df0195537955c8a2ef5d8218857cb9285e2556604d9132231ca5288b4",
+      "bytes": 37749824
+    },
+    {
+      "label": "A:100",
+      "path": "/disk3/jaehoon/BeatLLM-paper-release/experiments/structured_intermediate_supervision/runs/arm_A/step-000100.pt",
+      "sha256": "d34766403782885a53fcd7445ef49f2ca3ea78e2355a0af1078bf72e4d2e1a9c",
+      "bytes": 37749824
+    },
+    {
+      "label": "A:150",
+      "path": "/disk3/jaehoon/BeatLLM-paper-release/experiments/structured_intermediate_supervision/runs/arm_A/step-000150.pt",
+      "sha256": "eb357c67fb19ddde831f8f45a4e0daea0119a07a1f412ad056214b0b04abc110",
+      "bytes": 37749824
+    },
+    {
+      "label": "A:200",
+      "path": "/disk3/jaehoon/BeatLLM-paper-release/experiments/structured_intermediate_supervision/runs/arm_A/step-000200.pt",
+      "sha256": "f81891a1c53689bb2726e6540d75320a8165dd9e9d5b5f2cb14c649079c87a71",
+      "bytes": 37749824
+    },
+    {
+      "label": "A:250",
+      "path": "/disk3/jaehoon/BeatLLM-paper-release/experiments/structured_intermediate_supervision/runs/arm_A/step-000250.pt",
+      "sha256": "af3b8580cf3bba39749c60d8df05a88003099c08fb023eb2b9ae3f2f12bc676c",
+      "bytes": 37749824
+    },
+    {
+      "label": "B:50",
+      "path": "/disk3/jaehoon/BeatLLM-paper-release/experiments/structured_intermediate_supervision/runs/arm_B/step-000050.pt",
+      "sha256": "4c58bbfef83dba2b28a9c9033fdabb02d98ab64f5993a3b78925728fdbd55dcc",
+      "bytes": 37749888
+    },
+    {
+      "label": "B:100",
+      "path": "/disk3/jaehoon/BeatLLM-paper-release/experiments/structured_intermediate_supervision/runs/arm_B/step-000100.pt",
+      "sha256": "8d49a3d44957580dee1df74557b364caa74add508ea637b56d5fe7e7c92c2a81",
+      "bytes": 37749888
+    },
+    {
+      "label": "B:150",
+      "path": "/disk3/jaehoon/BeatLLM-paper-release/experiments/structured_intermediate_supervision/runs/arm_B/step-000150.pt",
+      "sha256": "bedd8bde5cec4c58a4f4a28d32cd88031432d807ec0cf23bd305df3007f0a64e",
+      "bytes": 37749888
+    },
+    {
+      "label": "B:200",
+      "path": "/disk3/jaehoon/BeatLLM-paper-release/experiments/structured_intermediate_supervision/runs/arm_B/step-000200.pt",
+      "sha256": "5808d9b141fb4af2fe8d11f3855b9caaff4667adda957f5d03f280ce2b79c5fd",
+      "bytes": 37749888
+    },
+    {
+      "label": "B:250",
+      "path": "/disk3/jaehoon/BeatLLM-paper-release/experiments/structured_intermediate_supervision/runs/arm_B/step-000250.pt",
+      "sha256": "4d734b568f433ef8a7973c61125971c1780c1dc3adf2d165f01b7cc1d6417e7e",
+      "bytes": 37749888
+    },
+    {
+      "label": "C:50",
+      "path": "/disk3/jaehoon/BeatLLM-paper-release/experiments/structured_intermediate_supervision/runs/arm_C/step-000050.pt",
+      "sha256": "4b9d1fc014926904a3a564c2da225588052e770efbf10fe05d6bf3af6345d5ee",
+      "bytes": 37749888
+    },
+    {
+      "label": "C:100",
+      "path": "/disk3/jaehoon/BeatLLM-paper-release/experiments/structured_intermediate_supervision/runs/arm_C/step-000100.pt",
+      "sha256": "a3360dc2a0315340754024adfcd16b74d590c8278417d5480d280b861d420318",
+      "bytes": 37749888
+    },
+    {
+      "label": "C:150",
+      "path": "/disk3/jaehoon/BeatLLM-paper-release/experiments/structured_intermediate_supervision/runs/arm_C/step-000150.pt",
+      "sha256": "acd6e2e466e8bac1b9dd12283cead028b12dbb205cebb98441f64ff322760ec5",
+      "bytes": 37749888
+    },
+    {
+      "label": "C:200",
+      "path": "/disk3/jaehoon/BeatLLM-paper-release/experiments/structured_intermediate_supervision/runs/arm_C/step-000200.pt",
+      "sha256": "c7ba007e22aa4f25718e6f501d228c1d4e6483d1d6606aa381f5c7a0f2f4d53d",
+      "bytes": 37749888
+    },
+    {
+      "label": "C:250",
+      "path": "/disk3/jaehoon/BeatLLM-paper-release/experiments/structured_intermediate_supervision/runs/arm_C/step-000250.pt",
+      "sha256": "9b46d578d017e89afecd07629db96ad94989dbc61e61aa4767cda6030bef6711",
+      "bytes": 37749888
+    }
+  ],
+  "qwen_snapshot": "/disk3/hf_cache/mir_llm_embedding_poc_v2/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "qwen_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "adapter_parameters_expected": 3139066,
+  "device": "NVIDIA RTX A6000",
+  "torch": "2.5.1+cu121",
+  "historical_branches": {
+    "publication-cleanup": "b676bf508b04baf97a75f9eee207ef0ad5755b0f",
+    "main": "a37c5d58d2139ba0021f9480d10f687d0332f5db",
+    "experiment/timestamp-relational-20261216": "2ccc602bc33a94d0faa432fd9b6b9df7e126335e",
+    "research/question-conditioned-retrieval": "d6b8deff48a3b669b5b95ee55a16c2e8a3fa90da",
+    "research/timestamp-latent-infusion": "6c1ed4d084791112ad11e9cee5fa2cd120f55c14",
+    "research/matched-evidence-audit": "68d51a8c523b365642dd59f88bc0803febd3a5e1",
+    "research/representation-comprehension-audit": "6ce553e1e2abd97ca863e545fc893472466a805c",
+    "research/constrained-event-selection-audit": "6601376ce28c8877c88f07840d8a100b94f4f385",
+    "research/atomic-temporal-reasoning-audit": "df2b5bfc3de185f43e8909bb2d292ee017cf2a7c",
+    "research/structured-intermediate-supervision": "48d0eaf28be9e6fd745e6fd34ac79375a6b0c575"
+  }
+}
