@@ -4,7 +4,7 @@ from functools import lru_cache
 import numpy as np
 from common import OUT
 from bundles import read
-from analyze import dump,number,field,equal
+from analyze import dump,number,field,equal,f1
 from beatllm.evaluation.parsing import parse_timestamp_list,parse_joint_events
 from beatllm.evaluation.metrics import match_events_frames
 from beatllm.evaluation.continuous import match_seconds
@@ -168,8 +168,9 @@ def full():
             b=base.get(r['index'])
             if not b:continue
             for k in set(r['metrics'])&set(b['metrics']):
-                group=r['task']+'|'+k
-                delta[group][r['recording_id']].append(r['metrics'][k]-b['metrics'][k])
+                gs=[r['task']+'|'+k,'panel:'+r['panel']+'|'+r['task']+'|'+k]
+                if r['panel']=='relational':gs.append('panel:relational|'+k)
+                for group in gs:delta[group][r['recording_id']].append(r['metrics'][k]-b['metrics'][k])
         paired[name]={}
         for k,rec in delta.items():
             v=[statistics.mean(x) for x in rec.values()]
@@ -185,8 +186,9 @@ def full():
             b=ref.get(r['index'])
             if not b:continue
             for k in set(r['metrics'])&set(b['metrics']):
-                for group in (r['task']+'|'+k,'panel:'+r['panel']+'|'+r['task']+'|'+k):
-                    delta[group][r['recording_id']].append(r['metrics'][k]-b['metrics'][k])
+                gs=[r['task']+'|'+k,'panel:'+r['panel']+'|'+r['task']+'|'+k]
+                if r['panel']=='relational':gs.append('panel:relational|'+k)
+                for group in gs:delta[group][r['recording_id']].append(r['metrics'][k]-b['metrics'][k])
         contrasts[name+' minus '+reference]={k:{'recordings':len(v),'difference':statistics.mean(statistics.mean(x) for x in v.values()),
           'ci95':ci([statistics.mean(x) for x in v.values()])} for k,v in delta.items()}
     dump(OUT/'full_summary.json',summary);dump(OUT/'full_paired.json',paired);dump(OUT/'full_contrasts.json',contrasts)

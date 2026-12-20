@@ -26,6 +26,7 @@ $PY "$DIR/full_panel.py"             # selects early points by fixed rule
 $PY "$DIR/summarize.py"
 $PY "$DIR/tracking_errors.py"
 $PY "$DIR/causal_summary.py"
+$PY "$DIR/additional_summary.py"
 $PY "$DIR/make_report.py"
 ```
 
@@ -34,3 +35,5 @@ Freeze commands are only needed for a fresh audit. For gradient runs split acros
 The diagnostic panel has four recordings, one per duration and corpus, and therefore duration and corpus are confounded in this small panel. The gradient update bundles are four distinct training recordings; evaluation uses four separate development recordings. The fixed panel is exploratory. Full-panel results should be used for broader comparisons.
 
 The original unmodified O2 full-panel control is reused only when its greedy output terminated within the historical 256-token cap. Full-panel inference uses left-padded batches after a single-item parity check, falling back to single-item decoding if the check fails. Per-checkpoint file locks permit disjoint GPU workers. Continuous scores use hash-verified original annotation seconds; frame scores use the 50 Hz quantized labels.
+
+The model diagnostics and full-panel inference ran on NVIDIA RTX A6000 GPUs 0 and 2 using the Qwen environment. The physical device is selected with CUDA_VISIBLE_DEVICES and exposed as cuda:0 to each worker. CPU processes only scored and summarized saved outputs.

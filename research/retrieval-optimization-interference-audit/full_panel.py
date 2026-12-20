@@ -111,8 +111,8 @@ def main():
     if batch_size>1:
         # Compare identical fixed O2 rows to single-item greedy decoding before using batching.
         restore(a,'O2')
-        trial=([e['row'] for e in entries if e['panel']=='canonical5_official_features' and e['row']['task']=='joint_list'][:2]+
-               [e['row'] for e in entries if e['panel']=='relational'][:2])
+        trial=([e['row'] for e in entries if e['panel']=='canonical5_official_features' and e['row']['task']=='joint_list'][:4]+
+               [e['row'] for e in entries if e['panel']=='relational'][:4])
         solo=[]
         for r in trial:
             clear_rope(b);solo.append(generate_row(model,b,cfg,r,'direct',budget=64))
@@ -147,9 +147,9 @@ def main():
                     elif k in cached:write(i,cached[k])
                     else:pending.append((i,r))
                 groups={}
-                for i,r in pending:groups.setdefault((budget(r,mode),float(r['duration_s'])),[]).append((i,r))
-                for (limit,dur),group in groups.items():
-                    size=batch_size if dur<=10 else min(batch_size,4 if dur<=20 else 2)
+                for i,r in pending:groups.setdefault((budget(r,mode),float(r['duration_s']),r['task'] if budget(r,mode)>64 else 'qa'),[]).append((i,r))
+                for (limit,dur,task_group),group in groups.items():
+                    size=batch_size if dur<=10 else min(batch_size,8 if dur<=20 else 4)
                     for j in range(0,len(group),size):
                         chunk=group[j:j+size]
                         results=safe_batch(model,b,cfg,[r for _,r in chunk],mode,limit)

@@ -40,6 +40,23 @@ def main():
             vals=[met(panel+'beat_list','beat_50_f1'),met(panel+'downbeat_list','downbeat_50_f1'),
                   met(panel+'joint_list','beat_50_f1'),met(panel+'joint_list','downbeat_50_f1'),met('panel:relational','accuracy')]
             lines.append('| '+name+' | '+' | '.join(map(pct,vals))+' |')
+    if (OUT/'full_paired.json').exists():
+        pairs=load('full_paired.json')
+        lines+=['','### Paired changes from O2','',
+          'Recording-macro differences with paired 95% recording-bootstrap intervals. The five-second columns use the canonical panel. Relational accuracy uses all 600 questions.','',
+          '| System | Beat F50 | Downbeat F50 | Joint beat F50 | Joint downbeat F50 | Relational |',
+          '|---|---:|---:|---:|---:|---:|']
+        keys=['panel:canonical5_official_features|beat_list|beat_50_f1',
+              'panel:canonical5_official_features|downbeat_list|downbeat_50_f1',
+              'panel:canonical5_official_features|joint_list|beat_50_f1',
+              'panel:canonical5_official_features|joint_list|downbeat_50_f1',
+              'panel:relational|accuracy']
+        for name,stats in pairs.items():
+            vals=[]
+            for k in keys:
+                z=stats.get(k)
+                vals.append('—' if not z else f"{z['difference']:+.3f} [{z['ci95'][0]:+.3f}, {z['ci95'][1]:+.3f}]")
+            lines.append('| '+name+' | '+' | '.join(vals)+' |')
     gp=OUT/'gradient_alignment.jsonl'
     if gp.exists():
         rs=read(gp);by=collections.defaultdict(list)
@@ -84,6 +101,49 @@ def main():
             m=r['matched_probe'];f=r['fixed_o2_probe']
             lines.append(f"| {r['label']} | {r['representation']} | {num(m['beat']['average_precision'])} | {num(f['beat']['average_precision'])} | {num(m['downbeat']['average_precision'])} | {num(r['geometry']['effective_rank'])} |")
         lines+=['','Stream ablation, donor, shuffle and time-only probe results are in `representation_results.jsonl`. The same controls on generated joint events and direct QA are in `representation_behavior.jsonl`. Linear-probe changes alone do not establish information loss.']
+    ap=OUT/'additional_summary.json'
+    if ap.exists():
+        a=load('additional_summary.json')
+        lines+=['','## Paired structured-answer contrasts','',
+          'Differences are recording-macro accuracy changes against direct QA at the same checkpoint. Intervals use paired recording resampling over the full 600 questions.','',
+          '| Contrast | Difference | 95% CI |','|---|---:|---:|']
+        for k,v in a['structured_vs_direct'].items():
+            lines.append(f"| {k} | {v['difference']:+.3f} | [{v['ci95'][0]:+.3f}, {v['ci95'][1]:+.3f}] |")
+        lines+=['','## Temporary-update free generation','',
+          'The same local perturbations were evaluated on two held-out recordings. Values are changes from the matched no-update control. These estimates are descriptive. Full paired readouts are in additional_summary.json.','',
+          '| Checkpoint | Update | Direction | Joint beat F50 | Joint downbeat F50 | Direct QA |','|---|---|---|---:|---:|---:|']
+        f=a['functional_generation_paired']
+        for label in ('O2','C:250'):
+            for task in ('joint_list','direct','intermediate','answer','combined'):
+                for direction in ('sgd','adamw'):
+                    j=f.get('|'.join((label,'joint_list','direct',task,direction)),{})
+                    q=f.get('|'.join((label,'direct','direct',task,direction)),{})
+                    if j and q:
+                        vals=[j['beat_50_f1']['difference'],j['downbeat_50_f1']['difference'],q['accuracy']['difference']]
+                        lines.append('| '+label+' | '+task+' | '+direction+' | '+' | '.join(f'{v:+.3f}' for v in vals)+' |')
+    if (OUT/'prefix_interventions.jsonl').exists():
+        pr=read(OUT/'prefix_interventions.jsonl')
+        lines+=['','### Prefix intervention readout','',
+          'Joint beat F50 on newly generated suffixes, averaged over the three cut positions. Each duration represents one recording.','',
+          '| Checkpoint | Seconds | Ordinary | Correct | Omit | Insert | Displace |','|---|---:|---:|---:|---:|---:|---:|']
+        for label in ('O2','B:250','C:250'):
+            for dur in (5,30):
+                vals=[]
+                for condition in ('ordinary','correct','omit','insert','displace'):
+                    v=[r['beat']['f1'] for r in pr if r['label']==label and r['duration_s']==dur and r['budget']=='suffix' and r['condition']==condition]
+                    vals.append(mean(v))
+                lines.append('| '+label+' | '+str(dur)+' | '+' | '.join(num(v) for v in vals)+' |')
+    if (OUT/'full_summary.json').exists():
+        full=load('full_summary.json')
+        lines+=['','## Tempo, meter and consistency','',
+          '| System | Tempo | Beats per bar | Beat consistency | Downbeat consistency |','|---|---:|---:|---:|---:|']
+        for name,z in full.items():
+            if not name.endswith('_direct'):continue
+            g=z['groups'];co=z['consistency']['metrics'] if z['consistency'] else {}
+            vals=[g['task:overall_tempo']['metrics']['accuracy']['row_mean'],g['task:beats_per_complete_bar']['metrics']['accuracy']['row_mean'],
+              co.get('beat_list_joint_consistency',{}).get('row_mean'),co.get('downbeat_list_joint_consistency',{}).get('row_mean')]
+            lines.append('| '+name+' | '+' | '.join(map(pct,vals))+' |')
+        lines+=['','The consistency columns compare standalone and joint outputs on matched crops across the available duration panels. Tracking error decompositions by position are in tracking_error_rows.jsonl and additional_summary.json.']
     lines+=['','## Reproduction and limitations','','See `research/retrieval-optimization-interference-audit/README.md` for commands, fixed budgets and data provenance. Metrics are development-only. Recording-clustered intervals use 2,000 resamples with fixed seeds. Raw predictions, candidate-independent annotation audits, gradient matrices and interventions are retained alongside the summaries. No new persistent training was performed.','']
     (OUT/'REPORT.md').write_text('\n'.join(lines))
 if __name__=='__main__':main()
