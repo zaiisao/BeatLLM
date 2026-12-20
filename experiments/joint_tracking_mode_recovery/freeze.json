@@ -1,0 +1,16 @@
+{
+  "manifest_sha256": "bc1601a4ea1c7da25db08e778843cc41cb98aa5595259775a530931a8dd106cf",
+  "sources": {
+    "/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/continuation_optimizer_audit/predictions_full59/O2/step-000250/5s_joint_list.jsonl": "679f1a53b82c6010d82fc48592d38a7739e119095998aa433171a3582fd1e978",
+    "/disk3/jaehoon/BeatLLM-migration/artifacts/long_context_official/development_5s.jsonl": "916841b36c537657223d9817f18d7f48ed7e82cf927914bc3cc3bfb78576dfcc",
+    "/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/continuation_optimizer_audit/predictions_full59/O2/step-000250/10s_joint_list.jsonl": "26b47f3225cba80b71377a9605518ea1026d0327cf2945f98d359be49a4d9f69",
+    "/disk3/jaehoon/BeatLLM-migration/artifacts/long_context_official/development_10s.jsonl": "645604ecc1017acd0a8b73d777e07faa3d389c28239678c7a90963c67ee067a6",
+    "/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/continuation_optimizer_audit/predictions_full59/O2/step-000250/20s_joint_list.jsonl": "156740a2b5a7e35e172c3e05a082a4244fbe32bc02a39de10c1a99fc59adafc5",
+    "/disk3/jaehoon/BeatLLM-migration/artifacts/long_context_official/development_20s.jsonl": "b3ba5aa661ed62c4ef3143166e3966d1232e333b510def375be86f76582c584d",
+    "/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/continuation_optimizer_audit/predictions_full59/O2/step-000250/30s_joint_list.jsonl": "6382258a1ee3e432cb2fbc9dac1220123993f12e4f2a2f0cbe0749b363357c3e",
+    "/disk3/jaehoon/BeatLLM-migration/artifacts/long_context_official/development_30s.jsonl": "b7581878471b93c6ae815845c13e3a846ad35315b77f016a19f89f3c6131c08e"
+  },
+  "native_sha256": "11ed5afa36e44fe96841b6c73bbcd1be84b7ffcb764d2fb66c3da305436d3366",
+  "checkpoint_sha256": "36691be227b12124c60fefeb5540b2ab1abe30c06cd650c63712c7355900d35d",
+  "protocol": "59 matched development recordings at 5/10/20/30 s; no sealed data"
+}

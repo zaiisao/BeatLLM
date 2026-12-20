@@ -1,0 +1,30 @@
+{
+  "proceed": true,
+  "rule": "Oracle suffix and deployable combination each improve 30s beat F50 by >=0.02; diagnostic gate only.",
+  "stats": {
+    "oracle_suffix": {
+      "mean": 0.1257834299185201,
+      "ci95": [
+        0.07012534057302006,
+        0.1854357777674068
+      ],
+      "n": 59
+    },
+    "self_suffix": {
+      "mean": 0.04881625638233866,
+      "ci95": [
+        -0.003450138950699401,
+        0.10368385244268481
+      ],
+      "n": 59
+    },
+    "combined_full": {
+      "mean": 0.044108658343246954,
+      "ci95": [
+        -0.004450688298077093,
+        0.09493522201330178
+      ],
+      "n": 59
+    }
+  }
+}
