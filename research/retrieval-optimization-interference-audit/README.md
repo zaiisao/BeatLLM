@@ -12,8 +12,10 @@ DIR=research/retrieval-optimization-interference-audit
 $PY "$DIR/freeze.py"                 # refuses to replace existing frozen panel
 $PY "$DIR/bundles.py"                # refuses to replace existing bundles
 $PY "$DIR/full_panel.py" --freeze-only
+$PY "$DIR/continuous_references.py"  # hash-verified unquantized dev annotations
 $PY "$DIR/trajectories.py"           # resumable
 $PY "$DIR/analyze.py"
+$PY "$DIR/training_curves.py"
 $PY "$DIR/gradients.py"               # temporary updates only
 $PY "$DIR/functional_generation.py"   # temporary updates only
 $PY "$DIR/teacher_forced.py"
@@ -24,8 +26,11 @@ $PY "$DIR/full_panel.py"             # selects early points by fixed rule
 $PY "$DIR/summarize.py"
 $PY "$DIR/tracking_errors.py"
 $PY "$DIR/causal_summary.py"
+$PY "$DIR/make_report.py"
 ```
 
 Freeze commands are only needed for a fresh audit. For gradient runs split across processes use `--labels` and `--interventions` to avoid duplicate records. Historical O2 interventions used the compact structured format. B checkpoints use the full structured format and C checkpoints the compact format. Temporary SGD uses a fixed 2e-5 learning rate, with clipped and unclipped directions. AdamW uses the same rate, 0.01 weight decay and identical fresh zero-moment state for each update. All weights and random state are restored and checked after each perturbation. These are local interventions, not a continuation run.
 
 The diagnostic panel has four recordings, one per duration and corpus, and therefore duration and corpus are confounded in this small panel. The gradient update bundles are four distinct training recordings; evaluation uses four separate development recordings. The fixed panel is exploratory. Full-panel results should be used for broader comparisons.
+
+The original unmodified O2 full-panel control is reused only when its greedy output terminated within the historical 256-token cap. Full-panel inference uses left-padded batches after a single-item parity check, falling back to single-item decoding if the check fails. Per-checkpoint file locks permit disjoint GPU workers. Continuous scores use hash-verified original annotation seconds; frame scores use the 50 Hz quantized labels.

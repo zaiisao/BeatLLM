@@ -113,5 +113,77 @@
     "research/constrained-event-selection-audit": "6601376ce28c8877c88f07840d8a100b94f4f385",
     "research/atomic-temporal-reasoning-audit": "df2b5bfc3de185f43e8909bb2d292ee017cf2a7c",
     "research/structured-intermediate-supervision": "48d0eaf28be9e6fd745e6fd34ac79375a6b0c575"
-  }
+  },
+  "explore_this": {
+    "path": "/disk3/jaehoon/BeatLLM-migration/artifacts/explore_this_author_fold0_v2/author_fold0.ckpt",
+    "sha256": "fa5373098252b0b216875fc07555b6802dcfde66d2eafbcb4197561cb2e2a9bc",
+    "use": "Existing cached features; no encoder forward or updates"
+  },
+  "qwen_files": [
+    {
+      "name": ".gitattributes",
+      "bytes": 1570
+    },
+    {
+      "name": "LICENSE",
+      "bytes": 11544
+    },
+    {
+      "name": "README.md",
+      "bytes": 77643
+    },
+    {
+      "name": "chat_template.jinja",
+      "bytes": 7756
+    },
+    {
+      "name": "config.json",
+      "bytes": 3126
+    },
+    {
+      "name": "merges.txt",
+      "bytes": 3353259
+    },
+    {
+      "name": "model.safetensors-00001-of-00004.safetensors",
+      "bytes": 5276436216
+    },
+    {
+      "name": "model.safetensors-00002-of-00004.safetensors",
+      "bytes": 5335161512
+    },
+    {
+      "name": "model.safetensors-00003-of-00004.safetensors",
+      "bytes": 5368717440
+    },
+    {
+      "name": "model.safetensors-00004-of-00004.safetensors",
+      "bytes": 3325995712
+    },
+    {
+      "name": "model.safetensors.index.json",
+      "bytes": 79657
+    },
+    {
+      "name": "preprocessor_config.json",
+      "bytes": 390
+    },
+    {
+      "name": "tokenizer.json",
+      "bytes": 12807982
+    },
+    {
+      "name": "tokenizer_config.json",
+      "bytes": 16710
+    },
+    {
+      "name": "video_preprocessor_config.json",
+      "bytes": 385
+    },
+    {
+      "name": "vocab.json",
+      "bytes": 6722759
+    }
+  ],
+  "qwen_config_sha256": "d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05"
 }

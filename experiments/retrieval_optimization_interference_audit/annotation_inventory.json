@@ -1,0 +1,854 @@
+[
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Bach_Fugue_bwv_848_LeeSH01M.beats",
+    "expected": "ec618789a9d5adeb930ba05b68f9b546f401427156875160b535336ceacd1e15",
+    "actual": "ec618789a9d5adeb930ba05b68f9b546f401427156875160b535336ceacd1e15",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Bach_Fugue_bwv_848_Lou01M.beats",
+    "expected": "350e6f9b7644b6f698b06cb6652c8691d0ed71b280539382aa1da5ed11bd9f59",
+    "actual": "350e6f9b7644b6f698b06cb6652c8691d0ed71b280539382aa1da5ed11bd9f59",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Bach_Fugue_bwv_848_MiyashitaM01M.beats",
+    "expected": "f4c4994b657737cb684e451d5c6c98f7bc39e78548346b2576b210b472ab0203",
+    "actual": "f4c4994b657737cb684e451d5c6c98f7bc39e78548346b2576b210b472ab0203",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Bach_Fugue_bwv_854_LuA01M.beats",
+    "expected": "5b5c3d1ba147e1c3f7dc421eaf4de7b9867c3b36bfe864a8764d2d33d29ce570",
+    "actual": "5b5c3d1ba147e1c3f7dc421eaf4de7b9867c3b36bfe864a8764d2d33d29ce570",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Bach_Fugue_bwv_856_LuoJ01M.beats",
+    "expected": "dc5f753552d268df8d70924209d99fe48734c609932f5189d3814d98ce652315",
+    "actual": "dc5f753552d268df8d70924209d99fe48734c609932f5189d3814d98ce652315",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Bach_Fugue_bwv_860_Tetzloff04M.beats",
+    "expected": "b7bdeed6852d23f0482f0994bd5b008c8ad19cae6fc385e06d5e6ea1e1f551a9",
+    "actual": "b7bdeed6852d23f0482f0994bd5b008c8ad19cae6fc385e06d5e6ea1e1f551a9",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Bach_Fugue_bwv_860_ZhangH04M.beats",
+    "expected": "a3a2d886927c87d57669f56cf2fbacee1a6d8b794c3acfc5794ae00ff1e717a9",
+    "actual": "a3a2d886927c87d57669f56cf2fbacee1a6d8b794c3acfc5794ae00ff1e717a9",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Bach_Fugue_bwv_883_KaiRuiR03.beats",
+    "expected": "54491f120394f34ac28b3e0c9cb860d67626342bc6666173a807b82ff520f856",
+    "actual": "54491f120394f34ac28b3e0c9cb860d67626342bc6666173a807b82ff520f856",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Bach_Fugue_bwv_891_Duepree06M.beats",
+    "expected": "9fe72f72023f84d9db686aec4545f1661d4909be328950d867c8b90554850730",
+    "actual": "9fe72f72023f84d9db686aec4545f1661d4909be328950d867c8b90554850730",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Bach_Prelude_bwv_857_WangA01M.beats",
+    "expected": "2f8e23c911803c41fe7342ec76ce6a2a01948326957ca46d0f53fe1958a90795",
+    "actual": "2f8e23c911803c41fe7342ec76ce6a2a01948326957ca46d0f53fe1958a90795",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Bach_Prelude_bwv_860_Tetzloff04M.beats",
+    "expected": "fe61d229dab88456660e9e8abc9bf2d71d1fe8428c65bc85d3724d3f7e73fe8a",
+    "actual": "fe61d229dab88456660e9e8abc9bf2d71d1fe8428c65bc85d3724d3f7e73fe8a",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Bach_Prelude_bwv_865_Rizikov01M.beats",
+    "expected": "ddd1ec58eaaa692f83a1f800bb8a0276f0484e334eaf58e8d05cdbd5beef9ce1",
+    "actual": "ddd1ec58eaaa692f83a1f800bb8a0276f0484e334eaf58e8d05cdbd5beef9ce1",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Bach_Prelude_bwv_870_LeeE01M.beats",
+    "expected": "466775e96f284d2a2023aab7b4f8c781c00dc94b81660f07fa4ac57dd26afb0b",
+    "actual": "466775e96f284d2a2023aab7b4f8c781c00dc94b81660f07fa4ac57dd26afb0b",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Bach_Prelude_bwv_876_Song01M.beats",
+    "expected": "a77b9a3a3f09fc8054b84bb056a509d19723e70d36b6db512a475d1bd86714e1",
+    "actual": "a77b9a3a3f09fc8054b84bb056a509d19723e70d36b6db512a475d1bd86714e1",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Bach_Prelude_bwv_888_ZhaoK01M.beats",
+    "expected": "ac02af2e47de01da1b1de90b510e6d354b4d9a537ffdbbf821e3092548167951",
+    "actual": "ac02af2e47de01da1b1de90b510e6d354b4d9a537ffdbbf821e3092548167951",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Beethoven_Piano_Sonatas_16-1_LeeSH02M.beats",
+    "expected": "c560a322e1b4272b7edfaf4d48f94fa3b9ee5ced8afd11c32506b0a997f3ef14",
+    "actual": "c560a322e1b4272b7edfaf4d48f94fa3b9ee5ced8afd11c32506b0a997f3ef14",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Beethoven_Piano_Sonatas_16-1_LuoJ03M.beats",
+    "expected": "53e8069fbe9a1dbf10c734c9a20b08cba1283e20c59285794e7d61e56a1edc31",
+    "actual": "53e8069fbe9a1dbf10c734c9a20b08cba1283e20c59285794e7d61e56a1edc31",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Beethoven_Piano_Sonatas_18-1_ChenGuang03M.beats",
+    "expected": "759963f1f3bf309388e2851b3e44f1abd97416545ca36b933f3381c4a12218fa",
+    "actual": "759963f1f3bf309388e2851b3e44f1abd97416545ca36b933f3381c4a12218fa",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Beethoven_Piano_Sonatas_18-1_KOLESO06M.beats",
+    "expected": "c5f7085dd3100d9dacf53a8ef87c06bd0e6abf7880e9ef997fdb898c32a30b78",
+    "actual": "c5f7085dd3100d9dacf53a8ef87c06bd0e6abf7880e9ef997fdb898c32a30b78",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Beethoven_Piano_Sonatas_23-1_Guo03M.beats",
+    "expected": "22be505d64f27006d65b4cb43f4cc148dbc47696494328d8344b13245801051a",
+    "actual": "22be505d64f27006d65b4cb43f4cc148dbc47696494328d8344b13245801051a",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Beethoven_Piano_Sonatas_26-2_HONG05M.beats",
+    "expected": "241e9a4ad2eeb88ad3d6abe078672aceb2f370c90a1686e58b3753185fa5c2c5",
+    "actual": "241e9a4ad2eeb88ad3d6abe078672aceb2f370c90a1686e58b3753185fa5c2c5",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Beethoven_Piano_Sonatas_31-1_Na06M.beats",
+    "expected": "7da1a5da8ecd4005644a68284cef18ac87acf6feefd4ef01d724cfc606068764",
+    "actual": "7da1a5da8ecd4005644a68284cef18ac87acf6feefd4ef01d724cfc606068764",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Beethoven_Piano_Sonatas_4-1_LeeE02M.beats",
+    "expected": "7dc441f51b3db484c6a7d230d8818f27676ad45bba47278d9a08311822bb13d7",
+    "actual": "7dc441f51b3db484c6a7d230d8818f27676ad45bba47278d9a08311822bb13d7",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Beethoven_Piano_Sonatas_7-1_Wang02M.beats",
+    "expected": "a5b46bb1b239c72652582ca0128ae779e9490153f41e1408f6ff44768d7320ff",
+    "actual": "a5b46bb1b239c72652582ca0128ae779e9490153f41e1408f6ff44768d7320ff",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Chopin_Ballades_1_Zhou06M.beats",
+    "expected": "56f064c2cf76d820eb851587115bd1762dcb2a522ba0588bf5f7c1d07ea7670f",
+    "actual": "56f064c2cf76d820eb851587115bd1762dcb2a522ba0588bf5f7c1d07ea7670f",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Chopin_Etudes_op_10_10_WangH02M.beats",
+    "expected": "5eff5160fdef52bd54b66e2b04a596cbc7f516616532a03e5119d229a91bdc12",
+    "actual": "5eff5160fdef52bd54b66e2b04a596cbc7f516616532a03e5119d229a91bdc12",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Chopin_Etudes_op_10_5_ZhangW03M.beats",
+    "expected": "537f9ebbbd058dfb31d4e89a98620627251f10166a9b6b495039bdb121029a4a",
+    "actual": "537f9ebbbd058dfb31d4e89a98620627251f10166a9b6b495039bdb121029a4a",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Chopin_Etudes_op_10_8_KyykhynenT09M.beats",
+    "expected": "db62a9f3385322dd71d4eca53bde3874fe0cf579e4ccd647a11dc04aacb72bc6",
+    "actual": "db62a9f3385322dd71d4eca53bde3874fe0cf579e4ccd647a11dc04aacb72bc6",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Chopin_Etudes_op_25_11_KimSuyeon03M.beats",
+    "expected": "9b39eb4f5c6767bdc24794244a3c4cca36e61cbd5283ed45709a32e4b4e64adf",
+    "actual": "9b39eb4f5c6767bdc24794244a3c4cca36e61cbd5283ed45709a32e4b4e64adf",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Chopin_Etudes_op_25_11_Lisiecki07M.beats",
+    "expected": "b9fbe10609f5c1eb3d4e2fcad7fef074bf812b82382b124519304c002ef201fc",
+    "actual": "b9fbe10609f5c1eb3d4e2fcad7fef074bf812b82382b124519304c002ef201fc",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Chopin_Etudes_op_25_11_Sham02M.beats",
+    "expected": "1cae89e4d9ee9edcfc7fd756b367e380a4fca343ddaccd1a1c9c64083a7a0ee3",
+    "actual": "1cae89e4d9ee9edcfc7fd756b367e380a4fca343ddaccd1a1c9c64083a7a0ee3",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Chopin_Etudes_op_25_12_LuA04M.beats",
+    "expected": "4aff6d404eaa590384067f1647bd285804a1ced8e862273ee5b6b9c7ae942049",
+    "actual": "4aff6d404eaa590384067f1647bd285804a1ced8e862273ee5b6b9c7ae942049",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Chopin_Etudes_op_25_1_LeeN03M.beats",
+    "expected": "83d4063f0ecb3af88b5998bd3d40b72dcd64080666a720117bd2e90299f7263f",
+    "actual": "83d4063f0ecb3af88b5998bd3d40b72dcd64080666a720117bd2e90299f7263f",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Chopin_Scherzos_31_LinTami06M.beats",
+    "expected": "2dd5e003947f8217b2b216475d2c2722a40732cc59212ea054b070218e37be72",
+    "actual": "2dd5e003947f8217b2b216475d2c2722a40732cc59212ea054b070218e37be72",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Debussy_Images_Book_1_1_Reflets_dans_lEau_ParkJH13M.beats",
+    "expected": "d2d53bc8a05a197b48f3982017947590e1d0e630cfb3f2fdd2b70515f9e06bf4",
+    "actual": "d2d53bc8a05a197b48f3982017947590e1d0e630cfb3f2fdd2b70515f9e06bf4",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Haydn_Keyboard_Sonatas_50-1_no_repeat_JeonH03M.beats",
+    "expected": "22743e8ed5fcab6d4c7e0fcfe113501b0bf26ec604a65adde6fd8b2a152f9c0d",
+    "actual": "22743e8ed5fcab6d4c7e0fcfe113501b0bf26ec604a65adde6fd8b2a152f9c0d",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Liszt_Ballade_2_GarritsonL04M.beats",
+    "expected": "6767cb6d7a073a5144dcf35d83db8d56c49a43b89bcee733ca1f218a5824a8ec",
+    "actual": "6767cb6d7a073a5144dcf35d83db8d56c49a43b89bcee733ca1f218a5824a8ec",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Liszt_Concert_Etude_S145_1_Woo06M.beats",
+    "expected": "55d5906beb78e98bdc06d5f0b77020a89774212069917d9f4bd40a4c3ff1b755",
+    "actual": "55d5906beb78e98bdc06d5f0b77020a89774212069917d9f4bd40a4c3ff1b755",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Liszt_Gran_Etudes_de_Paganini_2_La_campanella_LiuC05M.beats",
+    "expected": "ed907988e7c1370e24c36301e953c09a57cee3ae4c29d2993473a5ffce7bbac8",
+    "actual": "ed907988e7c1370e24c36301e953c09a57cee3ae4c29d2993473a5ffce7bbac8",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Liszt_Gran_Etudes_de_Paganini_2_La_campanella_LiuY03M.beats",
+    "expected": "198fcf23f50367e2bf97ad95ed1b90e4c4f76e80ef6e54594a0c6be0d57c896f",
+    "actual": "198fcf23f50367e2bf97ad95ed1b90e4c4f76e80ef6e54594a0c6be0d57c896f",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Liszt_Gran_Etudes_de_Paganini_2_La_campanella_VuV06M.beats",
+    "expected": "ee9cc0d31e33468c568c3145165bfeeeed4a7635e7147dab634b3640c452db34",
+    "actual": "ee9cc0d31e33468c568c3145165bfeeeed4a7635e7147dab634b3640c452db34",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Liszt_Gran_Etudes_de_Paganini_2_La_campanella_ZhangH07M.beats",
+    "expected": "17de2f1981b36d63c1a1f8aef85bbbead0c8f1e8863393d0fbc773bfc8419c6b",
+    "actual": "17de2f1981b36d63c1a1f8aef85bbbead0c8f1e8863393d0fbc773bfc8419c6b",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Liszt_Transcendental_Etudes_5_Park03M.beats",
+    "expected": "02069af0ea27001293f6f27f9ce55a69e8018610b02d44078daca647478b8feb",
+    "actual": "02069af0ea27001293f6f27f9ce55a69e8018610b02d44078daca647478b8feb",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Rachmaninoff_Preludes_op_23_4_WuuE07M.beats",
+    "expected": "9fef22ebeb6636bd8573eacbcbf5dedea62077ad1ec7ead22d26f0581c216dba",
+    "actual": "9fef22ebeb6636bd8573eacbcbf5dedea62077ad1ec7ead22d26f0581c216dba",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Schubert_Impromptu_op.90_D.899_2_HuNY06M.beats",
+    "expected": "e3e29ed778c72c85c4e3276f793fe11b834085c8f44dc26c134f94a27994bc35",
+    "actual": "e3e29ed778c72c85c4e3276f793fe11b834085c8f44dc26c134f94a27994bc35",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Schubert_Impromptu_op.90_D.899_2_Nikiforov09M.beats",
+    "expected": "8b69c8f4a073764e5be6096dee8f441ffbb349247da87f450f1a87292b68e121",
+    "actual": "8b69c8f4a073764e5be6096dee8f441ffbb349247da87f450f1a87292b68e121",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Schubert_Impromptu_op.90_D.899_3_Ko08M.beats",
+    "expected": "41abaf757b9bb43106e4d1f8fa7585523ec67b0bd1437489f79dc3ccb6c413a0",
+    "actual": "41abaf757b9bb43106e4d1f8fa7585523ec67b0bd1437489f79dc3ccb6c413a0",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Schubert_Impromptu_op142_1_Lisiecki10M.beats",
+    "expected": "18759539c06d5693c75c8e9ddbfd3bf6fd29500ef805d751b5c65f8343d96a9b",
+    "actual": "18759539c06d5693c75c8e9ddbfd3bf6fd29500ef805d751b5c65f8343d96a9b",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Schubert_Piano_Sonatas_664-1_KabuliL10M.beats",
+    "expected": "a12fe7bf2e854a0ef3a0cc032f4584e36b6b9b22b756f68ffdb246c1e4831f8a",
+    "actual": "a12fe7bf2e854a0ef3a0cc032f4584e36b6b9b22b756f68ffdb246c1e4831f8a",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Schubert_Piano_Sonatas_894-2_no_repeat_CHEN11M.beats",
+    "expected": "ac25b5c3495f8354ba89f6202b6e5c595b83f2e9c830279a841a13616a15e91f",
+    "actual": "ac25b5c3495f8354ba89f6202b6e5c595b83f2e9c830279a841a13616a15e91f",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Schumann_Toccata_WangY07M.beats",
+    "expected": "c5754a1c78734df13881b8455606edaef093f0b50e573d2ac4dbdcf92b4385a8",
+    "actual": "c5754a1c78734df13881b8455606edaef093f0b50e573d2ac4dbdcf92b4385a8",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Scriabin_Sonatas_5_FaB05M.beats",
+    "expected": "009d3ff40a23b4b42a0bc2520cd27665f8dd6dfb724b9b2dfe39ab366a3f8261",
+    "actual": "009d3ff40a23b4b42a0bc2520cd27665f8dd6dfb724b9b2dfe39ab366a3f8261",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Albums-Ballroom_Classics4-04.beats",
+    "expected": "2ee72750cbb93b1deff969eddb9c8b6c816fdca9aaef950588e0391a44d9fad7",
+    "actual": "2ee72750cbb93b1deff969eddb9c8b6c816fdca9aaef950588e0391a44d9fad7",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Albums-Chrisanne3-01.beats",
+    "expected": "222b2620f87f7da404ee0212c52d31deb06ab556b5c93a48543cb6d91d54c9f0",
+    "actual": "222b2620f87f7da404ee0212c52d31deb06ab556b5c93a48543cb6d91d54c9f0",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Albums-Chrisanne3-04.beats",
+    "expected": "96429d75e95c95d6b08c3597227151cd475cc3171286b6a48e054c0ce0d908d1",
+    "actual": "96429d75e95c95d6b08c3597227151cd475cc3171286b6a48e054c0ce0d908d1",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Albums-Fire-08.beats",
+    "expected": "6a2ba032a883adb83951c950acbef91bf615c71d555d050d89a05780515ca328",
+    "actual": "6a2ba032a883adb83951c950acbef91bf615c71d555d050d89a05780515ca328",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Albums-Latin_Jam-09.beats",
+    "expected": "1492beaaff8898f8d550184700681492c4a727b81fe03ee5f4943a5fed2b1da9",
+    "actual": "1492beaaff8898f8d550184700681492c4a727b81fe03ee5f4943a5fed2b1da9",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Albums-Macumba-14.beats",
+    "expected": "f125aee40a1b3b121a54eca6c8cfb0247477d36da1ce2f7f8de58f932d9e4d9e",
+    "actual": "f125aee40a1b3b121a54eca6c8cfb0247477d36da1ce2f7f8de58f932d9e4d9e",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Albums-Pais_Tropical-02.beats",
+    "expected": "a658ff7a024cae2ed1bd02476a62533baf0704b0c3e5cbb8314da2a96b37ffb3",
+    "actual": "a658ff7a024cae2ed1bd02476a62533baf0704b0c3e5cbb8314da2a96b37ffb3",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Albums-Pais_Tropical-14.beats",
+    "expected": "b53d48b888339a56c00c2201b29f72ab444fec75868dd69ddf5c5571186c9261",
+    "actual": "b53d48b888339a56c00c2201b29f72ab444fec75868dd69ddf5c5571186c9261",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Albums-Secret_Garden-06.beats",
+    "expected": "2a6718a51e7a171ba100cf7f2b349fd81177fb3ab306d04af20770bf7b5c8c13",
+    "actual": "2a6718a51e7a171ba100cf7f2b349fd81177fb3ab306d04af20770bf7b5c8c13",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Albums-Step_By_Step-03.beats",
+    "expected": "3a9cdb0a53f70ebafc6e71a91df073657dacbfed4729fce4e64a785b381a45a7",
+    "actual": "3a9cdb0a53f70ebafc6e71a91df073657dacbfed4729fce4e64a785b381a45a7",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Albums-Step_By_Step-18.beats",
+    "expected": "709f471856d7d94a8d15c495f59fd8f191c49f5760dca11b8f6e87f0a64fb24d",
+    "actual": "709f471856d7d94a8d15c495f59fd8f191c49f5760dca11b8f6e87f0a64fb24d",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Media-103507.beats",
+    "expected": "99b0ef0d4effb88e035ab3896b89f63852afd8ad26f4ee6dedf0c9e21e2f25ba",
+    "actual": "99b0ef0d4effb88e035ab3896b89f63852afd8ad26f4ee6dedf0c9e21e2f25ba",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Media-103610.beats",
+    "expected": "9617a6b42834c42417766b4c46081aecd43b84a49a58b6ea53528ec343c78e98",
+    "actual": "9617a6b42834c42417766b4c46081aecd43b84a49a58b6ea53528ec343c78e98",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Media-103615.beats",
+    "expected": "08998d1619b6ca76d41255eeda88d9e5b13d53aeb87f1c2692a3965a2ff8946e",
+    "actual": "08998d1619b6ca76d41255eeda88d9e5b13d53aeb87f1c2692a3965a2ff8946e",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Media-103616.beats",
+    "expected": "c0eef9fd6dabc87fa4935763f169fcc310f6cc14344ab70ae7cdb6dd36b93942",
+    "actual": "c0eef9fd6dabc87fa4935763f169fcc310f6cc14344ab70ae7cdb6dd36b93942",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Media-104004.beats",
+    "expected": "f299ccee6e1893e8b44ecc7b257e7dcd6a9318f4912db99d73c08ed85ab08a64",
+    "actual": "f299ccee6e1893e8b44ecc7b257e7dcd6a9318f4912db99d73c08ed85ab08a64",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Media-104304.beats",
+    "expected": "a3b9cdd2395efaf9fe5e948658db93898ab4124430eff060add2d76a51449f78",
+    "actual": "a3b9cdd2395efaf9fe5e948658db93898ab4124430eff060add2d76a51449f78",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Media-104314.beats",
+    "expected": "90dd84fc9bf9b813d8d0fcb677b330a3e039fc44b0b751b72a2d4ff37d09ccff",
+    "actual": "90dd84fc9bf9b813d8d0fcb677b330a3e039fc44b0b751b72a2d4ff37d09ccff",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Media-104617.beats",
+    "expected": "6ab91ec1f194dce3c544fa8ac390855222db1b29b20ae08f08eb16f7d63e3ff3",
+    "actual": "6ab91ec1f194dce3c544fa8ac390855222db1b29b20ae08f08eb16f7d63e3ff3",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Media-104717.beats",
+    "expected": "c8b152caf2bfeeebc80a9a9677b2abce09348ba831021181d1540b595ff04338",
+    "actual": "c8b152caf2bfeeebc80a9a9677b2abce09348ba831021181d1540b595ff04338",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Media-104918.beats",
+    "expected": "a827e09599f4ec958610a354ea1eaac5a89a9bf53a4280b7b6d505e5030e31a9",
+    "actual": "a827e09599f4ec958610a354ea1eaac5a89a9bf53a4280b7b6d505e5030e31a9",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Media-105011.beats",
+    "expected": "2922cfc8dd753e1dc51da71c3eff791805293df071be6514a39bc390e00c53a9",
+    "actual": "2922cfc8dd753e1dc51da71c3eff791805293df071be6514a39bc390e00c53a9",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Media-105104.beats",
+    "expected": "5d85f947481cd2a7d56ba095ebb9e7c66f820123cbbbb12863eaee5c27db3b59",
+    "actual": "5d85f947481cd2a7d56ba095ebb9e7c66f820123cbbbb12863eaee5c27db3b59",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Media-105301.beats",
+    "expected": "4c78ec50b070b3d3ab3c2d6ff321fbed12cc84a60ae22790b65bd8ef25607c79",
+    "actual": "4c78ec50b070b3d3ab3c2d6ff321fbed12cc84a60ae22790b65bd8ef25607c79",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Media-105408.beats",
+    "expected": "985a77c9e1b769ad5256db38ae07afa2a14a513ce3058404a9dba4bee05308b8",
+    "actual": "985a77c9e1b769ad5256db38ae07afa2a14a513ce3058404a9dba4bee05308b8",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Media-105411.beats",
+    "expected": "9b54d8fa6bdae8853e94096944993d48eeae82016f9cdae41e44f51f163c00d8",
+    "actual": "9b54d8fa6bdae8853e94096944993d48eeae82016f9cdae41e44f51f163c00d8",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Media-105504.beats",
+    "expected": "ec03412696d729d79e6be179379ee9f54e9b4018993e771d297c6c03f74169a8",
+    "actual": "ec03412696d729d79e6be179379ee9f54e9b4018993e771d297c6c03f74169a8",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Media-105702.beats",
+    "expected": "daff57e5dab9b8b0942ad27801a861427d3ad0bf30dc4381b6f5b77f754a49b4",
+    "actual": "daff57e5dab9b8b0942ad27801a861427d3ad0bf30dc4381b6f5b77f754a49b4",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Media-105808.beats",
+    "expected": "018c97e2965943e6c3656a3b753a96c527fcb5ca674a99016089871bf7165a7c",
+    "actual": "018c97e2965943e6c3656a3b753a96c527fcb5ca674a99016089871bf7165a7c",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Media-106016.beats",
+    "expected": "cfd6ecaf641d85da5529ed9dca6318feddebcb7a4592d048e2072047356a9562",
+    "actual": "cfd6ecaf641d85da5529ed9dca6318feddebcb7a4592d048e2072047356a9562",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Media-106106.beats",
+    "expected": "f73524b07731ea54ac69f09a6cb4b5c24d891862ece2417c004ff6b91f75aba7",
+    "actual": "f73524b07731ea54ac69f09a6cb4b5c24d891862ece2417c004ff6b91f75aba7",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/candombe/annotations/beats/csic.1995_ansina1_01.beats",
+    "expected": "f3b3941974c98acc894b20f5f2fef8fda5e0d13d8b56661819924d992f5cae39",
+    "actual": "f3b3941974c98acc894b20f5f2fef8fda5e0d13d8b56661819924d992f5cae39",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/candombe/annotations/beats/csic.1995_ansina1_02.beats",
+    "expected": "8941597cb196aadbd9e57c4075cdf10a8fb3f0206ecfc028df1017d6a3142abe",
+    "actual": "8941597cb196aadbd9e57c4075cdf10a8fb3f0206ecfc028df1017d6a3142abe",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/candombe/annotations/beats/csic.1995_ansina1_03.beats",
+    "expected": "83e0dd8075ff05702ddf49696e59329b727ea7c24e01aa4968284dfe484f3a49",
+    "actual": "83e0dd8075ff05702ddf49696e59329b727ea7c24e01aa4968284dfe484f3a49",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/candombe/annotations/beats/csic.1995_ansina1_05.beats",
+    "expected": "0fbde3bed8f2fe5d82f501d63d55e153356e2256fcacc87e9690e38144273f06",
+    "actual": "0fbde3bed8f2fe5d82f501d63d55e153356e2256fcacc87e9690e38144273f06",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/candombe/annotations/beats/csic.1995_ansina2_01.beats",
+    "expected": "787b25ff349b139d7a5c8adb74e5da30d7beb24c1a3f6496d569bc70da1a0962",
+    "actual": "787b25ff349b139d7a5c8adb74e5da30d7beb24c1a3f6496d569bc70da1a0962",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/candombe/annotations/beats/csic.1995_ansina2_02.beats",
+    "expected": "db270f0390ca6fa698dfe05fa4cd3d7aaa97cfd83bed8a6b514ff67adc515bd0",
+    "actual": "db270f0390ca6fa698dfe05fa4cd3d7aaa97cfd83bed8a6b514ff67adc515bd0",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/candombe/annotations/beats/csic.1995_ansina2_04.beats",
+    "expected": "ddd1c530f33afffdad8d50a21144a44c50131a9e6fff8d1b30a20f81d9d1fe8a",
+    "actual": "ddd1c530f33afffdad8d50a21144a44c50131a9e6fff8d1b30a20f81d9d1fe8a",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/candombe/annotations/beats/csic.1995_cuareim_01.beats",
+    "expected": "0ff95a35276af20deda62cd76a0dbf9d19bff0e7cb5e91c16e731a06aaac4a16",
+    "actual": "0ff95a35276af20deda62cd76a0dbf9d19bff0e7cb5e91c16e731a06aaac4a16",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/candombe/annotations/beats/csic.1995_cuareim_02.beats",
+    "expected": "6d84eaadfe96508ca1be086a8f73769d3708caafaa091dd4b9a54279a288c06a",
+    "actual": "6d84eaadfe96508ca1be086a8f73769d3708caafaa091dd4b9a54279a288c06a",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/candombe/annotations/beats/csic.1995_cuareim_03.beats",
+    "expected": "3890ae75f5aa5be49154dd5bcf48d5a4cc82ca9f027937b4ce2812f3d8a880e6",
+    "actual": "3890ae75f5aa5be49154dd5bcf48d5a4cc82ca9f027937b4ce2812f3d8a880e6",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/candombe/annotations/beats/csic.1995_cuareim_04.beats",
+    "expected": "9b9f78549dba0f872dc70329d7311a4b861c42afe9ded19b3a1d93be3d902b69",
+    "actual": "9b9f78549dba0f872dc70329d7311a4b861c42afe9ded19b3a1d93be3d902b69",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/candombe/annotations/beats/csic.1995_cuareim_05.beats",
+    "expected": "326691105b110d3ea9f599a4047e4e567c24c6873319879ecaf2256c849a0974",
+    "actual": "326691105b110d3ea9f599a4047e4e567c24c6873319879ecaf2256c849a0974",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/candombe/annotations/beats/proyecto.1992_gimenez_02.beats",
+    "expected": "59365cce05ba470e894f1d5295b6d0d60233b7daa8288c40c2cf38664a92775f",
+    "actual": "59365cce05ba470e894f1d5295b6d0d60233b7daa8288c40c2cf38664a92775f",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/candombe/annotations/beats/proyecto.1992_lobo_06.beats",
+    "expected": "14cf76ef8f6e7f0b4b1cfc76c93080c7e84f4abbb19e8f9801b1f9f221c769f6",
+    "actual": "14cf76ef8f6e7f0b4b1cfc76c93080c7e84f4abbb19e8f9801b1f9f221c769f6",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/candombe/annotations/beats/proyecto.1992_magarinos_02.beats",
+    "expected": "94141fa0d489dedff42270bf99e05768ca87d67fe31bf026004e7cca4c34a696",
+    "actual": "94141fa0d489dedff42270bf99e05768ca87d67fe31bf026004e7cca4c34a696",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/candombe/annotations/beats/proyecto.1992_pelado_01.beats",
+    "expected": "3efbd8fec3a88437d385e4f0320e7e17649caf0cfb15e205a3eb7323991899b7",
+    "actual": "3efbd8fec3a88437d385e4f0320e7e17649caf0cfb15e205a3eb7323991899b7",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/candombe/annotations/beats/zavala.muniz.2014_41.beats",
+    "expected": "bc73c6d7d215b4741f30ff68d4b6aedd6ebf67389e6f5e7a132bde3b44dc0e15",
+    "actual": "bc73c6d7d215b4741f30ff68d4b6aedd6ebf67389e6f5e7a132bde3b44dc0e15",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/candombe/annotations/beats/zavala.muniz.2014_42.beats",
+    "expected": "6fdade495cc440f322210c9fac035e72901c74de6b0d46bbb0fa6fe04fcf0318",
+    "actual": "6fdade495cc440f322210c9fac035e72901c74de6b0d46bbb0fa6fe04fcf0318",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/candombe/annotations/beats/zavala.muniz.2014_46.beats",
+    "expected": "d3da4ef06881e92c45faddf9e22b57f4b7f1a4c8e22edbf283a85480a6767b01",
+    "actual": "d3da4ef06881e92c45faddf9e22b57f4b7f1a4c8e22edbf283a85480a6767b01",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/candombe/annotations/beats/zavala.muniz.2014_48.beats",
+    "expected": "48927ea5640d315e3a320fe29271dae59038f4f74bd581347c6e01b978df007e",
+    "actual": "48927ea5640d315e3a320fe29271dae59038f4f74bd581347c6e01b978df007e",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/candombe/annotations/beats/zavala.muniz.2014_50.beats",
+    "expected": "f241cb82a74e5be7104dec46f764721825bfac756eb13f319a496df52115b7b8",
+    "actual": "f241cb82a74e5be7104dec46f764721825bfac756eb13f319a496df52115b7b8",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/candombe/annotations/beats/zavala.muniz.2014_52.beats",
+    "expected": "d98a7a86461b8ef2c1ea67c005afa4437aa3da18ac2f5979b4d6f14a92c2cfbf",
+    "actual": "d98a7a86461b8ef2c1ea67c005afa4437aa3da18ac2f5979b4d6f14a92c2cfbf",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/candombe/annotations/beats/zavala.muniz.2014_53.beats",
+    "expected": "d0b44b9a22e7ea1fd4163bbb1207424f05b6fb5cb34771fc4b25746a0e9f63bd",
+    "actual": "d0b44b9a22e7ea1fd4163bbb1207424f05b6fb5cb34771fc4b25746a0e9f63bd",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/candombe/annotations/beats/zavala.muniz.2014_54.beats",
+    "expected": "8be3c4a98c776722564c2f9e57fc1ab8cdf63a82f7525325a0dd31e66fadba8d",
+    "actual": "8be3c4a98c776722564c2f9e57fc1ab8cdf63a82f7525325a0dd31e66fadba8d",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/candombe/annotations/beats/zavala.muniz.2014_55.beats",
+    "expected": "2edfd903aad85606cb506055d6366954c93133db7ae8e60a9744f5f0802dbc95",
+    "actual": "2edfd903aad85606cb506055d6366954c93133db7ae8e60a9744f5f0802dbc95",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/00_Funk2-119-G_comp_mix.beats",
+    "expected": "b1603b6684339ef9deeffde239fd32c3d077ecd0f37cb42578a3de65bbddbf05",
+    "actual": "b1603b6684339ef9deeffde239fd32c3d077ecd0f37cb42578a3de65bbddbf05",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/00_Funk3-112-C#_comp_mix.beats",
+    "expected": "ff2c48590f46b1628f45201e4159e3c6c6d92f2f1e13e5c4e76271ff972acba1",
+    "actual": "ff2c48590f46b1628f45201e4159e3c6c6d92f2f1e13e5c4e76271ff972acba1",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/00_Funk3-98-A_comp_mix.beats",
+    "expected": "f5b387fb6224abef63c9456cf24c14a0afe241321c0ecb8236abda8715673f1f",
+    "actual": "f5b387fb6224abef63c9456cf24c14a0afe241321c0ecb8236abda8715673f1f",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/00_Jazz2-110-Bb_comp_mix.beats",
+    "expected": "9fa08c06cfe677bf0c4146ca2bdf37ea451f40a1580c1f7d97cefdc859e97839",
+    "actual": "9fa08c06cfe677bf0c4146ca2bdf37ea451f40a1580c1f7d97cefdc859e97839",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/00_Rock2-85-F_comp_mix.beats",
+    "expected": "bcb301709049eecaea4e311cfb0b6552d6e3d5a19d618ae95429926b6cf8785c",
+    "actual": "bcb301709049eecaea4e311cfb0b6552d6e3d5a19d618ae95429926b6cf8785c",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/00_SS2-88-F_comp_mix.beats",
+    "expected": "448ed544801adc2b5b9301b35c736b153aef62ce15180c8306380121f0868b22",
+    "actual": "448ed544801adc2b5b9301b35c736b153aef62ce15180c8306380121f0868b22",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/00_SS3-98-C_comp_mix.beats",
+    "expected": "f5b387fb6224abef63c9456cf24c14a0afe241321c0ecb8236abda8715673f1f",
+    "actual": "f5b387fb6224abef63c9456cf24c14a0afe241321c0ecb8236abda8715673f1f",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/01_BN3-119-G_comp_mix.beats",
+    "expected": "b1603b6684339ef9deeffde239fd32c3d077ecd0f37cb42578a3de65bbddbf05",
+    "actual": "b1603b6684339ef9deeffde239fd32c3d077ecd0f37cb42578a3de65bbddbf05",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/01_Funk2-108-Eb_comp_mix.beats",
+    "expected": "c6714b6b45996c622b9f5874882b11c4b85107e3df9be5ba22f4138c42cbd735",
+    "actual": "c6714b6b45996c622b9f5874882b11c4b85107e3df9be5ba22f4138c42cbd735",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/01_Rock3-117-Bb_comp_mix.beats",
+    "expected": "bd4e23665bc964c037afa414f3ff03bb382bb069d6539ea8217ea9caacb90878",
+    "actual": "bd4e23665bc964c037afa414f3ff03bb382bb069d6539ea8217ea9caacb90878",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/01_SS1-68-E_comp_mix.beats",
+    "expected": "114df82918f13ec366e0c87aba00466de7ef5fa6216c65ab49af0ba1a6d37ed4",
+    "actual": "114df82918f13ec366e0c87aba00466de7ef5fa6216c65ab49af0ba1a6d37ed4",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/02_BN3-119-G_comp_mix.beats",
+    "expected": "b1603b6684339ef9deeffde239fd32c3d077ecd0f37cb42578a3de65bbddbf05",
+    "actual": "b1603b6684339ef9deeffde239fd32c3d077ecd0f37cb42578a3de65bbddbf05",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/02_Funk3-98-A_comp_mix.beats",
+    "expected": "f5b387fb6224abef63c9456cf24c14a0afe241321c0ecb8236abda8715673f1f",
+    "actual": "f5b387fb6224abef63c9456cf24c14a0afe241321c0ecb8236abda8715673f1f",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/02_Jazz2-110-Bb_comp_mix.beats",
+    "expected": "9fa08c06cfe677bf0c4146ca2bdf37ea451f40a1580c1f7d97cefdc859e97839",
+    "actual": "9fa08c06cfe677bf0c4146ca2bdf37ea451f40a1580c1f7d97cefdc859e97839",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/02_SS2-107-Ab_comp_mix.beats",
+    "expected": "30d6e81028385e1a679f23fd31a293b5060ec6230701a7610e8f575e97f51d58",
+    "actual": "30d6e81028385e1a679f23fd31a293b5060ec6230701a7610e8f575e97f51d58",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/02_SS2-88-F_comp_mix.beats",
+    "expected": "448ed544801adc2b5b9301b35c736b153aef62ce15180c8306380121f0868b22",
+    "actual": "448ed544801adc2b5b9301b35c736b153aef62ce15180c8306380121f0868b22",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/02_SS3-98-C_comp_mix.beats",
+    "expected": "f5b387fb6224abef63c9456cf24c14a0afe241321c0ecb8236abda8715673f1f",
+    "actual": "f5b387fb6224abef63c9456cf24c14a0afe241321c0ecb8236abda8715673f1f",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/03_Funk2-108-Eb_comp_mix.beats",
+    "expected": "c6714b6b45996c622b9f5874882b11c4b85107e3df9be5ba22f4138c42cbd735",
+    "actual": "c6714b6b45996c622b9f5874882b11c4b85107e3df9be5ba22f4138c42cbd735",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/03_Funk3-112-C#_comp_mix.beats",
+    "expected": "ff2c48590f46b1628f45201e4159e3c6c6d92f2f1e13e5c4e76271ff972acba1",
+    "actual": "ff2c48590f46b1628f45201e4159e3c6c6d92f2f1e13e5c4e76271ff972acba1",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/03_Jazz2-110-Bb_comp_mix.beats",
+    "expected": "9fa08c06cfe677bf0c4146ca2bdf37ea451f40a1580c1f7d97cefdc859e97839",
+    "actual": "9fa08c06cfe677bf0c4146ca2bdf37ea451f40a1580c1f7d97cefdc859e97839",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/03_Rock3-117-Bb_comp_mix.beats",
+    "expected": "bd4e23665bc964c037afa414f3ff03bb382bb069d6539ea8217ea9caacb90878",
+    "actual": "bd4e23665bc964c037afa414f3ff03bb382bb069d6539ea8217ea9caacb90878",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/03_SS1-68-E_comp_mix.beats",
+    "expected": "114df82918f13ec366e0c87aba00466de7ef5fa6216c65ab49af0ba1a6d37ed4",
+    "actual": "114df82918f13ec366e0c87aba00466de7ef5fa6216c65ab49af0ba1a6d37ed4",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/03_SS2-107-Ab_comp_mix.beats",
+    "expected": "30d6e81028385e1a679f23fd31a293b5060ec6230701a7610e8f575e97f51d58",
+    "actual": "30d6e81028385e1a679f23fd31a293b5060ec6230701a7610e8f575e97f51d58",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/04_BN3-119-G_comp_mix.beats",
+    "expected": "b1603b6684339ef9deeffde239fd32c3d077ecd0f37cb42578a3de65bbddbf05",
+    "actual": "b1603b6684339ef9deeffde239fd32c3d077ecd0f37cb42578a3de65bbddbf05",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/04_Funk2-108-Eb_comp_mix.beats",
+    "expected": "c6714b6b45996c622b9f5874882b11c4b85107e3df9be5ba22f4138c42cbd735",
+    "actual": "c6714b6b45996c622b9f5874882b11c4b85107e3df9be5ba22f4138c42cbd735",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/04_Funk3-112-C#_comp_mix.beats",
+    "expected": "ff2c48590f46b1628f45201e4159e3c6c6d92f2f1e13e5c4e76271ff972acba1",
+    "actual": "ff2c48590f46b1628f45201e4159e3c6c6d92f2f1e13e5c4e76271ff972acba1",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/04_Jazz2-110-Bb_comp_mix.beats",
+    "expected": "9fa08c06cfe677bf0c4146ca2bdf37ea451f40a1580c1f7d97cefdc859e97839",
+    "actual": "9fa08c06cfe677bf0c4146ca2bdf37ea451f40a1580c1f7d97cefdc859e97839",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/04_Rock1-90-C#_comp_mix.beats",
+    "expected": "34a45ec4f3920a0820d9d5120a001b7c920cf24628b44ac783220f1ea68de112",
+    "actual": "34a45ec4f3920a0820d9d5120a001b7c920cf24628b44ac783220f1ea68de112",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/04_Rock2-85-F_comp_mix.beats",
+    "expected": "bcb301709049eecaea4e311cfb0b6552d6e3d5a19d618ae95429926b6cf8785c",
+    "actual": "bcb301709049eecaea4e311cfb0b6552d6e3d5a19d618ae95429926b6cf8785c",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/04_SS2-107-Ab_comp_mix.beats",
+    "expected": "30d6e81028385e1a679f23fd31a293b5060ec6230701a7610e8f575e97f51d58",
+    "actual": "30d6e81028385e1a679f23fd31a293b5060ec6230701a7610e8f575e97f51d58",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/04_SS3-84-Bb_comp_mix.beats",
+    "expected": "764643d931dca4196bbb1697455d13311acebbca617321b3dd9ca01ae37f4b0e",
+    "actual": "764643d931dca4196bbb1697455d13311acebbca617321b3dd9ca01ae37f4b0e",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/05_Funk3-98-A_comp_mix.beats",
+    "expected": "f5b387fb6224abef63c9456cf24c14a0afe241321c0ecb8236abda8715673f1f",
+    "actual": "f5b387fb6224abef63c9456cf24c14a0afe241321c0ecb8236abda8715673f1f",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/05_Rock1-90-C#_comp_mix.beats",
+    "expected": "34a45ec4f3920a0820d9d5120a001b7c920cf24628b44ac783220f1ea68de112",
+    "actual": "34a45ec4f3920a0820d9d5120a001b7c920cf24628b44ac783220f1ea68de112",
+    "matches": true
+  },
+  {
+    "path": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/05_SS3-98-C_comp_mix.beats",
+    "expected": "f5b387fb6224abef63c9456cf24c14a0afe241321c0ecb8236abda8715673f1f",
+    "actual": "f5b387fb6224abef63c9456cf24c14a0afe241321c0ecb8236abda8715673f1f",
+    "matches": true
+  }
+]

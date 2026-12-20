@@ -11,7 +11,7 @@ def main():
     bundle=json.loads((OUT/'bundles.json').read_text())
     train=[bundle['update'][i] for i in (0,3,4,7)]
     # Fixed short and long held-out crops, independently selected before model evaluation.
-    dev=[bundle['evaluation'][0],bundle['evaluation'][-1]]
+    dev=[min(bundle['evaluation'],key=lambda r:float(r['duration_s'])),max(bundle['evaluation'],key=lambda r:float(r['duration_s']))]
     model,a,b,cfg=setup()
     path=OUT/'functional_generation.jsonl'
     with path.open('w') as f:

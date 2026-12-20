@@ -101,7 +101,7 @@ def safe_batch(model,b,cfg,rows,mode,limit):
     return safe_batch(model,b,cfg,rows[:n],mode,limit)+safe_batch(model,b,cfg,rows[n:],mode,limit)
 def main():
     p=argparse.ArgumentParser();p.add_argument('--freeze-only',action='store_true');p.add_argument('--labels',nargs='+')
-    p.add_argument('--batch-size',type=int,default=4);args=p.parse_args()
+    p.add_argument('--batch-size',type=int,default=8);args=p.parse_args()
     freeze()
     if args.freeze_only:return
     labels=args.labels or selected();entries=read(OUT/'full_manifest.jsonl')
@@ -149,7 +149,7 @@ def main():
                 groups={}
                 for i,r in pending:groups.setdefault((budget(r,mode),float(r['duration_s'])),[]).append((i,r))
                 for (limit,dur),group in groups.items():
-                    size=batch_size if dur<=10 else min(batch_size,2)
+                    size=batch_size if dur<=10 else min(batch_size,4 if dur<=20 else 2)
                     for j in range(0,len(group),size):
                         chunk=group[j:j+size]
                         results=safe_batch(model,b,cfg,[r for _,r in chunk],mode,limit)
