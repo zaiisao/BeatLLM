@@ -41,16 +41,23 @@ def main():
       '## Replay and audio dependence','',
       'Replay forces the original generated token IDs through the normal cached decoding path. Full suffix equality is tested against the fresh original.']
     for k,v in parity.items():
-        if k=='historical_comparison':continue
+        if k=='historical_comparison' or not k.endswith('|actual'):continue
         lines.append(f"* {k}: {v['full_equal']}/{v['n']} exact full suffixes, {v['first32_equal']}/{v['n']} first-32 matches.")
-    lines+=['',f"Fresh versus historical text matched on {parity['historical_comparison']['exact_text_matches']}/{parity['historical_comparison']['n']} rows. Greedy decoding can change with batching or numerical execution. Paired intervention comparisons use the fresh baseline. The superseded prefill experiment is retained for provenance and excluded from conclusions.",'',
+    lines+=['',f"Fresh versus historical text matched on {parity['historical_comparison']['exact_text_matches']}/{parity['historical_comparison']['n']} rows. Greedy decoding can change with batching or numerical execution. Paired intervention comparisons use the fresh baseline. The superseded prefill experiment and the initial guidance run with an escaped newline are retained for provenance and excluded from conclusions.",'',
       'Zero and donor audio controls use six low- and six high-tempo-variation recordings selected by annotated interval variability. Prefixes are held fixed across audio conditions. See diagnostics.json for paired effects and standalone/joint consistency.','',
       '## Conditional segmentation','',f"Proceed: {gate['proceed']}. Rule and measured gate values are in segment_gate.json. Five-second windows use one-second overlap and midpoint ownership. Full-context resets retain all musical tokens. Local resets re-encode each spectrogram crop with frozen Explore This and stitch in excerpt coordinates.",'',
       '## Protocol and limitations','',
       'The 59 matched development recordings are evaluated at 5, 10, 20 and 30 seconds. Original annotation seconds are hash-verified. Historical canonical recovery follows the prior joint parser, with stricter validity reported separately. Permissive extraction is a sensitivity analysis. Matching is one-to-one. The combined baseline greedily matches nearest beat/downbeat pairs within 40 ms and retains downbeat timestamps. All other timestamps are preserved. Bootstrap intervals use 20,000 paired recording resamples.','',
       'Prefix cuts are fixed at 2 seconds, independent of annotations. Oracle prefixes contain only earlier events. Suffix scores exclude all supplied events. The self-prefix full output includes its reconciled predictions. The formatting prefix contains only a newline. Generation uses greedy decoding and the historical 512/1200 token limits for short/long excerpts. Batch generation latency is amortized and excludes input assembly.']
-    if (OUT/'latency_e2e.json').exists():
-        lines+=['','Single-item end-to-end timings include cached feature loading, adapter and generation with the model already loaded. They are reported in latency_e2e.json for fixed 5s/30s examples.']
+    lines+=['','## Measured latency and token cost','',
+      'Model-loaded wall time includes cached input loading, adapter and generation. Local segmentation also includes frozen audio encoding. These fixed examples have no warmup correction and are not population estimates.',
+      '', '| Duration | Condition | Seconds | Input tokens | Output tokens |','|---|---|---:|---:|---:|']
+    for filename in ('latency_e2e.json','segment_latency.json'):
+        if not (OUT/filename).exists():continue
+        for row in json.loads((OUT/filename).read_text())['rows']:
+            duration=row['id'].split('|')[0]
+            lines.append(f"| {duration}s | {row.get('condition',row.get('mode'))} | {row['wall_s']:.2f} | {row['input_tokens_sum']} | {row['output_tokens_sum']} |")
+    lines+=['','Tempo-stratified control effects and paired intervals are in tempo_controls.json.']
     lines+=['','No confirmation or independent test data were accessed. No model checkpoints were changed. See the research README for reproduction commands.','']
     (OUT/'REPORT.md').write_text('\n'.join(lines))
 if __name__=='__main__':main()

@@ -7,7 +7,7 @@ from data import OUT,read,freeze
 from scripts.eval_sis_arm import load_feature_cache
 from beatllm.representations.temporal import interleave_explicit_anchors,compose_question_embeddings
 from beatllm.backbones.qwen import decode_generation
-GUIDE="\nReturn every beat. Downbeats are a subset of beats. Label ordinary beats B and downbeats DB. Do not return only downbeats. Format example only: <seconds>: B\\n<seconds>: DB. Return only the chronological event lines."
+GUIDE="\nReturn every beat. Downbeats are a subset of beats. Label ordinary beats B and downbeats DB. Do not return only downbeats. Format example only: <seconds>: B\n<seconds>: DB. Return only the chronological event lines."
 def musical(model,b,cfg,r,condition='actual',donor=None):
     f=load_feature_cache((donor if condition=='donor' else r)['feature_cache'],device='cuda:0')
     if condition=='zero':
@@ -34,7 +34,7 @@ def batch(b,inputs,limit):
     return [decode_generation(b,ids[i:i+1],limit)|{'input_tokens':inputs[i].shape[1],
       'batch_latency_s':elapsed,'batch_size':len(inputs),'amortized_latency_s':elapsed/len(inputs)} for i in range(len(inputs))]
 def main():
-    ap=argparse.ArgumentParser();ap.add_argument('--phase',choices=['guidance','standalone','original'],required=True);ap.add_argument('--batch-size',type=int,default=4);ap.add_argument('--shard',type=int,default=0);ap.add_argument('--shards',type=int,default=1);args=ap.parse_args()
+    ap=argparse.ArgumentParser();ap.add_argument('--phase',choices=['guidance','standalone','original'],required=True);ap.add_argument('--batch-size',type=int,default=4);ap.add_argument('--escaped-guide',action='store_true');ap.add_argument('--shard',type=int,default=0);ap.add_argument('--shards',type=int,default=1);args=ap.parse_args()
     freeze();rows=read(OUT/'manifest.jsonl');model,a,b,cfg=setup();restore(a,'O2');a.requires_grad_(False)
     jobs=[]
     for e in rows:
@@ -42,7 +42,7 @@ def main():
         tasks=['joint_list'] if args.phase in ('guidance','original') else (['beat_list','downbeat_list'] if d in (10,20) else [])
         for task in tasks:jobs.append((e,task))
     jobs=jobs[args.shard::args.shards]
-    path=OUT/f'{args.phase}_{args.shard}.jsonl'
+    path=OUT/('guidance_escaped_newline.jsonl' if args.escaped_guide else f'{args.phase}_{args.shard}.jsonl')
     done={(r['id'],r['task']) for r in read(path)} if path.exists() else set()
     groups=collections.defaultdict(list)
     for e,t in jobs:
@@ -52,7 +52,7 @@ def main():
             size=min(args.batch_size,4 if d>=20 else 8);limit=1200 if d>=20 else 512
             for j in range(0,len(group),size):
                 chunk=group[j:j+size]
-                inp=[make_input(model,b,cfg,e['rows'][t],e['rows'][t]['question']+(GUIDE if args.phase=='guidance' else '')) for e,t in chunk]
+                inp=[make_input(model,b,cfg,e['rows'][t],e['rows'][t]['question']+((GUIDE.replace('B\n<seconds>', 'B'+chr(92)+'n<seconds>') if args.escaped_guide else GUIDE) if args.phase=='guidance' else '')) for e,t in chunk]
                 pred=batch(b,inp,limit)
                 for (e,t),p in zip(chunk,pred):
                     f.write(json.dumps({'id':e['id'],'task':t,'condition':args.phase,**p})+'\n');f.flush()

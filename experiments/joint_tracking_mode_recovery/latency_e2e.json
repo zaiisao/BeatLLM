@@ -1,0 +1,61 @@
+{
+  "scope": "Single-item wall time including cache load, adapter and generation; model already loaded. Two fixed examples, no warmup correction.",
+  "rows": [
+    {
+      "id": "5|asap/Bach_Fugue_bwv_863_LeeN01M",
+      "condition": "original",
+      "wall_s": 2.6614090260118246,
+      "input_tokens_sum": 1559,
+      "output_tokens_sum": 41
+    },
+    {
+      "id": "5|asap/Bach_Fugue_bwv_863_LeeN01M",
+      "condition": "guidance",
+      "wall_s": 1.8404006680939347,
+      "input_tokens_sum": 1612,
+      "output_tokens_sum": 41
+    },
+    {
+      "id": "5|asap/Bach_Fugue_bwv_863_LeeN01M",
+      "condition": "standalone_combined",
+      "wall_s": 3.784140293020755,
+      "input_tokens_sum": 3119,
+      "output_tokens_sum": 86
+    },
+    {
+      "id": "5|asap/Bach_Fugue_bwv_863_LeeN01M",
+      "condition": "self_prefix",
+      "wall_s": 6.5541362969670445,
+      "input_tokens_sum": 4706,
+      "output_tokens_sum": 127
+    },
+    {
+      "id": "30|asap/Bach_Fugue_bwv_863_LeeN01M",
+      "condition": "original",
+      "wall_s": 6.9672465089242905,
+      "input_tokens_sum": 10134,
+      "output_tokens_sum": 114
+    },
+    {
+      "id": "30|asap/Bach_Fugue_bwv_863_LeeN01M",
+      "condition": "guidance",
+      "wall_s": 10.625914027914405,
+      "input_tokens_sum": 10187,
+      "output_tokens_sum": 222
+    },
+    {
+      "id": "30|asap/Bach_Fugue_bwv_863_LeeN01M",
+      "condition": "standalone_combined",
+      "wall_s": 16.03667588206008,
+      "input_tokens_sum": 20269,
+      "output_tokens_sum": 290
+    },
+    {
+      "id": "30|asap/Bach_Fugue_bwv_863_LeeN01M",
+      "condition": "self_prefix",
+      "wall_s": 26.766465184977278,
+      "input_tokens_sum": 30410,
+      "output_tokens_sum": 505
+    }
+  ]
+}

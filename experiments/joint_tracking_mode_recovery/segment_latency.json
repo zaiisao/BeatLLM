@@ -1,0 +1,19 @@
+{
+  "scope": "Single fixed 30s example, model loaded. Includes cached input loading, adapter, generation and local Explore This encoding. Sequential windows.",
+  "rows": [
+    {
+      "id": "30|asap/Bach_Fugue_bwv_863_LeeN01M",
+      "mode": "full",
+      "wall_s": 37.326852054102346,
+      "input_tokens_sum": 81291,
+      "output_tokens_sum": 377
+    },
+    {
+      "id": "30|asap/Bach_Fugue_bwv_863_LeeN01M",
+      "mode": "local",
+      "wall_s": 16.267776926979423,
+      "input_tokens_sum": 11565,
+      "output_tokens_sum": 370
+    }
+  ]
+}

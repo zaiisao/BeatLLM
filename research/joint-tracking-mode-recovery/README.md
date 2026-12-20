@@ -34,9 +34,13 @@ $PY "$D/summarize.py"
 $PY "$D/diagnostics.py"
 $PY "$D/contrasts.py"
 $PY "$D/replay_audit.py"
+$PY "$D/tempo_controls.py"
+$PY "$D/verify.py"
 $PY "$D/report.py"
 ```
 
 Inference scripts resume from existing JSONL rows. Preserve the original four-row batch groups for token replay parity. Prefixes are forced through the normal cached generation path, and the entire suffix token sequence is checked against a freshly captured original. The earlier prefill implementation and its partial outputs are retained solely for compatibility provenance. They are excluded from the main results.
 
 Historical canonical parsing follows the previous joint scorer. Strict grammar validity and strict-only F scores are reported separately. The permissive parser provides an additional sensitivity analysis. Continuous reference times are recovered from hash-verified development annotations. Frame scores use 50 Hz quantization. All confidence intervals resample recordings in pairs with 20,000 draws.
+
+The report incorporates the interpretation in experiments/joint_tracking_mode_recovery/decision.md. The archived escaped-newline guidance run is excluded from the primary comparison.

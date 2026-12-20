@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "counts": {
+    "guidance_0": 236,
+    "original_0": 236,
+    "standalone_0": 236,
+    "historical_standalone": 236,
+    "prefix": 944,
+    "prefix_controls": 96,
+    "segments_full": 944,
+    "segments_local": 944,
+    "exact_cached_replays": 235
+  }
+}

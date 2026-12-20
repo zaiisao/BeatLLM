@@ -50,7 +50,10 @@ def main():
                 add(e,'standalone_downbeat',de,dv,d['eos'],permissive,task='downbeat_list',
                     cost={k:d.get(k) for k in ('input_tokens','generation_tokens','generated_tokens','latency_s','amortized_latency_s')})
                 ev=combine([t for t,k in be],[t for t,k in de])
-                add(e,'combined',ev,bv and dv,b['eos'] and d['eos'],permissive)
+                cost={'input_tokens':sum(x.get('input_tokens',0) or 0 for x in (b,d)),
+                  'generated_tokens':sum(x.get('generated_tokens',x.get('generation_tokens',0)) or 0 for x in (b,d)),
+                  'latency_s':sum(x.get('latency_s',x.get('amortized_latency_s',0)) or 0 for x in (b,d))}
+                add(e,'combined',ev,bv and dv,b['eos'] and d['eos'],permissive,cost=cost)
                 add(e,'combined_suffix',ev,bv and dv,b['eos'] and d['eos'],permissive,cut=2.)
     for name in ('prefix.jsonl','prefix_controls.jsonl'):
         if not (OUT/name).exists():continue
@@ -73,10 +76,11 @@ def main():
             e=byid[ident]
             if len(parts)!=len(windows(e['duration_s'])):continue
             events=sorted((t,k) for p in parts for t,k in p['events'])
-            add(e,'segments_'+mode,events,all(p['eos'] for p in parts),all(p['eos'] for p in parts),
+            valid=all(parse(p['text'],p['end'] if mode=='full' else p['end']-p['start'],'joint_list',p['eos'])[1] for p in parts)
+            add(e,'segments_'+mode,events,valid,all(p['eos'] for p in parts),
                 cost={'input_tokens':sum(p['input_tokens'] for p in parts),
                   'generated_tokens':sum(p['generated_tokens'] for p in parts),
-                  'amortized_latency_s':sum(p['batch_latency_s'] for p in parts)})
+                  'amortized_latency_s':sum(p['amortized_latency_s'] for p in parts)})
     write(OUT/'recording_scores.jsonl',results)
     groups=collections.defaultdict(list)
     for r in results:groups[r['condition'],r['parsing'],r['duration_s']].append(r)
