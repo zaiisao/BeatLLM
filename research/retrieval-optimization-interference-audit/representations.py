@@ -38,17 +38,28 @@ def extract(model,a,b,cfg,f,r):
     vals,times=stream_values(f);n=vals[0].shape[1]; device=vals[0].device
     captured={}
     def hook(mod,inp,out):captured['context']=out
-    h=a.context.register_forward_hook(hook)
+    handles=[a.context.register_forward_hook(hook)]
+    for j,layer in enumerate(a.context.layers):
+        def layer_hook(mod,inp,out,j=j):captured['layer'+str(j)]=out
+        handles.append(layer.register_forward_hook(layer_hook))
     try:fl,ft,al,at=model.adapter_inputs(f)
-    finally:h.remove()
+    finally:
+        for h in handles:h.remove()
     ix=torch.linspace(0,n-1,min(n,128),device=device).round().long()
     res={'R3':captured['context'][0,:n].index_select(0,ix),'R4':fl.index_select(0,ix)}
+    for j in range(len(a.context.layers)):
+        res['R3_L'+str(j)]=captured['layer'+str(j)][0,:n].index_select(0,ix)
     chunks=vals[0].split(a.transformer_layer_dim,dim=-1)
     xt=torch.cat([norm(c) for norm,c in zip(a.transformer_layer_norms,chunks)],dim=-1)
     projs=[a.transformer_proj(xt),a.grid_proj(vals[1]),a.subgrid_proj(vals[2])]
     for j,(name,v,t) in enumerate(zip(('T','G','S'),projs,times)):
         nearest=(ft.index_select(0,ix)[:,None]-t[0][None,:]).abs().argmin(dim=1)
+        res['R0_'+name]=vals[j][0,nearest]
         res['R1_'+name]=v[0,nearest]+a.stream_embedding.weight[j]
+    x=projs[0]+a.stream_embedding.weight[0]
+    freq=torch.exp(torch.linspace(0,-8,16,device=device,dtype=x.dtype))
+    phase=times[0].unsqueeze(-1)*freq*(2*torch.pi)
+    res['R2']=(x+a.time_projection(torch.cat([phase.sin(),phase.cos()],dim=-1)))[0].index_select(0,ix)
     groups=[timestamp_token_ids(b.tokenizer,i,cfg) for i in range(n)]
     anchor_times=np.repeat(np.arange(n,dtype=np.float64)/50,[len(g) for g in groups])
     aux=at.detach().cpu().double().numpy()
@@ -104,8 +115,36 @@ def score(probe,x,y):
     return out
 def combine(items):
     return {k:np.concatenate([x[k] for x,_ in items]) for k in items[0][0]},np.concatenate([y for _,y in items])
+def behavioral_controls(model,a,b,cfg,labels,dev):
+    from gradients import trackrow,clear_rope
+    from summarize import event_score,answer_score
+    chosen=[min(dev,key=lambda r:float(r['duration_s'])),max(dev,key=lambda r:float(r['duration_s']))]
+    with torch.inference_mode(),(OUT/'representation_behavior.jsonl').open('w') as out:
+        for label in labels:
+            restore(a,label)
+            for i,r in enumerate(chosen):
+                original=load_feature_cache(r['feature_cache'],device='cuda:0')
+                donor=load_feature_cache(chosen[1-i]['feature_cache'],device='cuda:0')
+                for mode in ('original','shuffle','donor','time_only','zero_transformer','zero_grid','zero_subgrid'):
+                    feat=original if mode=='original' else alter(original,mode,donor)
+                    for rr in (trackrow(r,'joint_list'),r):
+                        clear_rope(b)
+                        fl,ft,al,at=model.adapter_inputs(feat)
+                        musical=interleave_explicit_anchors(fl,ft,al,at,b.tokenizer,b.embedding_layer,cfg)
+                        ids=b.chat_ids([{'role':'user','content':rr['question']}],enable_thinking=False,add_generation_prompt=True)
+                        inp=compose_question_embeddings(musical,ids,b.embedding_layer)
+                        limit=(1200 if float(r['duration_s'])>=20 else 512) if rr['task']=='joint_list' else 64
+                        g=generate(b,inp,attention_mask=torch.ones(inp.shape[:2],device=inp.device,dtype=torch.long),max_new_tokens=limit)
+                        p={k:g[k] for k in ('text','eos','truncated')};p['mode']='direct'
+                        m,_=event_score(rr,p) if rr['task']=='joint_list' else answer_score(rr,p)
+                        out.write(json.dumps({'label':label,'mode':mode,'recording_id':r['recording_id'],
+                          'duration_s':r['duration_s'],'task':rr['task'],'prediction':p,'metrics':m})+'\n')
+                        out.flush()
+            print('behavioral controls',label,flush=True)
+
 def main():
-    p=argparse.ArgumentParser();p.add_argument('--labels',nargs='+',default=['O2','A:250','B:250','C:250']);args=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('--labels',nargs='+');args=p.parse_args()
+    if args.labels is None:args.labels=json.loads((OUT/'full_selection.json').read_text())['labels']
     torch.set_num_threads(2);bundle=json.loads((OUT/'bundles.json').read_text())
     train=bundle['update'];dev=bundle['evaluation']
     model,a,b,cfg=setup();fixed={};dest=OUT/'representation_results.jsonl'
@@ -130,4 +169,5 @@ def main():
                          'train_recordings':len(train),'dev_recordings':len(dev)}
                     f.write(json.dumps(rec)+'\n')
                 f.flush();print('representation',label,mode,flush=True)
+    behavioral_controls(model,a,b,cfg,args.labels,dev)
 if __name__=='__main__':main()

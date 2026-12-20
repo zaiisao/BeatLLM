@@ -1,5 +1,6 @@
 """Summarize completed audits with recording-clustered paired intervals."""
 import collections,json,math,re,statistics
+from functools import lru_cache
 import numpy as np
 from common import OUT
 from bundles import read
@@ -8,6 +9,11 @@ from beatllm.evaluation.parsing import parse_timestamp_list,parse_joint_events
 from beatllm.evaluation.metrics import match_events_frames
 from beatllm.evaluation.continuous import match_seconds
 
+@lru_cache(maxsize=1)
+def continuous_refs():
+    path=OUT/'continuous_references.jsonl'
+    if not path.exists():return {}
+    return {(r['recording_id'],int(r['start_frame']),float(r['duration_s'])):r for r in read(path)}
 def event_score(r,p):
     task=r['task'];dur=float(r['duration_s']);text=p['text'];eos=p['eos']
     gold=r['target_frames'];db=r.get('target_downbeat_frames') or []
@@ -33,34 +39,65 @@ def event_score(r,p):
             met.update({stem+'_f1':z.f1,stem+'_precision':z.precision,stem+'_recall':z.recall})
             counts[stem]={'matches':z.matches,'predicted':z.n_predicted,'reference':z.n_reference,
                 'error_sum_ms':sum(z.timing_errors_frames)*20}
-            # Continuous predictions against the available crop-relative frame annotations.
-            c=match_seconds([v/50 for v in g],cont[kind],ms/1000+1e-9)
-            met[stem+'_continuous_f1']=c.f1
-            counts[stem+'_continuous']={'matches':c.matches,'predicted':c.predicted,'reference':c.reference,'error_sum_ms':sum(c.errors_s)*1000}
+            ref=continuous_refs().get((r['recording_id'],int(r['start_frame']),dur))
+            truth=ref[kind+'s_s'] if ref else [v/50 for v in g]
+            label='continuous' if ref else 'continuous_frame_reference'
+            c=match_seconds(truth,cont[kind],ms/1000+1e-9)
+            met[stem+'_'+label+'_f1']=c.f1
+            counts[stem+'_'+label]={'matches':c.matches,'predicted':c.predicted,'reference':c.reference,'error_sum_ms':sum(c.errors_s)*1000}
     return met,counts
 def answer_score(r,p):
     text=p['text'];mode=p['mode'];gold=r['target_response'];task=r['task']
-    try:ans=number(text) if mode=='direct' else field(text,'ANSWER');valid=p['eos']
-    except ValueError:ans=None;valid=False
-    gt=number(gold);correct=valid and equal(ans,gt)
-    met={'accuracy':float(correct),'exact':float(valid and equal(ans,gt,1e-8)),'valid':float(valid),'truncated':float(p['truncated'])}
-    if mode=='structured_C' or (mode=='structured_B' and task=='nearest_downbeat'):
+    try:ans=number(text) if mode=='direct' else field(text,'ANSWER');complete=p['eos']
+    except ValueError:ans=None;complete=False
+    gt=number(gold);correct=complete and equal(ans,gt)
+    # Historical permissive parsing can extract a number from incomplete text.
+    from scripts.eval_sis_arm import parse_single_ts
+    raw_ans=text if mode=='direct' else (re.search(r'ANSWER:\s*([^\n]+)',text).group(1) if re.search(r'ANSWER:\s*([^\n]+)',text) else '')
+    _,pn,pv=parse_single_ts(raw_ans)
+    permissive=(pn and gt is None) or (pv is not None and gt is not None and abs(pv-gt)<=.050001)
+    met={'accuracy':float(correct),'exact':float(complete and equal(ans,gt,1e-8)),
+         'permissive_accuracy':float(permissive),'answer_valid':float(complete),'valid':float(complete),'truncated':float(p['truncated'])}
+    if mode!='direct':
         beat=task in ('first_after','last_before');ev=r['target_frames'] if beat else r['target_downbeat_frames']
         ref=float(r['reference_time_s']);prev=max((v/50 for v in ev if v/50<ref-1e-6),default=None)
         nxt=min((v/50 for v in ev if v/50>ref+1e-6),default=None);kind='BEAT' if beat else 'DOWNBEAT'
         try:
-            aa=field(text,'PREVIOUS_'+kind);bb=field(text,'NEXT_'+kind)
-            met.update(previous=float(equal(aa,prev)),next=float(equal(bb,nxt)),both=float(equal(aa,prev) and equal(bb,nxt)))
-        except ValueError:met.update(previous=0.,next=0.,both=0.)
+            if mode=='structured_C':
+                aa=field(text,'PREVIOUS_'+kind);bb=field(text,'NEXT_'+kind)
+                both=equal(aa,prev) and equal(bb,nxt)
+                derived=bb if task in ('first_after','next_downbeat') else aa if task in ('last_before','previous_downbeat') else min((v for v in (aa,bb) if v is not None),key=lambda v:(abs(v-ref),v),default=None)
+                met.update(previous=float(equal(aa,prev)),next=float(equal(bb,nxt)),both=float(both))
+            else:
+                name='BEATS' if beat else 'DOWNBEATS'
+                def lst(label):
+                    m=re.search(r'(?m)^'+label+r':[^\S\n]*([^\n]+)',text)
+                    if not m:raise ValueError(label)
+                    return [] if m[1].strip()=='NONE' else [number(x) for x in m[1].split(',')]
+                pred=lst(name);gold_events=[v/50 for v in ev]
+                met['intermediate_list_f1']=f1(pred,gold_events,.05)['f1']
+                if task=='nearest_downbeat':
+                    aa=field(text,'PREVIOUS_DOWNBEAT');bb=field(text,'NEXT_DOWNBEAT')
+                    both=equal(aa,prev) and equal(bb,nxt)
+                    derived=min(pred,key=lambda v:(abs(v-ref),v),default=None)
+                else:
+                    after=task in ('first_after','next_downbeat'); filt=lst('AFTER_REFERENCE' if after else 'BEFORE_REFERENCE')
+                    gf=[v for v in gold_events if (v>ref+1e-6 if after else v<ref-1e-6)]
+                    both=len(filt)==len(gf) and all(equal(a,b) for a,b in zip(sorted(filt),sorted(gf)))
+                    derived=(min(filt) if after else max(filt)) if filt else None
+            met['both']=float(both);met['answer_consistent']=float(complete and equal(ans,derived,1e-8))
+            met['valid']=float(complete)
+        except (ValueError,TypeError):
+            met.update(both=0.,answer_consistent=0.,valid=0.)
+            if mode=='structured_B':met['intermediate_list_f1']=0.
     return met,{}
+
 def other_score(r,p):
     text=p['text'];target=r['target_response'];task=r['task']
-    if task=='overall_tempo':
-        a=re.search(r'\d+(?:\.\d+)?',text);b=re.search(r'\d+(?:\.\d+)?',target)
-        correct=bool(a and b and abs(float(a[0])-float(b[0]))<=1)
-    else:
-        pred=re.findall(r'\d+',text);gold=re.findall(r'\d+',target);correct=bool(pred and gold and pred==gold)
+    from scripts.score_qa import score
+    correct,_=score(task,target,text)
     return {'accuracy':float(correct and p['eos']),'valid':float(p['eos']),'truncated':float(p['truncated'])},{}
+
 def ci(v,seed=271127):
     v=np.asarray(v,float)
     if not len(v):return None
@@ -83,7 +120,12 @@ def aggregate(rows):
         m=c['matches'];n=c['predicted'];g=c['reference']
         pooled[k]={'precision':m/n if n else 0,'recall':m/g if g else 0,'f1':2*m/(n+g) if n+g else 1,
                    'matched_timing_mae_ms':c['error_sum_ms']/m if m else None,**dict(c)}
-    return {'metrics':out,'pooled_event_counts':pooled}
+    eligible=[r for r in rows if 'both' in r['metrics']]
+    conditional={}
+    for flag in (0,1):
+        sub=[r for r in eligible if r['metrics']['both']==flag]
+        if sub:conditional[str(flag)]={'n':len(sub),'answer_accuracy':statistics.mean(r['metrics']['accuracy'] for r in sub)}
+    return {'metrics':out,'pooled_event_counts':pooled,'answer_given_intermediates':conditional}
 def full():
     manifest=read(OUT/'full_manifest.jsonl');files=sorted((OUT/'full_predictions').glob('*.jsonl')) if (OUT/'full_predictions').exists() else []
     allrows={};summary={}
@@ -132,7 +174,22 @@ def full():
         for k,rec in delta.items():
             v=[statistics.mean(x) for x in rec.values()]
             paired[name][k]={'recordings':len(v),'difference':statistics.mean(v),'ci95':ci(v)}
-    dump(OUT/'full_summary.json',summary);dump(OUT/'full_paired.json',paired)
+    contrasts={}
+    for name,rows in allrows.items():
+        arm=name[0]
+        if arm not in 'ABC' or '_250_' in name or name.startswith('O2'):continue
+        reference=arm+'_250_'+name.split('_',2)[-1]
+        if reference not in allrows:continue
+        ref={r['index']:r for r in allrows[reference]};delta=collections.defaultdict(lambda:collections.defaultdict(list))
+        for r in rows:
+            b=ref.get(r['index'])
+            if not b:continue
+            for k in set(r['metrics'])&set(b['metrics']):
+                for group in (r['task']+'|'+k,'panel:'+r['panel']+'|'+r['task']+'|'+k):
+                    delta[group][r['recording_id']].append(r['metrics'][k]-b['metrics'][k])
+        contrasts[name+' minus '+reference]={k:{'recordings':len(v),'difference':statistics.mean(statistics.mean(x) for x in v.values()),
+          'ci95':ci([statistics.mean(x) for x in v.values()])} for k,v in delta.items()}
+    dump(OUT/'full_summary.json',summary);dump(OUT/'full_paired.json',paired);dump(OUT/'full_contrasts.json',contrasts)
 def diagnostics():
     out={}
     for name in ('gradient_alignment','temporary_updates','evidence_interventions','prefix_interventions','representation_results'):

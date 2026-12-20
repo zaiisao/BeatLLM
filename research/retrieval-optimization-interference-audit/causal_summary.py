@@ -10,6 +10,43 @@ from tracking_errors import align
 def paired(a,b):
     ids=sorted(set(a)&set(b));v=[statistics.mean(a[i])-statistics.mean(b[i]) for i in ids]
     return {'recordings':len(v),'difference':statistics.mean(v) if v else None,'ci95':ci(v)}
+def list_field(text,name):
+    import re
+    m=re.search(r'(?m)^'+name+r':[^\S\n]*([^\n]+)$',text)
+    if not m:raise ValueError(name)
+    v=m[1].strip()
+    if v=='NONE':return []
+    return [number(x) for x in v.split(',')]
+def intermediate_stats(p,r):
+    from analyze import f1
+    beat=r['task'] in ('first_after','last_before');kind='BEAT' if beat else 'DOWNBEAT'
+    ev=r['beats'] if beat else r['downbeats'];ref=float(r['reference_time_s'])
+    gp,gn=neighbors(r)
+    try:
+        if p['mode']=='structured_B':
+            pred=list_field(p['raw'],'BEATS' if beat else 'DOWNBEATS')
+            listf=f1(pred,[v/50 for v in ev],.05)['f1']
+            if r['task']=='nearest_downbeat':
+                a=field(p['raw'],'PREVIOUS_DOWNBEAT');b=field(p['raw'],'NEXT_DOWNBEAT')
+                both=equal(a,None if gp is None else gp/50) and equal(b,None if gn is None else gn/50)
+                derived=min((v for v in pred if v is not None),key=lambda v:(abs(v-ref),v),default=None)
+            else:
+                after=r['task'] in ('first_after','next_downbeat')
+                filt=list_field(p['raw'],'AFTER_REFERENCE' if after else 'BEFORE_REFERENCE')
+                truef=[v/50 for v in ev if (v/50>ref+1e-6 if after else v/50<ref-1e-6)]
+                both=len(filt)==len(truef) and all(equal(a,b) for a,b in zip(sorted(filt),sorted(truef)))
+                derived=(min(filt) if after else max(filt)) if filt else None
+        else:
+            a=field(p['raw'],'PREVIOUS_'+kind);b=field(p['raw'],'NEXT_'+kind)
+            both=equal(a,None if gp is None else gp/50) and equal(b,None if gn is None else gn/50)
+            d=answer(r['task'],ref,None if a is None else round(a*50),None if b is None else round(b*50))
+            derived=None if d is None else d/50
+            listf=None
+        follows=p['valid'] and equal(p['answer'],derived)
+    except (ValueError,TypeError):
+        both=False;follows=False;listf=0. if p['mode']=='structured_B' else None
+    return {'intermediate_correct':bool(both),'list_f1':listf,'answer_correct':p['correct'],
+            'follows_predicted':bool(follows),'valid':p['valid']}
 def main():
     result={}
     manifest={r['example_id']:enrich(r) for x in read(OUT/'diagnostic.jsonl') if x['panel']=='relational' for r in [x['row']]}
@@ -24,18 +61,16 @@ def main():
             for p in rows:
                 rec[p['recording_id']].append(float(p['correct']))
                 if p['condition']!='structured_free':continue
-                r=manifest[p['example_id']];beat=r['task'] in ('first_after','last_before');kind='BEAT' if beat else 'DOWNBEAT'
-                try:
-                    a=field(p['raw'],'PREVIOUS_'+kind);b=field(p['raw'],'NEXT_'+kind)
-                    gp,gn=neighbors(r);ok=equal(a,None if gp is None else gp/50) and equal(b,None if gn is None else gn/50)
-                    d=answer(r['task'],float(r['reference_time_s']),None if a is None else round(a*50),None if b is None else round(b*50))
-                    follows=equal(p['answer'],None if d is None else d/50)
-                    both+=ok;correct_given_both+=ok and p['correct'];following_wrong+=not ok and follows;wrong_given_correct+=ok and not p['correct']
-                except ValueError:pass
+                r=manifest[p['example_id']];st=intermediate_stats(p,r)
+                both+=st['intermediate_correct'];correct_given_both+=st['intermediate_correct'] and p['correct']
+                following_wrong+=not st['intermediate_correct'] and st['follows_predicted']
+                wrong_given_correct+=st['intermediate_correct'] and not p['correct']
+            ist=[intermediate_stats(p,manifest[p['example_id']]) for p in rows] if key[1]=='structured_free' else []
+            listfs=[x['list_f1'] for x in ist if x['list_f1'] is not None]
             changed=[p for p in rows if p['alteration_changes_answer']]
             summary['|'.join(key)]={'n':len(rows),'accuracy':statistics.mean(p['correct'] for p in rows),
               'changed_evidence_n':len(changed),'follows_altered_when_changed':statistics.mean(p['follows_altered'] for p in changed) if changed else None,
-              'both_neighbors':both if key[1]=='structured_free' else None,'correct_and_both':correct_given_both,
+              'intermediates_correct':both if key[1]=='structured_free' else None,'intermediate_list_f1':statistics.mean(listfs) if listfs else None,'correct_and_both':correct_given_both,
               'follows_wrong_intermediates':following_wrong,'wrong_answer_given_correct_intermediates':wrong_given_correct}
         contrasts={}
         for (l,c),rows in groups.items():
@@ -46,6 +81,12 @@ def main():
                 for p in rs:d[p['recording_id']].append(float(p['correct']))
                 return d
             contrasts[l+'|'+c+'-direct']=paired(by(rows),by(base))
+        for label in {l for l,c in groups}:
+            def by2(rs):
+                d=collections.defaultdict(list)
+                for p in rs:d[p['recording_id']].append(float(p['correct']))
+                return d
+            contrasts[label+'|oracle-altered']=paired(by2(groups.get((label,'oracle'),[])),by2(groups.get((label,'altered'),[])))
         result['evidence']={'groups':summary,'paired':contrasts}
     pp=OUT/'prefix_interventions.jsonl'
     if pp.exists():
@@ -82,5 +123,19 @@ def main():
         d=collections.defaultdict(list)
         for p in read(fp):d[(p['label'],p['task'],p['direction'],p['readout'],p['mode'])].append(p)
         result['functional_generation']={'|'.join(k):{'n':len(v),'means':{m:statistics.mean(x['metrics'][m] for x in v) for m in v[0]['metrics']}} for k,v in d.items()}
+    bp=OUT/'representation_behavior.jsonl'
+    if bp.exists():
+        d=collections.defaultdict(list)
+        for p in read(bp):d[(p['label'],p['mode'],p['task'])].append(p)
+        result['representation_behavior']={}
+        for (label,mode,task),rows in d.items():
+            base=d.get((label,'original',task),[]);keys=set(rows[0]['metrics'])
+            result['representation_behavior']['|'.join((label,mode,task))]={}
+            for k in keys:
+                def vals(rs):
+                    v=collections.defaultdict(list)
+                    for p in rs:v[p['recording_id']].append(p['metrics'][k])
+                    return v
+                result['representation_behavior']['|'.join((label,mode,task))][k]=paired(vals(rows),vals(base))
     dump(OUT/'causal_summary.json',result)
 if __name__=='__main__':main()

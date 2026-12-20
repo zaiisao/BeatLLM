@@ -1,5 +1,5 @@
 """Freeze and evaluate full authorized development panels, reusing matching historical outputs."""
-import argparse,json,hashlib
+import argparse,json,hashlib,fcntl,os
 from pathlib import Path
 from common import *
 from bundles import read
@@ -61,6 +61,17 @@ def historical(label,mode):
             if 'question' in p:assert r['question']==p['question']
             if 'expected_answer' in p:assert r['target_response']==p['expected_answer']
             hist[key(r)]={'text':p['raw_response'],'eos':p['eos'],'truncated':p['truncated'],'source':str(file)}
+    if label=='O2' and mode=='direct':
+        prior=Path('/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/final_model_freeze')
+        raw=read(prior/'raw/common/g0_5s.jsonl');rows=read(FULL)
+        assert len(raw)==len(rows)==829
+        for r,p in zip(rows,raw):
+            assert key(r)==(p['recording_id'],int(p['start_frame']),float(p['duration_s']),p['task'],p['question'],r['target_response'])
+            assert p['checkpoint_sha256']==EXPECTED and p['feature_cache_sha256']==r['feature_cache_sha256']
+            assert not p['grid_values_zeroed'] and not p['grid_tokens_removed']
+            # A terminated greedy output is invariant to extending its token cap.
+            if p['eos'] and p['generation_tokens']<256 and key(r) not in hist:
+                hist[key(r)]={'text':p['text'],'eos':p['eos'],'truncated':False,'source':str(prior/'raw/common/g0_5s.jsonl')}
     return hist
 def budget(r,mode):
     dur=float(r['duration_s'])
@@ -100,16 +111,19 @@ def main():
     if batch_size>1:
         # Compare identical fixed O2 rows to single-item greedy decoding before using batching.
         restore(a,'O2')
-        trial=[e['row'] for e in entries if e['panel']=='canonical5_official_features' and e['row']['task']=='joint_list'][:2]
+        trial=([e['row'] for e in entries if e['panel']=='canonical5_official_features' and e['row']['task']=='joint_list'][:2]+
+               [e['row'] for e in entries if e['panel']=='relational'][:2])
         solo=[]
         for r in trial:
-            clear_rope(b);solo.append(generate_row(model,b,cfg,r,'direct'))
-        bat=batch_generate(model,b,cfg,trial,'direct',budget(trial[0],'direct'))
+            clear_rope(b);solo.append(generate_row(model,b,cfg,r,'direct',budget=64))
+        bat=safe_batch(model,b,cfg,trial,'direct',64)
         parity=all(x['text']==y['text'] and x['eos']==y['eos'] for x,y in zip(solo,bat))
-        (OUT/'batch_parity.json').write_text(json.dumps({'passed':parity,'batch_size_requested':batch_size,
+        (OUT/('batch_parity_gpu'+os.environ.get('CUDA_VISIBLE_DEVICES','unknown')+'.json')).write_text(json.dumps({'passed':parity,'batch_size_requested':batch_size,
           'single':[x['text'] for x in solo],'batched':[x['text'] for x in bat]},indent=2)+'\n')
         if not parity:batch_size=1
     for label in labels:
+        lock=open('/tmp/beatllm-full-'+label.replace(':','_')+'.lock','a')
+        fcntl.flock(lock,fcntl.LOCK_EX)
         restore(a,label)
         modes=['direct']+(['structured_'+label[0]] if label[0] in 'BC' and label!='O2' else [])
         for mode in modes:
@@ -142,4 +156,5 @@ def main():
                         for (i,r),g in zip(chunk,results):
                             write(i,{k:g[k] for k in ('text','eos','truncated')}|{'source':'new_batched' if size>1 else 'new_single'})
                         if j%40==0:print(label,mode,dur,j,len(group),flush=True)
+        fcntl.flock(lock,fcntl.LOCK_UN);lock.close()
 if __name__=='__main__':main()

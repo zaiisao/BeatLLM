@@ -1,0 +1,1403 @@
+{
+  "A": [
+    {
+      "end_step": 50,
+      "all": {
+        "n": 50,
+        "loss": 0.36838501955673564,
+        "answer_loss": 0.36838501955673564,
+        "intermediate_loss": null,
+        "clipped_fraction": 0.86,
+        "tokens": 3524
+      },
+      "tasks": {
+        "previous_downbeat": {
+          "n": 8,
+          "loss": 0.4879347825080913,
+          "answer_loss": 0.4879347825080913,
+          "intermediate_loss": null,
+          "clipped_fraction": 0.875,
+          "tokens": 40
+        },
+        "nearest_downbeat": {
+          "n": 5,
+          "loss": 0.5526610165834427,
+          "answer_loss": 0.5526610165834427,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 26
+        },
+        "beat_list": {
+          "n": 4,
+          "loss": 0.22156429663300514,
+          "answer_loss": 0.22156429663300514,
+          "intermediate_loss": null,
+          "clipped_fraction": 0.75,
+          "tokens": 877
+        },
+        "first_after": {
+          "n": 6,
+          "loss": 0.403006658074446,
+          "answer_loss": 0.403006658074446,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 29
+        },
+        "overall_tempo": {
+          "n": 6,
+          "loss": 0.6174084370334944,
+          "answer_loss": 0.6174084370334944,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 34
+        },
+        "last_before": {
+          "n": 3,
+          "loss": 0.4777613754073779,
+          "answer_loss": 0.4777613754073779,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 16
+        },
+        "next_downbeat": {
+          "n": 3,
+          "loss": 0.4007251709699631,
+          "answer_loss": 0.4007251709699631,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 9
+        },
+        "joint_list": {
+          "n": 6,
+          "loss": 0.09209375828504562,
+          "answer_loss": 0.09209375828504562,
+          "intermediate_loss": null,
+          "clipped_fraction": 0.16666666666666666,
+          "tokens": 2131
+        },
+        "beats_per_complete_bar": {
+          "n": 4,
+          "loss": 0.13204928720369935,
+          "answer_loss": 0.13204928720369935,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 65
+        },
+        "downbeat_list": {
+          "n": 5,
+          "loss": 0.20550010800361634,
+          "answer_loss": 0.20550010800361634,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 297
+        }
+      }
+    },
+    {
+      "end_step": 100,
+      "all": {
+        "n": 50,
+        "loss": 0.5542484915112437,
+        "answer_loss": 0.5542484915112437,
+        "intermediate_loss": null,
+        "clipped_fraction": 0.88,
+        "tokens": 2449
+      },
+      "tasks": {
+        "nearest_downbeat": {
+          "n": 7,
+          "loss": 0.968433101262365,
+          "answer_loss": 0.968433101262365,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 35
+        },
+        "last_before": {
+          "n": 8,
+          "loss": 1.1022519934922457,
+          "answer_loss": 1.1022519934922457,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 39
+        },
+        "beats_per_complete_bar": {
+          "n": 6,
+          "loss": 0.16878494868675867,
+          "answer_loss": 0.16878494868675867,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 141
+        },
+        "downbeat_list": {
+          "n": 5,
+          "loss": 0.35125175714492796,
+          "answer_loss": 0.35125175714492796,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 302
+        },
+        "overall_tempo": {
+          "n": 4,
+          "loss": 0.4986240118741989,
+          "answer_loss": 0.4986240118741989,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 24
+        },
+        "previous_downbeat": {
+          "n": 5,
+          "loss": 0.5321428656578064,
+          "answer_loss": 0.5321428656578064,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 28
+        },
+        "first_after": {
+          "n": 4,
+          "loss": 0.46313413756433874,
+          "answer_loss": 0.46313413756433874,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 17
+        },
+        "next_downbeat": {
+          "n": 3,
+          "loss": 0.4180481398871052,
+          "answer_loss": 0.4180481398871052,
+          "intermediate_loss": null,
+          "clipped_fraction": 0.6666666666666666,
+          "tokens": 10
+        },
+        "beat_list": {
+          "n": 5,
+          "loss": 0.10096402242779731,
+          "answer_loss": 0.10096402242779731,
+          "intermediate_loss": null,
+          "clipped_fraction": 0.2,
+          "tokens": 1399
+        },
+        "joint_list": {
+          "n": 3,
+          "loss": 0.35989899436632794,
+          "answer_loss": 0.35989899436632794,
+          "intermediate_loss": null,
+          "clipped_fraction": 0.6666666666666666,
+          "tokens": 454
+        }
+      }
+    },
+    {
+      "end_step": 150,
+      "all": {
+        "n": 50,
+        "loss": 0.389957294453634,
+        "answer_loss": 0.389957294453634,
+        "intermediate_loss": null,
+        "clipped_fraction": 0.88,
+        "tokens": 3092
+      },
+      "tasks": {
+        "previous_downbeat": {
+          "n": 5,
+          "loss": 0.612278088927269,
+          "answer_loss": 0.612278088927269,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 26
+        },
+        "downbeat_list": {
+          "n": 7,
+          "loss": 0.2734742611646652,
+          "answer_loss": 0.2734742611646652,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 429
+        },
+        "beat_list": {
+          "n": 6,
+          "loss": 0.15347685292363167,
+          "answer_loss": 0.15347685292363167,
+          "intermediate_loss": null,
+          "clipped_fraction": 0.8333333333333334,
+          "tokens": 914
+        },
+        "overall_tempo": {
+          "n": 5,
+          "loss": 0.8405623286962509,
+          "answer_loss": 0.8405623286962509,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 26
+        },
+        "last_before": {
+          "n": 4,
+          "loss": 0.45682486798614264,
+          "answer_loss": 0.45682486798614264,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 21
+        },
+        "joint_list": {
+          "n": 6,
+          "loss": 0.17998474215467772,
+          "answer_loss": 0.17998474215467772,
+          "intermediate_loss": null,
+          "clipped_fraction": 0.3333333333333333,
+          "tokens": 1538
+        },
+        "first_after": {
+          "n": 4,
+          "loss": 0.6030295453965664,
+          "answer_loss": 0.6030295453965664,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 23
+        },
+        "next_downbeat": {
+          "n": 7,
+          "loss": 0.3303388669072384,
+          "answer_loss": 0.3303388669072384,
+          "intermediate_loss": null,
+          "clipped_fraction": 0.8571428571428571,
+          "tokens": 34
+        },
+        "beats_per_complete_bar": {
+          "n": 4,
+          "loss": 0.21683313907124102,
+          "answer_loss": 0.21683313907124102,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 71
+        },
+        "nearest_downbeat": {
+          "n": 2,
+          "loss": 0.449725478887558,
+          "answer_loss": 0.449725478887558,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 10
+        }
+      }
+    },
+    {
+      "end_step": 200,
+      "all": {
+        "n": 50,
+        "loss": 0.42080067984759806,
+        "answer_loss": 0.42080067984759806,
+        "intermediate_loss": null,
+        "clipped_fraction": 0.88,
+        "tokens": 2673
+      },
+      "tasks": {
+        "beat_list": {
+          "n": 6,
+          "loss": 0.14807195464769998,
+          "answer_loss": 0.14807195464769998,
+          "intermediate_loss": null,
+          "clipped_fraction": 0.5,
+          "tokens": 1431
+        },
+        "next_downbeat": {
+          "n": 8,
+          "loss": 0.4766790894791484,
+          "answer_loss": 0.4766790894791484,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 42
+        },
+        "beats_per_complete_bar": {
+          "n": 4,
+          "loss": 0.12283019069582224,
+          "answer_loss": 0.12283019069582224,
+          "intermediate_loss": null,
+          "clipped_fraction": 0.75,
+          "tokens": 116
+        },
+        "nearest_downbeat": {
+          "n": 7,
+          "loss": 0.7792763199125018,
+          "answer_loss": 0.7792763199125018,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 37
+        },
+        "previous_downbeat": {
+          "n": 3,
+          "loss": 0.8105719486872355,
+          "answer_loss": 0.8105719486872355,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 16
+        },
+        "first_after": {
+          "n": 5,
+          "loss": 0.3505312234163284,
+          "answer_loss": 0.3505312234163284,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 27
+        },
+        "last_before": {
+          "n": 6,
+          "loss": 0.48112623145182926,
+          "answer_loss": 0.48112623145182926,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 32
+        },
+        "downbeat_list": {
+          "n": 3,
+          "loss": 0.16497819125652313,
+          "answer_loss": 0.16497819125652313,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 104
+        },
+        "overall_tempo": {
+          "n": 5,
+          "loss": 0.49232701063156126,
+          "answer_loss": 0.49232701063156126,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 29
+        },
+        "joint_list": {
+          "n": 3,
+          "loss": 0.12140518923600514,
+          "answer_loss": 0.12140518923600514,
+          "intermediate_loss": null,
+          "clipped_fraction": 0.3333333333333333,
+          "tokens": 839
+        }
+      }
+    },
+    {
+      "end_step": 250,
+      "all": {
+        "n": 50,
+        "loss": 0.31867080326905123,
+        "answer_loss": 0.31867080326905123,
+        "intermediate_loss": null,
+        "clipped_fraction": 0.86,
+        "tokens": 3147
+      },
+      "tasks": {
+        "downbeat_list": {
+          "n": 5,
+          "loss": 0.266147643327713,
+          "answer_loss": 0.266147643327713,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 315
+        },
+        "nearest_downbeat": {
+          "n": 4,
+          "loss": 0.5221366826444864,
+          "answer_loss": 0.5221366826444864,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 22
+        },
+        "last_before": {
+          "n": 4,
+          "loss": 0.4548355485931097,
+          "answer_loss": 0.4548355485931097,
+          "intermediate_loss": null,
+          "clipped_fraction": 0.75,
+          "tokens": 17
+        },
+        "joint_list": {
+          "n": 7,
+          "loss": 0.16010610333510808,
+          "answer_loss": 0.16010610333510808,
+          "intermediate_loss": null,
+          "clipped_fraction": 0.42857142857142855,
+          "tokens": 1643
+        },
+        "beat_list": {
+          "n": 4,
+          "loss": 0.1591877369210124,
+          "answer_loss": 0.1591877369210124,
+          "intermediate_loss": null,
+          "clipped_fraction": 0.75,
+          "tokens": 917
+        },
+        "overall_tempo": {
+          "n": 5,
+          "loss": 0.3923424258828163,
+          "answer_loss": 0.3923424258828163,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 30
+        },
+        "first_after": {
+          "n": 6,
+          "loss": 0.41087112824122113,
+          "answer_loss": 0.41087112824122113,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 33
+        },
+        "previous_downbeat": {
+          "n": 4,
+          "loss": 0.37973167272684805,
+          "answer_loss": 0.37973167272684805,
+          "intermediate_loss": null,
+          "clipped_fraction": 0.75,
+          "tokens": 18
+        },
+        "beats_per_complete_bar": {
+          "n": 7,
+          "loss": 0.17406381347349711,
+          "answer_loss": 0.17406381347349711,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 131
+        },
+        "next_downbeat": {
+          "n": 4,
+          "loss": 0.4432767666876316,
+          "answer_loss": 0.4432767666876316,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 21
+        }
+      }
+    }
+  ],
+  "B": [
+    {
+      "end_step": 50,
+      "all": {
+        "n": 50,
+        "loss": 0.2068864701129496,
+        "answer_loss": 0.16783944195136427,
+        "intermediate_loss": 0.21349222630262374,
+        "clipped_fraction": 0.84,
+        "tokens": 6995
+      },
+      "tasks": {
+        "previous_downbeat": {
+          "n": 8,
+          "loss": 0.1605771854519844,
+          "answer_loss": 0.09967448911629617,
+          "intermediate_loss": 0.22147987596690655,
+          "clipped_fraction": 0.875,
+          "tokens": 843
+        },
+        "nearest_downbeat": {
+          "n": 5,
+          "loss": 0.1269552566111088,
+          "answer_loss": 0.07086680699139833,
+          "intermediate_loss": 0.1830437108874321,
+          "clipped_fraction": 1,
+          "tokens": 502
+        },
+        "beat_list": {
+          "n": 4,
+          "loss": 0.22255722805857658,
+          "answer_loss": 0.22255722805857658,
+          "intermediate_loss": null,
+          "clipped_fraction": 0.75,
+          "tokens": 877
+        },
+        "first_after": {
+          "n": 6,
+          "loss": 0.1011338047683239,
+          "answer_loss": 0.02301824962099393,
+          "intermediate_loss": 0.1792493611574173,
+          "clipped_fraction": 1,
+          "tokens": 1008
+        },
+        "overall_tempo": {
+          "n": 6,
+          "loss": 0.595618647368004,
+          "answer_loss": 0.595618647368004,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 34
+        },
+        "last_before": {
+          "n": 3,
+          "loss": 0.11837296808759372,
+          "answer_loss": 0.03027712305386861,
+          "intermediate_loss": 0.20646880567073822,
+          "clipped_fraction": 0.6666666666666666,
+          "tokens": 967
+        },
+        "next_downbeat": {
+          "n": 3,
+          "loss": 0.16787958641846976,
+          "answer_loss": 0.017310678648451965,
+          "intermediate_loss": 0.3184485038121541,
+          "clipped_fraction": 1,
+          "tokens": 271
+        },
+        "joint_list": {
+          "n": 6,
+          "loss": 0.09279176344474156,
+          "answer_loss": 0.09279176344474156,
+          "intermediate_loss": null,
+          "clipped_fraction": 0.16666666666666666,
+          "tokens": 2131
+        },
+        "beats_per_complete_bar": {
+          "n": 4,
+          "loss": 0.2315217088907957,
+          "answer_loss": 0.2315217088907957,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 65
+        },
+        "downbeat_list": {
+          "n": 5,
+          "loss": 0.2025182068347931,
+          "answer_loss": 0.2025182068347931,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 297
+        }
+      }
+    },
+    {
+      "end_step": 100,
+      "all": {
+        "n": 50,
+        "loss": 0.19271600365638733,
+        "answer_loss": 0.162522810735245,
+        "intermediate_loss": 0.17690229581462014,
+        "clipped_fraction": 0.72,
+        "tokens": 7730
+      },
+      "tasks": {
+        "nearest_downbeat": {
+          "n": 7,
+          "loss": 0.16164165628807886,
+          "answer_loss": 0.1102593883738986,
+          "intermediate_loss": 0.2130239201443536,
+          "clipped_fraction": 1,
+          "tokens": 555
+        },
+        "last_before": {
+          "n": 8,
+          "loss": 0.11604837002232671,
+          "answer_loss": 0.09716217519599013,
+          "intermediate_loss": 0.13493457157164812,
+          "clipped_fraction": 0.25,
+          "tokens": 2360
+        },
+        "beats_per_complete_bar": {
+          "n": 6,
+          "loss": 0.18374965712428093,
+          "answer_loss": 0.18374965712428093,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 141
+        },
+        "downbeat_list": {
+          "n": 5,
+          "loss": 0.3533597826957703,
+          "answer_loss": 0.3533597826957703,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 302
+        },
+        "overall_tempo": {
+          "n": 4,
+          "loss": 0.4734188197180629,
+          "answer_loss": 0.4734188197180629,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 24
+        },
+        "previous_downbeat": {
+          "n": 5,
+          "loss": 0.08319135308265686,
+          "answer_loss": 0.013515593390911818,
+          "intermediate_loss": 0.15286711156368255,
+          "clipped_fraction": 0.8,
+          "tokens": 1044
+        },
+        "first_after": {
+          "n": 4,
+          "loss": 0.11344731133431196,
+          "answer_loss": 0.0017294068875344237,
+          "intermediate_loss": 0.22516521625220776,
+          "clipped_fraction": 0.25,
+          "tokens": 1158
+        },
+        "next_downbeat": {
+          "n": 3,
+          "loss": 0.11235925058523814,
+          "answer_loss": 0.044477985318129264,
+          "intermediate_loss": 0.18024051686127981,
+          "clipped_fraction": 1,
+          "tokens": 293
+        },
+        "beat_list": {
+          "n": 5,
+          "loss": 0.10413032248616219,
+          "answer_loss": 0.10413032248616219,
+          "intermediate_loss": null,
+          "clipped_fraction": 0.4,
+          "tokens": 1399
+        },
+        "joint_list": {
+          "n": 3,
+          "loss": 0.361824706196785,
+          "answer_loss": 0.361824706196785,
+          "intermediate_loss": null,
+          "clipped_fraction": 0.6666666666666666,
+          "tokens": 454
+        }
+      }
+    },
+    {
+      "end_step": 150,
+      "all": {
+        "n": 50,
+        "loss": 0.22891942616552113,
+        "answer_loss": 0.19442279656068423,
+        "intermediate_loss": 0.17206339385699143,
+        "clipped_fraction": 0.68,
+        "tokens": 7883
+      },
+      "tasks": {
+        "previous_downbeat": {
+          "n": 5,
+          "loss": 0.09878105521202088,
+          "answer_loss": 0.01637504529207945,
+          "intermediate_loss": 0.18118706792593003,
+          "clipped_fraction": 0.8,
+          "tokens": 399
+        },
+        "downbeat_list": {
+          "n": 7,
+          "loss": 0.26940646874053137,
+          "answer_loss": 0.26940646874053137,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 429
+        },
+        "beat_list": {
+          "n": 6,
+          "loss": 0.1583588942885399,
+          "answer_loss": 0.1583588942885399,
+          "intermediate_loss": null,
+          "clipped_fraction": 0.8333333333333334,
+          "tokens": 914
+        },
+        "overall_tempo": {
+          "n": 5,
+          "loss": 0.8006478726863862,
+          "answer_loss": 0.8006478726863862,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 26
+        },
+        "last_before": {
+          "n": 4,
+          "loss": 0.07762266416102648,
+          "answer_loss": 0.016821290977532044,
+          "intermediate_loss": 0.13842403702437878,
+          "clipped_fraction": 0.5,
+          "tokens": 1507
+        },
+        "joint_list": {
+          "n": 6,
+          "loss": 0.17789515356222788,
+          "answer_loss": 0.17789515356222788,
+          "intermediate_loss": null,
+          "clipped_fraction": 0.3333333333333333,
+          "tokens": 1538
+        },
+        "first_after": {
+          "n": 4,
+          "loss": 0.08563311863690615,
+          "answer_loss": 0.00423281236726325,
+          "intermediate_loss": 0.16703342460095882,
+          "clipped_fraction": 0,
+          "tokens": 1927
+        },
+        "next_downbeat": {
+          "n": 7,
+          "loss": 0.08668572003287929,
+          "answer_loss": 0.0036956313997507095,
+          "intermediate_loss": 0.16967581159302167,
+          "clipped_fraction": 0.42857142857142855,
+          "tokens": 846
+        },
+        "beats_per_complete_bar": {
+          "n": 4,
+          "loss": 0.3696998003870249,
+          "answer_loss": 0.3696998003870249,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 71
+        },
+        "nearest_downbeat": {
+          "n": 2,
+          "loss": 0.15341736376285553,
+          "answer_loss": 0.07188531756401062,
+          "intermediate_loss": 0.23494939878582954,
+          "clipped_fraction": 1,
+          "tokens": 226
+        }
+      }
+    },
+    {
+      "end_step": 200,
+      "all": {
+        "n": 50,
+        "loss": 0.15056625649333,
+        "answer_loss": 0.12076068637979916,
+        "intermediate_loss": 0.14521561036336011,
+        "clipped_fraction": 0.58,
+        "tokens": 6862
+      },
+      "tasks": {
+        "beat_list": {
+          "n": 6,
+          "loss": 0.14610336472590765,
+          "answer_loss": 0.14610336472590765,
+          "intermediate_loss": null,
+          "clipped_fraction": 0.5,
+          "tokens": 1431
+        },
+        "next_downbeat": {
+          "n": 8,
+          "loss": 0.10594227537512779,
+          "answer_loss": 0.04155339093631483,
+          "intermediate_loss": 0.17033116146922112,
+          "clipped_fraction": 0.5,
+          "tokens": 771
+        },
+        "beats_per_complete_bar": {
+          "n": 4,
+          "loss": 0.11785878427326679,
+          "answer_loss": 0.11785878427326679,
+          "intermediate_loss": null,
+          "clipped_fraction": 0.75,
+          "tokens": 116
+        },
+        "nearest_downbeat": {
+          "n": 7,
+          "loss": 0.1080083070056779,
+          "answer_loss": 0.10228285191364453,
+          "intermediate_loss": 0.11373376420566014,
+          "clipped_fraction": 0.5714285714285714,
+          "tokens": 671
+        },
+        "previous_downbeat": {
+          "n": 3,
+          "loss": 0.10314843182762463,
+          "answer_loss": 0.003532768809236586,
+          "intermediate_loss": 0.20276409511764845,
+          "clipped_fraction": 0.6666666666666666,
+          "tokens": 309
+        },
+        "first_after": {
+          "n": 5,
+          "loss": 0.06693974211812019,
+          "answer_loss": 0.03111125482537318,
+          "intermediate_loss": 0.10276823341846467,
+          "clipped_fraction": 0.6,
+          "tokens": 1140
+        },
+        "last_before": {
+          "n": 6,
+          "loss": 0.07887229944268863,
+          "answer_loss": 0.0026889962755376473,
+          "intermediate_loss": 0.15505560114979744,
+          "clipped_fraction": 0.16666666666666666,
+          "tokens": 1452
+        },
+        "downbeat_list": {
+          "n": 3,
+          "loss": 0.1581039478381475,
+          "answer_loss": 0.1581039478381475,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 104
+        },
+        "overall_tempo": {
+          "n": 5,
+          "loss": 0.5296606242656707,
+          "answer_loss": 0.5296606242656707,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 29
+        },
+        "joint_list": {
+          "n": 3,
+          "loss": 0.11222279320160548,
+          "answer_loss": 0.11222279320160548,
+          "intermediate_loss": null,
+          "clipped_fraction": 0.3333333333333333,
+          "tokens": 839
+        }
+      }
+    },
+    {
+      "end_step": 250,
+      "all": {
+        "n": 50,
+        "loss": 0.19081190135329962,
+        "answer_loss": 0.16016446490830277,
+        "intermediate_loss": 0.17591848512264815,
+        "clipped_fraction": 0.66,
+        "tokens": 7396
+      },
+      "tasks": {
+        "downbeat_list": {
+          "n": 5,
+          "loss": 0.2657989799976349,
+          "answer_loss": 0.2657989799976349,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 315
+        },
+        "nearest_downbeat": {
+          "n": 4,
+          "loss": 0.08360493276268244,
+          "answer_loss": 0.04186340827436652,
+          "intermediate_loss": 0.1253464575856924,
+          "clipped_fraction": 0.75,
+          "tokens": 402
+        },
+        "last_before": {
+          "n": 4,
+          "loss": 0.07245778758078814,
+          "answer_loss": 0.013014101423323154,
+          "intermediate_loss": 0.13190147280693054,
+          "clipped_fraction": 0.25,
+          "tokens": 725
+        },
+        "joint_list": {
+          "n": 7,
+          "loss": 0.1610006062047822,
+          "answer_loss": 0.1610006062047822,
+          "intermediate_loss": null,
+          "clipped_fraction": 0.5714285714285714,
+          "tokens": 1643
+        },
+        "beat_list": {
+          "n": 4,
+          "loss": 0.16114653553813696,
+          "answer_loss": 0.16114653553813696,
+          "intermediate_loss": null,
+          "clipped_fraction": 0.75,
+          "tokens": 917
+        },
+        "overall_tempo": {
+          "n": 5,
+          "loss": 0.4743531163781881,
+          "answer_loss": 0.4743531163781881,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 30
+        },
+        "first_after": {
+          "n": 6,
+          "loss": 0.1313937815527121,
+          "answer_loss": 0.08936640881195974,
+          "intermediate_loss": 0.17342115628222624,
+          "clipped_fraction": 0.16666666666666666,
+          "tokens": 2538
+        },
+        "previous_downbeat": {
+          "n": 4,
+          "loss": 0.11294952221214771,
+          "answer_loss": 0.00942471999587724,
+          "intermediate_loss": 0.21647432446479797,
+          "clipped_fraction": 0.75,
+          "tokens": 393
+        },
+        "beats_per_complete_bar": {
+          "n": 7,
+          "loss": 0.24720133308853423,
+          "answer_loss": 0.24720133308853423,
+          "intermediate_loss": null,
+          "clipped_fraction": 0.8571428571428571,
+          "tokens": 131
+        },
+        "next_downbeat": {
+          "n": 4,
+          "loss": 0.11835580226033926,
+          "answer_loss": 0.003013918671058491,
+          "intermediate_loss": 0.23369767889380455,
+          "clipped_fraction": 0.5,
+          "tokens": 302
+        }
+      }
+    }
+  ],
+  "C": [
+    {
+      "end_step": 50,
+      "all": {
+        "n": 50,
+        "loss": 0.23042177519761026,
+        "answer_loss": 0.19197645116364584,
+        "intermediate_loss": 0.2752581366896629,
+        "clipped_fraction": 0.88,
+        "tokens": 4174
+      },
+      "tasks": {
+        "previous_downbeat": {
+          "n": 8,
+          "loss": 0.23873901553452015,
+          "answer_loss": 0.21282434393651783,
+          "intermediate_loss": 0.26465368503704667,
+          "clipped_fraction": 1,
+          "tokens": 257
+        },
+        "nearest_downbeat": {
+          "n": 5,
+          "loss": 0.22993992269039154,
+          "answer_loss": 0.19726217817515135,
+          "intermediate_loss": 0.26261765956878663,
+          "clipped_fraction": 1,
+          "tokens": 160
+        },
+        "beat_list": {
+          "n": 4,
+          "loss": 0.2230063322931528,
+          "answer_loss": 0.2230063322931528,
+          "intermediate_loss": null,
+          "clipped_fraction": 0.75,
+          "tokens": 877
+        },
+        "first_after": {
+          "n": 6,
+          "loss": 0.13306389873226485,
+          "answer_loss": 0.024270941852591932,
+          "intermediate_loss": 0.24185685440897942,
+          "clipped_fraction": 1,
+          "tokens": 179
+        },
+        "overall_tempo": {
+          "n": 6,
+          "loss": 0.6092170430347323,
+          "answer_loss": 0.6092170430347323,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 34
+        },
+        "last_before": {
+          "n": 3,
+          "loss": 0.12398659499982993,
+          "answer_loss": 0.04587511485442519,
+          "intermediate_loss": 0.20209807033340135,
+          "clipped_fraction": 1,
+          "tokens": 93
+        },
+        "next_downbeat": {
+          "n": 3,
+          "loss": 0.24307745695114136,
+          "answer_loss": 0.02158814874322464,
+          "intermediate_loss": 0.46456676721572876,
+          "clipped_fraction": 1,
+          "tokens": 81
+        },
+        "joint_list": {
+          "n": 6,
+          "loss": 0.0944548100233078,
+          "answer_loss": 0.0944548100233078,
+          "intermediate_loss": null,
+          "clipped_fraction": 0.16666666666666666,
+          "tokens": 2131
+        },
+        "beats_per_complete_bar": {
+          "n": 4,
+          "loss": 0.11147947597783059,
+          "answer_loss": 0.11147947597783059,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 65
+        },
+        "downbeat_list": {
+          "n": 5,
+          "loss": 0.20038542449474334,
+          "answer_loss": 0.20038542449474334,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 297
+        }
+      }
+    },
+    {
+      "end_step": 100,
+      "all": {
+        "n": 50,
+        "loss": 0.21479853376746177,
+        "answer_loss": 0.16277971584393527,
+        "intermediate_loss": 0.2648050445649359,
+        "clipped_fraction": 0.92,
+        "tokens": 3149
+      },
+      "tasks": {
+        "nearest_downbeat": {
+          "n": 7,
+          "loss": 0.26191343686410357,
+          "answer_loss": 0.20446548597621067,
+          "intermediate_loss": 0.31936137803963255,
+          "clipped_fraction": 1,
+          "tokens": 224
+        },
+        "last_before": {
+          "n": 8,
+          "loss": 0.13408009242266417,
+          "answer_loss": 0.03605481287377188,
+          "intermediate_loss": 0.2321053696796298,
+          "clipped_fraction": 1,
+          "tokens": 238
+        },
+        "beats_per_complete_bar": {
+          "n": 6,
+          "loss": 0.15845430890719095,
+          "answer_loss": 0.15845430890719095,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 141
+        },
+        "downbeat_list": {
+          "n": 5,
+          "loss": 0.35820445120334626,
+          "answer_loss": 0.35820445120334626,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 302
+        },
+        "overall_tempo": {
+          "n": 4,
+          "loss": 0.4525260701775551,
+          "answer_loss": 0.4525260701775551,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 24
+        },
+        "previous_downbeat": {
+          "n": 5,
+          "loss": 0.12900733202695847,
+          "answer_loss": 0.032239566743373874,
+          "intermediate_loss": 0.22577509582042693,
+          "clipped_fraction": 1,
+          "tokens": 170
+        },
+        "first_after": {
+          "n": 4,
+          "loss": 0.1358166392892599,
+          "answer_loss": 0.0032961121669359272,
+          "intermediate_loss": 0.2683371603488922,
+          "clipped_fraction": 1,
+          "tokens": 112
+        },
+        "next_downbeat": {
+          "n": 3,
+          "loss": 0.15148579329252243,
+          "answer_loss": 0.017925103738283116,
+          "intermediate_loss": 0.28504649301369983,
+          "clipped_fraction": 1,
+          "tokens": 85
+        },
+        "beat_list": {
+          "n": 5,
+          "loss": 0.10165460407733917,
+          "answer_loss": 0.10165460407733917,
+          "intermediate_loss": null,
+          "clipped_fraction": 0.4,
+          "tokens": 1399
+        },
+        "joint_list": {
+          "n": 3,
+          "loss": 0.37700196107228595,
+          "answer_loss": 0.37700196107228595,
+          "intermediate_loss": null,
+          "clipped_fraction": 0.6666666666666666,
+          "tokens": 454
+        }
+      }
+    },
+    {
+      "end_step": 150,
+      "all": {
+        "n": 50,
+        "loss": 0.22113719802349807,
+        "answer_loss": 0.180629209230392,
+        "intermediate_loss": 0.19427543539892544,
+        "clipped_fraction": 0.86,
+        "tokens": 3680
+      },
+      "tasks": {
+        "previous_downbeat": {
+          "n": 5,
+          "loss": 0.080880918353796,
+          "answer_loss": 0.0050850285799242554,
+          "intermediate_loss": 0.15667680874466897,
+          "clipped_fraction": 1,
+          "tokens": 163
+        },
+        "downbeat_list": {
+          "n": 7,
+          "loss": 0.26588749459811617,
+          "answer_loss": 0.26588749459811617,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 429
+        },
+        "beat_list": {
+          "n": 6,
+          "loss": 0.16098527486125627,
+          "answer_loss": 0.16098527486125627,
+          "intermediate_loss": null,
+          "clipped_fraction": 0.8333333333333334,
+          "tokens": 914
+        },
+        "overall_tempo": {
+          "n": 5,
+          "loss": 0.8076182067394256,
+          "answer_loss": 0.8076182067394256,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 26
+        },
+        "last_before": {
+          "n": 4,
+          "loss": 0.11224088817834854,
+          "answer_loss": 0.0041929033541237,
+          "intermediate_loss": 0.22028887085616589,
+          "clipped_fraction": 1,
+          "tokens": 123
+        },
+        "joint_list": {
+          "n": 6,
+          "loss": 0.17920008798440298,
+          "answer_loss": 0.17920008798440298,
+          "intermediate_loss": null,
+          "clipped_fraction": 0.5,
+          "tokens": 1538
+        },
+        "first_after": {
+          "n": 4,
+          "loss": 0.1442550988867879,
+          "answer_loss": 0.007371615167357959,
+          "intermediate_loss": 0.28113858960568905,
+          "clipped_fraction": 1,
+          "tokens": 129
+        },
+        "next_downbeat": {
+          "n": 7,
+          "loss": 0.08298924645142895,
+          "answer_loss": 0.008298857294513644,
+          "intermediate_loss": 0.1576796339026519,
+          "clipped_fraction": 0.7142857142857143,
+          "tokens": 223
+        },
+        "beats_per_complete_bar": {
+          "n": 4,
+          "loss": 0.21694602817296982,
+          "answer_loss": 0.21694602817296982,
+          "intermediate_loss": null,
+          "clipped_fraction": 0.75,
+          "tokens": 71
+        },
+        "nearest_downbeat": {
+          "n": 2,
+          "loss": 0.118673425167799,
+          "answer_loss": 0.04674272891134024,
+          "intermediate_loss": 0.19060412794351578,
+          "clipped_fraction": 1,
+          "tokens": 64
+        }
+      }
+    },
+    {
+      "end_step": 200,
+      "all": {
+        "n": 50,
+        "loss": 0.17115035630762576,
+        "answer_loss": 0.12806608697457705,
+        "intermediate_loss": 0.2142933026469987,
+        "clipped_fraction": 0.94,
+        "tokens": 3443
+      },
+      "tasks": {
+        "beat_list": {
+          "n": 6,
+          "loss": 0.1452301318446795,
+          "answer_loss": 0.1452301318446795,
+          "intermediate_loss": null,
+          "clipped_fraction": 0.8333333333333334,
+          "tokens": 1431
+        },
+        "next_downbeat": {
+          "n": 8,
+          "loss": 0.14876046869903803,
+          "answer_loss": 0.06668682322197128,
+          "intermediate_loss": 0.2308341171592474,
+          "clipped_fraction": 1,
+          "tokens": 261
+        },
+        "beats_per_complete_bar": {
+          "n": 4,
+          "loss": 0.11652583722025156,
+          "answer_loss": 0.11652583722025156,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 116
+        },
+        "nearest_downbeat": {
+          "n": 7,
+          "loss": 0.16736887022852898,
+          "answer_loss": 0.16606379453358905,
+          "intermediate_loss": 0.16867394958223617,
+          "clipped_fraction": 1,
+          "tokens": 222
+        },
+        "previous_downbeat": {
+          "n": 3,
+          "loss": 0.13291518638531366,
+          "answer_loss": 0.007109695036585133,
+          "intermediate_loss": 0.25872067113717395,
+          "clipped_fraction": 1,
+          "tokens": 99
+        },
+        "first_after": {
+          "n": 5,
+          "loss": 0.1122686468064785,
+          "answer_loss": 0.03148445757979061,
+          "intermediate_loss": 0.19305283427238465,
+          "clipped_fraction": 1,
+          "tokens": 156
+        },
+        "last_before": {
+          "n": 6,
+          "loss": 0.12308960656325023,
+          "answer_loss": 0.005231047764633938,
+          "intermediate_loss": 0.24094816793998083,
+          "clipped_fraction": 1,
+          "tokens": 186
+        },
+        "downbeat_list": {
+          "n": 3,
+          "loss": 0.15357858935991922,
+          "answer_loss": 0.15357858935991922,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 104
+        },
+        "overall_tempo": {
+          "n": 5,
+          "loss": 0.4709102064371109,
+          "answer_loss": 0.4709102064371109,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 29
+        },
+        "joint_list": {
+          "n": 3,
+          "loss": 0.11481820046901703,
+          "answer_loss": 0.11481820046901703,
+          "intermediate_loss": null,
+          "clipped_fraction": 0.3333333333333333,
+          "tokens": 839
+        }
+      }
+    },
+    {
+      "end_step": 250,
+      "all": {
+        "n": 50,
+        "loss": 0.20327534019947052,
+        "answer_loss": 0.16205283218441763,
+        "intermediate_loss": 0.2150900528173555,
+        "clipped_fraction": 0.88,
+        "tokens": 3708
+      },
+      "tasks": {
+        "downbeat_list": {
+          "n": 5,
+          "loss": 0.2698226869106293,
+          "answer_loss": 0.2698226869106293,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 315
+        },
+        "nearest_downbeat": {
+          "n": 4,
+          "loss": 0.1388457678258419,
+          "answer_loss": 0.025095753313507885,
+          "intermediate_loss": 0.25259577855467796,
+          "clipped_fraction": 1,
+          "tokens": 130
+        },
+        "last_before": {
+          "n": 4,
+          "loss": 0.12319368473254144,
+          "answer_loss": 0.0064871693757595494,
+          "intermediate_loss": 0.23990019783377647,
+          "clipped_fraction": 0.75,
+          "tokens": 112
+        },
+        "joint_list": {
+          "n": 7,
+          "loss": 0.1607744459594999,
+          "answer_loss": 0.1607744459594999,
+          "intermediate_loss": null,
+          "clipped_fraction": 0.5714285714285714,
+          "tokens": 1643
+        },
+        "beat_list": {
+          "n": 4,
+          "loss": 0.1679688561707735,
+          "answer_loss": 0.1679688561707735,
+          "intermediate_loss": null,
+          "clipped_fraction": 0.75,
+          "tokens": 917
+        },
+        "overall_tempo": {
+          "n": 5,
+          "loss": 0.5024723989889026,
+          "answer_loss": 0.5024723989889026,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 30
+        },
+        "first_after": {
+          "n": 6,
+          "loss": 0.1424943512926499,
+          "answer_loss": 0.07206453274557134,
+          "intermediate_loss": 0.2129241687556108,
+          "clipped_fraction": 1,
+          "tokens": 185
+        },
+        "previous_downbeat": {
+          "n": 4,
+          "loss": 0.10826209792867303,
+          "answer_loss": 0.010546934776357375,
+          "intermediate_loss": 0.2059772601351142,
+          "clipped_fraction": 0.75,
+          "tokens": 118
+        },
+        "beats_per_complete_bar": {
+          "n": 7,
+          "loss": 0.2620198907596724,
+          "answer_loss": 0.2620198907596724,
+          "intermediate_loss": null,
+          "clipped_fraction": 1,
+          "tokens": 131
+        },
+        "next_downbeat": {
+          "n": 4,
+          "loss": 0.08367087226361036,
+          "answer_loss": 0.00220594291749876,
+          "intermediate_loss": 0.16513580083847046,
+          "clipped_fraction": 1,
+          "tokens": 127
+        }
+      }
+    }
+  ]
+}

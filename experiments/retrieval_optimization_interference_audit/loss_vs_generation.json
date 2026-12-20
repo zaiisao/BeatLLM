@@ -1,0 +1,98 @@
+{
+  "A": [
+    {
+      "step": 50,
+      "window_loss": 0.36838501955673564,
+      "free_tracking_f50": 0.5241610505721239,
+      "free_relational_accuracy": 0.55
+    },
+    {
+      "step": 100,
+      "window_loss": 0.5542484915112437,
+      "free_tracking_f50": 0.5899949908848214,
+      "free_relational_accuracy": 0.65
+    },
+    {
+      "step": 150,
+      "window_loss": 0.389957294453634,
+      "free_tracking_f50": 0.6138033263033262,
+      "free_relational_accuracy": 0.6
+    },
+    {
+      "step": 200,
+      "window_loss": 0.42080067984759806,
+      "free_tracking_f50": 0.5874500499500499,
+      "free_relational_accuracy": 0.65
+    },
+    {
+      "step": 250,
+      "window_loss": 0.31867080326905123,
+      "free_tracking_f50": 0.5904964716134928,
+      "free_relational_accuracy": 0.65
+    }
+  ],
+  "B": [
+    {
+      "step": 50,
+      "window_loss": 0.2068864701129496,
+      "free_tracking_f50": 0.5108299378569935,
+      "free_relational_accuracy": 0.4
+    },
+    {
+      "step": 100,
+      "window_loss": 0.19271600365638733,
+      "free_tracking_f50": 0.4524808032676604,
+      "free_relational_accuracy": 0.45
+    },
+    {
+      "step": 150,
+      "window_loss": 0.22891942616552113,
+      "free_tracking_f50": 0.46578030814732946,
+      "free_relational_accuracy": 0.5
+    },
+    {
+      "step": 200,
+      "window_loss": 0.15056625649333,
+      "free_tracking_f50": 0.5212423850659145,
+      "free_relational_accuracy": 0.45
+    },
+    {
+      "step": 250,
+      "window_loss": 0.19081190135329962,
+      "free_tracking_f50": 0.5229815155006972,
+      "free_relational_accuracy": 0.45
+    }
+  ],
+  "C": [
+    {
+      "step": 50,
+      "window_loss": 0.23042177519761026,
+      "free_tracking_f50": 0.5721467783424306,
+      "free_relational_accuracy": 0.55
+    },
+    {
+      "step": 100,
+      "window_loss": 0.21479853376746177,
+      "free_tracking_f50": 0.5166490279272273,
+      "free_relational_accuracy": 0.6
+    },
+    {
+      "step": 150,
+      "window_loss": 0.22113719802349807,
+      "free_tracking_f50": 0.6222141910377205,
+      "free_relational_accuracy": 0.5
+    },
+    {
+      "step": 200,
+      "window_loss": 0.17115035630762576,
+      "free_tracking_f50": 0.5826642964878259,
+      "free_relational_accuracy": 0.6
+    },
+    {
+      "step": 250,
+      "window_loss": 0.20327534019947052,
+      "free_tracking_f50": 0.6041081304316598,
+      "free_relational_accuracy": 0.6
+    }
+  ]
+}

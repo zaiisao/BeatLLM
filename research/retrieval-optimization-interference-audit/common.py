@@ -61,12 +61,17 @@ def prompt(model, b, cfg, row, mode='direct', prefix=''):
         inp = torch.cat([inp, b.embedding_layer(ids)], dim=1)
     return inp
 
+def clear_rotary_state(b):
+    for m in b.model.modules():
+        if 'rope_deltas' in m.__dict__:m.__dict__['rope_deltas']=None
+
 def generate_row(model, b, cfg, row, mode='direct', prefix='', budget=None):
     dur = float(row.get('crop_duration_s', row['duration_s']))
     if budget is None:
         budget = (384 if dur >= 20 else 256) if mode == 'structured_B' else (96 if mode == 'structured_C' else
                  ((1200 if dur >= 20 else 512) if row['task'] in {'beat_list','downbeat_list','joint_list'} else 64))
     with torch.inference_mode():
+        clear_rotary_state(b)
         inp = prompt(model,b,cfg,row,mode,prefix)
         return generate(b,inp,attention_mask=torch.ones(inp.shape[:2],device=inp.device,dtype=torch.long),
                         max_new_tokens=budget,do_sample=False)

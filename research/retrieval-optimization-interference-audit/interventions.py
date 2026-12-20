@@ -55,10 +55,18 @@ def rel(model,b,cfg,rows,labels,out):
                 raw=(prefix+g['text']).strip()
                 try: ans=number(raw) if m=='direct' else field(raw,'ANSWER');valid=g['eos']
                 except ValueError:ans=None;valid=False
+                if m=='direct':structure_valid=valid
+                else:
+                    beat=r['task'] in ('first_after','last_before')
+                    kind='BEAT' if beat else 'DOWNBEAT'
+                    labels=(['PREVIOUS_'+kind,'NEXT_'+kind] if m=='structured_C' else
+                            ['DOWNBEATS','PREVIOUS_DOWNBEAT','NEXT_DOWNBEAT'] if r['task']=='nearest_downbeat' else
+                            ['BEATS' if beat else 'DOWNBEATS','AFTER_REFERENCE' if r['task'] in ('first_after','next_downbeat') else 'BEFORE_REFERENCE'])
+                    structure_valid=valid and all(re.search(r'(?m)^'+x+r':\s*[^\n]+',raw) for x in labels)
                 gold=number(r['target_response']); alt=number(evidence(r,mode,True)[1])
                 rec={'label':label,'example_id':r['example_id'],'recording_id':r['recording_id'],'task':r['task'],
                   'duration_s':r['duration_s'],'condition':cond,'mode':m,'prefix':prefix,'raw':g['text'],'eos':g['eos'],
-                  'truncated':g['truncated'],'valid':valid,'correct':valid and equal(ans,gold),'follows_altered':valid and equal(ans,alt),
+                  'truncated':g['truncated'],'valid':valid,'strict_format_valid':bool(structure_valid),'correct':valid and equal(ans,gold),'follows_altered':valid and equal(ans,alt),
                   'answer':ans,'gold':gold,'altered_answer':alt,'alteration_changes_answer':not equal(gold,alt,1e-8)}
                 yield key,rec
 def lines(text):
