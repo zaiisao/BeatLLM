@@ -1,0 +1,3105 @@
+{
+  "combined|c001_beat_logits": {
+    "n": 59,
+    "metrics": {
+      "beat20": {
+        "macro": 0.6322813248972865,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0907700338092432,
+          "ci95": [
+            0.06554546963465842,
+            0.11945885649642907
+          ],
+          "wins": 51,
+          "losses": 4,
+          "ties": 4
+        },
+        "frame_macro": 0.666358649540249,
+        "rescued": 429,
+        "spoiled": 76
+      },
+      "beat50": {
+        "macro": 0.682885723727745,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.0007956851467126033,
+          "ci95": [
+            -0.003579876807333225,
+            0.0022316415274535794
+          ],
+          "wins": 5,
+          "losses": 10,
+          "ties": 44
+        },
+        "frame_macro": 0.682711886265772,
+        "rescued": 19,
+        "spoiled": 21
+      },
+      "beat70": {
+        "macro": 0.7037676019758418,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.008134238367277478,
+          "ci95": [
+            -0.013969023829988648,
+            -0.003291304564235825
+          ],
+          "wins": 2,
+          "losses": 14,
+          "ties": 43
+        },
+        "frame_macro": 0.7035219620839234,
+        "rescued": 8,
+        "spoiled": 45
+      },
+      "downbeat20": {
+        "macro": 0.5900026972226786,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.04229325643464571,
+          "ci95": [
+            0.01724283654289461,
+            0.06759251186489139
+          ],
+          "wins": 28,
+          "losses": 8,
+          "ties": 23
+        },
+        "frame_macro": 0.6171707170890486,
+        "rescued": 76,
+        "spoiled": 22
+      },
+      "downbeat50": {
+        "macro": 0.6271799192099736,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.003528672967724234,
+          "ci95": [
+            -0.008447482971280004,
+            0.0006487713891817405
+          ],
+          "wins": 1,
+          "losses": 4,
+          "ties": 54
+        },
+        "frame_macro": 0.6271799192099736,
+        "rescued": 1,
+        "spoiled": 4
+      },
+      "downbeat70": {
+        "macro": 0.6384175596178167,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.0017853577175611082,
+          "ci95": [
+            -0.0044868858428180475,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 2,
+          "ties": 57
+        },
+        "frame_macro": 0.6384175596178167,
+        "rescued": 0,
+        "spoiled": 2
+      }
+    },
+    "moved": 1551,
+    "events": 3758
+  },
+  "combined|grid_dense_tatum_proxy": {
+    "n": 59,
+    "metrics": {
+      "beat20": {
+        "macro": 0.4859727118435695,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.055538579244473814,
+          "ci95": [
+            -0.08404774849666208,
+            -0.023699567047928888
+          ],
+          "wins": 12,
+          "losses": 43,
+          "ties": 4
+        },
+        "frame_macro": 0.6027225867276877,
+        "rescued": 273,
+        "spoiled": 461
+      },
+      "beat50": {
+        "macro": 0.6863092630856726,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0026278542112150153,
+          "ci95": [
+            -0.002064421417891799,
+            0.008289377300237575
+          ],
+          "wins": 14,
+          "losses": 11,
+          "ties": 34
+        },
+        "frame_macro": 0.6861354256236996,
+        "rescued": 42,
+        "spoiled": 29
+      },
+      "beat70": {
+        "macro": 0.7120279323352459,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.00012609199212653397,
+          "ci95": [
+            -0.002509872044549297,
+            0.0027598007478375416
+          ],
+          "wins": 7,
+          "losses": 6,
+          "ties": 46
+        },
+        "frame_macro": 0.7120279323352459,
+        "rescued": 19,
+        "spoiled": 17
+      },
+      "downbeat20": {
+        "macro": 0.4481137894401327,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.09959565134790019,
+          "ci95": [
+            -0.13520077757202656,
+            -0.06437162514172164
+          ],
+          "wins": 7,
+          "losses": 39,
+          "ties": 13
+        },
+        "frame_macro": 0.5658859503009053,
+        "rescued": 46,
+        "spoiled": 142
+      },
+      "downbeat50": {
+        "macro": 0.6254036235810254,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.0053049685966724365,
+          "ci95": [
+            -0.010059847229784794,
+            -0.0014638944166152023
+          ],
+          "wins": 0,
+          "losses": 6,
+          "ties": 53
+        },
+        "frame_macro": 0.6254036235810254,
+        "rescued": 2,
+        "spoiled": 8
+      },
+      "downbeat70": {
+        "macro": 0.6401342045548005,
+        "vs_identity": {
+          "n": 59,
+          "difference": -6.871278057718854e-05,
+          "ci95": [
+            -0.0027485112230874946,
+            0.002542372881355929
+          ],
+          "wins": 1,
+          "losses": 1,
+          "ties": 57
+        },
+        "frame_macro": 0.6401342045548005,
+        "rescued": 1,
+        "spoiled": 1
+      }
+    },
+    "moved": 1751,
+    "events": 3758
+  },
+  "combined|identity": {
+    "n": 59,
+    "metrics": {
+      "beat20": {
+        "macro": 0.5415112910880433,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 0,
+          "ties": 59
+        },
+        "frame_macro": 0.6210434509023834,
+        "rescued": 0,
+        "spoiled": 0
+      },
+      "beat50": {
+        "macro": 0.6836814088744576,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 0,
+          "ties": 59
+        },
+        "frame_macro": 0.6829860590265654,
+        "rescued": 0,
+        "spoiled": 0
+      },
+      "beat70": {
+        "macro": 0.7119018403431193,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 0,
+          "ties": 59
+        },
+        "frame_macro": 0.7119018403431193,
+        "rescued": 0,
+        "spoiled": 0
+      },
+      "downbeat20": {
+        "macro": 0.5477094407880329,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 0,
+          "ties": 59
+        },
+        "frame_macro": 0.6045856362706098,
+        "rescued": 0,
+        "spoiled": 0
+      },
+      "downbeat50": {
+        "macro": 0.6307085921776978,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 0,
+          "ties": 59
+        },
+        "frame_macro": 0.6307085921776978,
+        "rescued": 0,
+        "spoiled": 0
+      },
+      "downbeat70": {
+        "macro": 0.6402029173353777,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 0,
+          "ties": 59
+        },
+        "frame_macro": 0.6402029173353777,
+        "rescued": 0,
+        "spoiled": 0
+      }
+    },
+    "moved": 0,
+    "events": 3758
+  },
+  "combined|local_o2": {
+    "n": 59,
+    "metrics": {
+      "beat20": {
+        "macro": 0.5797744991149693,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.038263208026925975,
+          "ci95": [
+            0.011028183346969858,
+            0.06958194976275948
+          ],
+          "wins": 38,
+          "losses": 13,
+          "ties": 8
+        },
+        "frame_macro": 0.6482778803332,
+        "rescued": 327,
+        "spoiled": 146
+      },
+      "beat50": {
+        "macro": 0.6875087327346414,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.003827323860183833,
+          "ci95": [
+            -0.0003445986051932629,
+            0.008498854515700545
+          ],
+          "wins": 15,
+          "losses": 9,
+          "ties": 35
+        },
+        "frame_macro": 0.6873348952726683,
+        "rescued": 31,
+        "spoiled": 13
+      },
+      "beat70": {
+        "macro": 0.7103565821687379,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.0015452581743813506,
+          "ci95": [
+            -0.0038264195968263502,
+            0.0005066018381989794
+          ],
+          "wins": 4,
+          "losses": 8,
+          "ties": 47
+        },
+        "frame_macro": 0.7103565821687379,
+        "rescued": 8,
+        "spoiled": 15
+      },
+      "downbeat20": {
+        "macro": 0.5507838853920108,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0030744446039780017,
+          "ci95": [
+            -0.02037435537311186,
+            0.025872285808243578
+          ],
+          "wins": 21,
+          "losses": 17,
+          "ties": 21
+        },
+        "frame_macro": 0.6088690708013604,
+        "rescued": 55,
+        "spoiled": 43
+      },
+      "downbeat50": {
+        "macro": 0.6314561348520915,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0007475426743937013,
+          "ci95": [
+            -0.0019057659557213504,
+            0.0038292067730069496
+          ],
+          "wins": 2,
+          "losses": 1,
+          "ties": 56
+        },
+        "frame_macro": 0.6314561348520915,
+        "rescued": 2,
+        "spoiled": 1
+      },
+      "downbeat70": {
+        "macro": 0.6400938494296997,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.0001090679056780762,
+          "ci95": [
+            -0.0027485112230874946,
+            0.002421307506053266
+          ],
+          "wins": 1,
+          "losses": 1,
+          "ties": 57
+        },
+        "frame_macro": 0.6400938494296997,
+        "rescued": 1,
+        "spoiled": 1
+      }
+    },
+    "moved": 1248,
+    "events": 3758
+  },
+  "combined|subgrid_premask_offsupport": {
+    "n": 59,
+    "metrics": {
+      "beat20": {
+        "macro": 0.4300654013125071,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.11144588977553622,
+          "ci95": [
+            -0.14837858693499734,
+            -0.07263426944178511
+          ],
+          "wins": 8,
+          "losses": 49,
+          "ties": 2
+        },
+        "frame_macro": 0.5537114625346048,
+        "rescued": 265,
+        "spoiled": 687
+      },
+      "beat50": {
+        "macro": 0.6693508740080206,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.014330534866437004,
+          "ci95": [
+            -0.022011594290159506,
+            -0.005967991612622683
+          ],
+          "wins": 7,
+          "losses": 33,
+          "ties": 19
+        },
+        "frame_macro": 0.6690031990840745,
+        "rescued": 61,
+        "spoiled": 116
+      },
+      "beat70": {
+        "macro": 0.7075432193118989,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.00435862103122033,
+          "ci95": [
+            -0.00977672535496063,
+            0.0005571261965273635
+          ],
+          "wins": 10,
+          "losses": 19,
+          "ties": 30
+        },
+        "frame_macro": 0.7075432193118989,
+        "rescued": 36,
+        "spoiled": 54
+      },
+      "downbeat20": {
+        "macro": 0.4092183159701569,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.13849112481787595,
+          "ci95": [
+            -0.17830430288075821,
+            -0.0990632837656022
+          ],
+          "wins": 6,
+          "losses": 41,
+          "ties": 12
+        },
+        "frame_macro": 0.5363929029715799,
+        "rescued": 44,
+        "spoiled": 176
+      },
+      "downbeat50": {
+        "macro": 0.6193553181648527,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.011353274012845213,
+          "ci95": [
+            -0.019215546987933096,
+            -0.0040112020244445126
+          ],
+          "wins": 3,
+          "losses": 13,
+          "ties": 43
+        },
+        "frame_macro": 0.6193553181648527,
+        "rescued": 5,
+        "spoiled": 17
+      },
+      "downbeat70": {
+        "macro": 0.6400938494296997,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.00010906790567807808,
+          "ci95": [
+            -0.003567611194729842,
+            0.0033091202582727925
+          ],
+          "wins": 2,
+          "losses": 2,
+          "ties": 55
+        },
+        "frame_macro": 0.6400938494296997,
+        "rescued": 2,
+        "spoiled": 2
+      }
+    },
+    "moved": 2137,
+    "events": 3758
+  },
+  "combined|subgrid_supported": {
+    "n": 59,
+    "metrics": {
+      "beat20": {
+        "macro": 0.5121280494754338,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.02938324161260958,
+          "ci95": [
+            -0.05120182644065666,
+            -0.005190880796899769
+          ],
+          "wins": 14,
+          "losses": 40,
+          "ties": 5
+        },
+        "frame_macro": 0.6105693613635634,
+        "rescued": 192,
+        "spoiled": 282
+      },
+      "beat50": {
+        "macro": 0.684904212259389,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0012228033849314955,
+          "ci95": [
+            -0.0030354363051904665,
+            0.00622612716047287
+          ],
+          "wins": 11,
+          "losses": 12,
+          "ties": 36
+        },
+        "frame_macro": 0.684730374797416,
+        "rescued": 28,
+        "spoiled": 21
+      },
+      "beat70": {
+        "macro": 0.7116774020765952,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.00022443826652407878,
+          "ci95": [
+            -0.0021385072448854656,
+            0.0015132411864818684
+          ],
+          "wins": 4,
+          "losses": 4,
+          "ties": 51
+        },
+        "frame_macro": 0.7116774020765952,
+        "rescued": 10,
+        "spoiled": 9
+      },
+      "downbeat20": {
+        "macro": 0.46235075633507644,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.08535868445295645,
+          "ci95": [
+            -0.11851762339127626,
+            -0.05330534140688341
+          ],
+          "wins": 6,
+          "losses": 39,
+          "ties": 14
+        },
+        "frame_macro": 0.5707699229745014,
+        "rescued": 38,
+        "spoiled": 117
+      },
+      "downbeat50": {
+        "macro": 0.6262282078578845,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.004480384319813403,
+          "ci95": [
+            -0.008994780865878101,
+            -0.0008920606601248876
+          ],
+          "wins": 0,
+          "losses": 5,
+          "ties": 54
+        },
+        "frame_macro": 0.6262282078578845,
+        "rescued": 3,
+        "spoiled": 8
+      },
+      "downbeat70": {
+        "macro": 0.6400938494296997,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.00010906790567807808,
+          "ci95": [
+            -0.003567611194729842,
+            0.0033091202582727925
+          ],
+          "wins": 2,
+          "losses": 2,
+          "ties": 55
+        },
+        "frame_macro": 0.6400938494296997,
+        "rescued": 2,
+        "spoiled": 2
+      }
+    },
+    "moved": 1081,
+    "events": 3758
+  },
+  "joint|c001_beat_logits": {
+    "n": 59,
+    "metrics": {
+      "beat20": {
+        "macro": 0.5932033978175367,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.08528410088190673,
+          "ci95": [
+            0.06286399352635126,
+            0.11072148182645676
+          ],
+          "wins": 51,
+          "losses": 2,
+          "ties": 6
+        },
+        "frame_macro": 0.6259062244301872,
+        "rescued": 388,
+        "spoiled": 53
+      },
+      "beat50": {
+        "macro": 0.639245095784008,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.0003276547472025745,
+          "ci95": [
+            -0.003974202193970439,
+            0.003521948377537781
+          ],
+          "wins": 7,
+          "losses": 8,
+          "ties": 44
+        },
+        "frame_macro": 0.639245095784008,
+        "rescued": 11,
+        "spoiled": 11
+      },
+      "beat70": {
+        "macro": 0.6563903936906701,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.003106413373188577,
+          "ci95": [
+            -0.006850820316008515,
+            6.435507094097388e-05
+          ],
+          "wins": 2,
+          "losses": 9,
+          "ties": 48
+        },
+        "frame_macro": 0.6561465209922186,
+        "rescued": 8,
+        "spoiled": 26
+      },
+      "downbeat20": {
+        "macro": 0.5356923922042434,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.07237689106546714,
+          "ci95": [
+            0.046281063335239105,
+            0.09972275849537025
+          ],
+          "wins": 31,
+          "losses": 2,
+          "ties": 26
+        },
+        "frame_macro": 0.5632287525971167,
+        "rescued": 105,
+        "spoiled": 13
+      },
+      "downbeat50": {
+        "macro": 0.5762023627594411,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0027731905461507353,
+          "ci95": [
+            -0.0027432953329681754,
+            0.01056520893375445
+          ],
+          "wins": 3,
+          "losses": 2,
+          "ties": 54
+        },
+        "frame_macro": 0.5762023627594411,
+        "rescued": 4,
+        "spoiled": 2
+      },
+      "downbeat70": {
+        "macro": 0.5924069170331907,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0006470514226144484,
+          "ci95": [
+            -0.002480363786688711,
+            0.004421518054532056
+          ],
+          "wins": 1,
+          "losses": 1,
+          "ties": 57
+        },
+        "frame_macro": 0.5924069170331907,
+        "rescued": 2,
+        "spoiled": 2
+      }
+    },
+    "moved": 1325,
+    "events": 3004
+  },
+  "joint|grid_dense_tatum_proxy": {
+    "n": 59,
+    "metrics": {
+      "beat20": {
+        "macro": 0.455652864269805,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.052266432665824966,
+          "ci95": [
+            -0.08160314199243518,
+            -0.02102970058191059
+          ],
+          "wins": 13,
+          "losses": 40,
+          "ties": 6
+        },
+        "frame_macro": 0.5640946741157785,
+        "rescued": 262,
+        "spoiled": 403
+      },
+      "beat50": {
+        "macro": 0.6420031601319877,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0024304096007770294,
+          "ci95": [
+            -0.001393617399454274,
+            0.0063532361454030455
+          ],
+          "wins": 15,
+          "losses": 8,
+          "ties": 36
+        },
+        "frame_macro": 0.6418625032644161,
+        "rescued": 34,
+        "spoiled": 22
+      },
+      "beat70": {
+        "macro": 0.6599863795641432,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0004895725002845062,
+          "ci95": [
+            -0.002125317062336112,
+            0.0031507484628386503
+          ],
+          "wins": 7,
+          "losses": 5,
+          "ties": 47
+        },
+        "frame_macro": 0.6599863795641432,
+        "rescued": 11,
+        "spoiled": 7
+      },
+      "downbeat20": {
+        "macro": 0.39591590283868794,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.06739959830008822,
+          "ci95": [
+            -0.10436429560537958,
+            -0.02965738005807184
+          ],
+          "wins": 11,
+          "losses": 32,
+          "ties": 16
+        },
+        "frame_macro": 0.5119462087221517,
+        "rescued": 81,
+        "spoiled": 124
+      },
+      "downbeat50": {
+        "macro": 0.5783407024185707,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0049115302052802675,
+          "ci95": [
+            -0.0017293361387355612,
+            0.012755683803852015
+          ],
+          "wins": 6,
+          "losses": 3,
+          "ties": 50
+        },
+        "frame_macro": 0.5775139144896745,
+        "rescued": 9,
+        "spoiled": 3
+      },
+      "downbeat70": {
+        "macro": 0.5944530780753885,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0026932124648123,
+          "ci95": [
+            0.0,
+            0.006173842004763874
+          ],
+          "wins": 3,
+          "losses": 0,
+          "ties": 56
+        },
+        "frame_macro": 0.5944530780753885,
+        "rescued": 4,
+        "spoiled": 1
+      }
+    },
+    "moved": 1449,
+    "events": 3004
+  },
+  "joint|identity": {
+    "n": 59,
+    "metrics": {
+      "beat20": {
+        "macro": 0.50791929693563,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 0,
+          "ties": 59
+        },
+        "frame_macro": 0.5879768694928074,
+        "rescued": 0,
+        "spoiled": 0
+      },
+      "beat50": {
+        "macro": 0.6395727505312107,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 0,
+          "ties": 59
+        },
+        "frame_macro": 0.6394320936636391,
+        "rescued": 0,
+        "spoiled": 0
+      },
+      "beat70": {
+        "macro": 0.6594968070638586,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 0,
+          "ties": 59
+        },
+        "frame_macro": 0.6594968070638586,
+        "rescued": 0,
+        "spoiled": 0
+      },
+      "downbeat20": {
+        "macro": 0.4633155011387762,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 0,
+          "ties": 59
+        },
+        "frame_macro": 0.5395341972100343,
+        "rescued": 0,
+        "spoiled": 0
+      },
+      "downbeat50": {
+        "macro": 0.5734291722132905,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 0,
+          "ties": 59
+        },
+        "frame_macro": 0.5726023842843943,
+        "rescued": 0,
+        "spoiled": 0
+      },
+      "downbeat70": {
+        "macro": 0.5917598656105763,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 0,
+          "ties": 59
+        },
+        "frame_macro": 0.5917598656105763,
+        "rescued": 0,
+        "spoiled": 0
+      }
+    },
+    "moved": 0,
+    "events": 3004
+  },
+  "joint|local_o2": {
+    "n": 59,
+    "metrics": {
+      "beat20": {
+        "macro": 0.5416627583839012,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.03374346144827126,
+          "ci95": [
+            0.010941785854119968,
+            0.058285111989037096
+          ],
+          "wins": 31,
+          "losses": 16,
+          "ties": 12
+        },
+        "frame_macro": 0.6060918701269056,
+        "rescued": 272,
+        "spoiled": 111
+      },
+      "beat50": {
+        "macro": 0.640766197517421,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0011934469862103902,
+          "ci95": [
+            -0.0012645109300111728,
+            0.003772164237247408
+          ],
+          "wins": 8,
+          "losses": 5,
+          "ties": 46
+        },
+        "frame_macro": 0.6406255406498494,
+        "rescued": 11,
+        "spoiled": 8
+      },
+      "beat70": {
+        "macro": 0.6606754355915234,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.001178628527664841,
+          "ci95": [
+            -0.000787060011447252,
+            0.003288082471249111
+          ],
+          "wins": 6,
+          "losses": 3,
+          "ties": 50
+        },
+        "frame_macro": 0.6606754355915234,
+        "rescued": 9,
+        "spoiled": 8
+      },
+      "downbeat20": {
+        "macro": 0.5005533756537858,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.037237874515009574,
+          "ci95": [
+            0.011439614588220563,
+            0.06360971628197748
+          ],
+          "wins": 23,
+          "losses": 10,
+          "ties": 26
+        },
+        "frame_macro": 0.5488573906771415,
+        "rescued": 81,
+        "spoiled": 28
+      },
+      "downbeat50": {
+        "macro": 0.5749030115648012,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0014738393515106854,
+          "ci95": [
+            0.0,
+            0.004421518054532056
+          ],
+          "wins": 1,
+          "losses": 0,
+          "ties": 58
+        },
+        "frame_macro": 0.5740762236359049,
+        "rescued": 1,
+        "spoiled": 0
+      },
+      "downbeat70": {
+        "macro": 0.5941078001619006,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0023479345513243823,
+          "ci95": [
+            0.0,
+            0.006236701151955391
+          ],
+          "wins": 2,
+          "losses": 0,
+          "ties": 57
+        },
+        "frame_macro": 0.5941078001619006,
+        "rescued": 3,
+        "spoiled": 1
+      }
+    },
+    "moved": 1014,
+    "events": 3004
+  },
+  "joint|subgrid_premask_offsupport": {
+    "n": 59,
+    "metrics": {
+      "beat20": {
+        "macro": 0.40535879562573035,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.10256050130989959,
+          "ci95": [
+            -0.13567691482122,
+            -0.06968515149804785
+          ],
+          "wins": 10,
+          "losses": 45,
+          "ties": 4
+        },
+        "frame_macro": 0.5278801743827479,
+        "rescued": 227,
+        "spoiled": 547
+      },
+      "beat50": {
+        "macro": 0.6305663756108982,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.009006374920312357,
+          "ci95": [
+            -0.015466023084036027,
+            -0.0027334387398097893
+          ],
+          "wins": 10,
+          "losses": 23,
+          "ties": 26
+        },
+        "frame_macro": 0.6304257187433268,
+        "rescued": 47,
+        "spoiled": 76
+      },
+      "beat70": {
+        "macro": 0.658831957019907,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.0006648500439516345,
+          "ci95": [
+            -0.0046290457599602345,
+            0.003553975537337939
+          ],
+          "wins": 8,
+          "losses": 14,
+          "ties": 37
+        },
+        "frame_macro": 0.658831957019907,
+        "rescued": 31,
+        "spoiled": 29
+      },
+      "downbeat20": {
+        "macro": 0.3655387001359972,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.09777680100277895,
+          "ci95": [
+            -0.13957163875983222,
+            -0.056330878712738786
+          ],
+          "wins": 11,
+          "losses": 37,
+          "ties": 11
+        },
+        "frame_macro": 0.4817473411967826,
+        "rescued": 72,
+        "spoiled": 147
+      },
+      "downbeat50": {
+        "macro": 0.5723799038615638,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.0010492683517266475,
+          "ci95": [
+            -0.011367841545827954,
+            0.009326214009300829
+          ],
+          "wins": 7,
+          "losses": 9,
+          "ties": 43
+        },
+        "frame_macro": 0.5715531159326676,
+        "rescued": 10,
+        "spoiled": 11
+      },
+      "downbeat70": {
+        "macro": 0.5901933981334391,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.0015664674771371085,
+          "ci95": [
+            -0.008804754567466431,
+            0.004816979584276055
+          ],
+          "wins": 2,
+          "losses": 3,
+          "ties": 54
+        },
+        "frame_macro": 0.5901933981334391,
+        "rescued": 5,
+        "spoiled": 5
+      }
+    },
+    "moved": 1701,
+    "events": 3004
+  },
+  "joint|subgrid_supported": {
+    "n": 59,
+    "metrics": {
+      "beat20": {
+        "macro": 0.470569930324165,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.037349366611464964,
+          "ci95": [
+            -0.059369705955803306,
+            -0.014721548203292143
+          ],
+          "wins": 13,
+          "losses": 39,
+          "ties": 7
+        },
+        "frame_macro": 0.5734993667386803,
+        "rescued": 164,
+        "spoiled": 253
+      },
+      "beat50": {
+        "macro": 0.6413579849266307,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0017852343954200367,
+          "ci95": [
+            -0.001650668798571391,
+            0.0055521977847990235
+          ],
+          "wins": 11,
+          "losses": 9,
+          "ties": 39
+        },
+        "frame_macro": 0.6412173280590591,
+        "rescued": 21,
+        "spoiled": 13
+      },
+      "beat70": {
+        "macro": 0.6603302300567206,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0008334229928619902,
+          "ci95": [
+            -0.0011723822109153124,
+            0.002866900997785884
+          ],
+          "wins": 4,
+          "losses": 1,
+          "ties": 54
+        },
+        "frame_macro": 0.6603302300567206,
+        "rescued": 9,
+        "spoiled": 4
+      },
+      "downbeat20": {
+        "macro": 0.40975725881048314,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.053558242328293044,
+          "ci95": [
+            -0.09066271040036636,
+            -0.01665359505301611
+          ],
+          "wins": 12,
+          "losses": 30,
+          "ties": 17
+        },
+        "frame_macro": 0.5196707720808286,
+        "rescued": 69,
+        "spoiled": 100
+      },
+      "downbeat50": {
+        "macro": 0.5792198341264372,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.005790661913146702,
+          "ci95": [
+            -0.00040778141022031124,
+            0.013521279636119642
+          ],
+          "wins": 6,
+          "losses": 2,
+          "ties": 51
+        },
+        "frame_macro": 0.578393046197541,
+        "rescued": 9,
+        "spoiled": 2
+      },
+      "downbeat70": {
+        "macro": 0.5952601805774063,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.003500314966830056,
+          "ci95": [
+            0.0,
+            0.008110395873934527
+          ],
+          "wins": 3,
+          "losses": 0,
+          "ties": 56
+        },
+        "frame_macro": 0.5952601805774063,
+        "rescued": 5,
+        "spoiled": 1
+      }
+    },
+    "moved": 903,
+    "events": 3004
+  },
+  "native|c001_beat_logits": {
+    "n": 59,
+    "metrics": {
+      "beat20": {
+        "macro": 0.7069449419790285,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.17125776832178347,
+          "ci95": [
+            0.14541689428430718,
+            0.19654172615959278
+          ],
+          "wins": 55,
+          "losses": 2,
+          "ties": 2
+        },
+        "frame_macro": 0.7453438197331972,
+        "rescued": 709,
+        "spoiled": 88
+      },
+      "beat50": {
+        "macro": 0.7624773411039235,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0026147583105633524,
+          "ci95": [
+            -0.0028100790481891836,
+            0.008006291680644612
+          ],
+          "wins": 18,
+          "losses": 9,
+          "ties": 32
+        },
+        "frame_macro": 0.7624773411039235,
+        "rescued": 34,
+        "spoiled": 27
+      },
+      "beat70": {
+        "macro": 0.7773941756704091,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.01086921270020615,
+          "ci95": [
+            -0.01837564191133798,
+            -0.004716780586779861
+          ],
+          "wins": 2,
+          "losses": 18,
+          "ties": 39
+        },
+        "frame_macro": 0.7773941756704091,
+        "rescued": 10,
+        "spoiled": 59
+      },
+      "downbeat20": {
+        "macro": 0.6168901810285283,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.17169185263615905,
+          "ci95": [
+            0.1381367866911598,
+            0.20691535270339234
+          ],
+          "wins": 52,
+          "losses": 1,
+          "ties": 6
+        },
+        "frame_macro": 0.650110016042741,
+        "rescued": 203,
+        "spoiled": 20
+      },
+      "downbeat50": {
+        "macro": 0.6618694528753116,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0025263531920990787,
+          "ci95": [
+            -0.003957763573666087,
+            0.00931730219593248
+          ],
+          "wins": 7,
+          "losses": 5,
+          "ties": 47
+        },
+        "frame_macro": 0.6618694528753116,
+        "rescued": 9,
+        "spoiled": 6
+      },
+      "downbeat70": {
+        "macro": 0.6732234858342906,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.006277174620531649,
+          "ci95": [
+            -0.013115415657788544,
+            -0.0013942044833242216
+          ],
+          "wins": 0,
+          "losses": 5,
+          "ties": 54
+        },
+        "frame_macro": 0.6732234858342906,
+        "rescued": 1,
+        "spoiled": 9
+      }
+    },
+    "moved": 1921,
+    "events": 3396
+  },
+  "native|grid_dense_tatum_proxy": {
+    "n": 59,
+    "metrics": {
+      "beat20": {
+        "macro": 0.543718353229913,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.00803117957266802,
+          "ci95": [
+            2.2462160783090275e-05,
+            0.016135188479963456
+          ],
+          "wins": 24,
+          "losses": 13,
+          "ties": 22
+        },
+        "frame_macro": 0.6717958862079021,
+        "rescued": 60,
+        "spoiled": 34
+      },
+      "beat50": {
+        "macro": 0.7617901934672429,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0019276106738826968,
+          "ci95": [
+            -0.0006416889368297052,
+            0.004464865907935132
+          ],
+          "wins": 9,
+          "losses": 3,
+          "ties": 47
+        },
+        "frame_macro": 0.7617901934672429,
+        "rescued": 14,
+        "spoiled": 6
+      },
+      "beat70": {
+        "macro": 0.788186940220605,
+        "vs_identity": {
+          "n": 59,
+          "difference": -7.644815001034704e-05,
+          "ci95": [
+            -0.0013230403383295963,
+            0.001156540868414139
+          ],
+          "wins": 4,
+          "losses": 4,
+          "ties": 51
+        },
+        "frame_macro": 0.788186940220605,
+        "rescued": 6,
+        "spoiled": 6
+      },
+      "downbeat20": {
+        "macro": 0.4540800274298142,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.008881699037444958,
+          "ci95": [
+            -0.00012514976734808039,
+            0.01815465238437952
+          ],
+          "wins": 13,
+          "losses": 5,
+          "ties": 41
+        },
+        "frame_macro": 0.580074126253308,
+        "rescued": 15,
+        "spoiled": 6
+      },
+      "downbeat50": {
+        "macro": 0.6598652237847018,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0005221241014893494,
+          "ci95": [
+            -0.0030828394091008964,
+            0.004070386463698887
+          ],
+          "wins": 3,
+          "losses": 2,
+          "ties": 54
+        },
+        "frame_macro": 0.6598652237847018,
+        "rescued": 3,
+        "spoiled": 2
+      },
+      "downbeat70": {
+        "macro": 0.6786935579528044,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.0008071025020177572,
+          "ci95": [
+            -0.0024213075060532715,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 1,
+          "ties": 58
+        },
+        "frame_macro": 0.6786935579528044,
+        "rescued": 0,
+        "spoiled": 1
+      }
+    },
+    "moved": 304,
+    "events": 3396
+  },
+  "native|identity": {
+    "n": 59,
+    "metrics": {
+      "beat20": {
+        "macro": 0.535687173657245,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 0,
+          "ties": 59
+        },
+        "frame_macro": 0.668940685409018,
+        "rescued": 0,
+        "spoiled": 0
+      },
+      "beat50": {
+        "macro": 0.7598625827933602,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 0,
+          "ties": 59
+        },
+        "frame_macro": 0.7598625827933602,
+        "rescued": 0,
+        "spoiled": 0
+      },
+      "beat70": {
+        "macro": 0.7882633883706154,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 0,
+          "ties": 59
+        },
+        "frame_macro": 0.7882633883706154,
+        "rescued": 0,
+        "spoiled": 0
+      },
+      "downbeat20": {
+        "macro": 0.4451983283923692,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 0,
+          "ties": 59
+        },
+        "frame_macro": 0.5778223160454397,
+        "rescued": 0,
+        "spoiled": 0
+      },
+      "downbeat50": {
+        "macro": 0.6593430996832125,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 0,
+          "ties": 59
+        },
+        "frame_macro": 0.6593430996832125,
+        "rescued": 0,
+        "spoiled": 0
+      },
+      "downbeat70": {
+        "macro": 0.6795006604548222,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 0,
+          "ties": 59
+        },
+        "frame_macro": 0.6795006604548222,
+        "rescued": 0,
+        "spoiled": 0
+      }
+    },
+    "moved": 0,
+    "events": 3396
+  },
+  "native|local_native": {
+    "n": 59,
+    "metrics": {
+      "beat20": {
+        "macro": 0.5308074309619701,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.004879742695274875,
+          "ci95": [
+            -0.01631818597222143,
+            0.006712615322020488
+          ],
+          "wins": 20,
+          "losses": 28,
+          "ties": 11
+        },
+        "frame_macro": 0.6635659705015919,
+        "rescued": 197,
+        "spoiled": 225
+      },
+      "beat50": {
+        "macro": 0.7574415503058597,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.0024210324875005127,
+          "ci95": [
+            -0.007722126690642454,
+            0.0028636320766826737
+          ],
+          "wins": 11,
+          "losses": 17,
+          "ties": 31
+        },
+        "frame_macro": 0.7571994195552543,
+        "rescued": 38,
+        "spoiled": 47
+      },
+      "beat70": {
+        "macro": 0.7886937247111621,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.00043033634054674816,
+          "ci95": [
+            -0.0031182984840476794,
+            0.004118843807949441
+          ],
+          "wins": 10,
+          "losses": 8,
+          "ties": 41
+        },
+        "frame_macro": 0.7886937247111621,
+        "rescued": 26,
+        "spoiled": 23
+      },
+      "downbeat20": {
+        "macro": 0.45460882728692065,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.009410498894551403,
+          "ci95": [
+            -0.011092993641131211,
+            0.029631170857801613
+          ],
+          "wins": 21,
+          "losses": 14,
+          "ties": 24
+        },
+        "frame_macro": 0.5770703365376347,
+        "rescued": 68,
+        "spoiled": 66
+      },
+      "downbeat50": {
+        "macro": 0.6560445172407234,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.003298582442489029,
+          "ci95": [
+            -0.012395501853631103,
+            0.005429060240932468
+          ],
+          "wins": 7,
+          "losses": 8,
+          "ties": 44
+        },
+        "frame_macro": 0.6551283468330277,
+        "rescued": 13,
+        "spoiled": 16
+      },
+      "downbeat70": {
+        "macro": 0.6785408190106121,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.0009598414442100058,
+          "ci95": [
+            -0.009397806218528655,
+            0.006162841161935618
+          ],
+          "wins": 4,
+          "losses": 4,
+          "ties": 51
+        },
+        "frame_macro": 0.6785408190106121,
+        "rescued": 6,
+        "spoiled": 6
+      }
+    },
+    "moved": 1030,
+    "events": 3396
+  },
+  "native|local_o2": {
+    "n": 59,
+    "metrics": {
+      "beat20": {
+        "macro": 0.6327212154727788,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.09703404181553375,
+          "ci95": [
+            0.07263630426569447,
+            0.1218946868241753
+          ],
+          "wins": 47,
+          "losses": 10,
+          "ties": 2
+        },
+        "frame_macro": 0.7116148826015996,
+        "rescued": 544,
+        "spoiled": 189
+      },
+      "beat50": {
+        "macro": 0.7613232707049876,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0014606879116274543,
+          "ci95": [
+            -0.0029906697778159064,
+            0.006183221705394719
+          ],
+          "wins": 11,
+          "losses": 11,
+          "ties": 37
+        },
+        "frame_macro": 0.7613232707049876,
+        "rescued": 26,
+        "spoiled": 25
+      },
+      "beat70": {
+        "macro": 0.7870887632407509,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.00117462512986444,
+          "ci95": [
+            -0.004264485759786,
+            0.0019158988443789765
+          ],
+          "wins": 6,
+          "losses": 10,
+          "ties": 43
+        },
+        "frame_macro": 0.7870887632407509,
+        "rescued": 9,
+        "spoiled": 18
+      },
+      "downbeat20": {
+        "macro": 0.5588459053636133,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.11364757697124409,
+          "ci95": [
+            0.08060895585150935,
+            0.1482699443511019
+          ],
+          "wins": 39,
+          "losses": 6,
+          "ties": 14
+        },
+        "frame_macro": 0.6233308585205048,
+        "rescued": 171,
+        "spoiled": 49
+      },
+      "downbeat50": {
+        "macro": 0.6612204637164516,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0018773640332390771,
+          "ci95": [
+            -0.0023791872579299244,
+            0.006178546949102145
+          ],
+          "wins": 5,
+          "losses": 2,
+          "ties": 52
+        },
+        "frame_macro": 0.6612204637164516,
+        "rescued": 7,
+        "spoiled": 4
+      },
+      "downbeat70": {
+        "macro": 0.6820647630189247,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0025641025641025645,
+          "ci95": [
+            0.0,
+            0.0068231203824424165
+          ],
+          "wins": 2,
+          "losses": 0,
+          "ties": 57
+        },
+        "frame_macro": 0.6820647630189247,
+        "rescued": 2,
+        "spoiled": 0
+      }
+    },
+    "moved": 1657,
+    "events": 3396
+  },
+  "native|native_replay": {
+    "n": 59,
+    "metrics": {
+      "beat20": {
+        "macro": 0.535687173657245,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 0,
+          "ties": 59
+        },
+        "frame_macro": 0.668940685409018,
+        "rescued": 0,
+        "spoiled": 0
+      },
+      "beat50": {
+        "macro": 0.7598625827933602,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 0,
+          "ties": 59
+        },
+        "frame_macro": 0.7598625827933602,
+        "rescued": 0,
+        "spoiled": 0
+      },
+      "beat70": {
+        "macro": 0.7882633883706154,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 0,
+          "ties": 59
+        },
+        "frame_macro": 0.7882633883706154,
+        "rescued": 0,
+        "spoiled": 0
+      },
+      "downbeat20": {
+        "macro": 0.4451983283923692,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 0,
+          "ties": 59
+        },
+        "frame_macro": 0.5778223160454397,
+        "rescued": 0,
+        "spoiled": 0
+      },
+      "downbeat50": {
+        "macro": 0.6593430996832125,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 0,
+          "ties": 59
+        },
+        "frame_macro": 0.6593430996832125,
+        "rescued": 0,
+        "spoiled": 0
+      },
+      "downbeat70": {
+        "macro": 0.6795006604548222,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 0,
+          "ties": 59
+        },
+        "frame_macro": 0.6795006604548222,
+        "rescued": 0,
+        "spoiled": 0
+      }
+    },
+    "moved": 0,
+    "events": 3396
+  },
+  "native|subgrid_premask_offsupport": {
+    "n": 59,
+    "metrics": {
+      "beat20": {
+        "macro": 0.4696864786912222,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.06600069496602282,
+          "ci95": [
+            -0.0861604975878794,
+            -0.04734404821255722
+          ],
+          "wins": 5,
+          "losses": 41,
+          "ties": 13
+        },
+        "frame_macro": 0.6061513599228614,
+        "rescued": 143,
+        "spoiled": 413
+      },
+      "beat50": {
+        "macro": 0.7348346479250358,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.025027934868324376,
+          "ci95": [
+            -0.03227207726414574,
+            -0.018208371525681232
+          ],
+          "wins": 3,
+          "losses": 38,
+          "ties": 18
+        },
+        "frame_macro": 0.7344666313503649,
+        "rescued": 28,
+        "spoiled": 129
+      },
+      "beat70": {
+        "macro": 0.7839612143975657,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.0043021739730495735,
+          "ci95": [
+            -0.007611409394252666,
+            -0.0012010478605756596
+          ],
+          "wins": 5,
+          "losses": 16,
+          "ties": 38
+        },
+        "frame_macro": 0.7837190836469604,
+        "rescued": 16,
+        "spoiled": 37
+      },
+      "downbeat20": {
+        "macro": 0.4125917640707265,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.03260656432164275,
+          "ci95": [
+            -0.050551233223305694,
+            -0.016163815127572066
+          ],
+          "wins": 6,
+          "losses": 21,
+          "ties": 32
+        },
+        "frame_macro": 0.544540884483622,
+        "rescued": 19,
+        "spoiled": 54
+      },
+      "downbeat50": {
+        "macro": 0.6485619581010111,
+        "vs_identity": {
+          "n": 59,
+          "difference": -0.010781141582201325,
+          "ci95": [
+            -0.02045349748005616,
+            -0.0021772661275608193
+          ],
+          "wins": 2,
+          "losses": 10,
+          "ties": 47
+        },
+        "frame_macro": 0.6485619581010111,
+        "rescued": 2,
+        "spoiled": 14
+      },
+      "downbeat70": {
+        "macro": 0.6803011349841103,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0008004745292880881,
+          "ci95": [
+            -0.0019010535959688496,
+            0.003476749239461099
+          ],
+          "wins": 2,
+          "losses": 1,
+          "ties": 56
+        },
+        "frame_macro": 0.6793849645764144,
+        "rescued": 3,
+        "spoiled": 2
+      }
+    },
+    "moved": 1143,
+    "events": 3396
+  },
+  "native|subgrid_supported": {
+    "n": 59,
+    "metrics": {
+      "beat20": {
+        "macro": 0.535687173657245,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 0,
+          "ties": 59
+        },
+        "frame_macro": 0.668940685409018,
+        "rescued": 0,
+        "spoiled": 0
+      },
+      "beat50": {
+        "macro": 0.7598625827933602,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 0,
+          "ties": 59
+        },
+        "frame_macro": 0.7598625827933602,
+        "rescued": 0,
+        "spoiled": 0
+      },
+      "beat70": {
+        "macro": 0.7882633883706154,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 0,
+          "ties": 59
+        },
+        "frame_macro": 0.7882633883706154,
+        "rescued": 0,
+        "spoiled": 0
+      },
+      "downbeat20": {
+        "macro": 0.4451983283923692,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 0,
+          "ties": 59
+        },
+        "frame_macro": 0.5778223160454397,
+        "rescued": 0,
+        "spoiled": 0
+      },
+      "downbeat50": {
+        "macro": 0.6593430996832125,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 0,
+          "ties": 59
+        },
+        "frame_macro": 0.6593430996832125,
+        "rescued": 0,
+        "spoiled": 0
+      },
+      "downbeat70": {
+        "macro": 0.6795006604548222,
+        "vs_identity": {
+          "n": 59,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 0,
+          "ties": 59
+        },
+        "frame_macro": 0.6795006604548222,
+        "rescued": 0,
+        "spoiled": 0
+      }
+    },
+    "moved": 0,
+    "events": 3396
+  },
+  "combined|local_o2_minus_c001_beat_logits": {
+    "n": 59,
+    "paired": {
+      "beat20": {
+        "n": 59,
+        "difference": -0.052506825782317225,
+        "ci95": [
+          -0.06911846503433143,
+          -0.03689233574914348
+        ],
+        "wins": 5,
+        "losses": 47,
+        "ties": 7
+      },
+      "beat50": {
+        "n": 59,
+        "difference": 0.0046230090068964365,
+        "ci95": [
+          0.0004929717547671594,
+          0.008819897275054455
+        ],
+        "wins": 16,
+        "losses": 9,
+        "ties": 34
+      },
+      "beat70": {
+        "n": 59,
+        "difference": 0.006588980192896128,
+        "ci95": [
+          0.0018615356091756048,
+          0.01210216886002717
+        ],
+        "wins": 15,
+        "losses": 3,
+        "ties": 41
+      },
+      "downbeat20": {
+        "n": 59,
+        "difference": -0.03921881183066771,
+        "ci95": [
+          -0.05865807192318258,
+          -0.019541600376746567
+        ],
+        "wins": 5,
+        "losses": 29,
+        "ties": 25
+      },
+      "downbeat50": {
+        "n": 59,
+        "difference": 0.004276215642117935,
+        "ci95": [
+          -0.0010137052955964628,
+          0.010441500917441518
+        ],
+        "wins": 5,
+        "losses": 2,
+        "ties": 52
+      },
+      "downbeat70": {
+        "n": 59,
+        "difference": 0.001676289811883032,
+        "ci95": [
+          0.0,
+          0.004221766933631341
+        ],
+        "wins": 2,
+        "losses": 0,
+        "ties": 57
+      }
+    }
+  },
+  "combined|local_o2_minus_grid_dense_tatum_proxy": {
+    "n": 59,
+    "paired": {
+      "beat20": {
+        "n": 59,
+        "difference": 0.09380178727139979,
+        "ci95": [
+          0.07174210111784159,
+          0.11598912520315414
+        ],
+        "wins": 49,
+        "losses": 6,
+        "ties": 4
+      },
+      "beat50": {
+        "n": 59,
+        "difference": 0.0011994696489688176,
+        "ci95": [
+          -0.004970020601639067,
+          0.007055382147116784
+        ],
+        "wins": 14,
+        "losses": 11,
+        "ties": 34
+      },
+      "beat70": {
+        "n": 59,
+        "difference": -0.0016713501665078846,
+        "ci95": [
+          -0.0052243371020721805,
+          0.001711105820453676
+        ],
+        "wins": 7,
+        "losses": 10,
+        "ties": 42
+      },
+      "downbeat20": {
+        "n": 59,
+        "difference": 0.10267009595187819,
+        "ci95": [
+          0.07099644051439499,
+          0.13553987054750455
+        ],
+        "wins": 37,
+        "losses": 7,
+        "ties": 15
+      },
+      "downbeat50": {
+        "n": 59,
+        "difference": 0.006052511271066138,
+        "ci95": [
+          0.0008474576271186448,
+          0.012117032907621655
+        ],
+        "wins": 7,
+        "losses": 1,
+        "ties": 51
+      },
+      "downbeat70": {
+        "n": 59,
+        "difference": -4.0355125100887666e-05,
+        "ci95": [
+          -0.002542372881355929,
+          0.002421307506053266
+        ],
+        "wins": 1,
+        "losses": 1,
+        "ties": 57
+      }
+    }
+  },
+  "combined|local_o2_minus_subgrid_premask_offsupport": {
+    "n": 59,
+    "paired": {
+      "beat20": {
+        "n": 59,
+        "difference": 0.1497090978024622,
+        "ci95": [
+          0.11987262383213015,
+          0.17940626900175607
+        ],
+        "wins": 53,
+        "losses": 4,
+        "ties": 2
+      },
+      "beat50": {
+        "n": 59,
+        "difference": 0.018157858726620835,
+        "ci95": [
+          0.009320610018226034,
+          0.027252308614917193
+        ],
+        "wins": 34,
+        "losses": 5,
+        "ties": 20
+      },
+      "beat70": {
+        "n": 59,
+        "difference": 0.0028133628568389793,
+        "ci95": [
+          -0.0031432107663291638,
+          0.00881957485364113
+        ],
+        "wins": 17,
+        "losses": 12,
+        "ties": 30
+      },
+      "downbeat20": {
+        "n": 59,
+        "difference": 0.14156556942185394,
+        "ci95": [
+          0.10479135240653414,
+          0.17894319852855034
+        ],
+        "wins": 43,
+        "losses": 5,
+        "ties": 11
+      },
+      "downbeat50": {
+        "n": 59,
+        "difference": 0.012100816687238914,
+        "ci95": [
+          0.005131828668964546,
+          0.019656833734781373
+        ],
+        "wins": 13,
+        "losses": 2,
+        "ties": 44
+      },
+      "downbeat70": {
+        "n": 59,
+        "difference": 1.8817339400426382e-18,
+        "ci95": [
+          -0.002542372881355929,
+          0.0025423728813559346
+        ],
+        "wins": 1,
+        "losses": 1,
+        "ties": 57
+      }
+    }
+  },
+  "combined|local_o2_minus_subgrid_supported": {
+    "n": 59,
+    "paired": {
+      "beat20": {
+        "n": 59,
+        "difference": 0.06764644963953556,
+        "ci95": [
+          0.04642199716604356,
+          0.088727278088825
+        ],
+        "wins": 49,
+        "losses": 5,
+        "ties": 5
+      },
+      "beat50": {
+        "n": 59,
+        "difference": 0.0026045204752523374,
+        "ci95": [
+          -0.00298216920015451,
+          0.008086764521036934
+        ],
+        "wins": 17,
+        "losses": 10,
+        "ties": 32
+      },
+      "beat70": {
+        "n": 59,
+        "difference": -0.0013208199078572718,
+        "ci95": [
+          -0.004495133681376026,
+          0.0016338999354065051
+        ],
+        "wins": 7,
+        "losses": 8,
+        "ties": 44
+      },
+      "downbeat20": {
+        "n": 59,
+        "difference": 0.08843312905693446,
+        "ci95": [
+          0.05578970137922701,
+          0.12216723206964172
+        ],
+        "wins": 35,
+        "losses": 5,
+        "ties": 19
+      },
+      "downbeat50": {
+        "n": 59,
+        "difference": 0.005227926994207104,
+        "ci95": [
+          0.0014638944166152023,
+          0.009872152824873612
+        ],
+        "wins": 6,
+        "losses": 0,
+        "ties": 53
+      },
+      "downbeat70": {
+        "n": 59,
+        "difference": 1.8817339400426382e-18,
+        "ci95": [
+          -0.002542372881355929,
+          0.0025423728813559346
+        ],
+        "wins": 1,
+        "losses": 1,
+        "ties": 57
+      }
+    }
+  },
+  "joint|local_o2_minus_c001_beat_logits": {
+    "n": 59,
+    "paired": {
+      "beat20": {
+        "n": 59,
+        "difference": -0.05154063943363547,
+        "ci95": [
+          -0.06711428958069268,
+          -0.03659818917977347
+        ],
+        "wins": 3,
+        "losses": 49,
+        "ties": 7
+      },
+      "beat50": {
+        "n": 59,
+        "difference": 0.0015211017334129647,
+        "ci95": [
+          -0.0028535780554057918,
+          0.005761793671038398
+        ],
+        "wins": 11,
+        "losses": 8,
+        "ties": 40
+      },
+      "beat70": {
+        "n": 59,
+        "difference": 0.004285041900853418,
+        "ci95": [
+          0.001180191774154809,
+          0.007557652037153878
+        ],
+        "wins": 15,
+        "losses": 3,
+        "ties": 41
+      },
+      "downbeat20": {
+        "n": 59,
+        "difference": -0.03513901655045757,
+        "ci95": [
+          -0.053509655586444,
+          -0.017801035581719953
+        ],
+        "wins": 3,
+        "losses": 26,
+        "ties": 30
+      },
+      "downbeat50": {
+        "n": 59,
+        "difference": -0.0012993511946400502,
+        "ci95": [
+          -0.009496695434948422,
+          0.005227767382657615
+        ],
+        "wins": 3,
+        "losses": 3,
+        "ties": 53
+      },
+      "downbeat70": {
+        "n": 59,
+        "difference": 0.001700883128709934,
+        "ci95": [
+          -0.0029476787030213707,
+          0.00643612308511566
+        ],
+        "wins": 3,
+        "losses": 1,
+        "ties": 55
+      }
+    }
+  },
+  "joint|local_o2_minus_grid_dense_tatum_proxy": {
+    "n": 59,
+    "paired": {
+      "beat20": {
+        "n": 59,
+        "difference": 0.08600989411409622,
+        "ci95": [
+          0.06525021013267748,
+          0.10718175530730496
+        ],
+        "wins": 47,
+        "losses": 5,
+        "ties": 7
+      },
+      "beat50": {
+        "n": 59,
+        "difference": -0.0012369626145666392,
+        "ci95": [
+          -0.005382419834112158,
+          0.0027953300721844233
+        ],
+        "wins": 8,
+        "losses": 15,
+        "ties": 36
+      },
+      "beat70": {
+        "n": 59,
+        "difference": 0.0006890560273803348,
+        "ci95": [
+          -0.002621593453140807,
+          0.003956822542049931
+        ],
+        "wins": 9,
+        "losses": 8,
+        "ties": 42
+      },
+      "downbeat20": {
+        "n": 59,
+        "difference": 0.10463747281509779,
+        "ci95": [
+          0.07385472994068205,
+          0.13554428963237045
+        ],
+        "wins": 39,
+        "losses": 5,
+        "ties": 15
+      },
+      "downbeat50": {
+        "n": 59,
+        "difference": -0.003437690853769582,
+        "ci95": [
+          -0.011788160413975967,
+          0.004038823678756043
+        ],
+        "wins": 4,
+        "losses": 6,
+        "ties": 49
+      },
+      "downbeat70": {
+        "n": 59,
+        "difference": -0.00034527791348791786,
+        "ci95": [
+          -0.004117497839077006,
+          0.0037957082190236396
+        ],
+        "wins": 1,
+        "losses": 2,
+        "ties": 56
+      }
+    }
+  },
+  "joint|local_o2_minus_subgrid_premask_offsupport": {
+    "n": 59,
+    "paired": {
+      "beat20": {
+        "n": 59,
+        "difference": 0.13630396275817086,
+        "ci95": [
+          0.10743539389567765,
+          0.16539235124433424
+        ],
+        "wins": 49,
+        "losses": 5,
+        "ties": 5
+      },
+      "beat50": {
+        "n": 59,
+        "difference": 0.010199821906522747,
+        "ci95": [
+          0.00373968751120915,
+          0.01678317708751177
+        ],
+        "wins": 25,
+        "losses": 10,
+        "ties": 24
+      },
+      "beat70": {
+        "n": 59,
+        "difference": 0.0018434785716164755,
+        "ci95": [
+          -0.0031159467546876198,
+          0.006499037851677024
+        ],
+        "wins": 16,
+        "losses": 7,
+        "ties": 36
+      },
+      "downbeat20": {
+        "n": 59,
+        "difference": 0.13501467551778853,
+        "ci95": [
+          0.10041007107316394,
+          0.1703350076944197
+        ],
+        "wins": 41,
+        "losses": 4,
+        "ties": 14
+      },
+      "downbeat50": {
+        "n": 59,
+        "difference": 0.0025231077032373326,
+        "ci95": [
+          -0.008245880975126728,
+          0.013275477381415202
+        ],
+        "wins": 10,
+        "losses": 7,
+        "ties": 42
+      },
+      "downbeat70": {
+        "n": 59,
+        "difference": 0.003914402028461491,
+        "ci95": [
+          -0.0021912107469727626,
+          0.01150391703323073
+        ],
+        "wins": 4,
+        "losses": 2,
+        "ties": 53
+      }
+    }
+  },
+  "joint|local_o2_minus_subgrid_supported": {
+    "n": 59,
+    "paired": {
+      "beat20": {
+        "n": 59,
+        "difference": 0.07109282805973623,
+        "ci95": [
+          0.05064119216685456,
+          0.09124091389440539
+        ],
+        "wins": 47,
+        "losses": 5,
+        "ties": 7
+      },
+      "beat50": {
+        "n": 59,
+        "difference": -0.0005917874092096463,
+        "ci95": [
+          -0.004969549613601888,
+          0.0033877559429544494
+        ],
+        "wins": 11,
+        "losses": 12,
+        "ties": 36
+      },
+      "beat70": {
+        "n": 59,
+        "difference": 0.00034520553480285083,
+        "ci95": [
+          -0.002885726799227056,
+          0.003418217925418438
+        ],
+        "wins": 7,
+        "losses": 5,
+        "ties": 47
+      },
+      "downbeat20": {
+        "n": 59,
+        "difference": 0.09079611684330262,
+        "ci95": [
+          0.05890455751374417,
+          0.12366051437717937
+        ],
+        "wins": 37,
+        "losses": 6,
+        "ties": 16
+      },
+      "downbeat50": {
+        "n": 59,
+        "difference": -0.004316822561636017,
+        "ci95": [
+          -0.012586491937549942,
+          0.002959717018306309
+        ],
+        "wins": 3,
+        "losses": 6,
+        "ties": 50
+      },
+      "downbeat70": {
+        "n": 59,
+        "difference": -0.001152380415505674,
+        "ci95": [
+          -0.0053864249296246,
+          0.003237581627412138
+        ],
+        "wins": 1,
+        "losses": 3,
+        "ties": 55
+      }
+    }
+  },
+  "native|local_o2_minus_c001_beat_logits": {
+    "n": 59,
+    "paired": {
+      "beat20": {
+        "n": 59,
+        "difference": -0.07422372650624971,
+        "ci95": [
+          -0.09231612008645979,
+          -0.05657336320623035
+        ],
+        "wins": 3,
+        "losses": 53,
+        "ties": 3
+      },
+      "beat50": {
+        "n": 59,
+        "difference": -0.0011540703989358979,
+        "ci95": [
+          -0.006857417462434908,
+          0.005482061617062076
+        ],
+        "wins": 13,
+        "losses": 20,
+        "ties": 26
+      },
+      "beat70": {
+        "n": 59,
+        "difference": 0.009694587570341709,
+        "ci95": [
+          0.003959133607279537,
+          0.01608680906450145
+        ],
+        "wins": 19,
+        "losses": 4,
+        "ties": 36
+      },
+      "downbeat20": {
+        "n": 59,
+        "difference": -0.05804427566491497,
+        "ci95": [
+          -0.07670735643085391,
+          -0.04035804823792571
+        ],
+        "wins": 3,
+        "losses": 33,
+        "ties": 23
+      },
+      "downbeat50": {
+        "n": 59,
+        "difference": -0.0006489891588600014,
+        "ci95": [
+          -0.006370733190324238,
+          0.0049544261826470195
+        ],
+        "wins": 5,
+        "losses": 5,
+        "ties": 49
+      },
+      "downbeat70": {
+        "n": 59,
+        "difference": 0.008841277184634212,
+        "ci95": [
+          0.002585832246849198,
+          0.016508350406655495
+        ],
+        "wins": 7,
+        "losses": 0,
+        "ties": 52
+      }
+    }
+  },
+  "native|local_o2_minus_grid_dense_tatum_proxy": {
+    "n": 59,
+    "paired": {
+      "beat20": {
+        "n": 59,
+        "difference": 0.08900286224286574,
+        "ci95": [
+          0.06668995145922452,
+          0.11153441956521266
+        ],
+        "wins": 46,
+        "losses": 8,
+        "ties": 5
+      },
+      "beat50": {
+        "n": 59,
+        "difference": -0.00046692276225524247,
+        "ci95": [
+          -0.005626012719046646,
+          0.005636501043077825
+        ],
+        "wins": 9,
+        "losses": 15,
+        "ties": 35
+      },
+      "beat70": {
+        "n": 59,
+        "difference": -0.001098176979854093,
+        "ci95": [
+          -0.004648782321303075,
+          0.0023391092379176064
+        ],
+        "wins": 7,
+        "losses": 11,
+        "ties": 41
+      },
+      "downbeat20": {
+        "n": 59,
+        "difference": 0.10476587793379913,
+        "ci95": [
+          0.07380986357124747,
+          0.1374920739364666
+        ],
+        "wins": 40,
+        "losses": 7,
+        "ties": 12
+      },
+      "downbeat50": {
+        "n": 59,
+        "difference": 0.0013552399317497278,
+        "ci95": [
+          -0.0035235809718742054,
+          0.00641608051157157
+        ],
+        "wins": 6,
+        "losses": 4,
+        "ties": 49
+      },
+      "downbeat70": {
+        "n": 59,
+        "difference": 0.0033712050661203214,
+        "ci95": [
+          0.0,
+          0.007673682249953439
+        ],
+        "wins": 3,
+        "losses": 0,
+        "ties": 56
+      }
+    }
+  },
+  "native|local_o2_minus_local_native": {
+    "n": 59,
+    "paired": {
+      "beat20": {
+        "n": 59,
+        "difference": 0.10191378451080864,
+        "ci95": [
+          0.0777360536900099,
+          0.12635231874000774
+        ],
+        "wins": 50,
+        "losses": 9,
+        "ties": 0
+      },
+      "beat50": {
+        "n": 59,
+        "difference": 0.003881720399127967,
+        "ci95": [
+          -0.0020301100547717005,
+          0.010232407022404941
+        ],
+        "wins": 16,
+        "losses": 14,
+        "ties": 29
+      },
+      "beat70": {
+        "n": 59,
+        "difference": -0.001604961470411188,
+        "ci95": [
+          -0.005067354861339324,
+          0.0018034154571396708
+        ],
+        "wins": 8,
+        "losses": 13,
+        "ties": 38
+      },
+      "downbeat20": {
+        "n": 59,
+        "difference": 0.10423707807669268,
+        "ci95": [
+          0.06731504514062017,
+          0.14332014375087887
+        ],
+        "wins": 38,
+        "losses": 8,
+        "ties": 13
+      },
+      "downbeat50": {
+        "n": 59,
+        "difference": 0.005175946475728106,
+        "ci95": [
+          -0.0036584123286633585,
+          0.014221428381197972
+        ],
+        "wins": 11,
+        "losses": 6,
+        "ties": 42
+      },
+      "downbeat70": {
+        "n": 59,
+        "difference": 0.00352394400831257,
+        "ci95": [
+          -0.004196933010492333,
+          0.012440470362356883
+        ],
+        "wins": 5,
+        "losses": 3,
+        "ties": 51
+      }
+    }
+  },
+  "native|local_o2_minus_subgrid_premask_offsupport": {
+    "n": 59,
+    "paired": {
+      "beat20": {
+        "n": 59,
+        "difference": 0.16303473678155656,
+        "ci95": [
+          0.13240669092161833,
+          0.19389770810588877
+        ],
+        "wins": 51,
+        "losses": 5,
+        "ties": 3
+      },
+      "beat50": {
+        "n": 59,
+        "difference": 0.026488622779951832,
+        "ci95": [
+          0.01837399562743338,
+          0.03517050962069407
+        ],
+        "wins": 34,
+        "losses": 1,
+        "ties": 24
+      },
+      "beat70": {
+        "n": 59,
+        "difference": 0.0031275488431851337,
+        "ci95": [
+          -0.0007850549166631042,
+          0.007027637535882606
+        ],
+        "wins": 16,
+        "losses": 8,
+        "ties": 35
+      },
+      "downbeat20": {
+        "n": 59,
+        "difference": 0.14625414129288683,
+        "ci95": [
+          0.10910879818348651,
+          0.1856019775106722
+        ],
+        "wins": 44,
+        "losses": 5,
+        "ties": 10
+      },
+      "downbeat50": {
+        "n": 59,
+        "difference": 0.012658505615440402,
+        "ci95": [
+          0.0026726935438250474,
+          0.023726019148135637
+        ],
+        "wins": 13,
+        "losses": 4,
+        "ties": 42
+      },
+      "downbeat70": {
+        "n": 59,
+        "difference": 0.0017636280348144763,
+        "ci95": [
+          -0.0025641025641025645,
+          0.006938816260850158
+        ],
+        "wins": 3,
+        "losses": 2,
+        "ties": 54
+      }
+    }
+  },
+  "native|local_o2_minus_subgrid_supported": {
+    "n": 59,
+    "paired": {
+      "beat20": {
+        "n": 59,
+        "difference": 0.09703404181553375,
+        "ci95": [
+          0.07263630426569447,
+          0.1218946868241753
+        ],
+        "wins": 47,
+        "losses": 10,
+        "ties": 2
+      },
+      "beat50": {
+        "n": 59,
+        "difference": 0.0014606879116274543,
+        "ci95": [
+          -0.0029906697778159064,
+          0.006183221705394719
+        ],
+        "wins": 11,
+        "losses": 11,
+        "ties": 37
+      },
+      "beat70": {
+        "n": 59,
+        "difference": -0.00117462512986444,
+        "ci95": [
+          -0.004264485759786,
+          0.0019158988443789765
+        ],
+        "wins": 6,
+        "losses": 10,
+        "ties": 43
+      },
+      "downbeat20": {
+        "n": 59,
+        "difference": 0.11364757697124409,
+        "ci95": [
+          0.08060895585150935,
+          0.1482699443511019
+        ],
+        "wins": 39,
+        "losses": 6,
+        "ties": 14
+      },
+      "downbeat50": {
+        "n": 59,
+        "difference": 0.0018773640332390771,
+        "ci95": [
+          -0.0023791872579299244,
+          0.006178546949102145
+        ],
+        "wins": 5,
+        "losses": 2,
+        "ties": 52
+      },
+      "downbeat70": {
+        "n": 59,
+        "difference": 0.0025641025641025645,
+        "ci95": [
+          0.0,
+          0.0068231203824424165
+        ],
+        "wins": 2,
+        "losses": 0,
+        "ties": 57
+      }
+    }
+  }
+}

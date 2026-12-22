@@ -1,0 +1,1300 @@
+{
+  "time|tempo": {
+    "n": 24,
+    "mean_error": 49.788194376655504,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "ties": 24
+    }
+  },
+  "time|meter": {
+    "n": 24,
+    "mean_error": 0.16666666666666666,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "ties": 24
+    },
+    "class_counts": {
+      "4.0": 20,
+      "3.0": 1,
+      "2.0": 3
+    },
+    "balanced_accuracy": 0.3333333333333333,
+    "always_four": 0.8333333333333334,
+    "nonfour_accuracy": 0
+  },
+  "random|tempo": {
+    "n": 24,
+    "mean_error": 51.65710634309707,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": -1.8689119664415639,
+      "ci95": [
+        -8.218633135513691,
+        5.200846029854283
+      ],
+      "wins": 9,
+      "losses": 15,
+      "ties": 0
+    }
+  },
+  "random|meter": {
+    "n": 24,
+    "mean_error": 0.25,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": -0.08333333333333333,
+      "ci95": [
+        -0.20833333333333334,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 2,
+      "ties": 22
+    },
+    "class_counts": {
+      "4.0": 20,
+      "3.0": 1,
+      "2.0": 3
+    },
+    "balanced_accuracy": 0.3,
+    "always_four": 0.8333333333333334,
+    "nonfour_accuracy": 0
+  },
+  "T|tempo": {
+    "n": 24,
+    "mean_error": 34.36896833998911,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 15.419226036666396,
+      "ci95": [
+        5.601681473000927,
+        25.724057138791604
+      ],
+      "wins": 17,
+      "losses": 7,
+      "ties": 0
+    }
+  },
+  "T|meter": {
+    "n": 24,
+    "mean_error": 0.3333333333333333,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": -0.16666666666666666,
+      "ci95": [
+        -0.3333333333333333,
+        -0.041666666666666664
+      ],
+      "wins": 0,
+      "losses": 4,
+      "ties": 20
+    },
+    "class_counts": {
+      "4.0": 20,
+      "3.0": 1,
+      "2.0": 3
+    },
+    "balanced_accuracy": 0.26666666666666666,
+    "always_four": 0.8333333333333334,
+    "nonfour_accuracy": 0
+  },
+  "G|tempo": {
+    "n": 24,
+    "mean_error": 33.474503006231,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 16.313691370424507,
+      "ci95": [
+        4.16000731708555,
+        27.792039628524986
+      ],
+      "wins": 19,
+      "losses": 5,
+      "ties": 0
+    }
+  },
+  "G|meter": {
+    "n": 24,
+    "mean_error": 0.375,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": -0.20833333333333334,
+      "ci95": [
+        -0.375,
+        -0.041666666666666664
+      ],
+      "wins": 0,
+      "losses": 5,
+      "ties": 19
+    },
+    "class_counts": {
+      "4.0": 20,
+      "3.0": 1,
+      "2.0": 3
+    },
+    "balanced_accuracy": 0.25,
+    "always_four": 0.8333333333333334,
+    "nonfour_accuracy": 0
+  },
+  "S|tempo": {
+    "n": 24,
+    "mean_error": 40.55236586085043,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 9.235828515805071,
+      "ci95": [
+        -8.35690393857008,
+        22.04866887972683
+      ],
+      "wins": 18,
+      "losses": 6,
+      "ties": 0
+    }
+  },
+  "S|meter": {
+    "n": 24,
+    "mean_error": 0.25,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": -0.08333333333333333,
+      "ci95": [
+        -0.25,
+        0.08333333333333333
+      ],
+      "wins": 1,
+      "losses": 3,
+      "ties": 20
+    },
+    "class_counts": {
+      "4.0": 20,
+      "3.0": 1,
+      "2.0": 3
+    },
+    "balanced_accuracy": 0.6166666666666667,
+    "always_four": 0.8333333333333334,
+    "nonfour_accuracy": 0.25
+  },
+  "R2|tempo": {
+    "n": 24,
+    "mean_error": 32.819018190813566,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 16.969176185841935,
+      "ci95": [
+        5.862479076671242,
+        28.37186708341123
+      ],
+      "wins": 17,
+      "losses": 7,
+      "ties": 0
+    }
+  },
+  "R2|meter": {
+    "n": 24,
+    "mean_error": 0.2916666666666667,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": -0.125,
+      "ci95": [
+        -0.2916666666666667,
+        0.041666666666666664
+      ],
+      "wins": 1,
+      "losses": 4,
+      "ties": 19
+    },
+    "class_counts": {
+      "4.0": 20,
+      "3.0": 1,
+      "2.0": 3
+    },
+    "balanced_accuracy": 0.6,
+    "always_four": 0.8333333333333334,
+    "nonfour_accuracy": 0.25
+  },
+  "R4|tempo": {
+    "n": 24,
+    "mean_error": 31.597170199217274,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 18.19102417743823,
+      "ci95": [
+        5.729438261242484,
+        30.433899344705324
+      ],
+      "wins": 18,
+      "losses": 6,
+      "ties": 0
+    }
+  },
+  "R4|meter": {
+    "n": 24,
+    "mean_error": 0.3333333333333333,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": -0.16666666666666666,
+      "ci95": [
+        -0.375,
+        0.0
+      ],
+      "wins": 1,
+      "losses": 5,
+      "ties": 18
+    },
+    "class_counts": {
+      "4.0": 20,
+      "3.0": 1,
+      "2.0": 3
+    },
+    "balanced_accuracy": 0.5833333333333334,
+    "always_four": 0.8333333333333334,
+    "nonfour_accuracy": 0.25
+  },
+  "R4_shuffled|tempo": {
+    "n": 24,
+    "mean_error": 38.46606004267347,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 11.322134333982035,
+      "ci95": [
+        0.9603787160268928,
+        21.707920435390523
+      ],
+      "wins": 15,
+      "losses": 9,
+      "ties": 0
+    }
+  },
+  "R4_shuffled|meter": {
+    "n": 24,
+    "mean_error": 0.25,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": -0.08333333333333333,
+      "ci95": [
+        -0.20833333333333334,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 2,
+      "ties": 22
+    },
+    "class_counts": {
+      "4.0": 20,
+      "3.0": 1,
+      "2.0": 3
+    },
+    "balanced_accuracy": 0.3,
+    "always_four": 0.8333333333333334,
+    "nonfour_accuracy": 0
+  },
+  "Q8|tempo": {
+    "n": 24,
+    "mean_error": 31.58293183784157,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 18.205262538813933,
+      "ci95": [
+        6.212964032169195,
+        30.05606205997056
+      ],
+      "wins": 18,
+      "losses": 6,
+      "ties": 0
+    }
+  },
+  "Q8|meter": {
+    "n": 24,
+    "mean_error": 0.3333333333333333,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": -0.16666666666666666,
+      "ci95": [
+        -0.375,
+        0.0
+      ],
+      "wins": 1,
+      "losses": 5,
+      "ties": 18
+    },
+    "class_counts": {
+      "4.0": 20,
+      "3.0": 1,
+      "2.0": 3
+    },
+    "balanced_accuracy": 0.5833333333333334,
+    "always_four": 0.8333333333333334,
+    "nonfour_accuracy": 0.25
+  },
+  "Q16|tempo": {
+    "n": 24,
+    "mean_error": 31.560144109235367,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 18.228050267420137,
+      "ci95": [
+        6.569446937462954,
+        29.4091907557044
+      ],
+      "wins": 18,
+      "losses": 6,
+      "ties": 0
+    }
+  },
+  "Q16|meter": {
+    "n": 24,
+    "mean_error": 0.375,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": -0.20833333333333334,
+      "ci95": [
+        -0.4166666666666667,
+        0.0
+      ],
+      "wins": 1,
+      "losses": 6,
+      "ties": 17
+    },
+    "class_counts": {
+      "4.0": 20,
+      "3.0": 1,
+      "2.0": 3
+    },
+    "balanced_accuracy": 0.5666666666666667,
+    "always_four": 0.8333333333333334,
+    "nonfour_accuracy": 0.25
+  },
+  "Q24|tempo": {
+    "n": 24,
+    "mean_error": 30.052442442190603,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 19.7357519344649,
+      "ci95": [
+        8.505687649945857,
+        30.440621275415022
+      ],
+      "wins": 19,
+      "losses": 5,
+      "ties": 0
+    }
+  },
+  "Q24|meter": {
+    "n": 24,
+    "mean_error": 0.25,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": -0.08333333333333333,
+      "ci95": [
+        -0.25,
+        0.08333333333333333
+      ],
+      "wins": 1,
+      "losses": 3,
+      "ties": 20
+    },
+    "class_counts": {
+      "4.0": 20,
+      "3.0": 1,
+      "2.0": 3
+    },
+    "balanced_accuracy": 0.6166666666666667,
+    "always_four": 0.8333333333333334,
+    "nonfour_accuracy": 0.25
+  },
+  "Q32|tempo": {
+    "n": 24,
+    "mean_error": 31.542148298033414,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 18.24604607862209,
+      "ci95": [
+        8.65094077815942,
+        27.60542202755603
+      ],
+      "wins": 19,
+      "losses": 5,
+      "ties": 0
+    }
+  },
+  "Q32|meter": {
+    "n": 24,
+    "mean_error": 0.25,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": -0.08333333333333333,
+      "ci95": [
+        -0.25,
+        0.08333333333333333
+      ],
+      "wins": 1,
+      "losses": 3,
+      "ties": 20
+    },
+    "class_counts": {
+      "4.0": 20,
+      "3.0": 1,
+      "2.0": 3
+    },
+    "balanced_accuracy": 0.6166666666666667,
+    "always_four": 0.8333333333333334,
+    "nonfour_accuracy": 0.25
+  },
+  "Q32A|tempo": {
+    "n": 24,
+    "mean_error": 29.61839554234495,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 20.169798834310555,
+      "ci95": [
+        9.2414452811103,
+        30.995061087523833
+      ],
+      "wins": 17,
+      "losses": 7,
+      "ties": 0
+    }
+  },
+  "Q32A|meter": {
+    "n": 24,
+    "mean_error": 0.2916666666666667,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": -0.125,
+      "ci95": [
+        -0.25,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 3,
+      "ties": 21
+    },
+    "class_counts": {
+      "4.0": 20,
+      "3.0": 1,
+      "2.0": 3
+    },
+    "balanced_accuracy": 0.2833333333333333,
+    "always_four": 0.8333333333333334,
+    "nonfour_accuracy": 0
+  },
+  "time|pos": {
+    "recordings": 24,
+    "recording_mean_error": 0.6879648809241825,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "ties": 24
+    },
+    "class_counts": {
+      "1": 179,
+      "2": 171,
+      "3": 133,
+      "4": 126
+    },
+    "balanced_accuracy": 0.2884737448836243
+  },
+  "time|phase": {
+    "recordings": 24,
+    "recording_mean_error": 0.23106616744829697,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "ties": 24
+    }
+  },
+  "time|local": {
+    "recordings": 24,
+    "recording_mean_error": 48.52844942072603,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "ties": 24
+    }
+  },
+  "time|change": {
+    "recordings": 24,
+    "recording_mean_error": 0.04831012872846074,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "ties": 24
+    }
+  },
+  "random|pos": {
+    "recordings": 24,
+    "recording_mean_error": 0.7713438473186724,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": -0.0833789663944899,
+      "ci95": [
+        -0.12195675851709165,
+        -0.04487719079358812
+      ],
+      "wins": 3,
+      "losses": 18,
+      "ties": 3
+    },
+    "class_counts": {
+      "1": 179,
+      "2": 171,
+      "3": 133,
+      "4": 126
+    },
+    "balanced_accuracy": 0.21596589238459274
+  },
+  "random|phase": {
+    "recordings": 24,
+    "recording_mean_error": 0.2526534366475871,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": -0.021587269199290143,
+      "ci95": [
+        -0.03834734296076586,
+        -0.007036459451631068
+      ],
+      "wins": 8,
+      "losses": 16,
+      "ties": 0
+    }
+  },
+  "random|local": {
+    "recordings": 24,
+    "recording_mean_error": 49.28978670788095,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": -0.7613372871549172,
+      "ci95": [
+        -2.2703756927556795,
+        0.5604532746772339
+      ],
+      "wins": 12,
+      "losses": 12,
+      "ties": 0
+    }
+  },
+  "random|change": {
+    "recordings": 24,
+    "recording_mean_error": 0.05606774599983874,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": -0.007757617271378001,
+      "ci95": [
+        -0.010897843481126893,
+        -0.004623117945108942
+      ],
+      "wins": 5,
+      "losses": 19,
+      "ties": 0
+    }
+  },
+  "T|pos": {
+    "recordings": 24,
+    "recording_mean_error": 0.6185586982173064,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 0.06940618270687611,
+      "ci95": [
+        -0.0022489911179941332,
+        0.1455332002182288
+      ],
+      "wins": 13,
+      "losses": 7,
+      "ties": 4
+    },
+    "class_counts": {
+      "1": 179,
+      "2": 171,
+      "3": 133,
+      "4": 126
+    },
+    "balanced_accuracy": 0.3720970256180488
+  },
+  "T|phase": {
+    "recordings": 24,
+    "recording_mean_error": 0.2049554293548834,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 0.026110738093413577,
+      "ci95": [
+        0.0018435067303553825,
+        0.04942186114189594
+      ],
+      "wins": 19,
+      "losses": 5,
+      "ties": 0
+    }
+  },
+  "T|local": {
+    "recordings": 24,
+    "recording_mean_error": 23.98615464684403,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 24.542294773882,
+      "ci95": [
+        12.824599139189974,
+        35.82230015741015
+      ],
+      "wins": 18,
+      "losses": 6,
+      "ties": 0
+    }
+  },
+  "T|change": {
+    "recordings": 24,
+    "recording_mean_error": 0.09787010016299097,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": -0.049559971434530226,
+      "ci95": [
+        -0.06072404862536321,
+        -0.038846194831784475
+      ],
+      "wins": 1,
+      "losses": 23,
+      "ties": 0
+    }
+  },
+  "G|pos": {
+    "recordings": 24,
+    "recording_mean_error": 0.7056723248628859,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": -0.017707443938703323,
+      "ci95": [
+        -0.06727894197418811,
+        0.03315325905157536
+      ],
+      "wins": 8,
+      "losses": 11,
+      "ties": 5
+    },
+    "class_counts": {
+      "1": 179,
+      "2": 171,
+      "3": 133,
+      "4": 126
+    },
+    "balanced_accuracy": 0.28693591520701195
+  },
+  "G|phase": {
+    "recordings": 24,
+    "recording_mean_error": 0.2532464722332325,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": -0.02218030478493555,
+      "ci95": [
+        -0.045979221359896294,
+        -0.0003468083793782213
+      ],
+      "wins": 11,
+      "losses": 13,
+      "ties": 0
+    }
+  },
+  "G|local": {
+    "recordings": 24,
+    "recording_mean_error": 19.961518461641667,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 28.566930959084363,
+      "ci95": [
+        17.399107480549606,
+        39.67996317145801
+      ],
+      "wins": 19,
+      "losses": 5,
+      "ties": 0
+    }
+  },
+  "G|change": {
+    "recordings": 24,
+    "recording_mean_error": 0.07212585119501894,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": -0.0238157224665582,
+      "ci95": [
+        -0.032329319944792156,
+        -0.01623808638760122
+      ],
+      "wins": 1,
+      "losses": 23,
+      "ties": 0
+    }
+  },
+  "S|pos": {
+    "recordings": 24,
+    "recording_mean_error": 0.6225160602187714,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 0.06544882070541115,
+      "ci95": [
+        -0.008885809714774134,
+        0.1405623636441274
+      ],
+      "wins": 14,
+      "losses": 9,
+      "ties": 1
+    },
+    "class_counts": {
+      "1": 179,
+      "2": 171,
+      "3": 133,
+      "4": 126
+    },
+    "balanced_accuracy": 0.3763138059300952
+  },
+  "S|phase": {
+    "recordings": 24,
+    "recording_mean_error": 0.17295011778260114,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 0.058116049665695814,
+      "ci95": [
+        0.018801430724982072,
+        0.09772796906748371
+      ],
+      "wins": 14,
+      "losses": 10,
+      "ties": 0
+    }
+  },
+  "S|local": {
+    "recordings": 24,
+    "recording_mean_error": 29.387494018272662,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 19.140955402453365,
+      "ci95": [
+        2.669963056143889,
+        33.13199474357006
+      ],
+      "wins": 17,
+      "losses": 7,
+      "ties": 0
+    }
+  },
+  "S|change": {
+    "recordings": 24,
+    "recording_mean_error": 0.15800463134606235,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": -0.10969450261760161,
+      "ci95": [
+        -0.24018701822112762,
+        -0.026591872007333654
+      ],
+      "wins": 1,
+      "losses": 23,
+      "ties": 0
+    }
+  },
+  "R2|pos": {
+    "recordings": 24,
+    "recording_mean_error": 0.6358692938017338,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 0.05209558712244868,
+      "ci95": [
+        -0.009775805726135251,
+        0.12137996653122672
+      ],
+      "wins": 10,
+      "losses": 8,
+      "ties": 6
+    },
+    "class_counts": {
+      "1": 179,
+      "2": 171,
+      "3": 133,
+      "4": 126
+    },
+    "balanced_accuracy": 0.35546501262467156
+  },
+  "R2|phase": {
+    "recordings": 24,
+    "recording_mean_error": 0.20109386019272435,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 0.029972307255572615,
+      "ci95": [
+        0.002634518187493375,
+        0.054528024599898424
+      ],
+      "wins": 19,
+      "losses": 5,
+      "ties": 0
+    }
+  },
+  "R2|local": {
+    "recordings": 24,
+    "recording_mean_error": 25.435807475066817,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 23.092641945659214,
+      "ci95": [
+        12.31866528988485,
+        33.30546618623208
+      ],
+      "wins": 18,
+      "losses": 6,
+      "ties": 0
+    }
+  },
+  "R2|change": {
+    "recordings": 24,
+    "recording_mean_error": 0.07571021814491963,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": -0.02740008941645889,
+      "ci95": [
+        -0.034191321528459884,
+        -0.020699345885312387
+      ],
+      "wins": 2,
+      "losses": 22,
+      "ties": 0
+    }
+  },
+  "R4|pos": {
+    "recordings": 24,
+    "recording_mean_error": 0.6692671846126369,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 0.01869769631154564,
+      "ci95": [
+        -0.04590500927620258,
+        0.08929247456827025
+      ],
+      "wins": 10,
+      "losses": 13,
+      "ties": 1
+    },
+    "class_counts": {
+      "1": 179,
+      "2": 171,
+      "3": 133,
+      "4": 126
+    },
+    "balanced_accuracy": 0.33704897719158233
+  },
+  "R4|phase": {
+    "recordings": 24,
+    "recording_mean_error": 0.21296299928456353,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 0.01810316816373343,
+      "ci95": [
+        -0.005600456133165443,
+        0.04120994087087834
+      ],
+      "wins": 15,
+      "losses": 9,
+      "ties": 0
+    }
+  },
+  "R4|local": {
+    "recordings": 24,
+    "recording_mean_error": 22.600832747940466,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 25.927616672785565,
+      "ci95": [
+        14.430475115071467,
+        37.37903640565809
+      ],
+      "wins": 19,
+      "losses": 5,
+      "ties": 0
+    }
+  },
+  "R4|change": {
+    "recordings": 24,
+    "recording_mean_error": 0.08793035532236723,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": -0.03962022659390649,
+      "ci95": [
+        -0.04880120689547275,
+        -0.0312533169609488
+      ],
+      "wins": 1,
+      "losses": 23,
+      "ties": 0
+    }
+  },
+  "R4_shuffled|pos": {
+    "recordings": 24,
+    "recording_mean_error": 0.7529227443006491,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": -0.06495786337646658,
+      "ci95": [
+        -0.13025262337612414,
+        -0.006642770911425793
+      ],
+      "wins": 9,
+      "losses": 15,
+      "ties": 0
+    },
+    "class_counts": {
+      "1": 179,
+      "2": 171,
+      "3": 133,
+      "4": 126
+    },
+    "balanced_accuracy": 0.24964412894433474
+  },
+  "R4_shuffled|phase": {
+    "recordings": 24,
+    "recording_mean_error": 0.2477892779676861,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": -0.01672311051938914,
+      "ci95": [
+        -0.033178721647862223,
+        -0.002260710309981535
+      ],
+      "wins": 8,
+      "losses": 16,
+      "ties": 0
+    }
+  },
+  "R4_shuffled|local": {
+    "recordings": 24,
+    "recording_mean_error": 45.169423092605456,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 3.359026328120576,
+      "ci95": [
+        -10.572754843218474,
+        16.25280844476984
+      ],
+      "wins": 14,
+      "losses": 10,
+      "ties": 0
+    }
+  },
+  "R4_shuffled|change": {
+    "recordings": 24,
+    "recording_mean_error": 0.10314851886871876,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": -0.05483839014025802,
+      "ci95": [
+        -0.06935481573843322,
+        -0.04186175324725806
+      ],
+      "wins": 0,
+      "losses": 24,
+      "ties": 0
+    }
+  },
+  "Q8|pos": {
+    "recordings": 24,
+    "recording_mean_error": 0.5535393478948264,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 0.13442553302935611,
+      "ci95": [
+        0.024603935041997253,
+        0.24959749497441588
+      ],
+      "wins": 15,
+      "losses": 7,
+      "ties": 2
+    },
+    "class_counts": {
+      "1": 179,
+      "2": 171,
+      "3": 133,
+      "4": 126
+    },
+    "balanced_accuracy": 0.4506255163047283
+  },
+  "Q8|phase": {
+    "recordings": 24,
+    "recording_mean_error": 0.17242106740250837,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 0.05864510004578858,
+      "ci95": [
+        0.024624332910174043,
+        0.08969551329167207
+      ],
+      "wins": 20,
+      "losses": 4,
+      "ties": 0
+    }
+  },
+  "Q8|local": {
+    "recordings": 24,
+    "recording_mean_error": 20.75734962397788,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 27.77109979674815,
+      "ci95": [
+        16.68957691985346,
+        38.68737643946784
+      ],
+      "wins": 20,
+      "losses": 4,
+      "ties": 0
+    }
+  },
+  "Q8|change": {
+    "recordings": 24,
+    "recording_mean_error": 0.10745637510426322,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": -0.05914624637580247,
+      "ci95": [
+        -0.07689621913555104,
+        -0.04346256478060624
+      ],
+      "wins": 0,
+      "losses": 24,
+      "ties": 0
+    }
+  },
+  "Q16|pos": {
+    "recordings": 24,
+    "recording_mean_error": 0.49786638387525445,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 0.19009849704892806,
+      "ci95": [
+        0.054747057961837264,
+        0.3266293355133699
+      ],
+      "wins": 14,
+      "losses": 10,
+      "ties": 0
+    },
+    "class_counts": {
+      "1": 179,
+      "2": 171,
+      "3": 133,
+      "4": 126
+    },
+    "balanced_accuracy": 0.5064039288164546
+  },
+  "Q16|phase": {
+    "recordings": 24,
+    "recording_mean_error": 0.15523567233441093,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 0.07583049511388602,
+      "ci95": [
+        0.037311374396350266,
+        0.1108687492852182
+      ],
+      "wins": 21,
+      "losses": 3,
+      "ties": 0
+    }
+  },
+  "Q16|local": {
+    "recordings": 24,
+    "recording_mean_error": 22.12192624098538,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 26.40652317974065,
+      "ci95": [
+        15.348054839969352,
+        36.7883533651715
+      ],
+      "wins": 19,
+      "losses": 5,
+      "ties": 0
+    }
+  },
+  "Q16|change": {
+    "recordings": 24,
+    "recording_mean_error": 0.09803593158027618,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": -0.049725802851815444,
+      "ci95": [
+        -0.060108553635132296,
+        -0.03845052936059224
+      ],
+      "wins": 1,
+      "losses": 23,
+      "ties": 0
+    }
+  },
+  "Q24|pos": {
+    "recordings": 24,
+    "recording_mean_error": 0.49476627087837105,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 0.19319861004581143,
+      "ci95": [
+        0.07981756983773164,
+        0.30993816557942283
+      ],
+      "wins": 15,
+      "losses": 8,
+      "ties": 1
+    },
+    "class_counts": {
+      "1": 179,
+      "2": 171,
+      "3": 133,
+      "4": 126
+    },
+    "balanced_accuracy": 0.5094825051455454
+  },
+  "Q24|phase": {
+    "recordings": 24,
+    "recording_mean_error": 0.16941789638293367,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 0.06164827106536329,
+      "ci95": [
+        0.026229379893128554,
+        0.09448046391288963
+      ],
+      "wins": 19,
+      "losses": 5,
+      "ties": 0
+    }
+  },
+  "Q24|local": {
+    "recordings": 24,
+    "recording_mean_error": 22.03749150606323,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 26.490957914662797,
+      "ci95": [
+        15.618096911189888,
+        36.7401537000226
+      ],
+      "wins": 19,
+      "losses": 5,
+      "ties": 0
+    }
+  },
+  "Q24|change": {
+    "recordings": 24,
+    "recording_mean_error": 0.10469634408539773,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": -0.05638621535693698,
+      "ci95": [
+        -0.06587098018775618,
+        -0.04766319504701071
+      ],
+      "wins": 0,
+      "losses": 24,
+      "ties": 0
+    }
+  },
+  "Q32|pos": {
+    "recordings": 24,
+    "recording_mean_error": 0.5313837160488835,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 0.15658116487529905,
+      "ci95": [
+        0.05505290142393074,
+        0.25823106816517477
+      ],
+      "wins": 16,
+      "losses": 6,
+      "ties": 2
+    },
+    "class_counts": {
+      "1": 179,
+      "2": 171,
+      "3": 133,
+      "4": 126
+    },
+    "balanced_accuracy": 0.4686384256731213
+  },
+  "Q32|phase": {
+    "recordings": 24,
+    "recording_mean_error": 0.16975543012610006,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 0.061310737322196905,
+      "ci95": [
+        0.027539972429702173,
+        0.09121298996096984
+      ],
+      "wins": 20,
+      "losses": 4,
+      "ties": 0
+    }
+  },
+  "Q32|local": {
+    "recordings": 24,
+    "recording_mean_error": 24.825530987347168,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": 23.70291843337886,
+      "ci95": [
+        14.193318946098488,
+        32.51556518326209
+      ],
+      "wins": 20,
+      "losses": 4,
+      "ties": 0
+    }
+  },
+  "Q32|change": {
+    "recordings": 24,
+    "recording_mean_error": 0.1102545172773497,
+    "improvement_vs_time": {
+      "n": 24,
+      "difference": -0.06194438854888895,
+      "ci95": [
+        -0.07689262038970884,
+        -0.0477252110980669
+      ],
+      "wins": 0,
+      "losses": 24,
+      "ties": 0
+    }
+  }
+}

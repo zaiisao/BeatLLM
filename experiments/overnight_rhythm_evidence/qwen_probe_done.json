@@ -1,0 +1,14 @@
+{
+  "config": "v1-qwen-c202236-o2-250-probe-manifest-fixed-prompt",
+  "manifest_sha256": "1e5f21e7fdba9efb99f5c252a01b373c05be9bc0beae5f816c4a453a7a1d0edf",
+  "train": 24,
+  "dev": 24,
+  "layers": [
+    8,
+    16,
+    24,
+    32
+  ],
+  "pre_answer": "Q32A",
+  "note": "Frame-token sites, generic joint prompt; float16 temporary representations outside Git."
+}

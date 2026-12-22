@@ -1,0 +1,129 @@
+{
+  "start": "2026-12-23T05:32:22+09:00",
+  "deadline": "2026-12-23T11:32:22+09:00",
+  "completed": "2026-12-23T08:03:04.867196+09:00",
+  "branch": "research/overnight-rhythm-evidence-20261223-053250",
+  "base": "abbe4084f400520446f7d00b88fe19025b4567b5",
+  "status": "complete",
+  "jobs": [],
+  "pending": [],
+  "counts": {
+    "parity.json": {
+      "done": 1,
+      "expected": 1
+    },
+    "timing_summary.json": {
+      "done": 1,
+      "expected": 1
+    },
+    "native_controls.jsonl": {
+      "done": 59,
+      "expected": 59
+    },
+    "c001_peaks.jsonl": {
+      "done": 59,
+      "expected": 59
+    },
+    "windows_B.jsonl": {
+      "done": 472,
+      "expected": 472
+    },
+    "context_baselines.jsonl": {
+      "done": 118,
+      "expected": 118
+    },
+    "windows_C_30_all.jsonl": {
+      "done": 472,
+      "expected": 472
+    },
+    "latent_summary.json": {
+      "done": 1,
+      "expected": 1
+    },
+    "probe_metrics.json": {
+      "done": 1,
+      "expected": 1
+    },
+    "qa_raw.jsonl": {
+      "done": 134,
+      "expected": 134
+    },
+    "qwen_probe_done.json": {
+      "done": 1,
+      "expected": 1
+    },
+    "dense_et.jsonl": {
+      "done": 59,
+      "expected": 59
+    },
+    "dense_c001.jsonl": {
+      "done": 59,
+      "expected": 59
+    },
+    "standalone_full.jsonl": {
+      "done": 118,
+      "expected": 118
+    },
+    "standalone_B.jsonl": {
+      "done": 944,
+      "expected": 944
+    },
+    "windows_B_10_all.jsonl": {
+      "done": 177,
+      "expected": 177
+    },
+    "windows_B_20_all.jsonl": {
+      "done": 295,
+      "expected": 295
+    },
+    "context_extra.jsonl": {
+      "done": 118,
+      "expected": 118
+    },
+    "context_audit.json": {
+      "done": 1,
+      "expected": 1
+    },
+    "cost.json": {
+      "done": 1,
+      "expected": 1
+    },
+    "qa_atomic_raw.jsonl": {
+      "done": 72,
+      "expected": 72
+    },
+    "local_dense.jsonl": {
+      "done": 59,
+      "expected": 59
+    },
+    "local_fresh.jsonl": {
+      "done": 944,
+      "expected": 944
+    },
+    "qa_streams_raw.jsonl": {
+      "done": 72,
+      "expected": 72
+    },
+    "identity_summary.json": {
+      "done": 1,
+      "expected": 1
+    }
+  },
+  "additional_complete": [
+    "local_dense_v2.jsonl: 59",
+    "range_raw.jsonl: 118",
+    "clean CPU rescore and source verification"
+  ],
+  "limitations": [
+    "Original C001 training schedule unavailable",
+    "Natural donor matching has sparse coverage",
+    "Development set repeatedly exposed",
+    "No independent composition IDs"
+  ],
+  "resource_estimate": "Single A6000, Qwen ~20–35 GiB; remaining context generation roughly 1–3 s/event window or 10–15 s/30s recording, variable.",
+  "commands": [
+    "CUDA_VISIBLE_DEVICES=0 sh research/overnight-rhythm-evidence/resume_gpu.sh",
+    "sh research/overnight-rhythm-evidence/rescore.sh",
+    "See research/overnight-rhythm-evidence/README.md for source verification"
+  ]
+}

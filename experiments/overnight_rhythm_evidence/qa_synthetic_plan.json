@@ -1,0 +1,138 @@
+{
+  "rule": "Exploratory fallback after sparse natural matching: predicted meter same/different, <=10 BPM, rank by BPM difference then beat F70 and ID. No human labels. Marginal transfer preserves recipient beat-state probabilities; other streams conflict.",
+  "base_plan_sha256": "ddf046800bf4597beaea56600fc623f28d1c16a747cf1b207e12798ebe0a3432",
+  "recipients": [
+    {
+      "id": "asap/Beethoven_Piano_Sonatas_21-1_no_repeat_ToA02M",
+      "donors": {
+        "same": "asap/Bach_Prelude_bwv_867_HuNY01M",
+        "different": "asap/Liszt_Annees_de_pelerinage_2_1_Gondoliera_LeungM12M"
+      },
+      "eligible_counts": {
+        "same": 2,
+        "different": 1
+      }
+    },
+    {
+      "id": "ballroom/ballroom_Albums-Step_By_Step-09",
+      "donors": {
+        "same": null,
+        "different": "ballroom/ballroom_Media-106017"
+      },
+      "eligible_counts": {
+        "same": 0,
+        "different": 7
+      }
+    },
+    {
+      "id": "candombe/proyecto.1992_lobo_01",
+      "donors": {
+        "same": "guitarset/03_SS3-84-Bb_comp_mix",
+        "different": null
+      },
+      "eligible_counts": {
+        "same": 3,
+        "different": 0
+      }
+    },
+    {
+      "id": "guitarset/01_SS2-107-Ab_comp_mix",
+      "donors": {
+        "same": "asap/Haydn_Keyboard_Sonatas_39-3_Yarden07M",
+        "different": null
+      },
+      "eligible_counts": {
+        "same": 2,
+        "different": 0
+      }
+    },
+    {
+      "id": "asap/Bach_Fugue_bwv_863_TongB01M",
+      "donors": {
+        "same": "asap/Beethoven_Piano_Sonatas_17-1_no_repeat_KabuliL02M",
+        "different": null
+      },
+      "eligible_counts": {
+        "same": 1,
+        "different": 0
+      }
+    },
+    {
+      "id": "ballroom/ballroom_Media-105516",
+      "donors": {
+        "same": "ballroom/ballroom_Media-105119",
+        "different": null
+      },
+      "eligible_counts": {
+        "same": 1,
+        "different": 0
+      }
+    },
+    {
+      "id": "candombe/csic.1995_ansina1_04",
+      "donors": {
+        "same": "candombe/csic.1995_ansina2_03",
+        "different": null
+      },
+      "eligible_counts": {
+        "same": 1,
+        "different": 0
+      }
+    },
+    {
+      "id": "guitarset/03_SS3-84-Bb_comp_mix",
+      "donors": {
+        "same": "asap/Bach_Fugue_bwv_888_ZhaoK01M",
+        "different": null
+      },
+      "eligible_counts": {
+        "same": 3,
+        "different": 0
+      }
+    },
+    {
+      "id": "asap/Beethoven_Piano_Sonatas_17-1_no_repeat_KabuliL02M",
+      "donors": {
+        "same": "asap/Bach_Fugue_bwv_863_TongB01M",
+        "different": null
+      },
+      "eligible_counts": {
+        "same": 1,
+        "different": 0
+      }
+    },
+    {
+      "id": "ballroom/ballroom_Media-106017",
+      "donors": {
+        "same": "asap/Beethoven_Piano_Sonatas_21-1_no_repeat_LeeN02M",
+        "different": "ballroom/ballroom_Albums-Step_By_Step-09"
+      },
+      "eligible_counts": {
+        "same": 4,
+        "different": 3
+      }
+    },
+    {
+      "id": "candombe/csic.1995_ansina2_03",
+      "donors": {
+        "same": "candombe/csic.1995_ansina1_04",
+        "different": null
+      },
+      "eligible_counts": {
+        "same": 1,
+        "different": 0
+      }
+    },
+    {
+      "id": "asap/Bach_Prelude_bwv_867_HuNY01M",
+      "donors": {
+        "same": "asap/Beethoven_Piano_Sonatas_21-1_no_repeat_ToA02M",
+        "different": "asap/Liszt_Annees_de_pelerinage_2_1_Gondoliera_LeungM12M"
+      },
+      "eligible_counts": {
+        "same": 2,
+        "different": 1
+      }
+    }
+  ]
+}

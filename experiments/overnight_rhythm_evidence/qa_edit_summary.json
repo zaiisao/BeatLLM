@@ -1,0 +1,71 @@
+{
+  "different_full": {
+    "n": 1,
+    "same_coordinates": 0
+  },
+  "different_marginal": {
+    "n": 1,
+    "same_coordinates": 1,
+    "tb_mean_abs_shift": 3.054243239772094e-09,
+    "phi_b_mean_abs_shift": 3.0516724381420694e-09,
+    "td_mean_abs_shift": 0.28111077301327203,
+    "phi_d_mean_abs_shift": 0.11179343431195025,
+    "beat_mass_shift": 1.218744021998693e-08,
+    "downbeat_mass_shift": 0.23243141978344758,
+    "mass_error": 3.849172189873684e-07,
+    "hidden_max_change": 0.0,
+    "other_stream_max_change": 0.0
+  },
+  "same_marginal": {
+    "n": 2,
+    "same_coordinates": 2,
+    "tb_mean_abs_shift": 3.1046154045776545e-09,
+    "phi_b_mean_abs_shift": 3.1015272568140704e-09,
+    "td_mean_abs_shift": 0.010905936306695835,
+    "phi_d_mean_abs_shift": 0.0064309454716558094,
+    "beat_mass_shift": 1.2392629254495243e-08,
+    "downbeat_mass_shift": 0.01342781960658424,
+    "mass_error": 2.7316813344668844e-07,
+    "hidden_max_change": 0.0,
+    "other_stream_max_change": 0.0
+  },
+  "shuffle_subgrid": {
+    "n": 12,
+    "same_coordinates": 12,
+    "tb_mean_abs_shift": 0.01999606471066218,
+    "phi_b_mean_abs_shift": 0.08631148362856884,
+    "td_mean_abs_shift": 0.013215779959695894,
+    "phi_d_mean_abs_shift": 0.17109042655629597,
+    "beat_mass_shift": 0.16068066318721214,
+    "downbeat_mass_shift": 0.3040415509414387,
+    "mass_error": 2.319383406076033e-07,
+    "hidden_max_change": 0.0,
+    "other_stream_max_change": 0.0
+  },
+  "synthetic_different": {
+    "n": 4,
+    "same_coordinates": 4,
+    "tb_mean_abs_shift": 2.501119883181423e-09,
+    "phi_b_mean_abs_shift": 2.467391501549223e-09,
+    "td_mean_abs_shift": 0.2112465227779001,
+    "phi_d_mean_abs_shift": 0.12078734940129934,
+    "beat_mass_shift": 7.771362215344447e-09,
+    "downbeat_mass_shift": 0.17614721173808134,
+    "mass_error": 2.699367977476719e-07,
+    "hidden_max_change": 0.0,
+    "other_stream_max_change": 0.0
+  },
+  "synthetic_same": {
+    "n": 11,
+    "same_coordinates": 11,
+    "tb_mean_abs_shift": 2.957061673847215e-09,
+    "phi_b_mean_abs_shift": 2.9737832880792957e-09,
+    "td_mean_abs_shift": 0.07744472827164224,
+    "phi_d_mean_abs_shift": 0.03666170966023354,
+    "beat_mass_shift": 9.830119108698296e-09,
+    "downbeat_mass_shift": 0.04139536346438429,
+    "mass_error": 2.194451490219765e-07,
+    "hidden_max_change": 0.0,
+    "other_stream_max_change": 0.0
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "checkpoint_sha256": "9a550b325b373f8bc8ccc6cf6fd2305a5ba30b4c56f49471f55845ea18e011e4",
+  "update": 500,
+  "training": "Historical C_001 proposal: fold 1\u20137 training, fold 0 dev selection; pinned schedule SHA256 e726ffad89f2ef564380eaad22eaad4457dd86ff42b5966f76cb0fca6023db82",
+  "input": "Full-context ET features sliced into 5s; final window left-shifted to 25s for fixed 250-frame interface; original ownership retained.",
+  "limitation": "Historical selection used development. Original training schedule not locally recovered for row-level recheck. Beat-only CNN; native labels retained for downbeat timing.",
+  "declared_proposal_sha256": "1adae962db639dda099762c62511a18752936ec7304740aecc82cabfddb3a7ee",
+  "run_config_preflight": {
+    "training_rows": 1000,
+    "unique_training_recordings": 550,
+    "development_rows": 170,
+    "training_corpus_exposure": {
+      "asap": 250,
+      "ballroom": 250,
+      "candombe": 250,
+      "guitarset": 250
+    }
+  },
+  "provenance_scope": "Run configuration and C_001 proposal declare folds 1\u20137 training, fold 0 development. The original schedule was unavailable for independent row-level rechecking."
+}

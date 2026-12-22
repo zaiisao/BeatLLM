@@ -1,0 +1,26 @@
+{
+  "10": {
+    "windows": 177,
+    "tokens_equal": 177,
+    "raw_tokens_equal": 177,
+    "text_equal": 177,
+    "eos_equal": 177,
+    "owned_events_equal": 177
+  },
+  "20": {
+    "windows": 295,
+    "tokens_equal": 295,
+    "raw_tokens_equal": 295,
+    "text_equal": 295,
+    "eos_equal": 295,
+    "owned_events_equal": 295
+  },
+  "30": {
+    "windows": 472,
+    "tokens_equal": 472,
+    "raw_tokens_equal": 472,
+    "text_equal": 472,
+    "eos_equal": 472,
+    "owned_events_equal": 472
+  }
+}

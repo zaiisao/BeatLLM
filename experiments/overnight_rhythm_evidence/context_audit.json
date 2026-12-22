@@ -1,0 +1,440 @@
+[
+  {
+    "id": "30|guitarset/01_SS2-107-Ab_comp_mix",
+    "physical_spectrogram_equal": true,
+    "whole_slice_identity": true,
+    "streams": {
+      "grid": {
+        "short_count": 5,
+        "long_open_count": 5,
+        "exact_time_matches": 5,
+        "matched_value_difference": {
+          "shape": [
+            1,
+            5,
+            101
+          ],
+          "mae": 0.5981020331382751,
+          "max": 24.828664779663086,
+          "equal": false
+        },
+        "cached_vs_fresh": {
+          "shape": [
+            1,
+            30,
+            101
+          ],
+          "mae": 0.0,
+          "max": 0.0,
+          "equal": true
+        }
+      },
+      "subgrid": {
+        "short_count": 10,
+        "long_open_count": 9,
+        "exact_time_matches": 2,
+        "matched_value_difference": {
+          "shape": [
+            1,
+            2,
+            536
+          ],
+          "mae": 0.2690733075141907,
+          "max": 2.064823627471924,
+          "equal": false
+        },
+        "cached_vs_fresh": {
+          "shape": [
+            1,
+            54,
+            536
+          ],
+          "mae": 0.0,
+          "max": 0.0,
+          "equal": true
+        }
+      },
+      "transformer": {
+        "short_count": 250,
+        "long_open_count": 250,
+        "exact_time_matches": 250,
+        "matched_value_difference": {
+          "shape": [
+            1,
+            250,
+            1024
+          ],
+          "mae": 0.8539718985557556,
+          "max": 173.9474639892578,
+          "equal": false
+        },
+        "cached_vs_fresh": {
+          "shape": [
+            1,
+            1500,
+            1024
+          ],
+          "mae": 0.0,
+          "max": 0.0,
+          "equal": true
+        }
+      }
+    },
+    "token_shapes": {
+      "A": [
+        1,
+        1559,
+        4096
+      ],
+      "B": [
+        1,
+        1558,
+        4096
+      ],
+      "C": [
+        1,
+        1558,
+        4096
+      ],
+      "D": [
+        1,
+        10128,
+        4096
+      ]
+    },
+    "B_C_same_time_coordinates": true,
+    "B_C_same_auxiliary_coordinates": true,
+    "B_C_projected_difference": {
+      "shape": [
+        250,
+        4096
+      ],
+      "mae": 0.01074384804815054,
+      "max": 0.05558492988348007,
+      "equal": false
+    },
+    "A_B_frame_difference": {
+      "shape": [
+        250,
+        4096
+      ],
+      "mae": 0.04444678872823715,
+      "max": 0.6323714256286621,
+      "equal": false
+    },
+    "A_B_auxiliary_counts": [
+      15,
+      14
+    ],
+    "A_B_music_difference": null,
+    "B_C_music_difference": {
+      "shape": [
+        1,
+        1514,
+        4096
+      ],
+      "mae": 0.0018750173039734364,
+      "max": 0.05558492988348007,
+      "equal": false
+    },
+    "note": "Same 5s prompt and construction for A/B/C. D has full music context and generation scope."
+  },
+  {
+    "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Song03M",
+    "physical_spectrogram_equal": true,
+    "whole_slice_identity": true,
+    "streams": {
+      "grid": {
+        "short_count": 5,
+        "long_open_count": 5,
+        "exact_time_matches": 5,
+        "matched_value_difference": {
+          "shape": [
+            1,
+            5,
+            101
+          ],
+          "mae": 0.3329813480377197,
+          "max": 9.623525619506836,
+          "equal": false
+        },
+        "cached_vs_fresh": {
+          "shape": [
+            1,
+            30,
+            101
+          ],
+          "mae": 0.0,
+          "max": 0.0,
+          "equal": true
+        }
+      },
+      "subgrid": {
+        "short_count": 13,
+        "long_open_count": 13,
+        "exact_time_matches": 11,
+        "matched_value_difference": {
+          "shape": [
+            1,
+            11,
+            536
+          ],
+          "mae": 0.14197713136672974,
+          "max": 1.617811918258667,
+          "equal": false
+        },
+        "cached_vs_fresh": {
+          "shape": [
+            1,
+            76,
+            536
+          ],
+          "mae": 0.0,
+          "max": 0.0,
+          "equal": true
+        }
+      },
+      "transformer": {
+        "short_count": 250,
+        "long_open_count": 250,
+        "exact_time_matches": 250,
+        "matched_value_difference": {
+          "shape": [
+            1,
+            250,
+            1024
+          ],
+          "mae": 1.230544924736023,
+          "max": 151.56192016601562,
+          "equal": false
+        },
+        "cached_vs_fresh": {
+          "shape": [
+            1,
+            1500,
+            1024
+          ],
+          "mae": 0.0,
+          "max": 0.0,
+          "equal": true
+        }
+      }
+    },
+    "token_shapes": {
+      "A": [
+        1,
+        1562,
+        4096
+      ],
+      "B": [
+        1,
+        1562,
+        4096
+      ],
+      "C": [
+        1,
+        1562,
+        4096
+      ],
+      "D": [
+        1,
+        10150,
+        4096
+      ]
+    },
+    "B_C_same_time_coordinates": true,
+    "B_C_same_auxiliary_coordinates": true,
+    "B_C_projected_difference": {
+      "shape": [
+        250,
+        4096
+      ],
+      "mae": 0.017896128818392754,
+      "max": 0.09637229889631271,
+      "equal": false
+    },
+    "A_B_frame_difference": {
+      "shape": [
+        250,
+        4096
+      ],
+      "mae": 0.04639912024140358,
+      "max": 0.5792984962463379,
+      "equal": false
+    },
+    "A_B_auxiliary_counts": [
+      18,
+      18
+    ],
+    "A_B_music_difference": {
+      "shape": [
+        1,
+        1518,
+        4096
+      ],
+      "mae": 0.012172669172286987,
+      "max": 3.0856056213378906,
+      "equal": false
+    },
+    "B_C_music_difference": {
+      "shape": [
+        1,
+        1518,
+        4096
+      ],
+      "mae": 0.003146558301523328,
+      "max": 0.09637229889631271,
+      "equal": false
+    },
+    "note": "Same 5s prompt and construction for A/B/C. D has full music context and generation scope."
+  },
+  {
+    "id": "30|asap/Bach_Prelude_bwv_880_WangA04M",
+    "physical_spectrogram_equal": true,
+    "whole_slice_identity": true,
+    "streams": {
+      "grid": {
+        "short_count": 5,
+        "long_open_count": 5,
+        "exact_time_matches": 5,
+        "matched_value_difference": {
+          "shape": [
+            1,
+            5,
+            101
+          ],
+          "mae": 0.5215968489646912,
+          "max": 26.03229522705078,
+          "equal": false
+        },
+        "cached_vs_fresh": {
+          "shape": [
+            1,
+            30,
+            101
+          ],
+          "mae": 0.0,
+          "max": 0.0,
+          "equal": true
+        }
+      },
+      "subgrid": {
+        "short_count": 13,
+        "long_open_count": 13,
+        "exact_time_matches": 7,
+        "matched_value_difference": {
+          "shape": [
+            1,
+            7,
+            536
+          ],
+          "mae": 0.29280251264572144,
+          "max": 2.350111961364746,
+          "equal": false
+        },
+        "cached_vs_fresh": {
+          "shape": [
+            1,
+            78,
+            536
+          ],
+          "mae": 0.0,
+          "max": 0.0,
+          "equal": true
+        }
+      },
+      "transformer": {
+        "short_count": 250,
+        "long_open_count": 250,
+        "exact_time_matches": 250,
+        "matched_value_difference": {
+          "shape": [
+            1,
+            250,
+            1024
+          ],
+          "mae": 0.7589247822761536,
+          "max": 113.3135986328125,
+          "equal": false
+        },
+        "cached_vs_fresh": {
+          "shape": [
+            1,
+            1500,
+            1024
+          ],
+          "mae": 0.0,
+          "max": 0.0,
+          "equal": true
+        }
+      }
+    },
+    "token_shapes": {
+      "A": [
+        1,
+        1562,
+        4096
+      ],
+      "B": [
+        1,
+        1562,
+        4096
+      ],
+      "C": [
+        1,
+        1562,
+        4096
+      ],
+      "D": [
+        1,
+        10152,
+        4096
+      ]
+    },
+    "B_C_same_time_coordinates": true,
+    "B_C_same_auxiliary_coordinates": true,
+    "B_C_projected_difference": {
+      "shape": [
+        250,
+        4096
+      ],
+      "mae": 0.010906855575740337,
+      "max": 0.05323246121406555,
+      "equal": false
+    },
+    "A_B_frame_difference": {
+      "shape": [
+        250,
+        4096
+      ],
+      "mae": 0.03424778953194618,
+      "max": 0.7467347383499146,
+      "equal": false
+    },
+    "A_B_auxiliary_counts": [
+      18,
+      18
+    ],
+    "A_B_music_difference": {
+      "shape": [
+        1,
+        1518,
+        4096
+      ],
+      "mae": 0.013540767133235931,
+      "max": 3.2951152324676514,
+      "equal": false
+    },
+    "B_C_music_difference": {
+      "shape": [
+        1,
+        1518,
+        4096
+      ],
+      "mae": 0.0019300845451653004,
+      "max": 0.053545862436294556,
+      "equal": false
+    },
+    "note": "Same 5s prompt and construction for A/B/C. D has full music context and generation scope."
+  }
+]

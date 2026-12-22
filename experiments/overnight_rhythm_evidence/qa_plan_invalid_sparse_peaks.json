@@ -1,0 +1,259 @@
+{
+  "rule": "First 12 frozen dev probe rows; feature-only subgrid beat peaks, >=0.50 F70 and <=10 BPM difference; rank by F70 then BPM then ID. Same/different predicted meter, no human targets used.",
+  "prompts": {
+    "tempo": "What is the overall tempo in BPM? Give one decimal place or INSUFFICIENT.",
+    "bars": "For each complete bar fully inside this excerpt, list its number of annotated beats in chronological order. A complete bar lies between consecutive downbeats in the excerpt. Return only the counts, or NONE if there are no complete bars."
+  },
+  "conditions": [
+    "actual",
+    "different_full",
+    "different_marginal",
+    "same_marginal",
+    "shuffle_subgrid",
+    "zero_music"
+  ],
+  "manifest_sha256": "1e5f21e7fdba9efb99f5c252a01b373c05be9bc0beae5f816c4a453a7a1d0edf",
+  "recipients": [
+    {
+      "id": "asap/Beethoven_Piano_Sonatas_21-1_no_repeat_ToA02M",
+      "donors": {
+        "same": null,
+        "different": null
+      },
+      "eligible_counts": {
+        "same": 0,
+        "different": 0
+      },
+      "rejected": 23,
+      "descriptor": {
+        "times": [
+          2.7799999713897705,
+          7.919999599456787
+        ],
+        "bpm": null,
+        "meter": 4
+      }
+    },
+    {
+      "id": "ballroom/ballroom_Albums-Step_By_Step-09",
+      "donors": {
+        "same": null,
+        "different": null
+      },
+      "eligible_counts": {
+        "same": 0,
+        "different": 0
+      },
+      "rejected": 23,
+      "descriptor": {
+        "times": [
+          1.7799999713897705,
+          5.759999752044678
+        ],
+        "bpm": null,
+        "meter": 3
+      }
+    },
+    {
+      "id": "candombe/proyecto.1992_lobo_01",
+      "donors": {
+        "same": null,
+        "different": null
+      },
+      "eligible_counts": {
+        "same": 0,
+        "different": 0
+      },
+      "rejected": 23,
+      "descriptor": {
+        "times": [
+          2.859999895095825,
+          7.619999885559082
+        ],
+        "bpm": null,
+        "meter": 4
+      }
+    },
+    {
+      "id": "guitarset/01_SS2-107-Ab_comp_mix",
+      "donors": {
+        "same": null,
+        "different": null
+      },
+      "eligible_counts": {
+        "same": 0,
+        "different": 0
+      },
+      "rejected": 23,
+      "descriptor": {
+        "times": [
+          0.8999999761581421,
+          9.019999504089355
+        ],
+        "bpm": null,
+        "meter": 4
+      }
+    },
+    {
+      "id": "asap/Bach_Fugue_bwv_863_TongB01M",
+      "donors": {
+        "same": null,
+        "different": null
+      },
+      "eligible_counts": {
+        "same": 0,
+        "different": 0
+      },
+      "rejected": 23,
+      "descriptor": {
+        "times": [
+          2.5399999618530273,
+          8.359999656677246
+        ],
+        "bpm": null,
+        "meter": 4
+      }
+    },
+    {
+      "id": "ballroom/ballroom_Media-105516",
+      "donors": {
+        "same": null,
+        "different": null
+      },
+      "eligible_counts": {
+        "same": 0,
+        "different": 0
+      },
+      "rejected": 23,
+      "descriptor": {
+        "times": [
+          0.47999998927116394,
+          4.079999923706055,
+          7.679999828338623
+        ],
+        "bpm": 16.666667039195705,
+        "meter": 4
+      }
+    },
+    {
+      "id": "candombe/csic.1995_ansina1_04",
+      "donors": {
+        "same": null,
+        "different": null
+      },
+      "eligible_counts": {
+        "same": 0,
+        "different": 0
+      },
+      "rejected": 23,
+      "descriptor": {
+        "times": [
+          0.8799999952316284,
+          6.179999828338623
+        ],
+        "bpm": null,
+        "meter": 4
+      }
+    },
+    {
+      "id": "guitarset/03_SS3-84-Bb_comp_mix",
+      "donors": {
+        "same": null,
+        "different": null
+      },
+      "eligible_counts": {
+        "same": 0,
+        "different": 0
+      },
+      "rejected": 23,
+      "descriptor": {
+        "times": [
+          0.4399999976158142,
+          5.0,
+          8.960000038146973
+        ],
+        "bpm": 14.084506975251012,
+        "meter": 4
+      }
+    },
+    {
+      "id": "asap/Beethoven_Piano_Sonatas_17-1_no_repeat_KabuliL02M",
+      "donors": {
+        "same": null,
+        "different": null
+      },
+      "eligible_counts": {
+        "same": 0,
+        "different": 0
+      },
+      "rejected": 23,
+      "descriptor": {
+        "times": [
+          6.359999656677246
+        ],
+        "bpm": null,
+        "meter": 4
+      }
+    },
+    {
+      "id": "ballroom/ballroom_Media-106017",
+      "donors": {
+        "same": null,
+        "different": null
+      },
+      "eligible_counts": {
+        "same": 0,
+        "different": 0
+      },
+      "rejected": 23,
+      "descriptor": {
+        "times": [
+          3.6999998092651367,
+          7.87999963760376
+        ],
+        "bpm": null,
+        "meter": 4
+      }
+    },
+    {
+      "id": "candombe/csic.1995_ansina2_03",
+      "donors": {
+        "same": null,
+        "different": null
+      },
+      "eligible_counts": {
+        "same": 0,
+        "different": 0
+      },
+      "rejected": 23,
+      "descriptor": {
+        "times": [
+          1.71999990940094,
+          6.980000019073486
+        ],
+        "bpm": null,
+        "meter": 4
+      }
+    },
+    {
+      "id": "asap/Bach_Prelude_bwv_867_HuNY01M",
+      "donors": {
+        "same": null,
+        "different": null
+      },
+      "eligible_counts": {
+        "same": 0,
+        "different": 0
+      },
+      "rejected": 23,
+      "descriptor": {
+        "times": [
+          3.5199999809265137,
+          8.539999961853027
+        ],
+        "bpm": null,
+        "meter": 4
+      }
+    }
+  ]
+}

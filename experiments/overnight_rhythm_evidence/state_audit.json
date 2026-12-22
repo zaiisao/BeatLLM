@@ -1,0 +1,18 @@
+{
+  "states": 280,
+  "beat_states": 10,
+  "bar_states": 28,
+  "deterministic_next_indices_verified": 280,
+  "beat_states_marked": 112,
+  "downbeat_states_marked": 28,
+  "transition_rows_normalized": true,
+  "viterbi_transition_probability": 0.3,
+  "one_hot_masks_verified": true,
+  "upstream_source_sha256": {
+    "explore_this/model/grid_space_embedding.py": "ece4fccd12754a3e758dab26fa13096f20d773455f525197c50ee9b2cb40a63c",
+    "explore_this/model/subgrid.py": "8ecae46a50a0b628163dc84200acee9e6d390b7bd5b180fc3744377737569f4f",
+    "explore_this/model/grid.py": "575a50a681f53b8d80937d9c24393bf315894f5034d7b8b65b725278fa661bf0",
+    "explore_this/model/beat_tracker.py": "8dd20834d3bc483f6e24b4a1ceb8517d2ed8b708d51e7e0b8a2380aecac3f3db"
+  },
+  "note": "Deterministic successor advances beat phase, advances bar phase on beat wrap. Viterbi adds uniform transition mass. Native masks restrict emissions to grid candidates."
+}

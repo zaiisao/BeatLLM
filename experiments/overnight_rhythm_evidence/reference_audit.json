@@ -1,0 +1,13 @@
+{
+  "rows": 236,
+  "annotation_hashes_verified": true,
+  "exact_reference_reconstruction": true,
+  "manifest_sha256": "bc1601a4ea1c7da25db08e778843cc41cb98aa5595259775a530931a8dd106cf",
+  "references_sha256": "87d7d5529678db2b6489921daf0487bd553a1a91da0caba2cf4da614ce1df470",
+  "corpora": {
+    "asap": 200,
+    "ballroom": 16,
+    "candombe": 12,
+    "guitarset": 8
+  }
+}

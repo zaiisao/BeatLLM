@@ -1,0 +1,488 @@
+{
+  "rule": "24 per split, corpus round-robin then SHA256 rank, 10s only, unique recording; no outcome selection",
+  "train_manifest_sha256": "5cbfa4f2dc44b9359c6ef9adfe5ada971899fd04ba9f6206d238f92efbb17870",
+  "train": [
+    {
+      "id": "asap/Liszt_Ballade_2_GarritsonL04M",
+      "corpus": "asap",
+      "start_frame": 29047,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/extended_duration_training/features/04c182c6f15e9b662a4fa195774048d00ef831ec2df36a00fe975fa92cd708aa.npz",
+      "feature_sha256": "6dde4e6ad6790bfae0e1fb4cc9d7b5a8738320e3fea6f48b979b50d03cda1961",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Liszt_Ballade_2_GarritsonL04M.beats",
+      "annotation_sha256": "6767cb6d7a073a5144dcf35d83db8d56c49a43b89bcee733ca1f218a5824a8ec"
+    },
+    {
+      "id": "ballroom/ballroom_Albums-Step_By_Step-03",
+      "corpus": "ballroom",
+      "start_frame": 0,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/extended_duration_training/features/7d8f0ac9b1ee4439b782361a811ebfce5787ca11bf6af0155dcb4c10cceef4ac.npz",
+      "feature_sha256": "defdba9c28844dc548e96e68b06186bd82052333671a2c00f353da733aa0cee0",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Albums-Step_By_Step-03.beats",
+      "annotation_sha256": "3a9cdb0a53f70ebafc6e71a91df073657dacbfed4729fce4e64a785b381a45a7"
+    },
+    {
+      "id": "candombe/csic.1995_ansina2_01",
+      "corpus": "candombe",
+      "start_frame": 6545,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/extended_duration_training/features/ef3284ddad8025d1adb38726c846358326d0dd06f41faa79ecb4b8bed76ab4d3.npz",
+      "feature_sha256": "5cba04a6689c9446b8f59f7ef53a2f0d871c95ed3f5ee1b171cd18a9b0760d65",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/candombe/annotations/beats/csic.1995_ansina2_01.beats",
+      "annotation_sha256": "787b25ff349b139d7a5c8adb74e5da30d7beb24c1a3f6496d569bc70da1a0962"
+    },
+    {
+      "id": "guitarset/03_SS1-68-E_comp_mix",
+      "corpus": "guitarset",
+      "start_frame": 336,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/extended_duration_training/features/94af6c7e9a648907dc30ca8288bce4f88a75cb9c556ba6de4145e428403dca94.npz",
+      "feature_sha256": "62a70b1bbd0febed0a075ede944060e803b491ea4124d2ce4b48ac411e51d9d8",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/03_SS1-68-E_comp_mix.beats",
+      "annotation_sha256": "114df82918f13ec366e0c87aba00466de7ef5fa6216c65ab49af0ba1a6d37ed4"
+    },
+    {
+      "id": "asap/Bach_Fugue_bwv_891_Duepree06M",
+      "corpus": "asap",
+      "start_frame": 4085,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/extended_duration_training/features/de65cff35172278db0f0eb95eb99c918069a2d7c7a8a7e583cca94c2ef76bd86.npz",
+      "feature_sha256": "211add2a8e91029c8853d2f7e5c1945f21e90679006cc0ba7fc952c3f9a12738",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Bach_Fugue_bwv_891_Duepree06M.beats",
+      "annotation_sha256": "9fe72f72023f84d9db686aec4545f1661d4909be328950d867c8b90554850730"
+    },
+    {
+      "id": "ballroom/ballroom_Media-103615",
+      "corpus": "ballroom",
+      "start_frame": 2,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/extended_duration_training/features/69c0005ee4b158baa4aab4cab0faa9b12a3b87eac7fd863c19b09e409d14dcbf.npz",
+      "feature_sha256": "a0b87a83878c3eddc2dbdfce5214054663fbc6d253dd7a69b1d3101270657240",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Media-103615.beats",
+      "annotation_sha256": "08998d1619b6ca76d41255eeda88d9e5b13d53aeb87f1c2692a3965a2ff8946e"
+    },
+    {
+      "id": "candombe/zavala.muniz.2014_55",
+      "corpus": "candombe",
+      "start_frame": 5219,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/extended_duration_training/features/5717d034b059ce0389daf36d4b6cd877654563b65bdf3d7b54f6d78ed4830ab2.npz",
+      "feature_sha256": "27062ab15f719a1f1108d68e312e84f77f74fa71f1a2f74e02d78753476463c8",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/candombe/annotations/beats/zavala.muniz.2014_55.beats",
+      "annotation_sha256": "2edfd903aad85606cb506055d6366954c93133db7ae8e60a9744f5f0802dbc95"
+    },
+    {
+      "id": "guitarset/05_Funk3-98-A_comp_mix",
+      "corpus": "guitarset",
+      "start_frame": 315,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/extended_duration_training/features/ec43d288bffb99d1650989023e03eaa3554b7e8909c41160da08c2bad669a6b8.npz",
+      "feature_sha256": "59f68a2b8fba8a87b449b42e6cf5f73296f23ec51d96e5b1ac3e8dac921be2c6",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/05_Funk3-98-A_comp_mix.beats",
+      "annotation_sha256": "f5b387fb6224abef63c9456cf24c14a0afe241321c0ecb8236abda8715673f1f"
+    },
+    {
+      "id": "asap/Schubert_Piano_Sonatas_894-2_no_repeat_CHEN11M",
+      "corpus": "asap",
+      "start_frame": 18238,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/extended_duration_training/features/2d0e008269fd3bd9d544ae22790aad72bf0d9960fb869968aa565a71797a2a43.npz",
+      "feature_sha256": "be0726df782bb1927aef5964cab299f9bf6e77085cec5121ba62dcf33cf3548e",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Schubert_Piano_Sonatas_894-2_no_repeat_CHEN11M.beats",
+      "annotation_sha256": "ac25b5c3495f8354ba89f6202b6e5c595b83f2e9c830279a841a13616a15e91f"
+    },
+    {
+      "id": "ballroom/ballroom_Albums-Secret_Garden-06",
+      "corpus": "ballroom",
+      "start_frame": 0,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/extended_duration_training/features/947edb252cb890125618b8813d7b86d67656d305cf38f861c1a31246abc877d6.npz",
+      "feature_sha256": "d8e6c533ee9e96b87e52519e3245123b83e2417b1bc567de30bcf4504a7bc2ba",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Albums-Secret_Garden-06.beats",
+      "annotation_sha256": "2a6718a51e7a171ba100cf7f2b349fd81177fb3ab306d04af20770bf7b5c8c13"
+    },
+    {
+      "id": "candombe/zavala.muniz.2014_50",
+      "corpus": "candombe",
+      "start_frame": 918,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/extended_duration_training/features/2eb532b79c3d23b30509c79a7eb7bcc8b21b1c2a041f7a13a9fcc52394eb172a.npz",
+      "feature_sha256": "4533bbf7a28c34e365f6291fd31c6e9a3b1bc65dd9c7606f30e27cdbdd1328a9",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/candombe/annotations/beats/zavala.muniz.2014_50.beats",
+      "annotation_sha256": "f241cb82a74e5be7104dec46f764721825bfac756eb13f319a496df52115b7b8"
+    },
+    {
+      "id": "guitarset/00_SS3-98-C_comp_mix",
+      "corpus": "guitarset",
+      "start_frame": 0,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/extended_duration_training/features/dffecbfb38b45e3efe1afb2aa63ccd1562de6593014a8cf064946d6140cbe200.npz",
+      "feature_sha256": "4b1fe9bd82b543a81a3c5ecc990c4306ade9fcdc7748fed338314363e01ee3cd",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/00_SS3-98-C_comp_mix.beats",
+      "annotation_sha256": "f5b387fb6224abef63c9456cf24c14a0afe241321c0ecb8236abda8715673f1f"
+    },
+    {
+      "id": "asap/Bach_Fugue_bwv_854_LuA01M",
+      "corpus": "asap",
+      "start_frame": 1300,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/extended_duration_training/features/83919501d959dc1c79355b126ecff1c348aba23124d0b4ff054b741e853b6050.npz",
+      "feature_sha256": "aaea3746e1b0dad531d4f8269e34fdbeed7f015223360f708ff3319ff7a8cf27",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Bach_Fugue_bwv_854_LuA01M.beats",
+      "annotation_sha256": "5b5c3d1ba147e1c3f7dc421eaf4de7b9867c3b36bfe864a8764d2d33d29ce570"
+    },
+    {
+      "id": "ballroom/ballroom_Media-105408",
+      "corpus": "ballroom",
+      "start_frame": 19,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/extended_duration_training/features/411fa758568b59d1a19313afcec619878c671498b80e31963dec0f2ca7972206.npz",
+      "feature_sha256": "529299d330108ebd5fa44b7e5ec352234b5f4963994de02c986fcbdf91dc92f3",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Media-105408.beats",
+      "annotation_sha256": "985a77c9e1b769ad5256db38ae07afa2a14a513ce3058404a9dba4bee05308b8"
+    },
+    {
+      "id": "candombe/proyecto.1992_pelado_01",
+      "corpus": "candombe",
+      "start_frame": 3768,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/extended_duration_training/features/91d389ed0e9704877d82436aacb3fc346a3d6ffc3b8379a8ff9ccdb556350ac5.npz",
+      "feature_sha256": "660c92e99d42532126abbe73b7675b1c2d6df25ce643ffedd8aba0bd3ff9e560",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/candombe/annotations/beats/proyecto.1992_pelado_01.beats",
+      "annotation_sha256": "3efbd8fec3a88437d385e4f0320e7e17649caf0cfb15e205a3eb7323991899b7"
+    },
+    {
+      "id": "guitarset/01_Funk2-108-Eb_comp_mix",
+      "corpus": "guitarset",
+      "start_frame": 98,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/extended_duration_training/features/b6b4a2e9ac68d186085de1a58b3e1c33b31b2c3248326cf95dc8e4be6a936930.npz",
+      "feature_sha256": "bfb30f2340b1db5f0caccb59512718981cb6bef1b55da3326369b74c8c57c40a",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/01_Funk2-108-Eb_comp_mix.beats",
+      "annotation_sha256": "c6714b6b45996c622b9f5874882b11c4b85107e3df9be5ba22f4138c42cbd735"
+    },
+    {
+      "id": "asap/Liszt_Gran_Etudes_de_Paganini_2_La_campanella_LiuC05M",
+      "corpus": "asap",
+      "start_frame": 3958,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/extended_duration_training/features/f104546899d1e4d622fe7e36e65e095aecdee9dbbed3dc154f21be13ed29f6e6.npz",
+      "feature_sha256": "fdc8e9dbf6362b08307cd04250f73aabfbf9c9535a11fbb0fefb30d4648c01a5",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Liszt_Gran_Etudes_de_Paganini_2_La_campanella_LiuC05M.beats",
+      "annotation_sha256": "ed907988e7c1370e24c36301e953c09a57cee3ae4c29d2993473a5ffce7bbac8"
+    },
+    {
+      "id": "ballroom/ballroom_Media-104717",
+      "corpus": "ballroom",
+      "start_frame": 0,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/extended_duration_training/features/a85db1fb47fce6be9478e3357923a42920c706b4aabed64ed5fa3a93c2ffc1c9.npz",
+      "feature_sha256": "19e24b9f4e8ff7aa7e1dabe476c4e49d7797770da99549171b0c94f8316793b6",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Media-104717.beats",
+      "annotation_sha256": "c8b152caf2bfeeebc80a9a9677b2abce09348ba831021181d1540b595ff04338"
+    },
+    {
+      "id": "candombe/zavala.muniz.2014_53",
+      "corpus": "candombe",
+      "start_frame": 4768,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/extended_duration_training/features/18f889b0fb572e678f9f4f534d79933bf21a894189a55e8789f91b1a6caabad1.npz",
+      "feature_sha256": "a90b176e2411becfd20ef050dc676a1059a0b359648bfe28a4106a285d154ffa",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/candombe/annotations/beats/zavala.muniz.2014_53.beats",
+      "annotation_sha256": "d0b44b9a22e7ea1fd4163bbb1207424f05b6fb5cb34771fc4b25746a0e9f63bd"
+    },
+    {
+      "id": "guitarset/02_Jazz2-110-Bb_comp_mix",
+      "corpus": "guitarset",
+      "start_frame": 127,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/extended_duration_training/features/3d3c5c3f4e6584dc1bc252aea39082463058477b8a3212277119ccd0a42e6c9e.npz",
+      "feature_sha256": "cfedfb364bc3b52d58ae7bc771d36e70bdb82f37daa82e022a502b08c84d0c3d",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/02_Jazz2-110-Bb_comp_mix.beats",
+      "annotation_sha256": "9fa08c06cfe677bf0c4146ca2bdf37ea451f40a1580c1f7d97cefdc859e97839"
+    },
+    {
+      "id": "asap/Chopin_Etudes_op_25_11_Sham02M",
+      "corpus": "asap",
+      "start_frame": 174,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/extended_duration_training/features/b7573326b519c419ba030a6d8f0828bdc568155cb2be4a9ac84140cc63390546.npz",
+      "feature_sha256": "790abcd1786cf6a8ec20f083d6a46ba66b8a49f31ded0ea5446246db842feaed",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Chopin_Etudes_op_25_11_Sham02M.beats",
+      "annotation_sha256": "1cae89e4d9ee9edcfc7fd756b367e380a4fca343ddaccd1a1c9c64083a7a0ee3"
+    },
+    {
+      "id": "ballroom/ballroom_Albums-Macumba-14",
+      "corpus": "ballroom",
+      "start_frame": 0,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/extended_duration_training/features/3dd57a5b1aa0b864ae3cfe4f66a49712bd1107a11265072757deb1bccb3ab713.npz",
+      "feature_sha256": "7f036ee72c2d4bbf1165362da8b8e64a6c8bf0dccaddcdb9f3d9aef06369a677",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Albums-Macumba-14.beats",
+      "annotation_sha256": "f125aee40a1b3b121a54eca6c8cfb0247477d36da1ce2f7f8de58f932d9e4d9e"
+    },
+    {
+      "id": "candombe/csic.1995_ansina1_03",
+      "corpus": "candombe",
+      "start_frame": 9983,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/extended_duration_training/features/d30589b62dce3dccb87760eef494deb1a7e688e902f17f71c13610045e65999c.npz",
+      "feature_sha256": "b765afd8b215e246a54b2a1f95bba80a3f360a6bd274c99202e90259d2e18568",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/candombe/annotations/beats/csic.1995_ansina1_03.beats",
+      "annotation_sha256": "83e0dd8075ff05702ddf49696e59329b727ea7c24e01aa4968284dfe484f3a49"
+    },
+    {
+      "id": "guitarset/02_SS3-98-C_comp_mix",
+      "corpus": "guitarset",
+      "start_frame": 301,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/extended_duration_training/features/792decb8b6530ea76a4f4f8a83029e606db39e3642396588bb41479418d85498.npz",
+      "feature_sha256": "73622b4489a35cd9c2e0d00907f9d74b30f39e493ecea32b30008d12e6f7bb11",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/02_SS3-98-C_comp_mix.beats",
+      "annotation_sha256": "f5b387fb6224abef63c9456cf24c14a0afe241321c0ecb8236abda8715673f1f"
+    }
+  ],
+  "dev": [
+    {
+      "id": "asap/Beethoven_Piano_Sonatas_21-1_no_repeat_ToA02M",
+      "corpus": "asap",
+      "start_frame": 18862,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/artifacts/long_context_official/features/10s/11269cd8a263ed304230df66ccb2d00a45f1ed75d04669e201c1e99a7064ab18.npz",
+      "feature_sha256": "37bd5b043c3fef16c857ab8676a4b22d0bf8503c54127fc211218ce3b162df7c",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Beethoven_Piano_Sonatas_21-1_no_repeat_ToA02M.beats",
+      "annotation_sha256": "9c2086142162f48e164c36affc2e509258c8c54c1a726c6d6ff55bc7d90e723c"
+    },
+    {
+      "id": "ballroom/ballroom_Albums-Step_By_Step-09",
+      "corpus": "ballroom",
+      "start_frame": 82,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/artifacts/long_context_official/features/10s/7994c691d0a992b2e06a2bbab7c9056e44f1378af5859d9de9388934e6ba8000.npz",
+      "feature_sha256": "139b0afbf1ea1def3265caf0d2fc6e85c2fbdcb623435dd5a8960839ecf3b3c4",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Albums-Step_By_Step-09.beats",
+      "annotation_sha256": "66a49e5827844dfb4690b61cbed1c02c108a28575598602aff4ff8160d19fed5"
+    },
+    {
+      "id": "candombe/proyecto.1992_lobo_01",
+      "corpus": "candombe",
+      "start_frame": 781,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/artifacts/long_context_official/features/10s/a08005d4b8e64c50e95b815745beb6aae1edb38026b2edd08021a9fa67d246af.npz",
+      "feature_sha256": "8d72e86942b7753c2ce4ebf5f7c98a86a274fc666d41041ab3c7382e22be8878",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/candombe/annotations/beats/proyecto.1992_lobo_01.beats",
+      "annotation_sha256": "f486dfd3a97a22d5588e0229c57eeb51a67d871360e2e9b4513d6923dfadbb31"
+    },
+    {
+      "id": "guitarset/01_SS2-107-Ab_comp_mix",
+      "corpus": "guitarset",
+      "start_frame": 291,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/artifacts/long_context_official/features/10s/1897174a9e568ac2d903cfdc98933790769f9b22b46b90aaaa74d0c456b672de.npz",
+      "feature_sha256": "7a9da84b9fd014d5d7dcc594b79e976ac5d6960b32dbbe8df710a30c7aaec1b6",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/01_SS2-107-Ab_comp_mix.beats",
+      "annotation_sha256": "30d6e81028385e1a679f23fd31a293b5060ec6230701a7610e8f575e97f51d58"
+    },
+    {
+      "id": "asap/Bach_Fugue_bwv_863_TongB01M",
+      "corpus": "asap",
+      "start_frame": 191,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/artifacts/long_context_official/features/10s/c645c526faa67ae1ed9595e879884c60a72bf8526b276f97f276da12b27d19a3.npz",
+      "feature_sha256": "0377e7271ad569df5bf4b9f701b00cee154cc21267d9f74bbbba281813f8131b",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Bach_Fugue_bwv_863_TongB01M.beats",
+      "annotation_sha256": "e905a4c34fd941f67894ab69a0abb9670c279efb3fa37747ef6f9b985b124c63"
+    },
+    {
+      "id": "ballroom/ballroom_Media-105516",
+      "corpus": "ballroom",
+      "start_frame": 36,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/artifacts/long_context_official/features/10s/421f779ac2f0a6c66e0269720cb392fb97b8089afde53624873bbfd8039b6b7c.npz",
+      "feature_sha256": "d748ab5b35769da56e8bf7e69fe945edd1758a0a4d191990358bf5d377e46fe9",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Media-105516.beats",
+      "annotation_sha256": "a21a7788265d80bfeefecbb7e9432332330d0ffe3905fb6e596a9619e14cf7ab"
+    },
+    {
+      "id": "candombe/csic.1995_ansina1_04",
+      "corpus": "candombe",
+      "start_frame": 588,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/artifacts/long_context_official/features/10s/35fa74c5c44e3df06545e5ace8111e1f088c8f27cf2e958513c967b29b83af4f.npz",
+      "feature_sha256": "30ecf519db59225552da619ff9b44beeb07ca315460a121bae1c7994f2381c13",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/candombe/annotations/beats/csic.1995_ansina1_04.beats",
+      "annotation_sha256": "3ce9e13ccd061ad6ceb9ed94f1b1bc3730de517ba2814ea465cb3bcc1e27683a"
+    },
+    {
+      "id": "guitarset/03_SS3-84-Bb_comp_mix",
+      "corpus": "guitarset",
+      "start_frame": 695,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/artifacts/long_context_official/features/10s/5d7d5e014647c307a25e53ce7749d28b34e51ce0095a50ed6df16ad5725566d9.npz",
+      "feature_sha256": "77538a6e83c65786072e94765873cc6c8fa1863a38763e84134691e35ed089af",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/guitarset/annotations/beats/03_SS3-84-Bb_comp_mix.beats",
+      "annotation_sha256": "764643d931dca4196bbb1697455d13311acebbca617321b3dd9ca01ae37f4b0e"
+    },
+    {
+      "id": "asap/Beethoven_Piano_Sonatas_17-1_no_repeat_KabuliL02M",
+      "corpus": "asap",
+      "start_frame": 10700,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/artifacts/long_context_official/features/10s/7a1ccfd2bf0c0d595758adf0f11a36023b54b35a12a577f705d7e017a6524a2b.npz",
+      "feature_sha256": "18322a76edcbbabd4cec94085e334967b5f38912652cff1dc3233e1c7160e7f0",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Beethoven_Piano_Sonatas_17-1_no_repeat_KabuliL02M.beats",
+      "annotation_sha256": "415d0578294959b6fdb00274ce660a87f0bf041cdde85ac2225eb00e2aecf62e"
+    },
+    {
+      "id": "ballroom/ballroom_Media-106017",
+      "corpus": "ballroom",
+      "start_frame": 73,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/artifacts/long_context_official/features/10s/aed3a3f54bffd3153825c5a15100a2d6aaa96f3fe0d6ef05e2cfbf3b53794680.npz",
+      "feature_sha256": "d0c30cf0c373c041af7fd334319b3cd08c3f22ca39bb4ef021a30b42e2d0dec9",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Media-106017.beats",
+      "annotation_sha256": "726a4eacaa8e71407b7f41fd551d90278259b8c037c8f99a0115f25d936ed93d"
+    },
+    {
+      "id": "candombe/csic.1995_ansina2_03",
+      "corpus": "candombe",
+      "start_frame": 3220,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/artifacts/long_context_official/features/10s/0286096dd901f9cddc3369858e9f27384b96d4791075cf07e7330e09f65c5e5b.npz",
+      "feature_sha256": "9717bebc483bcc8c4dc447fd0029329ac9bf81d6c8f197b9f9ef94b581564256",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/candombe/annotations/beats/csic.1995_ansina2_03.beats",
+      "annotation_sha256": "2106f1affe336e9c436f95069887c016ef9cf7f3df045fcb928a95f8e1dfd60a"
+    },
+    {
+      "id": "asap/Bach_Prelude_bwv_867_HuNY01M",
+      "corpus": "asap",
+      "start_frame": 1437,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/artifacts/long_context_official/features/10s/4e61895d783049cec2dec5b6e68b0c400a939d1b2430dfa88023d89859f28a6b.npz",
+      "feature_sha256": "f03630fc262dcb15bad9fca9058eb08ea4e8a8e85fdc1075dc760b58ec899ce1",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Bach_Prelude_bwv_867_HuNY01M.beats",
+      "annotation_sha256": "bd97ee2204a5a804d134adf6992dd88eb8d204924f3f9b6466bde70dd0a4417e"
+    },
+    {
+      "id": "ballroom/ballroom_Media-105119",
+      "corpus": "ballroom",
+      "start_frame": 22,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/artifacts/long_context_official/features/10s/d8e993fd0bc46778d974f2d8aa71d150006441f3af4eb408e38cefc652bfd3c1.npz",
+      "feature_sha256": "56c55b1b1b95bd46238299f321891052844344ec321fa9891be808e17bbaa70f",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/ballroom/annotations/beats/ballroom_Media-105119.beats",
+      "annotation_sha256": "3909ecffc3134d66689bad13bff4269068a017b415fff10c848f7aea484398b9"
+    },
+    {
+      "id": "asap/Bach_Prelude_bwv_891_BLINOV04M",
+      "corpus": "asap",
+      "start_frame": 4554,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/artifacts/long_context_official/features/10s/c228663bb2f4932932ffe7a8f21ef5f96d5bc24cccbbedd5cc1ab53d9e3a2ff5.npz",
+      "feature_sha256": "aeb5d7780e3499e90cdb28c5921ff58d26cd5280005197a07ca24cf04552e9e7",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Bach_Prelude_bwv_891_BLINOV04M.beats",
+      "annotation_sha256": "0be9e7288a2f40267f1f23a7592f20c0911524df10ce691e5411797cea58acd9"
+    },
+    {
+      "id": "asap/Chopin_Etudes_op_10_1_SunY03M",
+      "corpus": "asap",
+      "start_frame": 2650,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/artifacts/long_context_official/features/10s/f2ce5c5925be6b6d58b239f39f06adb95ad153bc6a53677b3ddb207abe1d7cf7.npz",
+      "feature_sha256": "d1f39e35f1df90870e70fa54ba7ed5354ba3c54e73ffdee0544318967cf18824",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Chopin_Etudes_op_10_1_SunY03M.beats",
+      "annotation_sha256": "412f19ed2a7acba84b1068b903349ce0c5823e5b99b8e7787e31fc360b1316a6"
+    },
+    {
+      "id": "asap/Beethoven_Piano_Sonatas_21-1_no_repeat_TongB03M",
+      "corpus": "asap",
+      "start_frame": 7809,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/artifacts/long_context_official/features/10s/2bea88ab88383b8053466c9e4cf84ab02fb86c691572851caa11ef8e2316a968.npz",
+      "feature_sha256": "e88f1dc4045e9114077adbda0803607e624a00fd8b50db2687e08e82676d7188",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Beethoven_Piano_Sonatas_21-1_no_repeat_TongB03M.beats",
+      "annotation_sha256": "a572f8e0370f65b288705ed5b30f1de557a53c9dece2faef80511b13db6ad223"
+    },
+    {
+      "id": "asap/Haydn_Keyboard_Sonatas_39-3_Yarden07M",
+      "corpus": "asap",
+      "start_frame": 1627,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/artifacts/long_context_official/features/10s/2ef08523c7030fc23156590c4de8c613d479ca404cfc2afdde0a11935fbdbe27.npz",
+      "feature_sha256": "52efce93045f9641b45edbce6e26ebd59843cec84ba5d0d1370c9095591c2a2e",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Haydn_Keyboard_Sonatas_39-3_Yarden07M.beats",
+      "annotation_sha256": "e5fbc23a461e22aef3b49ccf2cc120aadaabce3d142f699cc143d9dfaee300c4"
+    },
+    {
+      "id": "asap/Bach_Fugue_bwv_888_ZhaoK01M",
+      "corpus": "asap",
+      "start_frame": 1635,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/artifacts/long_context_official/features/10s/c113d4d78f4753465e91fb87ee3011dd78bee1c0ea475354d9ff2d06cf8e6ef6.npz",
+      "feature_sha256": "1b57d7e04f7d79f282131c7797ef8cdbedb0f2e1ad77ff7fac0b0d1cda99b787",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Bach_Fugue_bwv_888_ZhaoK01M.beats",
+      "annotation_sha256": "7b609cd063804674e6b62f3b56337262ca9d0afc956f783edca0c39d1f77c816"
+    },
+    {
+      "id": "asap/Beethoven_Piano_Sonatas_21-1_no_repeat_LeeN02M",
+      "corpus": "asap",
+      "start_frame": 21286,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/artifacts/long_context_official/features/10s/97c83a91dc12b235d2d6d9428f3a95e793fd92809e05f58cb01ee7cd1ea5aa37.npz",
+      "feature_sha256": "b7ad1dd2d3b2339dce6fc31ab5ec1bcae82550da7ef06913d6b72542c9dd4870",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Beethoven_Piano_Sonatas_21-1_no_repeat_LeeN02M.beats",
+      "annotation_sha256": "6b4b2c1b0dc93f8e1a15b0c81713fbd863e848ec11b38df1475b546125702b66"
+    },
+    {
+      "id": "asap/Beethoven_Piano_Sonatas_21-1_no_repeat_GonzalezJ06M",
+      "corpus": "asap",
+      "start_frame": 9146,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/artifacts/long_context_official/features/10s/4244f710e1f5e3bd619334036f7adaa9a5ad71255dc2e732822bee3c8c5c731f.npz",
+      "feature_sha256": "ea8703de8d4ae1802ef9c6ab11e71174ace4f59b1c8b6d2112c0b9c98ddb70c6",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Beethoven_Piano_Sonatas_21-1_no_repeat_GonzalezJ06M.beats",
+      "annotation_sha256": "dec845bbeee330d06fd088a05c9a912b248dd951b12dec19c450306bbf6df01e"
+    },
+    {
+      "id": "asap/Beethoven_Piano_Sonatas_21-1_no_repeat_ZhangW01M",
+      "corpus": "asap",
+      "start_frame": 12500,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/artifacts/long_context_official/features/10s/2de0a52c28badaa2c0e319712e991d9371b9780e82a45f0dceeb77b72a254507.npz",
+      "feature_sha256": "3f612c5496a328033014ee05d2901747074b39dae8a1f2adf03517682ea6ca6b",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Beethoven_Piano_Sonatas_21-1_no_repeat_ZhangW01M.beats",
+      "annotation_sha256": "8de29eefa6ee86ff24a8a741ccbbfe70fbe25f4a4c7d0bf6a4740949a3a901c1"
+    },
+    {
+      "id": "asap/Liszt_Annees_de_pelerinage_2_1_Gondoliera_LeungM12M",
+      "corpus": "asap",
+      "start_frame": 5409,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/artifacts/long_context_official/features/10s/6cd389661526d43279baa32bfb5f84bb41a94402a3c4f1c5a9373dee7c454c2c.npz",
+      "feature_sha256": "0b3a21488a1429b0d55fcbccc448b8166bbcb140505f96ef5c84d3b627d0d58c",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Liszt_Annees_de_pelerinage_2_1_Gondoliera_LeungM12M.beats",
+      "annotation_sha256": "1a6797f37a05d6e90539f86a96974d54c3e3d79d55d73cc06d7d78dd9c189fed"
+    },
+    {
+      "id": "asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Tetzloff05M",
+      "corpus": "asap",
+      "start_frame": 1879,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/artifacts/long_context_official/features/10s/acc9e8eab4b96cad5abebb5032b1f375a6cc071259466ab87dcb77d991899fb6.npz",
+      "feature_sha256": "de3b292e83a0ec34c401de582515b040d1adf97752cbd1fc81c2371575c0a867",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Beethoven_Piano_Sonatas_21-1_no_repeat_Tetzloff05M.beats",
+      "annotation_sha256": "4429bf1b36c5a8772234b05be07b39ace1dfb61cd52b3f484a236390a3699ae3"
+    },
+    {
+      "id": "asap/Beethoven_Piano_Sonatas_21-1_no_repeat_YeZ02M",
+      "corpus": "asap",
+      "start_frame": 307,
+      "duration_s": 10,
+      "feature_cache": "/disk3/jaehoon/BeatLLM-migration/artifacts/long_context_official/features/10s/e989ea73ec4d2ea0139e493d033bb3a5d0bf3221878a161f599e29659a5c6d36.npz",
+      "feature_sha256": "f25843efdf40124f32c528f5da9c02a4c20e89ab4030d2260c0c993bc73fcd22",
+      "annotation": "/disk3/jaehoon/BeatLLM-migration/checkout/external/beat-this-annotations/asap/annotations/beats/Beethoven_Piano_Sonatas_21-1_no_repeat_YeZ02M.beats",
+      "annotation_sha256": "b8ab73e4ddb6b5410ea266f5841e3745760e433dd9dd6e028eb06f3f3d26917d"
+    }
+  ]
+}

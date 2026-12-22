@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "panel_rows": 236,
+  "coverage": {
+    "native_controls.jsonl": 59,
+    "c001_peaks.jsonl": 59,
+    "dense_et.jsonl": 59,
+    "dense_c001.jsonl": 59,
+    "context_baselines.jsonl": 118,
+    "context_extra.jsonl": 118,
+    "windows_B.jsonl": 472,
+    "windows_C_30_all.jsonl": 472,
+    "windows_B_10_all.jsonl": 177,
+    "windows_B_20_all.jsonl": 295,
+    "standalone_full.jsonl": 118,
+    "standalone_B.jsonl": 944,
+    "local_fresh.jsonl": 944,
+    "local_dense.jsonl": 59,
+    "local_dense_v2.jsonl": 59,
+    "qa_atomic_raw.jsonl": 72,
+    "qa_streams_raw.jsonl": 72,
+    "range_raw.jsonl": 118
+  },
+  "tracking_groups": 18,
+  "source_hashes": {
+    "O2": "36691be227b12124c60fefeb5540b2ab1abe30c06cd650c63712c7355900d35d",
+    "ExploreThis": "fa5373098252b0b216875fc07555b6802dcfde66d2eafbcb4197561cb2e2a9bc",
+    "C001": "9a550b325b373f8bc8ccc6cf6fd2305a5ba30b4c56f49471f55845ea18e011e4"
+  },
+  "probe_split_disjoint": true,
+  "note": "No explicit work identifiers in the manifest; bootstrap clusters by recording."
+}

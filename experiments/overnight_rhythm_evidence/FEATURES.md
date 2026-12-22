@@ -1,0 +1,22 @@
+# Feature and label inventory
+
+The pinned V2 extraction is in `beatllm/encoders/explore_this.py`. Adapter assembly is in `beatllm/adapters/multistream.py` and `beatllm/model.py`. The native timestamp interleaving is in `beatllm/representations/temporal.py`. Source hashes are in `provenance.json`.
+
+| Tensor | Width and support | Time base and transformation | Human target and limitation |
+|---|---|---|---|
+| Transformer | 1024, one token per 50 Hz frame | Concatenated upstream layer residuals and pre-grid representation. Four 256-wide blocks receive separate normalization. | Beat timing and local tempo. Bidirectional upstream features include future audio. |
+| Grid | 101, native grid-window centers | Grid head features, grid probabilities, log tatum frequencies in Hz, sine/cosine grid phase, log beat Hz, log-frequency derivative and reliability. Grid centers use the window size and half-window offset. | Local tempo and tempo change. Beat Hz divides estimated tatum frequency by a posterior-weighted tatums-per-beat factor in log space. Multiply Hz by 60 for BPM. The derivative is per second. Reliability is an entropy heuristic, not calibrated confidence. |
+| Subgrid | 536, 280 joint probabilities plus 256 hidden channels. Valid mask marks candidate frames. | 50 Hz coordinates. Softmax over the 280 joint states. The state index is `bar_state * 10 + beat_state`. There are 10 beat states and 28 bar states. Upstream state decoding uses one-based lengths and positions. | Beat/downbeat probability, beats per bar and position. Sum the joint posterior over the relevant states. The model's subdivision hypotheses have no independent subdivision labels here. Missing candidates are not negative labels. |
+| Adapter projections | 256 per stream, same valid coordinates | Per-stream normalization/projection, stream identity and sinusoidal time projection. Contextualization uses two bidirectional Transformer layers. | Recoverability after fusion can differ from spontaneous generation. |
+| Adapter output | 4096 per projected token | Final normalization and linear projection. Frame, Grid and valid Subgrid tokens are interleaved with native decimal timestamp tokens. | Numerically grounded music input. Native anchors encode time, not event identity. |
+| Qwen | 4096 at sampled music-token sites after layers 8, 16, 24, 32, plus final pre-answer state | Generic joint-list prompt, fixed uniform frame sites. No answer tokens enter probes. Causal Qwen attention differs from bidirectional ET and adapter context. | Fixed readouts estimate accessibility, not Qwen's free-answer competence. |
+
+All 280 index mappings and one-hot marginal masses were checked against upstream `get_state` and `get_index`. No V1 indexing is used. The joint posterior remains available to O2. Its factorized summaries are deterministic functions of that posterior, not new information.
+
+## Labels and controls
+
+Human beat annotations define complete bars between consecutive downbeats. Beats per bar counts events in the half-open interval. Position is the one-based ordinal within a complete bar. Circular phase is fractional elapsed time between consecutive downbeats. Local tempo is 60 divided by the enclosing inter-beat interval in seconds. Change is the log ratio of that interval to its predecessor. Incomplete bars are excluded from bar probes. These conventions can differ from a musician's metrical interpretation. Beats per bar does not determine the time-signature denominator.
+
+Native/Viterbi events and posterior-derived quantities are evaluated separately from human annotations. The 30s latent AP is measured only on valid candidate frames with a 20ms label radius. It does not measure recall for excluded frames. The grid scalar is a tatum proxy, not a downbeat probability. Off-support Subgrid timing scores deliberately inspect logits outside the valid mask and are exploratory.
+
+Raw-stream probe alignment uses the nearest valid coordinate to each fixed uniform site. On development the median distances are approximately 0ms for Transformer, 260ms for Grid and 100ms for Subgrid. These are not equally dense observations. `probe_alignment_summary.json` reports the distributions. Qwen and adapter frame sites align to the 50 Hz Transformer frames. All ridge regularization and standardization are fixed using training only. The shuffled-label control permutes complete training recordings.

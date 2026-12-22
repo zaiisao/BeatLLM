@@ -1,0 +1,7 @@
+{
+  "n": 59,
+  "identical_inputs": 59,
+  "identical_outputs": 59,
+  "max_abs": 0.0,
+  "note": "CPU frozen adapter only; identical embeddings and prompt construction imply the same 5s path. No independent generation."
+}

@@ -1,0 +1,41 @@
+{
+  "prompts": {
+    "meter": [
+      "What is the most frequent number of beats per complete bar in this excerpt? Return one digit 1 to 7, or 0 if no complete bar exists.",
+      [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ]
+    ],
+    "position": [
+      "At 5.00 seconds, which numbered beat of the bar is in progress? Count from 1 at the downbeat. Return one digit 1 to 7, or 0 if the position is unavailable.",
+      [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ]
+    ],
+    "change": [
+      "Compare median inter-beat intervals whose midpoints fall in the first versus second five seconds. Return 1 if the second half is faster by more than 5%, 2 if slower by more than 5%, 3 otherwise, or 0 if either half has fewer than two intervals.",
+      [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    ]
+  },
+  "manifest_sha256": "1e5f21e7fdba9efb99f5c252a01b373c05be9bc0beae5f816c4a453a7a1d0edf",
+  "note": "Fixed midpoint and units, no answer-dependent prompts. Likelihood is the next-token distribution over the listed single-token digits."
+}

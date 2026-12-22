@@ -1,0 +1,54 @@
+[
+  {
+    "id": "30|asap/Beethoven_Piano_Sonatas_9-3_Tysman05M",
+    "method": "native_plus_local_grid",
+    "wall_s": 0.3791097269859165,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "resident_allocated_bytes": 18859350528,
+    "peak_allocated_bytes": 18937565696,
+    "peak_increment_bytes": 78215168,
+    "peak_reserved_bytes": 19016974336,
+    "generations": 0,
+    "merged_events": 72
+  },
+  {
+    "id": "30|asap/Beethoven_Piano_Sonatas_9-3_Tysman05M",
+    "method": "native_plus_local_c001",
+    "wall_s": 0.4125481869559735,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "resident_allocated_bytes": 18868149760,
+    "peak_allocated_bytes": 18937681408,
+    "peak_increment_bytes": 69531648,
+    "peak_reserved_bytes": 19019071488,
+    "generations": 0,
+    "merged_events": 72
+  },
+  {
+    "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_YeZ02M",
+    "method": "native_plus_local_grid",
+    "wall_s": 0.14639425207860768,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "resident_allocated_bytes": 18870798848,
+    "peak_allocated_bytes": 18940772864,
+    "peak_increment_bytes": 69974016,
+    "peak_reserved_bytes": 19019071488,
+    "generations": 0,
+    "merged_events": 69
+  },
+  {
+    "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_YeZ02M",
+    "method": "native_plus_local_c001",
+    "wall_s": 0.3082062581088394,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "resident_allocated_bytes": 18869206528,
+    "peak_allocated_bytes": 18938738176,
+    "peak_increment_bytes": 69531648,
+    "peak_reserved_bytes": 19019071488,
+    "generations": 0,
+    "merged_events": 69
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "experiment/timestamp-relational-20261216": "2ccc602bc33a94d0faa432fd9b6b9df7e126335e",
+  "main": "a37c5d58d2139ba0021f9480d10f687d0332f5db",
+  "research/atomic-temporal-reasoning-audit": "df2b5bfc3de185f43e8909bb2d292ee017cf2a7c",
+  "research/joint-tracking-mode-recovery": "abbe4084f400520446f7d00b88fe19025b4567b5",
+  "research/matched-evidence-audit": "68d51a8c523b365642dd59f88bc0803febd3a5e1",
+  "research/question-conditioned-retrieval": "d6b8deff48a3b669b5b95ee55a16c2e8a3fa90da",
+  "research/representation-comprehension-audit": "6ce553e1e2abd97ca863e545fc893472466a805c",
+  "research/retrieval-optimization-interference-audit": "d088f615105ddb2cca35644f9da2d91ff227f4ca",
+  "research/structured-intermediate-supervision": "48d0eaf28be9e6fd745e6fd34ac79375a6b0c575",
+  "research/timestamp-latent-infusion": "6c1ed4d084791112ad11e9cee5fa2cd120f55c14"
+}
