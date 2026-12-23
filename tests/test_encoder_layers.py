@@ -112,12 +112,10 @@ class EncoderLayerTests(unittest.TestCase):
         torch.testing.assert_close(single, torch.full((2, 2), 6.0))
 
         encoder.transformer_layers = (1, 5)
-        encoder.dimensions = {"transformer": 4, "logits": 2}
+        encoder.dimensions = {"transformer": 4}
         multiple = encoder(torch.zeros(2, 1))["transformer"].values
         torch.testing.assert_close(multiple, torch.tensor([[2., 2., 6., 6.]]).expand(2, -1))
         self.assertEqual(encoder.dimensions["transformer"], multiple.shape[-1])
-        logits = encoder(torch.zeros(2, 1))["logits"].values
-        torch.testing.assert_close(logits, torch.full((2, 2), 6.0))
 
     def test_explore_this_historical_order_and_configurable_selection(self):
         model = ExploreModel()

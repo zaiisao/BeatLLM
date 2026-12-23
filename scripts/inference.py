@@ -4,8 +4,8 @@ import re
 
 import torch
 
-from .encoders import FPS, slice_features
-from .tasks import TRACKING
+from beatllm.encoders import FPS, slice_features
+from beatllm.tasks import TRACKING
 
 NUMBER = r"[-+]?\d+(?:\.\d{1,3})?"
 TYPED = re.compile(rf"^({NUMBER})\s*(?:(?::|,)\s*|\s*)\(?\s*(DB|B)\s*\)?$", re.I)
@@ -59,12 +59,12 @@ def windows(duration, length=5., overlap=1.):
 
 
 @torch.no_grad()
-def predict(model, spect, question, task="joint_list", local=True, length=5.,
+def predict(model, spect, question, task="joint_list", length=5.,
             overlap=1., batch_size=4, max_new_tokens=512):
     model.eval()
     features = model.encode(spect)
     duration = len(spect) / FPS
-    spans = windows(duration, length, overlap) if local and task in TRACKING else [(0., duration, 0., duration)]
+    spans = windows(duration, length, overlap) if task in TRACKING else [(0., duration, 0., duration)]
     outputs, events, valid = [], [], []
     for i in range(0, len(spans), batch_size):
         chunk = spans[i:i+batch_size]

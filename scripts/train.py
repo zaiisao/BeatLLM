@@ -9,7 +9,7 @@ import torch
 from torch.utils.data import DataLoader
 from transformers import get_cosine_schedule_with_warmup
 
-from beatllm.config import load_config
+from scripts.config import load_config
 from beatllm.data import MusicQA, read_manifest
 from beatllm.model import load_model
 

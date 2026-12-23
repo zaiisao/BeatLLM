@@ -27,7 +27,8 @@ models (not official pretrained weights):
   adapter has 3,139,066 parameters.
 - Both native checkpoint loaders accepted generated upstream checkpoints.
   Beat This hidden features and optional native logits have matching shapes;
-  the logits equal the upstream forward output.
+  the logits equal the upstream forward output (before the optional logits
+  stream was removed from the paper implementation).
 - Both original dataset classes loaded synthetic spectrograms and annotations;
   missing downbeat labels remained missing.
 - Response-only CE, adapter updates, frozen parameter gradients, and

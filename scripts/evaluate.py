@@ -6,10 +6,10 @@ from collections import defaultdict
 
 import numpy as np
 
-from beatllm.config import load_config
+from scripts.config import load_config
 from beatllm.data import MusicQA
-from beatllm.inference import predict
-from beatllm.metrics import qa_scores, tracking_scores
+from scripts.inference import predict
+from scripts.metrics import qa_scores, tracking_scores
 from beatllm.model import load_model
 from beatllm.tasks import TRACKING
 

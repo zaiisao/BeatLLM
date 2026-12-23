@@ -49,6 +49,10 @@ class RhythmAdapter(nn.Module):
     def forward(self, streams):
         projected_streams = []
         stream_times = []
+        weights = self.stream_embedding.weight
+        frequencies = torch.exp(torch.linspace(
+            0, -8, 16, device=weights.device, dtype=weights.dtype
+        ))
 
         for index, name in enumerate(self.names):
             stream = streams[name]
@@ -64,12 +68,9 @@ class RhythmAdapter(nn.Module):
                 values = torch.cat(normalized_chunks, dim=-1)
 
             projection = getattr(self, f"{name}_proj")
-            values = projection(values) + self.stream_embedding.weight[index]
+            values = projection(values) + weights[index]
 
             times = stream.times.float().to(values)
-            frequencies = torch.exp(torch.linspace(
-                0, -8, 16, device=values.device, dtype=values.dtype
-            ))
             phase = times[:, None] * frequencies * (2.0 * torch.pi)
             time_features = torch.cat((phase.sin(), phase.cos()), dim=-1)
             values = values + self.time_projection(time_features)[None]
@@ -78,8 +79,7 @@ class RhythmAdapter(nn.Module):
             stream_times.append(times)
 
         values = torch.cat(projected_streams, dim=1)
-        valid = torch.ones(values.shape[:2], device=values.device, dtype=torch.bool)
-        values = self.context(values, src_key_padding_mask=~valid)
+        values = self.context(values)
         values = self.output(values)[0]
 
         frame_count = len(stream_times[0])

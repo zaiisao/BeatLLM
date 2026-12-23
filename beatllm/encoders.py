@@ -24,7 +24,7 @@ def slice_features(streams, start, end):
 
 
 class BeatThisEncoder(nn.Module):
-    def __init__(self, checkpoint, device, transformer_layers, include_logits=False):
+    def __init__(self, checkpoint, device, transformer_layers):
         super().__init__()
         from beat_this.inference import load_model
 
@@ -39,8 +39,6 @@ class BeatThisEncoder(nn.Module):
         self.dimensions = {
             "transformer": self.transformer_dimension * len(self.transformer_layers)
         }
-        if include_logits:
-            self.dimensions["logits"] = 2
 
     @torch.no_grad()
     def forward(self, spect):
@@ -51,17 +49,13 @@ class BeatThisEncoder(nn.Module):
                 layer_outputs[layer_index] = output[0] if isinstance(output, tuple) else output
             handles.append(self.model.transformer_blocks.layers[index].register_forward_hook(capture))
         try:
-            final_hidden = self.model.transformer_blocks(self.model.frontend(spect[None]))[0]
+            self.model.transformer_blocks(self.model.frontend(spect[None]))
         finally:
             for handle in handles:
                 handle.remove()
         hidden = torch.cat([layer_outputs[index] for index in self.transformer_layers], dim=-1)[0]
         times = torch.arange(len(hidden), device=hidden.device, dtype=torch.float32) / FPS
-        streams = {"transformer": Stream(hidden, times)}
-        if "logits" in self.dimensions:
-            logits = self.model.task_heads(final_hidden)
-            streams["logits"] = Stream(torch.stack((logits["beat"][0], logits["downbeat"][0]), -1), times)
-        return streams
+        return {"transformer": Stream(hidden, times)}
 
 
 class ExploreThisEncoder(nn.Module):
@@ -89,12 +83,11 @@ class ExploreThisEncoder(nn.Module):
         return v2_features(self.model, spect[None], self.transformer_layers)
 
 
-def load_encoder(name, checkpoint, device="cuda:0", include_logits=False,
-                 transformer_layers=None):
+def load_encoder(name, checkpoint, device="cuda:0", transformer_layers=None):
     if transformer_layers is None:
         raise ValueError("transformer_layers must be specified in encoder configuration")
     if name == "explore_this":
         return ExploreThisEncoder(checkpoint, device, transformer_layers)
     if name == "beat_this":
-        return BeatThisEncoder(checkpoint, device, transformer_layers, include_logits)
+        return BeatThisEncoder(checkpoint, device, transformer_layers)
     raise ValueError(f"Unknown encoder: {name}")

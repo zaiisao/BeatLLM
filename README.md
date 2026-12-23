@@ -3,7 +3,7 @@
 A small trainable adapter connects a frozen beat-tracking encoder to a frozen
 language model. Timestamp tokens identify local musical frames at 50 Hz.
 Explore This can expose its Transformer, Grid and Subgrid streams; Beat This!
-can expose its hidden states and optionally its beat and downbeat logits.
+exposes its selected Transformer hidden states.
 
 For long tracking queries, the encoder sees the entire excerpt. The adapter
 and LLM process overlapping five-second windows, and the generated events are
@@ -37,8 +37,8 @@ development and held-out benchmark recordings disjoint. Then build examples:
 
 ```sh
 export BEAT_DATA_ROOT=/path/to/data
-python -m beatllm.data --data-root "$BEAT_DATA_ROOT" --items train.txt --output train.jsonl
-python -m beatllm.data --data-root "$BEAT_DATA_ROOT" --items dev.txt --output dev.jsonl
+python -m scripts.prepare_data --data-root "$BEAT_DATA_ROOT" --items train.txt --output train.jsonl
+python -m scripts.prepare_data --data-root "$BEAT_DATA_ROOT" --items dev.txt --output dev.jsonl
 export TRAIN_MANIFEST="$PWD/train.jsonl"
 export DEV_MANIFEST="$PWD/dev.jsonl"
 ```
@@ -62,10 +62,10 @@ counts, task and question. Use a reviewed manifest conversion for old formats.
 
 ```sh
 export EXPLORE_THIS_CHECKPOINT=/path/to/author_fold0.ckpt
-python train.py configs/explore-qwen.yaml
+python -m scripts.train configs/explore-qwen.yaml
 # Or use a verified Beat This! checkpoint:
 export BEAT_THIS_CHECKPOINT=/path/to/beat_this.ckpt
-python train.py configs/beat-this-qwen.yaml
+python -m scripts.train configs/beat-this-qwen.yaml
 ```
 
 PyTorch AdamW trains only the adapter; both upstream models remain frozen and
@@ -89,7 +89,7 @@ No conversion layer or alternate architecture is needed. Use the verified
 checkpoint hashes in PROVENANCE.md.
 
 ```sh
-python evaluate.py configs/explore-qwen.yaml dev.jsonl runs/predictions.jsonl
+python -m scripts.evaluate configs/explore-qwen.yaml dev.jsonl runs/predictions.jsonl
 ```
 
 This writes the raw generated windows, stitched events, references and
@@ -101,8 +101,8 @@ Summary metrics average examples per recording first, then recordings.
 Tempo uses absolute BPM error and ±0.51 BPM accuracy; bar counts use ordered
 exact, first and modal accuracy. MAE is conditional on valid matched values.
 Whole-excerpt QA uses a single prompt; local event stitching is used only for
-tracking questions. Disable `inference.local` for the original full-context
-path and set a sufficient generation budget.
+tracking questions. For full-context tracking, set `inference.length` at least
+as long as the excerpt and use a sufficient generation budget.
 
 ## Implementation
 
@@ -113,9 +113,11 @@ path and set a sufficient generation budget.
 | beatllm/adapter.py | Small trainable multistream Transformer |
 | beatllm/model.py | Hugging Face loading, timestamp interleaving, answer-only loss and generation |
 | beatllm/data.py, tasks.py | Upstream dataset wrapper and QA targets |
-| beatllm/inference.py | Local window ownership and event parsing |
-| beatllm/metrics.py, evaluate.py | Standard event evaluation |
-| train.py | Adapter training |
+| scripts/prepare_data.py | Manifest generation |
+| scripts/inference.py | Local window ownership and event parsing |
+| scripts/metrics.py, scripts/evaluate.py | Standard event evaluation |
+| scripts/train.py | Adapter training |
+| scripts/config.py | Load experiment YAML files |
 
 ## Verification and historical research
 

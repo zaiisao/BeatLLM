@@ -6,8 +6,8 @@ from torch import nn
 
 from beatllm.adapter import RhythmAdapter
 from beatllm.encoders import Stream, slice_features
-from beatllm.inference import parse_events, windows
-from beatllm.metrics import event_scores, qa_scores
+from scripts.inference import parse_events, windows
+from scripts.metrics import event_scores, qa_scores
 from beatllm.model import BeatLLM
 from beatllm.tasks import targets
 
@@ -106,12 +106,22 @@ class CoreTests(unittest.TestCase):
         self.assertEqual(len(outputs), 2)
         self.assertTrue(all(1 <= len(r["raw_token_ids"]) <= 4 for r in outputs))
 
+    def test_adapter_without_padding_mask(self):
+        adapter = RhythmAdapter({"transformer": 8}, 16, width=16, heads=4, layers=1).eval()
+        values = torch.randn(1, 8, 16)
+        mask = torch.zeros(values.shape[:2], dtype=torch.bool)
+        with torch.no_grad():
+            torch.testing.assert_close(
+                adapter.context(values), adapter.context(values, src_key_padding_mask=mask)
+            )
+
     def test_coordinates_and_windows(self):
         ts = torch.arange(1500) / 50
         streams = {"transformer": Stream(ts[:, None], ts)}
         local = slice_features(streams, 4., 9.)["transformer"]
         self.assertEqual(len(local.values), 250)
         torch.testing.assert_close(local.times, torch.arange(250)/50)
+        self.assertEqual(windows(30, length=30), [(0., 30., 0., 30.)])
         spans = windows(30)
         self.assertEqual(len(spans), 8)
         self.assertEqual(spans[0], (0., 5., 0., 4.5))

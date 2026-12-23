@@ -2,7 +2,6 @@ device: cuda:0
 encoder:
   name: beat_this
   checkpoint: ${BEAT_THIS_CHECKPOINT}
-  include_logits: false
   transformer_layers: [5]
 llm:
   name: Qwen/Qwen3.5-9B
@@ -30,7 +29,6 @@ training:
   save_every: 250
   output_dir: runs/beat-this-qwen
 inference:
-  local: true
   length: 5.0
   overlap: 1.0
   batch_size: 4

@@ -7,7 +7,8 @@ import unittest
 import numpy as np
 import torch
 
-from beatllm.data import MusicQA, make_manifest
+from beatllm.data import MusicQA
+from scripts.prepare_data import make_manifest
 from beatllm.encoders import load_encoder
 from beatllm.tasks import QUESTIONS
 
@@ -35,7 +36,6 @@ class UpstreamTests(unittest.TestCase):
                     str(checkpoint),
                     device="cpu",
                     transformer_layers=transformer_layers,
-                    include_logits=name == "beat_this",
                 )
                 streams = encoder(spec)
                 self.assertEqual(set(streams), set(encoder.dimensions))
@@ -43,11 +43,6 @@ class UpstreamTests(unittest.TestCase):
                     self.assertEqual(stream.values.shape, (len(stream.times), encoder.dimensions[key]))
                     self.assertTrue(torch.isfinite(stream.values).all())
                 self.assertEqual(len(streams["transformer"].times), 250)
-                if name == "beat_this":
-                    with torch.no_grad():
-                        native = upstream(spec[None])
-                    torch.testing.assert_close(streams["logits"].values,
-                        torch.stack((native["beat"][0], native["downbeat"][0]), -1))
                 self.assertTrue(all(not p.requires_grad for p in encoder.parameters()))
 
     def test_dataset_and_partial_annotations(self):

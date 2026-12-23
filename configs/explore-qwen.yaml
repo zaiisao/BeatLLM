@@ -32,7 +32,6 @@ training:
   save_every: 250
   output_dir: runs/explore-qwen
 inference:
-  local: true
   length: 5.0
   overlap: 1.0
   batch_size: 4
