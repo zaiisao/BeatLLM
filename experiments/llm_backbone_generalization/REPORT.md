@@ -2,7 +2,7 @@
 
 ## Interim measurements
 
-These are fixed development monitoring samples, not full-panel results. The complete matched comparison and all seven conclusions remain pending. Qwen9 was interrupted for the user’s GPU reservation and resumes from update 500; Qwen27 continues independently. See STATUS.json and EXECUTION.md.
+These are fixed development monitoring samples, not full-panel results. The complete matched comparison and all seven conclusions remain pending. See STATUS.json and EXECUTION.md for resource allocation and interruptions.
 
 | Backbone | Updates | Joint questions | Beat F50 | Downbeat F50 | Strict validity |
 |---|---:|---:|---:|---:|---:|

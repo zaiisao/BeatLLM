@@ -1,10 +1,13 @@
 """Render measured stage results until the full report is available."""
-import json
+import json, subprocess, sys
 from pathlib import Path
 D=Path('experiments/llm_backbone_generalization')
 def main():
     status=json.loads((D/'STATUS.json').read_text())
     if status['status']!='running':raise RuntimeError('Refusing to replace a final report')
+    scripts=Path('research/llm-backbone-generalization')
+    subprocess.run([sys.executable,str(scripts/'interim_compute.py')],check=True)
+    subprocess.run([sys.executable,str(scripts/'task_curves.py'),'--published'],check=True)
     stages={}
     for p in sorted(D.glob('stage_*_summary.json')):
         _,model,step,_=p.stem.split('_')
@@ -14,8 +17,7 @@ def main():
     lines=['# BeatLLM backbone generalization and scaling','','## Interim measurements','',
       'These are fixed development monitoring samples, not full-panel results. '
       'The complete matched comparison and all seven conclusions remain pending. '
-      'Qwen9 was interrupted for the user’s GPU reservation and resumes from update 500; '
-      'Qwen27 continues independently. See STATUS.json and EXECUTION.md.','',
+      'See STATUS.json and EXECUTION.md for resource allocation and interruptions.','',
       '| Backbone | Updates | Joint questions | Beat F50 | Downbeat F50 | Strict validity |',
       '|---|---:|---:|---:|---:|---:|']
     for (model,step),groups in sorted(stages.items()):
