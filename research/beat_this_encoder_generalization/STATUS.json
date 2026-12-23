@@ -1,0 +1,126 @@
+{
+  "status": "primary_matched_training_running",
+  "branch": "research/beat-this-encoder-generalization",
+  "worktree": "/tmp/BeatLLM-beat-this-encoder-generalization",
+  "base_commit": "48d0eaf (research/structured-intermediate-supervision, 2026-12-20)",
+  "experiments_run": true,
+  "encoder_implementation": "A/B adapters and parent-context feature extraction/training runners added. Checkpoint hash verified; synthetic CPU native-logit alignment exact (max absolute error 0.0); 4161 train/eval parent crops pass archive shape and bounds audit.",
+  "upstream_source": {
+    "path": "/home/sogang/jaehoon/beat_this",
+    "revision": "b95c8ab0c58c2d9fcfd40508ae8dffbc05ac4f5c"
+  },
+  "checkpoint": {
+    "fold": 0,
+    "expected_sha256": "f5c6b6726179e20710e4be6a0fba4018f6cbc89f32f9c0dfd15072cb047578ad",
+    "source": "https://cloud.cp.jku.at/public.php/dav/files/7ik4RrBKTS273gp/fold0.ckpt",
+    "download_state": "verified_local_recovery_artifact",
+    "verified_path": "/disk3/jaehoon/BeatLLM-migration/artifacts/explore_this_fold0.ckpt",
+    "synthetic_alignment": "passed_cpu_max_abs_error_0.0",
+    "invalid_download": {
+      "path": "checkpoints/beat_this_fold0.ckpt",
+      "bytes": 22364736,
+      "sha256": "cdbe60e3de50a672717d07bb0ab0fd8b9250e0f5544e28574a0ad19b1b7469d5"
+    }
+  },
+  "gpu": {
+    "host": "4x NVIDIA RTX A6000",
+    "busy": {
+      "0": "concurrent Qwen27 job",
+      "2": "concurrent Qwen27 job"
+    },
+    "idle_at_last_host_check": [
+      "3"
+    ],
+    "project_python": "/home/sogang/mnt/db_1/anaconda3/envs/qwen/bin/python",
+    "project_python_cuda_check": "CUDA unavailable in this shell despite torch 2.5.1+cu121; host NVIDIA device nodes are not exposed. Existing live lease-managed training session continues in its execution context.",
+    "reservation": "shared lease acquired for GPU 1; concurrent Qwen27 job on GPUs 0 and 2 left untouched",
+    "preflight": {
+      "steps": 1,
+      "loss": 1.978353500366211,
+      "gradient_norm": 29.538501739501953,
+      "peak_gib": 19.020282745361328,
+      "seconds": 3.640715200919658
+    },
+    "queued_pipeline": {
+      "live_session_id": 90834,
+      "lease": "/tmp/beatllm-llm-backbone-generalization/research/llm-backbone-generalization/lease.py",
+      "gpu_index": 1,
+      "minimum_free_mib": 40000,
+      "state": "Explore This control complete at 3000/3000; Beat This A active at 1945/3000 per append-only training log on GPU1; durable checkpoint 1750 verified; next checkpoint 2000; B and canonical eval queued"
+    },
+    "full_canonical_queue": {
+      "live_session_id": 33187,
+      "gpu_index": 1,
+      "state": "live session waiting on current shared lease; all-task extraction/evaluation and local window configs remain queued"
+    },
+    "host_visibility": "Latest host nvidia-smi: GPU3 16 MiB, 0%, no compute process; GPU1 21169 MiB, 100%; GPU0/2 concurrent workloads."
+  },
+  "data": {
+    "beat_this_spectrogram_archive": "Four mounted archives cover all 3000 current matched training rows and 1161 canonical evaluation rows; reconstructed parent crop start, [T,128] layout and bounds checked for every row.",
+    "canonical_development_feature_cache": "Not used; Beat This features must be newly extracted from spectrograms.",
+    "leakage": "metadata join verified: all 170 development recordings are fold 0; all 1,202 training-pool recordings are disjoint; official training script saves the last checkpoint without validation monitor",
+    "training_manifest_sha256": "f07bd017cf0afbe5518ce845d7203551068e447a78cfaf5eaefd2a1a5bca7d19",
+    "training_unique_recordings": 242,
+    "train_development_recording_overlap": 0
+  },
+  "blocked_items": [],
+  "progress": {
+    "beat_this_training_feature_rows": 3000,
+    "beat_this_development_feature_rows": 1161,
+    "development_panels": {
+      "5s": 279,
+      "10s": 292,
+      "20s": 295,
+      "30s": 295
+    },
+    "feature_cache_audit": "passed: 2722 unique Explore This caches; no missing files or hash mismatches",
+    "current_training_arm": "fresh Beat This B",
+    "current_training_updates": 750,
+    "current_training_total_updates": 3000,
+    "current_training_peak_gib": 19.114971160888672,
+    "remaining": "complete fresh Beat This B training; initial matched evaluation; full canonical all-task Beat This extraction and full-context A/B/control/text evaluation; all-task B/C/D local evaluation for both encoders; representation probes; paired statistics and scientific conclusions",
+    "full_canonical_development": {
+      "source_rows": 2329,
+      "deduplicated_rows": 2056,
+      "recordings": 170,
+      "unique_crop_intervals": 347,
+      "input_audit": "passed",
+      "manifest_sha256": "4e97338cacc04f002a6d87062c9709dd42bdae34e5304d26d5dcdabd41f4cd1b"
+    },
+    "native_explore_this_all_task_results": "completed across all 2056 canonical rows; tracking plus deterministic event-list-derived QA",
+    "execution_environment_note": "Explore This control complete with hash-verified final checkpoint. Beat This A completed 3000/3000 on CUDA; final step-3000 checkpoint SHA-256 4dfe5b3113690d898aa066ee0385ef179d3534ab55aedca6e9ae2c0b9197d658. Beat This B had reached its step-750 checkpoint in the latest observed session output; durable step-1000 checkpoint SHA-256 d84683672afd9c08914f7677866351684eeb24fa23e6f4ebbbd8ccbec1757fd0; durable step-1250 checkpoint SHA-256 214376fb12f2c2cebd8a6c37ec4f8e99affd4c471f1bec7973e5568afdecf0bc; durable step-1500 checkpoint SHA-256 6f71a7826dd2adb9e9515e0eb71411dbce560ad944db04f059cee38dc6becd44; durable step-1750 checkpoint SHA-256 4843c6f73030d7c11e98a8df19958f15d8dc128238a79906dd67670b5686cd32; latest observed update duration 3.28 s. Step-2000 checkpoint present and SHA-256 verified as 1bb00bb0af5c335e6b095c8835622776e7fc90de2facd1fc84dbedae097715b0. Step-2250 checkpoint present and SHA-256 verified as a0160dd50ebc3c1b080d4f7913ae7a3f2ba9e7c47e8afcf438c2a60ba4afa9ac. Canonical evaluation session 33187 remains live; latest poll was silent after earlier GPU1 lease waits, so acquisition is unconfirmed. Latest host GPU query failed to communicate with the driver, so current device state is unconfirmed. Push cannot write because /disk3 is mounted read-only and the remote object directory is not writable; /tmp also reports 100% usage. /dev/shm is outside authorized writable roots, so no bundle was created. The GPU 1 lease JSON lists PID 2142366, which no longer exists; the active training session and log remain authoritative, while nvidia-smi is unavailable.",
+    "durable_checkpoints": {
+      "explore_this_step_000250_sha256": "7418d2767f51e235a69679695f68868fc52f93ef98b6c0f0a654accd109c88c3",
+      "explore_this_step_000500_sha256": "4fc4488e892576d3014adbb0ff061378e159826360599a47453156de26077408",
+      "explore_this_step_000750_sha256": "dc5ea719fb0d829787cc10ed76c8dcc09213587b09d970ea54029ec11407af38",
+      "explore_this_step_001000_sha256": "00744ae9c545ba99daaea87219ac88fe1932f78bb2a2cb2748db866a81153803",
+      "explore_this_step_001250_sha256": "c0807450ac849ac8c46a17105e18bfc086b26fc66d164b23717fc528bd170343",
+      "explore_this_step_001500_sha256": "d864d7face5e6dcd80ced569b477b069cb2930eb793a9f33d0965648b8354061",
+      "explore_this_step_001750_sha256": "c0a3921569f78387015890ef53332184bb3167557835e2f5e08b5257a37e6df9",
+      "explore_this_step_002000_sha256": "9ee466bca2b45705b61438c1b48834fa28b6587f9be3af648b111b309bded6b6",
+      "explore_this_step_002250_sha256": "45befcc4b0bf6ad88ef1b0c2aea8df1014c20218bba185d2e2d7784f9b439d19",
+      "explore_this_step_002500_sha256": "8c8af80f6d2b3d9a32d51087fa8ab5332aad438a741eeefffdc0278cdbb1f9dd",
+      "explore_this_step_002750_sha256": "f7a446f289032993485f5a4806bb91375d9bbb1a5a828ccdaf144922b4c2efc5",
+      "beat_this_A_step_000250_sha256": "559993d221120dbdf9a1db2e5e26973db2e464956d15ebb10a827664a804b2a3",
+      "beat_this_A_step_000500_sha256": "f1e86d1cfea115206ff510c1d9f7e11621d7070e9f2d7cfff5d39c373b7e2466",
+      "beat_this_A_step_000750_sha256": "8f68c66999d953534c7795f7d5097c195bebd96c094be9077729aa1f2e4b8df0",
+      "beat_this_A_step_001000_sha256": "d84683672afd9c08914f7677866351684eeb24fa23e6f4ebbbd8ccbec1757fd0",
+      "beat_this_A_step_001250_sha256": "214376fb12f2c2cebd8a6c37ec4f8e99affd4c471f1bec7973e5568afdecf0bc",
+      "beat_this_A_step_001500_sha256": "6f71a7826dd2adb9e9515e0eb71411dbce560ad944db04f059cee38dc6becd44",
+      "beat_this_A_step_001750_sha256": "4843c6f73030d7c11e98a8df19958f15d8dc128238a79906dd67670b5686cd32",
+      "beat_this_A_step_002000_sha256": "1bb00bb0af5c335e6b095c8835622776e7fc90de2facd1fc84dbedae097715b0",
+      "beat_this_A_step_002250_sha256": "a0160dd50ebc3c1b080d4f7913ae7a3f2ba9e7c47e8afcf438c2a60ba4afa9ac",
+      "beat_this_A_step_002500_sha256": "2a763116bcaf2afe13c038b6ca840759f76bd8a4162011c8ba5afc242ac0c842",
+      "beat_this_A_step_003000_sha256": "4dfe5b3113690d898aa066ee0385ef179d3534ab55aedca6e9ae2c0b9197d658"
+    },
+    "queued_runner_preflight": "passed for all runner entry points: Beat This feature extraction, Explore This/Beat This local extraction, full Explore This/Beat This evaluation, event-text baseline, local B/C/D evaluation, summary and representation probes; py_compile passed for the recently fixed modules",
+    "interim_training_curve": "results/training_curves_interim.json; final Explore This control curve at 3000 updates; raw-log SHA-256 9d1eaddb3a12ded1f53f27464a0060362087dae9b9f47f9b2331f0d1393f6725",
+    "native_beat_this_matched": "completed: 4 durations, 177 rows each, 59 recordings; paired 20,000-bootstrap recording comparisons versus native Explore This committed under results/native_beat_this_matched",
+    "native_decoder_comparison_reproduction": "Reproduced all 48 paired bootstrap contrasts exactly using the Qwen Python environment; result records 20,000 samples and 59 expected recordings per duration.",
+    "training_curve_command": "scripts/summarize_training_curve.py; output records per-100-update loss/gradient/latency/memory and SHA-256 for every saved step checkpoint",
+    "training_curve_raw_log_sha256": "9d1eaddb3a12ded1f53f27464a0060362087dae9b9f47f9b2331f0d1393f6725",
+    "context_ablations_all_task_coverage": "All 11 canonical task families wired for B/C/D; offline manifest crop-key coverage is 2056/2056. Eight canonical QA task aggregation/strict-format roundtrip checks passed. Runtime evaluation is still queued.",
+    "local_context_query_routing": "validated all 696 relational/beat-position query rows across all durations; every query maps to exactly one midpoint-owned window; bar prompts generated for every canonical bar-count row/window",
+    "explore_this_final_checkpoint_sha256": "e8061ea58e5050c49706b14e29bd70e946c70d4429056df1a62d084513ba20be"
+  }
+}

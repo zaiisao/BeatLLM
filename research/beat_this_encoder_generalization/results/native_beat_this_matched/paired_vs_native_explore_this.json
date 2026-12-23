@@ -1,0 +1,535 @@
+{
+  "comparison": "native Beat This minus native Explore This; paired bootstrap over recording means",
+  "expected_recordings_per_duration": 59,
+  "bootstrap_samples": 20000,
+  "contrasts": {
+    "5s/beat_list/beat/F20/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.03370446821489852,
+      "ci": [
+        -0.030120598967282624,
+        0.0969375660865951
+      ],
+      "improved": 24,
+      "worsened": 16,
+      "unchanged": 19
+    },
+    "5s/beat_list/beat/F50/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.09329231675217585,
+      "ci": [
+        0.036887775430356026,
+        0.15375445235453486
+      ],
+      "improved": 23,
+      "worsened": 17,
+      "unchanged": 19
+    },
+    "5s/beat_list/beat/F70/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.09923546289019283,
+      "ci": [
+        0.04887456355122411,
+        0.15442505862848982
+      ],
+      "improved": 23,
+      "worsened": 15,
+      "unchanged": 21
+    },
+    "5s/downbeat_list/downbeat/F20/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.002370068172660389,
+      "ci": [
+        -0.07994372042602353,
+        0.08816470086908759
+      ],
+      "improved": 19,
+      "worsened": 25,
+      "unchanged": 15
+    },
+    "5s/downbeat_list/downbeat/F50/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.053302624040410675,
+      "ci": [
+        -0.029846282414826755,
+        0.1391463794043554
+      ],
+      "improved": 21,
+      "worsened": 24,
+      "unchanged": 14
+    },
+    "5s/downbeat_list/downbeat/F70/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.040535729917584355,
+      "ci": [
+        -0.0406160647262342,
+        0.12358233740337422
+      ],
+      "improved": 21,
+      "worsened": 24,
+      "unchanged": 14
+    },
+    "5s/joint_list/beat/F20/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.03370446821489852,
+      "ci": [
+        -0.030120598967282624,
+        0.0969375660865951
+      ],
+      "improved": 24,
+      "worsened": 16,
+      "unchanged": 19
+    },
+    "5s/joint_list/beat/F50/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.09329231675217585,
+      "ci": [
+        0.036887775430356026,
+        0.15375445235453486
+      ],
+      "improved": 23,
+      "worsened": 17,
+      "unchanged": 19
+    },
+    "5s/joint_list/beat/F70/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.09923546289019283,
+      "ci": [
+        0.04887456355122411,
+        0.15442505862848982
+      ],
+      "improved": 23,
+      "worsened": 15,
+      "unchanged": 21
+    },
+    "5s/joint_list/downbeat/F20/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.002370068172660389,
+      "ci": [
+        -0.07994372042602353,
+        0.08816470086908759
+      ],
+      "improved": 19,
+      "worsened": 25,
+      "unchanged": 15
+    },
+    "5s/joint_list/downbeat/F50/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.053302624040410675,
+      "ci": [
+        -0.029846282414826755,
+        0.1391463794043554
+      ],
+      "improved": 21,
+      "worsened": 24,
+      "unchanged": 14
+    },
+    "5s/joint_list/downbeat/F70/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.040535729917584355,
+      "ci": [
+        -0.0406160647262342,
+        0.12358233740337422
+      ],
+      "improved": 21,
+      "worsened": 24,
+      "unchanged": 14
+    },
+    "10s/beat_list/beat/F20/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.03772319164590539,
+      "ci": [
+        -0.009322964222209608,
+        0.0869300314575435
+      ],
+      "improved": 31,
+      "worsened": 20,
+      "unchanged": 8
+    },
+    "10s/beat_list/beat/F50/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.08712565314851442,
+      "ci": [
+        0.04853929446432024,
+        0.12951634559901254
+      ],
+      "improved": 31,
+      "worsened": 8,
+      "unchanged": 20
+    },
+    "10s/beat_list/beat/F70/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.08113796767399556,
+      "ci": [
+        0.04258984167326382,
+        0.123043454880926
+      ],
+      "improved": 30,
+      "worsened": 8,
+      "unchanged": 21
+    },
+    "10s/downbeat_list/downbeat/F20/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.06037093031215927,
+      "ci": [
+        -0.016008425809253546,
+        0.13623536562331992
+      ],
+      "improved": 30,
+      "worsened": 20,
+      "unchanged": 9
+    },
+    "10s/downbeat_list/downbeat/F50/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.07027675099617169,
+      "ci": [
+        0.00857482635897393,
+        0.13219664861821281
+      ],
+      "improved": 29,
+      "worsened": 14,
+      "unchanged": 16
+    },
+    "10s/downbeat_list/downbeat/F70/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.07667286586686284,
+      "ci": [
+        0.015726919879003123,
+        0.14030614898124208
+      ],
+      "improved": 29,
+      "worsened": 14,
+      "unchanged": 16
+    },
+    "10s/joint_list/beat/F20/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.03772319164590539,
+      "ci": [
+        -0.009322964222209608,
+        0.0869300314575435
+      ],
+      "improved": 31,
+      "worsened": 20,
+      "unchanged": 8
+    },
+    "10s/joint_list/beat/F50/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.08712565314851442,
+      "ci": [
+        0.04853929446432024,
+        0.12951634559901254
+      ],
+      "improved": 31,
+      "worsened": 8,
+      "unchanged": 20
+    },
+    "10s/joint_list/beat/F70/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.08113796767399556,
+      "ci": [
+        0.04258984167326382,
+        0.123043454880926
+      ],
+      "improved": 30,
+      "worsened": 8,
+      "unchanged": 21
+    },
+    "10s/joint_list/downbeat/F20/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.06037093031215927,
+      "ci": [
+        -0.016008425809253546,
+        0.13623536562331992
+      ],
+      "improved": 30,
+      "worsened": 20,
+      "unchanged": 9
+    },
+    "10s/joint_list/downbeat/F50/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.07027675099617169,
+      "ci": [
+        0.00857482635897393,
+        0.13219664861821281
+      ],
+      "improved": 29,
+      "worsened": 14,
+      "unchanged": 16
+    },
+    "10s/joint_list/downbeat/F70/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.07667286586686284,
+      "ci": [
+        0.015726919879003123,
+        0.14030614898124208
+      ],
+      "improved": 29,
+      "worsened": 14,
+      "unchanged": 16
+    },
+    "20s/beat_list/beat/F20/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.02870675567530402,
+      "ci": [
+        -0.013271371344382261,
+        0.073471836383237
+      ],
+      "improved": 34,
+      "worsened": 21,
+      "unchanged": 4
+    },
+    "20s/beat_list/beat/F50/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.07642251503065638,
+      "ci": [
+        0.04629139129029112,
+        0.1115315060650538
+      ],
+      "improved": 40,
+      "worsened": 7,
+      "unchanged": 12
+    },
+    "20s/beat_list/beat/F70/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.06739949915572674,
+      "ci": [
+        0.03779163092010306,
+        0.10228372504625213
+      ],
+      "improved": 36,
+      "worsened": 8,
+      "unchanged": 15
+    },
+    "20s/downbeat_list/downbeat/F20/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.06967550583944829,
+      "ci": [
+        0.005856893678480888,
+        0.136406137850065
+      ],
+      "improved": 32,
+      "worsened": 22,
+      "unchanged": 5
+    },
+    "20s/downbeat_list/downbeat/F50/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.06444822716365521,
+      "ci": [
+        -0.0027251459212583023,
+        0.13425826588693318
+      ],
+      "improved": 28,
+      "worsened": 22,
+      "unchanged": 9
+    },
+    "20s/downbeat_list/downbeat/F70/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.06447618433173917,
+      "ci": [
+        -0.004173544467333127,
+        0.13639516933560575
+      ],
+      "improved": 28,
+      "worsened": 19,
+      "unchanged": 12
+    },
+    "20s/joint_list/beat/F20/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.02870675567530402,
+      "ci": [
+        -0.013271371344382261,
+        0.073471836383237
+      ],
+      "improved": 34,
+      "worsened": 21,
+      "unchanged": 4
+    },
+    "20s/joint_list/beat/F50/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.07642251503065638,
+      "ci": [
+        0.04629139129029112,
+        0.1115315060650538
+      ],
+      "improved": 40,
+      "worsened": 7,
+      "unchanged": 12
+    },
+    "20s/joint_list/beat/F70/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.06739949915572674,
+      "ci": [
+        0.03779163092010306,
+        0.10228372504625213
+      ],
+      "improved": 36,
+      "worsened": 8,
+      "unchanged": 15
+    },
+    "20s/joint_list/downbeat/F20/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.06967550583944829,
+      "ci": [
+        0.005856893678480888,
+        0.136406137850065
+      ],
+      "improved": 32,
+      "worsened": 22,
+      "unchanged": 5
+    },
+    "20s/joint_list/downbeat/F50/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.06444822716365521,
+      "ci": [
+        -0.0027251459212583023,
+        0.13425826588693318
+      ],
+      "improved": 28,
+      "worsened": 22,
+      "unchanged": 9
+    },
+    "20s/joint_list/downbeat/F70/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.06447618433173917,
+      "ci": [
+        -0.004173544467333127,
+        0.13639516933560575
+      ],
+      "improved": 28,
+      "worsened": 19,
+      "unchanged": 12
+    },
+    "30s/beat_list/beat/F20/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.023153143018582092,
+      "ci": [
+        -0.015592478733603156,
+        0.0647444811189699
+      ],
+      "improved": 35,
+      "worsened": 24,
+      "unchanged": 0
+    },
+    "30s/beat_list/beat/F50/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.062378480127439226,
+      "ci": [
+        0.03476485610604292,
+        0.09530757203331192
+      ],
+      "improved": 38,
+      "worsened": 12,
+      "unchanged": 9
+    },
+    "30s/beat_list/beat/F70/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.057703090472089595,
+      "ci": [
+        0.031119716022839507,
+        0.08988893636876097
+      ],
+      "improved": 38,
+      "worsened": 12,
+      "unchanged": 9
+    },
+    "30s/downbeat_list/downbeat/F20/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.050112607961180194,
+      "ci": [
+        -0.009380840444902396,
+        0.11170587448288351
+      ],
+      "improved": 31,
+      "worsened": 25,
+      "unchanged": 3
+    },
+    "30s/downbeat_list/downbeat/F50/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.044851138699373884,
+      "ci": [
+        -0.018447988861763073,
+        0.10962225152886372
+      ],
+      "improved": 29,
+      "worsened": 22,
+      "unchanged": 8
+    },
+    "30s/downbeat_list/downbeat/F70/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.04026129067286954,
+      "ci": [
+        -0.022427979027461804,
+        0.10611044951789113
+      ],
+      "improved": 27,
+      "worsened": 21,
+      "unchanged": 11
+    },
+    "30s/joint_list/beat/F20/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.023153143018582092,
+      "ci": [
+        -0.015592478733603156,
+        0.0647444811189699
+      ],
+      "improved": 35,
+      "worsened": 24,
+      "unchanged": 0
+    },
+    "30s/joint_list/beat/F50/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.062378480127439226,
+      "ci": [
+        0.03476485610604292,
+        0.09530757203331192
+      ],
+      "improved": 38,
+      "worsened": 12,
+      "unchanged": 9
+    },
+    "30s/joint_list/beat/F70/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.057703090472089595,
+      "ci": [
+        0.031119716022839507,
+        0.08988893636876097
+      ],
+      "improved": 38,
+      "worsened": 12,
+      "unchanged": 9
+    },
+    "30s/joint_list/downbeat/F20/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.050112607961180194,
+      "ci": [
+        -0.009380840444902396,
+        0.11170587448288351
+      ],
+      "improved": 31,
+      "worsened": 25,
+      "unchanged": 3
+    },
+    "30s/joint_list/downbeat/F50/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.044851138699373884,
+      "ci": [
+        -0.018447988861763073,
+        0.10962225152886372
+      ],
+      "improved": 29,
+      "worsened": 22,
+      "unchanged": 8
+    },
+    "30s/joint_list/downbeat/F70/BeatThis-minus-ExploreThis": {
+      "n_recordings": 59,
+      "mean_difference": 0.04026129067286954,
+      "ci": [
+        -0.022427979027461804,
+        0.10611044951789113
+      ],
+      "improved": 27,
+      "worsened": 21,
+      "unchanged": 11
+    }
+  }
+}

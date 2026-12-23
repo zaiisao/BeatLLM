@@ -71,6 +71,47 @@ class BeatLLM(nn.Module):
             leaked.update(forbidden.intersection(stream.metadata))
         if leaked:
             raise ValueError(f"ground-truth event metadata must not be passed to the model: {sorted(leaked)}")
+        beat_this_names = {"beat_this_hidden", "beat_this_logits"}
+        if "beat_this_hidden" in features.streams:
+            if self.retriever is not None:
+                raise ValueError("Beat This! comparison does not use a question-conditioned retriever")
+            if features.batch_size != 1:
+                raise ValueError("explicit-anchor assembly currently processes one crop at a time")
+            hidden_stream = features.streams["beat_this_hidden"]
+            hidden_mask = (hidden_stream.valid[0] if hidden_stream.valid is not None else
+                           torch.ones(hidden_stream.values.shape[1], dtype=torch.bool,
+                                      device=hidden_stream.values.device))
+            hidden = hidden_stream.values[:, hidden_mask].float()
+            times = hidden_stream.times_s
+            if times.ndim == 1:
+                times = times[None]
+            times = times[:, hidden_mask].float()
+            logit_stream = features.streams.get("beat_this_logits")
+            logits = None
+            if logit_stream is not None:
+                logit_mask = (logit_stream.valid[0] if logit_stream.valid is not None else
+                              torch.ones(logit_stream.values.shape[1], dtype=torch.bool,
+                                         device=logit_stream.values.device))
+                logit_times = logit_stream.times_s
+                if logit_times.ndim == 1:
+                    logit_times = logit_times[None]
+                if (logit_mask.shape != hidden_mask.shape or
+                        not torch.equal(logit_mask, hidden_mask) or
+                        not torch.allclose(logit_times[:, logit_mask].float(), times,
+                                           atol=1e-6, rtol=0)):
+                    raise ValueError("Beat This hidden/logit frames do not share exact coordinates")
+                logits = logit_stream.values[:, logit_mask].float()
+            if set(features.streams) - beat_this_names:
+                raise ValueError("Beat This feature records may contain only hidden/logit streams")
+            adapted = self.adapter(hidden, times, logits=logits)
+            if adapted.ndim != 3 or adapted.shape[:2] != hidden.shape[:2]:
+                raise ValueError("Beat This adapter must return aligned [B,T,H] latents")
+            expected = round(features.duration_s * features.frame_rate_hz)
+            if adapted.shape[1] != expected:
+                raise ValueError(f"Beat This produced {adapted.shape[1]} frames; anchor config expects {expected}")
+            empty = adapted.new_empty((0, adapted.shape[-1]))
+            empty_times = times.new_empty((0,))
+            return adapted[0], times[0], empty, empty_times
         stream_names = ("transformer", "grid", "subgrid")
         if any(name not in features.streams for name in stream_names):
             raise ValueError(f"Explore This adapter requires streams {stream_names}")
@@ -150,7 +191,7 @@ class BeatLLM(nn.Module):
             raise ValueError(f"unknown musical-input condition {condition!r}")
 
         q_embeds = self._retriever_question_embeds(
-            question, features.streams["transformer"].values.device,
+            question, next(iter(features.streams.values())).values.device,
             retrieval_question=retrieval_question,
             null_question_retrieval=null_question_retrieval,
         )

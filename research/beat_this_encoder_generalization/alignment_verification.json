@@ -1,0 +1,32 @@
+{
+  "status": "verified",
+  "source_root": "/home/sogang/jaehoon/beat_this",
+  "source_revision": "b95c8ab0c58c2d9fcfd40508ae8dffbc05ac4f5c",
+  "checkpoint": "/disk3/jaehoon/BeatLLM-migration/artifacts/explore_this_fold0.ckpt",
+  "checkpoint_sha256": "f5c6b6726179e20710e4be6a0fba4018f6cbc89f32f9c0dfd15072cb047578ad",
+  "device": "cpu",
+  "sample_rate_hz": 22050,
+  "duration_s": 5.0,
+  "spectrogram_shape": [
+    251,
+    128
+  ],
+  "native_logits_shape": [
+    251
+  ],
+  "hidden_shape": [
+    1,
+    250,
+    512
+  ],
+  "logits_shape": [
+    1,
+    250,
+    2
+  ],
+  "first_frame_s": 0.0,
+  "last_frame_s": 4.980000019073486,
+  "frame_interval_s": 0.019999999552965164,
+  "native_vs_exposed_logits_max_abs_error": 0.0,
+  "endpoint_frame_policy": "drop model position exactly at crop duration"
+}

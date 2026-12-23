@@ -1,0 +1,601 @@
+{
+  "runs": {
+    "10s/Native Explore This Viterbi": {
+      "file": "research/beat_this_encoder_generalization/results/native_explore_this/development_10s.native_explore_this.jsonl",
+      "rows": 177,
+      "mean_latency_s": 0.007854077416487922,
+      "median_latency_s": 0.0072099699173122644,
+      "peak_memory_gib": null,
+      "tasks": {
+        "beat_list": {
+          "rows": 59,
+          "strict_valid_rate": 1.0,
+          "qa_eos_rate": null,
+          "qa_accuracy": null,
+          "events": {
+            "beat": {
+              "20": {
+                "precision": 0.656472088911551,
+                "recall": 0.6653782819310871,
+                "f1": 0.6446330785152585,
+                "matched": 757,
+                "predicted": 1072,
+                "reference": 1150,
+                "timing_mae_ms": 10.858652575957727
+              },
+              "50": {
+                "precision": 0.7357457870465699,
+                "recall": 0.7413054136536094,
+                "f1": 0.7196437554653646,
+                "matched": 848,
+                "predicted": 1072,
+                "reference": 1150,
+                "timing_mae_ms": 13.985849056603774
+              },
+              "70": {
+                "precision": 0.7626411989257113,
+                "recall": 0.7658597529654005,
+                "f1": 0.7443156654882418,
+                "matched": 879,
+                "predicted": 1072,
+                "reference": 1150,
+                "timing_mae_ms": 15.608646188850967
+              }
+            }
+          }
+        },
+        "downbeat_list": {
+          "rows": 59,
+          "strict_valid_rate": 1.0,
+          "qa_eos_rate": null,
+          "qa_accuracy": null,
+          "events": {
+            "downbeat": {
+              "20": {
+                "precision": 0.5153313259245462,
+                "recall": 0.5932337906914179,
+                "f1": 0.5243478892006992,
+                "matched": 196,
+                "predicted": 381,
+                "reference": 322,
+                "timing_mae_ms": 11.326530612244898
+              },
+              "50": {
+                "precision": 0.5796822292585004,
+                "recall": 0.6849004573580845,
+                "f1": 0.5927703924581711,
+                "matched": 221,
+                "predicted": 381,
+                "reference": 322,
+                "timing_mae_ms": 14.570135746606335
+              },
+              "70": {
+                "precision": 0.5887621324062001,
+                "recall": 0.6939803605057843,
+                "f1": 0.6018502956058709,
+                "matched": 224,
+                "predicted": 381,
+                "reference": 322,
+                "timing_mae_ms": 15.178571428571427
+              }
+            }
+          }
+        },
+        "joint_list": {
+          "rows": 59,
+          "strict_valid_rate": 1.0,
+          "qa_eos_rate": null,
+          "qa_accuracy": null,
+          "events": {
+            "beat": {
+              "20": {
+                "precision": 0.656472088911551,
+                "recall": 0.6653782819310871,
+                "f1": 0.6446330785152585,
+                "matched": 757,
+                "predicted": 1072,
+                "reference": 1150,
+                "timing_mae_ms": 10.858652575957727
+              },
+              "50": {
+                "precision": 0.7357457870465699,
+                "recall": 0.7413054136536094,
+                "f1": 0.7196437554653646,
+                "matched": 848,
+                "predicted": 1072,
+                "reference": 1150,
+                "timing_mae_ms": 13.985849056603774
+              },
+              "70": {
+                "precision": 0.7626411989257113,
+                "recall": 0.7658597529654005,
+                "f1": 0.7443156654882418,
+                "matched": 879,
+                "predicted": 1072,
+                "reference": 1150,
+                "timing_mae_ms": 15.608646188850967
+              }
+            },
+            "downbeat": {
+              "20": {
+                "precision": 0.5153313259245462,
+                "recall": 0.5932337906914179,
+                "f1": 0.5243478892006992,
+                "matched": 196,
+                "predicted": 381,
+                "reference": 322,
+                "timing_mae_ms": 11.326530612244898
+              },
+              "50": {
+                "precision": 0.5796822292585004,
+                "recall": 0.6849004573580845,
+                "f1": 0.5927703924581711,
+                "matched": 221,
+                "predicted": 381,
+                "reference": 322,
+                "timing_mae_ms": 14.570135746606335
+              },
+              "70": {
+                "precision": 0.5887621324062001,
+                "recall": 0.6939803605057843,
+                "f1": 0.6018502956058709,
+                "matched": 224,
+                "predicted": 381,
+                "reference": 322,
+                "timing_mae_ms": 15.178571428571427
+              }
+            }
+          }
+        }
+      }
+    },
+    "20s/Native Explore This Viterbi": {
+      "file": "research/beat_this_encoder_generalization/results/native_explore_this/development_20s.native_explore_this.jsonl",
+      "rows": 177,
+      "mean_latency_s": 0.017207627263614685,
+      "median_latency_s": 0.014151141978800297,
+      "peak_memory_gib": null,
+      "tasks": {
+        "beat_list": {
+          "rows": 59,
+          "strict_valid_rate": 1.0,
+          "qa_eos_rate": null,
+          "qa_accuracy": null,
+          "events": {
+            "beat": {
+              "20": {
+                "precision": 0.6770441224692814,
+                "recall": 0.6881226583014138,
+                "f1": 0.6706705363416559,
+                "matched": 1552,
+                "predicted": 2185,
+                "reference": 2287,
+                "timing_mae_ms": 10.425257731958764
+              },
+              "50": {
+                "precision": 0.7577459782294075,
+                "recall": 0.7657058865335068,
+                "f1": 0.748225068154996,
+                "matched": 1747,
+                "predicted": 2185,
+                "reference": 2287,
+                "timing_mae_ms": 13.726388093875215
+              },
+              "70": {
+                "precision": 0.790503445157935,
+                "recall": 0.7960393035540809,
+                "f1": 0.7789560904110782,
+                "matched": 1822,
+                "predicted": 2185,
+                "reference": 2287,
+                "timing_mae_ms": 15.631174533479692
+              }
+            }
+          }
+        },
+        "downbeat_list": {
+          "rows": 59,
+          "strict_valid_rate": 1.0,
+          "qa_eos_rate": null,
+          "qa_accuracy": null,
+          "events": {
+            "downbeat": {
+              "20": {
+                "precision": 0.5258134610400181,
+                "recall": 0.6089808338594874,
+                "f1": 0.5470138564254637,
+                "matched": 400,
+                "predicted": 755,
+                "reference": 643,
+                "timing_mae_ms": 10.25
+              },
+              "50": {
+                "precision": 0.6007471404103876,
+                "recall": 0.6936410130656339,
+                "f1": 0.624221411318587,
+                "matched": 459,
+                "predicted": 755,
+                "reference": 643,
+                "timing_mae_ms": 14.074074074074074
+              },
+              "70": {
+                "precision": 0.6168846751919902,
+                "recall": 0.713178285189882,
+                "f1": 0.6414811788980851,
+                "matched": 471,
+                "predicted": 755,
+                "reference": 643,
+                "timing_mae_ms": 15.244161358811041
+              }
+            }
+          }
+        },
+        "joint_list": {
+          "rows": 59,
+          "strict_valid_rate": 1.0,
+          "qa_eos_rate": null,
+          "qa_accuracy": null,
+          "events": {
+            "beat": {
+              "20": {
+                "precision": 0.6770441224692814,
+                "recall": 0.6881226583014138,
+                "f1": 0.6706705363416559,
+                "matched": 1552,
+                "predicted": 2185,
+                "reference": 2287,
+                "timing_mae_ms": 10.425257731958764
+              },
+              "50": {
+                "precision": 0.7577459782294075,
+                "recall": 0.7657058865335068,
+                "f1": 0.748225068154996,
+                "matched": 1747,
+                "predicted": 2185,
+                "reference": 2287,
+                "timing_mae_ms": 13.726388093875215
+              },
+              "70": {
+                "precision": 0.790503445157935,
+                "recall": 0.7960393035540809,
+                "f1": 0.7789560904110782,
+                "matched": 1822,
+                "predicted": 2185,
+                "reference": 2287,
+                "timing_mae_ms": 15.631174533479692
+              }
+            },
+            "downbeat": {
+              "20": {
+                "precision": 0.5258134610400181,
+                "recall": 0.6089808338594874,
+                "f1": 0.5470138564254637,
+                "matched": 400,
+                "predicted": 755,
+                "reference": 643,
+                "timing_mae_ms": 10.25
+              },
+              "50": {
+                "precision": 0.6007471404103876,
+                "recall": 0.6936410130656339,
+                "f1": 0.624221411318587,
+                "matched": 459,
+                "predicted": 755,
+                "reference": 643,
+                "timing_mae_ms": 14.074074074074074
+              },
+              "70": {
+                "precision": 0.6168846751919902,
+                "recall": 0.713178285189882,
+                "f1": 0.6414811788980851,
+                "matched": 471,
+                "predicted": 755,
+                "reference": 643,
+                "timing_mae_ms": 15.244161358811041
+              }
+            }
+          }
+        }
+      }
+    },
+    "30s/Native Explore This Viterbi": {
+      "file": "research/beat_this_encoder_generalization/results/native_explore_this/development_30s.native_explore_this.jsonl",
+      "rows": 177,
+      "mean_latency_s": 0.030660749134202463,
+      "median_latency_s": 0.023691887967288494,
+      "peak_memory_gib": null,
+      "tasks": {
+        "beat_list": {
+          "rows": 59,
+          "strict_valid_rate": 1.0,
+          "qa_eos_rate": null,
+          "qa_accuracy": null,
+          "events": {
+            "beat": {
+              "20": {
+                "precision": 0.6738697725584394,
+                "recall": 0.6915986363034864,
+                "f1": 0.6693630670946006,
+                "matched": 2350,
+                "predicted": 3396,
+                "reference": 3474,
+                "timing_mae_ms": 10.493617021276595
+              },
+              "50": {
+                "precision": 0.7670093890788681,
+                "recall": 0.7835383405334578,
+                "f1": 0.7598625827933602,
+                "matched": 2683,
+                "predicted": 3396,
+                "reference": 3474,
+                "timing_mae_ms": 14.155795751024971
+              },
+              "70": {
+                "precision": 0.797134170308381,
+                "recall": 0.811243958103263,
+                "f1": 0.7882633883706152,
+                "matched": 2793,
+                "predicted": 3396,
+                "reference": 3474,
+                "timing_mae_ms": 15.961331901181525
+              }
+            }
+          }
+        },
+        "downbeat_list": {
+          "rows": 59,
+          "strict_valid_rate": 1.0,
+          "qa_eos_rate": null,
+          "qa_accuracy": null,
+          "events": {
+            "downbeat": {
+              "20": {
+                "precision": 0.5653836572986851,
+                "recall": 0.6301999768181002,
+                "f1": 0.5787384864531355,
+                "matched": 631,
+                "predicted": 1093,
+                "reference": 977,
+                "timing_mae_ms": 10.839936608557846
+              },
+              "50": {
+                "precision": 0.6441520940529566,
+                "recall": 0.7187339663125849,
+                "f1": 0.6593430996832124,
+                "matched": 718,
+                "predicted": 1093,
+                "reference": 977,
+                "timing_mae_ms": 14.37325905292479
+              },
+              "70": {
+                "precision": 0.6646825462153688,
+                "recall": 0.7390449328216814,
+                "f1": 0.6795006604548222,
+                "matched": 741,
+                "predicted": 1093,
+                "reference": 977,
+                "timing_mae_ms": 15.789473684210527
+              }
+            }
+          }
+        },
+        "joint_list": {
+          "rows": 59,
+          "strict_valid_rate": 1.0,
+          "qa_eos_rate": null,
+          "qa_accuracy": null,
+          "events": {
+            "beat": {
+              "20": {
+                "precision": 0.6738697725584394,
+                "recall": 0.6915986363034864,
+                "f1": 0.6693630670946006,
+                "matched": 2350,
+                "predicted": 3396,
+                "reference": 3474,
+                "timing_mae_ms": 10.493617021276595
+              },
+              "50": {
+                "precision": 0.7670093890788681,
+                "recall": 0.7835383405334578,
+                "f1": 0.7598625827933602,
+                "matched": 2683,
+                "predicted": 3396,
+                "reference": 3474,
+                "timing_mae_ms": 14.155795751024971
+              },
+              "70": {
+                "precision": 0.797134170308381,
+                "recall": 0.811243958103263,
+                "f1": 0.7882633883706152,
+                "matched": 2793,
+                "predicted": 3396,
+                "reference": 3474,
+                "timing_mae_ms": 15.961331901181525
+              }
+            },
+            "downbeat": {
+              "20": {
+                "precision": 0.5653836572986851,
+                "recall": 0.6301999768181002,
+                "f1": 0.5787384864531355,
+                "matched": 631,
+                "predicted": 1093,
+                "reference": 977,
+                "timing_mae_ms": 10.839936608557846
+              },
+              "50": {
+                "precision": 0.6441520940529566,
+                "recall": 0.7187339663125849,
+                "f1": 0.6593430996832124,
+                "matched": 718,
+                "predicted": 1093,
+                "reference": 977,
+                "timing_mae_ms": 14.37325905292479
+              },
+              "70": {
+                "precision": 0.6646825462153688,
+                "recall": 0.7390449328216814,
+                "f1": 0.6795006604548222,
+                "matched": 741,
+                "predicted": 1093,
+                "reference": 977,
+                "timing_mae_ms": 15.789473684210527
+              }
+            }
+          }
+        }
+      }
+    },
+    "5s/Native Explore This Viterbi": {
+      "file": "research/beat_this_encoder_generalization/results/native_explore_this/development_5s.native_explore_this.jsonl",
+      "rows": 177,
+      "mean_latency_s": 0.00385220052995377,
+      "median_latency_s": 0.003699700115248561,
+      "peak_memory_gib": null,
+      "tasks": {
+        "beat_list": {
+          "rows": 59,
+          "strict_valid_rate": 1.0,
+          "qa_eos_rate": null,
+          "qa_accuracy": null,
+          "events": {
+            "beat": {
+              "20": {
+                "precision": 0.6087209165598996,
+                "recall": 0.6163365118873594,
+                "f1": 0.5940196796488105,
+                "matched": 353,
+                "predicted": 538,
+                "reference": 578,
+                "timing_mae_ms": 11.21813031161473
+              },
+              "50": {
+                "precision": 0.6881675998201422,
+                "recall": 0.6836607836607836,
+                "f1": 0.6628976019322556,
+                "matched": 395,
+                "predicted": 538,
+                "reference": 578,
+                "timing_mae_ms": 14.27848101265823
+              },
+              "70": {
+                "precision": 0.7123188722764994,
+                "recall": 0.703051938645159,
+                "f1": 0.683909874487029,
+                "matched": 410,
+                "predicted": 538,
+                "reference": 578,
+                "timing_mae_ms": 15.951219512195124
+              }
+            }
+          }
+        },
+        "downbeat_list": {
+          "rows": 59,
+          "strict_valid_rate": 1.0,
+          "qa_eos_rate": null,
+          "qa_accuracy": null,
+          "events": {
+            "downbeat": {
+              "20": {
+                "precision": 0.47982243744955605,
+                "recall": 0.5401129943502825,
+                "f1": 0.48724778046811945,
+                "matched": 92,
+                "predicted": 196,
+                "reference": 162,
+                "timing_mae_ms": 13.26086956521739
+              },
+              "50": {
+                "precision": 0.5274414850686037,
+                "recall": 0.6064971751412429,
+                "f1": 0.5403954802259887,
+                "matched": 102,
+                "predicted": 196,
+                "reference": 162,
+                "timing_mae_ms": 15.88235294117647
+              },
+              "70": {
+                "precision": 0.5383373688458435,
+                "recall": 0.6220338983050848,
+                "f1": 0.5531623743488151,
+                "matched": 105,
+                "predicted": 196,
+                "reference": 162,
+                "timing_mae_ms": 17.142857142857142
+              }
+            }
+          }
+        },
+        "joint_list": {
+          "rows": 59,
+          "strict_valid_rate": 1.0,
+          "qa_eos_rate": null,
+          "qa_accuracy": null,
+          "events": {
+            "beat": {
+              "20": {
+                "precision": 0.6087209165598996,
+                "recall": 0.6163365118873594,
+                "f1": 0.5940196796488105,
+                "matched": 353,
+                "predicted": 538,
+                "reference": 578,
+                "timing_mae_ms": 11.21813031161473
+              },
+              "50": {
+                "precision": 0.6881675998201422,
+                "recall": 0.6836607836607836,
+                "f1": 0.6628976019322556,
+                "matched": 395,
+                "predicted": 538,
+                "reference": 578,
+                "timing_mae_ms": 14.27848101265823
+              },
+              "70": {
+                "precision": 0.7123188722764994,
+                "recall": 0.703051938645159,
+                "f1": 0.683909874487029,
+                "matched": 410,
+                "predicted": 538,
+                "reference": 578,
+                "timing_mae_ms": 15.951219512195124
+              }
+            },
+            "downbeat": {
+              "20": {
+                "precision": 0.47982243744955605,
+                "recall": 0.5401129943502825,
+                "f1": 0.48724778046811945,
+                "matched": 92,
+                "predicted": 196,
+                "reference": 162,
+                "timing_mae_ms": 13.26086956521739
+              },
+              "50": {
+                "precision": 0.5274414850686037,
+                "recall": 0.6064971751412429,
+                "f1": 0.5403954802259887,
+                "matched": 102,
+                "predicted": 196,
+                "reference": 162,
+                "timing_mae_ms": 15.88235294117647
+              },
+              "70": {
+                "precision": 0.5383373688458435,
+                "recall": 0.6220338983050848,
+                "f1": 0.5531623743488151,
+                "matched": 105,
+                "predicted": 196,
+                "reference": 162,
+                "timing_mae_ms": 17.142857142857142
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "paired_recording_bootstrap": {}
+}
