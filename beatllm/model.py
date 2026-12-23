@@ -103,15 +103,36 @@ class BeatLLM(nn.Module):
 
 def load_model(config):
     device = config.get("device", "cuda:0")
+
+    # Load the frozen feature encoder and language model on the requested device.
     encoder = load_encoder(**config["encoder"], device=device)
-    language = load_llm(**config["llm"], device=device)
+    llm = load_llm(**config["llm"], device=device)
+
+    # The adapter maps encoder features into the LLM embedding space.
+    adapter_input_dimensions = encoder.dimensions
+    adapter_output_dimension = llm.embeddings.weight.shape[-1]
+    adapter_device = llm.embeddings.weight.device
+    if config["encoder"]["name"] == "explore_this":
+        transformer_chunks = 4
+    else:
+        transformer_chunks = 1
+
     adapter = RhythmAdapter(
-        encoder.dimensions, language.embeddings.weight.shape[-1],
-        transformer_chunks=4 if config["encoder"]["name"] == "explore_this" else 1,
-        **config.get("adapter", {})).to(language.embeddings.weight.device)
-    model = BeatLLM(encoder, adapter, language)
+        input_dimensions=adapter_input_dimensions,
+        output_dimension=adapter_output_dimension,
+        transformer_chunks=transformer_chunks,
+        **config.get("adapter", {}),
+    ).to(adapter_device)
+
+    # Assemble the frozen base model and trainable adapter.
+    model = BeatLLM(encoder=encoder, adapter=adapter, language=llm)
+
     if config.get("adapter_checkpoint"):
-        # O2-250 and new training runs store the same adapter state dict under "adapter".
-        payload = torch.load(config["adapter_checkpoint"], map_location="cpu", weights_only=False)
-        model.adapter.load_state_dict(payload["adapter"], strict=True)
+        # Checkpoints store the adapter state dict under the "adapter" key.
+        checkpoint = torch.load(
+            config["adapter_checkpoint"], map_location="cpu", weights_only=False
+        )
+        # Loading on CPU keeps checkpoint deserialization independent of model placement.
+        adapter_state_dict = checkpoint["adapter"]
+        model.adapter.load_state_dict(adapter_state_dict, strict=True)
     return model.eval()
