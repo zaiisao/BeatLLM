@@ -1,0 +1,101 @@
+{
+  "beat50|adapter_x_scope|natural": {
+    "n": 12,
+    "difference": -0.014114219114219123,
+    "ci95": [
+      -0.0705788655788656,
+      0.045541019166018396
+    ],
+    "wins": 2,
+    "losses": 3,
+    "ties": 7
+  },
+  "beat50|adapter_x_scope|correct": {
+    "n": 12,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 12
+  },
+  "beat50|three_way": {
+    "n": 12,
+    "difference": 0.014114219114219123,
+    "ci95": [
+      -0.04554101916601915,
+      0.0705788655788656
+    ],
+    "wins": 3,
+    "losses": 2,
+    "ties": 7
+  },
+  "downbeat50|adapter_x_scope|natural": {
+    "n": 12,
+    "difference": 0.06825396825396825,
+    "ci95": [
+      -0.07063492063492063,
+      0.2626984126984127
+    ],
+    "wins": 2,
+    "losses": 1,
+    "ties": 9
+  },
+  "downbeat50|adapter_x_scope|correct": {
+    "n": 12,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "losses": 0,
+    "ties": 12
+  },
+  "downbeat50|three_way": {
+    "n": 12,
+    "difference": -0.06825396825396825,
+    "ci95": [
+      -0.2626984126984127,
+      0.07063492063492063
+    ],
+    "wins": 1,
+    "losses": 2,
+    "ties": 9
+  },
+  "logp|adapter_x_scope|natural": {
+    "n": 12,
+    "difference": 0.0152870148037386,
+    "ci95": [
+      -0.017581059709923463,
+      0.055069840624083634
+    ],
+    "wins": 7,
+    "losses": 5,
+    "ties": 0
+  },
+  "logp|adapter_x_scope|correct": {
+    "n": 12,
+    "difference": 0.0012686484344782377,
+    "ci95": [
+      -0.005845568946880156,
+      0.008507726972335568
+    ],
+    "wins": 6,
+    "losses": 6,
+    "ties": 0
+  },
+  "logp|three_way": {
+    "n": 12,
+    "difference": -0.014018366369260363,
+    "ci95": [
+      -0.055369252102985884,
+      0.019195792226969797
+    ],
+    "wins": 7,
+    "losses": 5,
+    "ties": 0
+  }
+}

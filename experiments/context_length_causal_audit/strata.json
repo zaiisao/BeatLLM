@@ -1,0 +1,785 @@
+{
+  "results": {
+    "B4-B3|beat50|all": {
+      "n": 59,
+      "difference": 0.03226664231220037,
+      "ci95": [
+        0.0025864678282160043,
+        0.06720455850301825
+      ],
+      "wins": 17,
+      "losses": 11,
+      "ties": 31
+    },
+    "B4-B3|beat50|asap": {
+      "n": 50,
+      "difference": 0.02481314901473361,
+      "ci95": [
+        -0.0028966958028443187,
+        0.055434467284936194
+      ],
+      "wins": 15,
+      "losses": 11,
+      "ties": 24
+    },
+    "B4-B3|beat50|non_asap": {
+      "n": 9,
+      "difference": 0.07367493840923793,
+      "ci95": [
+        0.0,
+        0.21216125080859383
+      ],
+      "wins": 2,
+      "losses": 0,
+      "ties": 7
+    },
+    "B4-B3|beat50|corpus:asap": {
+      "n": 50,
+      "difference": 0.02481314901473361,
+      "ci95": [
+        -0.0028966958028443187,
+        0.055434467284936194
+      ],
+      "wins": 15,
+      "losses": 11,
+      "ties": 24
+    },
+    "B4-B3|beat50|without:asap": {
+      "n": 9,
+      "difference": 0.07367493840923793,
+      "ci95": [
+        0.0,
+        0.21216125080859383
+      ],
+      "wins": 2,
+      "losses": 0,
+      "ties": 7
+    },
+    "B4-B3|beat50|corpus:ballroom": {
+      "n": 4,
+      "difference": 0.009971509971509945,
+      "ci95": [
+        0.0,
+        0.029914529914529836
+      ],
+      "wins": 1,
+      "losses": 0,
+      "ties": 3
+    },
+    "B4-B3|beat50|without:ballroom": {
+      "n": 55,
+      "difference": 0.0338881064824324,
+      "ci95": [
+        0.0021326905549968597,
+        0.0702216240733547
+      ],
+      "wins": 16,
+      "losses": 11,
+      "ties": 28
+    },
+    "B4-B3|beat50|corpus:candombe": {
+      "n": 3,
+      "difference": 0.20772946859903385,
+      "ci95": [
+        0.0,
+        0.6231884057971016
+      ],
+      "wins": 1,
+      "losses": 0,
+      "ties": 2
+    },
+    "B4-B3|beat50|without:candombe": {
+      "n": 56,
+      "difference": 0.02286684804683429,
+      "ci95": [
+        -0.0022787172448750967,
+        0.050825400804558316
+      ],
+      "wins": 16,
+      "losses": 11,
+      "ties": 29
+    },
+    "B4-B3|beat50|corpus:guitarset": {
+      "n": 2,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "ties": 2
+    },
+    "B4-B3|beat50|without:guitarset": {
+      "n": 57,
+      "difference": 0.03339880520034775,
+      "ci95": [
+        0.0023026066404939426,
+        0.0687666487355561
+      ],
+      "wins": 17,
+      "losses": 11,
+      "ties": 29
+    },
+    "B4-B3|beat50|work_proxy": {
+      "n": 59,
+      "clusters": 27,
+      "difference": 0.03226664231220037,
+      "ci95": [
+        0.0018964890978769163,
+        0.08280575794715019
+      ]
+    },
+    "B4-B3|downbeat50|all": {
+      "n": 59,
+      "difference": -0.035996771589991934,
+      "ci95": [
+        -0.10887812752219532,
+        0.029543987086359615
+      ],
+      "wins": 4,
+      "losses": 8,
+      "ties": 47
+    },
+    "B4-B3|downbeat50|asap": {
+      "n": 50,
+      "difference": -0.02647619047619048,
+      "ci95": [
+        -0.10114285714285715,
+        0.04238095238095238
+      ],
+      "wins": 3,
+      "losses": 7,
+      "ties": 40
+    },
+    "B4-B3|downbeat50|non_asap": {
+      "n": 9,
+      "difference": -0.08888888888888889,
+      "ci95": [
+        -0.3333333333333333,
+        0.06666666666666665
+      ],
+      "wins": 1,
+      "losses": 1,
+      "ties": 7
+    },
+    "B4-B3|downbeat50|corpus:asap": {
+      "n": 50,
+      "difference": -0.02647619047619048,
+      "ci95": [
+        -0.10114285714285715,
+        0.04238095238095238
+      ],
+      "wins": 3,
+      "losses": 7,
+      "ties": 40
+    },
+    "B4-B3|downbeat50|without:asap": {
+      "n": 9,
+      "difference": -0.08888888888888889,
+      "ci95": [
+        -0.3333333333333333,
+        0.06666666666666665
+      ],
+      "wins": 1,
+      "losses": 1,
+      "ties": 7
+    },
+    "B4-B3|downbeat50|corpus:ballroom": {
+      "n": 4,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "ties": 4
+    },
+    "B4-B3|downbeat50|without:ballroom": {
+      "n": 55,
+      "difference": -0.038614718614718616,
+      "ci95": [
+        -0.11585281385281385,
+        0.032900432900432895
+      ],
+      "wins": 4,
+      "losses": 8,
+      "ties": 43
+    },
+    "B4-B3|downbeat50|corpus:candombe": {
+      "n": 3,
+      "difference": -0.26666666666666666,
+      "ci95": [
+        -1.0,
+        0.19999999999999996
+      ],
+      "wins": 1,
+      "losses": 1,
+      "ties": 1
+    },
+    "B4-B3|downbeat50|without:candombe": {
+      "n": 56,
+      "difference": -0.023639455782312926,
+      "ci95": [
+        -0.09047619047619047,
+        0.0375042517006799
+      ],
+      "wins": 3,
+      "losses": 7,
+      "ties": 46
+    },
+    "B4-B3|downbeat50|corpus:guitarset": {
+      "n": 2,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "ties": 2
+    },
+    "B4-B3|downbeat50|without:guitarset": {
+      "n": 57,
+      "difference": -0.03725981620718463,
+      "ci95": [
+        -0.1117794486215539,
+        0.02999164578111946
+      ],
+      "wins": 4,
+      "losses": 8,
+      "ties": 45
+    },
+    "B4-B3|downbeat50|work_proxy": {
+      "n": 59,
+      "clusters": 27,
+      "difference": -0.035996771589991934,
+      "ci95": [
+        -0.11590991436100133,
+        0.017598672319169176
+      ]
+    },
+    "B4-B6|beat50|all": {
+      "n": 59,
+      "difference": 0.01713601765465343,
+      "ci95": [
+        -0.043207748630504285,
+        0.07463462688621401
+      ],
+      "wins": 22,
+      "losses": 24,
+      "ties": 13
+    },
+    "B4-B6|beat50|asap": {
+      "n": 50,
+      "difference": 0.031279545067295765,
+      "ci95": [
+        -0.026611855505182035,
+        0.08910670480447648
+      ],
+      "wins": 21,
+      "losses": 19,
+      "ties": 10
+    },
+    "B4-B6|beat50|non_asap": {
+      "n": 9,
+      "difference": -0.061439134637803997,
+      "ci95": [
+        -0.26677682526961227,
+        0.1599389755902361
+      ],
+      "wins": 1,
+      "losses": 5,
+      "ties": 3
+    },
+    "B4-B6|beat50|corpus:asap": {
+      "n": 50,
+      "difference": 0.031279545067295765,
+      "ci95": [
+        -0.026611855505182035,
+        0.08910670480447648
+      ],
+      "wins": 21,
+      "losses": 19,
+      "ties": 10
+    },
+    "B4-B6|beat50|without:asap": {
+      "n": 9,
+      "difference": -0.061439134637803997,
+      "ci95": [
+        -0.26677682526961227,
+        0.1599389755902361
+      ],
+      "wins": 1,
+      "losses": 5,
+      "ties": 3
+    },
+    "B4-B6|beat50|corpus:ballroom": {
+      "n": 4,
+      "difference": 0.06687170836076367,
+      "ci95": [
+        -0.24394132653061223,
+        0.46068548387096775
+      ],
+      "wins": 1,
+      "losses": 2,
+      "ties": 1
+    },
+    "B4-B6|beat50|without:ballroom": {
+      "n": 55,
+      "difference": 0.013518876512390865,
+      "ci95": [
+        -0.04518649669676075,
+        0.07085440998319995
+      ],
+      "wins": 21,
+      "losses": 22,
+      "ties": 12
+    },
+    "B4-B6|beat50|corpus:candombe": {
+      "n": 3,
+      "difference": -0.014492753623188396,
+      "ci95": [
+        -0.04347826086956519,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 1,
+      "ties": 2
+    },
+    "B4-B6|beat50|without:candombe": {
+      "n": 56,
+      "difference": 0.018830416115966385,
+      "ci95": [
+        -0.04328367569749476,
+        0.08088774801628798
+      ],
+      "wins": 22,
+      "losses": 23,
+      "ties": 11
+    },
+    "B4-B6|beat50|corpus:guitarset": {
+      "n": 2,
+      "difference": -0.3884803921568627,
+      "ci95": [
+        -0.6666666666666666,
+        -0.11029411764705882
+      ],
+      "wins": 0,
+      "losses": 2,
+      "ties": 0
+    },
+    "B4-B6|beat50|without:guitarset": {
+      "n": 57,
+      "difference": 0.03136817238488206,
+      "ci95": [
+        -0.02429304509886143,
+        0.08896892442422501
+      ],
+      "wins": 22,
+      "losses": 22,
+      "ties": 13
+    },
+    "B4-B6|beat50|work_proxy": {
+      "n": 59,
+      "clusters": 27,
+      "difference": 0.01713601765465343,
+      "ci95": [
+        -0.04689765554388223,
+        0.07681550666301008
+      ]
+    },
+    "B4-B6|downbeat50|all": {
+      "n": 59,
+      "difference": -0.10700754878222475,
+      "ci95": [
+        -0.1870559155865736,
+        -0.03282052651569104
+      ],
+      "wins": 6,
+      "losses": 15,
+      "ties": 38
+    },
+    "B4-B6|downbeat50|asap": {
+      "n": 50,
+      "difference": -0.07926890756302521,
+      "ci95": [
+        -0.1547453081232493,
+        -0.010288515406162468
+      ],
+      "wins": 5,
+      "losses": 11,
+      "ties": 34
+    },
+    "B4-B6|downbeat50|non_asap": {
+      "n": 9,
+      "difference": -0.2611111111111111,
+      "ci95": [
+        -0.5666666666666667,
+        0.02222222222222223
+      ],
+      "wins": 1,
+      "losses": 4,
+      "ties": 4
+    },
+    "B4-B6|downbeat50|corpus:asap": {
+      "n": 50,
+      "difference": -0.07926890756302521,
+      "ci95": [
+        -0.1547453081232493,
+        -0.010288515406162468
+      ],
+      "wins": 5,
+      "losses": 11,
+      "ties": 34
+    },
+    "B4-B6|downbeat50|without:asap": {
+      "n": 9,
+      "difference": -0.2611111111111111,
+      "ci95": [
+        -0.5666666666666667,
+        0.02222222222222223
+      ],
+      "wins": 1,
+      "losses": 4,
+      "ties": 4
+    },
+    "B4-B6|downbeat50|corpus:ballroom": {
+      "n": 4,
+      "difference": 0.037500000000000006,
+      "ci95": [
+        -0.1875,
+        0.30000000000000004
+      ],
+      "wins": 1,
+      "losses": 1,
+      "ties": 2
+    },
+    "B4-B6|downbeat50|without:ballroom": {
+      "n": 55,
+      "difference": -0.11751718869365928,
+      "ci95": [
+        -0.20191539343009932,
+        -0.040427552839317565
+      ],
+      "wins": 5,
+      "losses": 14,
+      "ties": 36
+    },
+    "B4-B6|downbeat50|corpus:candombe": {
+      "n": 3,
+      "difference": -0.6666666666666666,
+      "ci95": [
+        -1.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 2,
+      "ties": 1
+    },
+    "B4-B6|downbeat50|without:candombe": {
+      "n": 56,
+      "difference": -0.07702581032412965,
+      "ci95": [
+        -0.14899709883953585,
+        -0.0114041241496599
+      ],
+      "wins": 6,
+      "losses": 13,
+      "ties": 37
+    },
+    "B4-B6|downbeat50|corpus:guitarset": {
+      "n": 2,
+      "difference": -0.25,
+      "ci95": [
+        -0.5,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 1,
+      "ties": 1
+    },
+    "B4-B6|downbeat50|without:guitarset": {
+      "n": 57,
+      "difference": -0.10199026979212737,
+      "ci95": [
+        -0.1843780406899602,
+        -0.025799547889331195
+      ],
+      "wins": 6,
+      "losses": 14,
+      "ties": 37
+    },
+    "B4-B6|downbeat50|work_proxy": {
+      "n": 59,
+      "clusters": 27,
+      "difference": -0.10700754878222475,
+      "ci95": [
+        -0.23758239009889673,
+        -0.027605004786724837
+      ]
+    },
+    "D1-D0|beat50|all": {
+      "n": 59,
+      "difference": -0.014763979364994316,
+      "ci95": [
+        -0.029530133264802607,
+        -0.002800931547171969
+      ],
+      "wins": 3,
+      "losses": 7,
+      "ties": 49
+    },
+    "D1-D0|beat50|asap": {
+      "n": 50,
+      "difference": -0.017421495650693293,
+      "ci95": [
+        -0.034845409823945774,
+        -0.0032259464966745022
+      ],
+      "wins": 3,
+      "losses": 7,
+      "ties": 40
+    },
+    "D1-D0|beat50|non_asap": {
+      "n": 9,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "ties": 9
+    },
+    "D1-D0|beat50|corpus:asap": {
+      "n": 50,
+      "difference": -0.017421495650693293,
+      "ci95": [
+        -0.034845409823945774,
+        -0.0032259464966745022
+      ],
+      "wins": 3,
+      "losses": 7,
+      "ties": 40
+    },
+    "D1-D0|beat50|without:asap": {
+      "n": 9,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "ties": 9
+    },
+    "D1-D0|beat50|corpus:ballroom": {
+      "n": 4,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "ties": 4
+    },
+    "D1-D0|beat50|without:ballroom": {
+      "n": 55,
+      "difference": -0.015837723318812086,
+      "ci95": [
+        -0.031773678448843226,
+        -0.003032829599035145
+      ],
+      "wins": 3,
+      "losses": 7,
+      "ties": 45
+    },
+    "D1-D0|beat50|corpus:candombe": {
+      "n": 3,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "ties": 3
+    },
+    "D1-D0|beat50|without:candombe": {
+      "n": 56,
+      "difference": -0.015554906830976154,
+      "ci95": [
+        -0.031269012784366015,
+        -0.0029796154213856175
+      ],
+      "wins": 3,
+      "losses": 7,
+      "ties": 46
+    },
+    "D1-D0|beat50|corpus:guitarset": {
+      "n": 2,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "ties": 2
+    },
+    "D1-D0|beat50|without:guitarset": {
+      "n": 57,
+      "difference": -0.015282013728678328,
+      "ci95": [
+        -0.030872526350805996,
+        -0.002747122569777034
+      ],
+      "wins": 3,
+      "losses": 7,
+      "ties": 47
+    },
+    "D1-D0|beat50|work_proxy": {
+      "n": 59,
+      "clusters": 27,
+      "difference": -0.014763979364994316,
+      "ci95": [
+        -0.026434631723280828,
+        -0.004568061785149241
+      ]
+    },
+    "D1-D0|downbeat50|all": {
+      "n": 59,
+      "difference": -0.031746031746031744,
+      "ci95": [
+        -0.06082929782082325,
+        -0.008958837772397093
+      ],
+      "wins": 0,
+      "losses": 7,
+      "ties": 52
+    },
+    "D1-D0|downbeat50|asap": {
+      "n": 50,
+      "difference": -0.03746031746031746,
+      "ci95": [
+        -0.07133333333333333,
+        -0.010666666666666665
+      ],
+      "wins": 0,
+      "losses": 7,
+      "ties": 43
+    },
+    "D1-D0|downbeat50|non_asap": {
+      "n": 9,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "ties": 9
+    },
+    "D1-D0|downbeat50|corpus:asap": {
+      "n": 50,
+      "difference": -0.03746031746031746,
+      "ci95": [
+        -0.07133333333333333,
+        -0.010666666666666665
+      ],
+      "wins": 0,
+      "losses": 7,
+      "ties": 43
+    },
+    "D1-D0|downbeat50|without:asap": {
+      "n": 9,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "ties": 9
+    },
+    "D1-D0|downbeat50|corpus:ballroom": {
+      "n": 4,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "ties": 4
+    },
+    "D1-D0|downbeat50|without:ballroom": {
+      "n": 55,
+      "difference": -0.03405483405483405,
+      "ci95": [
+        -0.06395382395382394,
+        -0.009812409812409812
+      ],
+      "wins": 0,
+      "losses": 7,
+      "ties": 48
+    },
+    "D1-D0|downbeat50|corpus:candombe": {
+      "n": 3,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "ties": 3
+    },
+    "D1-D0|downbeat50|without:candombe": {
+      "n": 56,
+      "difference": -0.03344671201814059,
+      "ci95": [
+        -0.06388888888888888,
+        -0.009438775510204082
+      ],
+      "wins": 0,
+      "losses": 7,
+      "ties": 49
+    },
+    "D1-D0|downbeat50|corpus:guitarset": {
+      "n": 2,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "ties": 2
+    },
+    "D1-D0|downbeat50|without:guitarset": {
+      "n": 57,
+      "difference": -0.0328599275967697,
+      "ci95": [
+        -0.0631578947368421,
+        -0.009189640768588135
+      ],
+      "wins": 0,
+      "losses": 7,
+      "ties": 50
+    },
+    "D1-D0|downbeat50|work_proxy": {
+      "n": 59,
+      "clusters": 27,
+      "difference": -0.031746031746031744,
+      "ci95": [
+        -0.061462890711840294,
+        -0.01150164203612481
+      ]
+    }
+  },
+  "note": "ASAP filename prefix is a composition proxy. Other recordings form individual clusters. Small corpus strata are exploratory."
+}

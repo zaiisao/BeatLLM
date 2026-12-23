@@ -39,3 +39,22 @@ CUDA_VISIBLE_DEVICES="" "$PY" research/context-length-causal-audit/regression.py
 CUDA_VISIBLE_DEVICES="" "$PY" research/context-length-causal-audit/tables.py
 CUDA_VISIBLE_DEVICES="" "$PY" research/context-length-causal-audit/verify.py
 ~~~
+
+Additional analysis commands after all GPU runs and final status:
+
+~~~sh
+. research/context-length-causal-audit/env.sh
+export CUDA_VISIBLE_DEVICES=""
+"$PY" research/context-length-causal-audit/primary_summary.py
+"$PY" research/context-length-causal-audit/duration_contrasts.py
+"$PY" research/context-length-causal-audit/audio_controls.py
+"$PY" research/context-length-causal-audit/geometry_link.py
+"$PY" research/context-length-causal-audit/error_modes.py
+"$PY" research/context-length-causal-audit/full_parity.py
+"$PY" research/context-length-causal-audit/full_token_analysis.py
+"$PY" research/context-length-causal-audit/status.py
+"$PY" research/context-length-causal-audit/hashes.py
+sha256sum -c experiments/context_length_causal_audit/SHA256SUMS
+~~~
+
+Run status and hashes after all result files and reports are final. The hash list excludes itself. The historical readout reconstruction in representations.py uses the existing historical training feature cache; no production model is updated.

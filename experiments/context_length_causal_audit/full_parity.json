@@ -1,0 +1,38 @@
+[
+  {
+    "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Song03M",
+    "same_text": true,
+    "same_tokens": true,
+    "fresh_eos": true,
+    "historical_eos": true,
+    "fresh_tokens": 582,
+    "historical_tokens": 581
+  },
+  {
+    "id": "30|ballroom/ballroom_Media-105119",
+    "same_text": false,
+    "same_tokens": false,
+    "fresh_eos": true,
+    "historical_eos": true,
+    "fresh_tokens": 391,
+    "historical_tokens": 390
+  },
+  {
+    "id": "30|candombe/csic.1995_ansina2_03",
+    "same_text": false,
+    "same_tokens": false,
+    "fresh_eos": true,
+    "historical_eos": true,
+    "fresh_tokens": 522,
+    "historical_tokens": 521
+  },
+  {
+    "id": "30|guitarset/03_SS3-84-Bb_comp_mix",
+    "same_text": true,
+    "same_tokens": false,
+    "fresh_eos": true,
+    "historical_eos": true,
+    "fresh_tokens": 169,
+    "historical_tokens": 168
+  }
+]

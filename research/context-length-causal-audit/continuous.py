@@ -13,10 +13,10 @@ def parse_cont(text,dur,task,eos=True):
  matches=[TYPED.fullmatch(x) for x in lines]
  if matches and all(matches):
   return sorted({float(m[1]):m[2].upper() for m in matches if 0<=float(m[1])<dur}.items()),valid
- # For malformed lines keep the historical recovery rule, but recover original
- # timestamp precision when a typed line supplied that timestamp.
- byframe={}
- for line in lines:
-  m=TYPED.fullmatch(line)
-  if m and 0<=float(m[1])<dur:byframe[int(float(m[1])*50+.5)]=(float(m[1]),m[2].upper())
- return sorted(byframe.get(round(t*50),(t,k)) for t,k in old),valid
+ # Recover explicitly typed events even when the model puts several on one
+ # line. Keep grammar validity separate from this recoverable score.
+ pairs=re.findall(r'(?<![\w.])([-+]?\d+(?:\.\d{1,3})?)\s*[:|,\-]?\s*\(?\s*(DB|B)\b',text,re.I)
+ if pairs:
+  return sorted({float(t):k.upper() for t,k in pairs if 0<=float(t)<dur}.items()),valid
+ ts=sorted({float(m[0]) for m in NUM.finditer(text) if 0<=float(m[0])<dur})
+ return [(t,'B') for t in ts] if old else [],valid

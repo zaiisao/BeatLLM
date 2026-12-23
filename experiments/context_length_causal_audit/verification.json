@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "counts": {
+    "primary": 295,
+    "standalone": 590,
+    "extended": 372,
+    "position": 156,
+    "position_extra": 96,
+    "history": 360,
+    "factorial": 96,
+    "duration": 236,
+    "broad": 92,
+    "surround": 36,
+    "scope": 36,
+    "full_history": 100
+  },
+  "scored_rows": 2446,
+  "target_and_question_identity": true,
+  "matched_donor_token_counts": true,
+  "source_hashes_verified": true,
+  "note": "Checkpoint hashes were rechecked. Qwen shard hashes are in provenance.json."
+}

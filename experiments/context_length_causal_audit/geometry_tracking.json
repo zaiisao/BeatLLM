@@ -1,0 +1,165 @@
+{
+  "results": {
+    "D1-D0|boundary|beat50": {
+      "recordings": 59,
+      "association": {
+        "pearson": 0.03538976395213256,
+        "ci95": [
+          -0.2887501938521657,
+          0.26394805090439616
+        ]
+      }
+    },
+    "D1-D0|boundary|downbeat50": {
+      "recordings": 59,
+      "association": {
+        "pearson": -0.05480765035253828,
+        "ci95": [
+          -0.2663862473666277,
+          0.15910344864619502
+        ]
+      }
+    },
+    "D1-D0|frame|beat50": {
+      "recordings": 59,
+      "association": {
+        "pearson": 0.031032674472499747,
+        "ci95": [
+          -0.2992983449077535,
+          0.26566185282531946
+        ]
+      }
+    },
+    "D1-D0|frame|downbeat50": {
+      "recordings": 59,
+      "association": {
+        "pearson": -0.05695712161480141,
+        "ci95": [
+          -0.27016751070776235,
+          0.1598094665950087
+        ]
+      }
+    },
+    "D1-D0|grid|beat50": {
+      "recordings": 59,
+      "association": {
+        "pearson": 0.07203780755320555,
+        "ci95": [
+          -0.26194128446765186,
+          0.29695205654172463
+        ]
+      }
+    },
+    "D1-D0|grid|downbeat50": {
+      "recordings": 59,
+      "association": {
+        "pearson": 0.03667045183960831,
+        "ci95": [
+          -0.16767005797307571,
+          0.21178743606523764
+        ]
+      }
+    },
+    "D1-D0|interior|beat50": {
+      "recordings": 59,
+      "association": {
+        "pearson": 0.02984245694480638,
+        "ci95": [
+          -0.3020909702883571,
+          0.2660445655083538
+        ]
+      }
+    },
+    "D1-D0|interior|downbeat50": {
+      "recordings": 59,
+      "association": {
+        "pearson": -0.05750007993500651,
+        "ci95": [
+          -0.27180197885377155,
+          0.16003197315853956
+        ]
+      }
+    },
+    "D1-D0|subgrid|beat50": {
+      "recordings": 59,
+      "association": {
+        "pearson": 0.058142669424964946,
+        "ci95": [
+          -0.30830768354537297,
+          0.30408179862769474
+        ]
+      }
+    },
+    "D1-D0|subgrid|downbeat50": {
+      "recordings": 59,
+      "association": {
+        "pearson": 0.008108435379624487,
+        "ci95": [
+          -0.2180796352650714,
+          0.1958122624600271
+        ]
+      }
+    },
+    "D2-D0|frame|beat50": {
+      "recordings": 12,
+      "association": {
+        "pearson": 0.35871707773558703,
+        "ci95": [
+          -0.11348948454975301,
+          0.7163134171690214
+        ]
+      }
+    },
+    "D2-D0|frame|downbeat50": {
+      "recordings": 12,
+      "association": {
+        "pearson": 0.08721784978407164,
+        "ci95": [
+          -0.17499039987242485,
+          0.36518620063251017
+        ]
+      }
+    },
+    "D3-D1|frame|beat50": {
+      "recordings": 12,
+      "association": {
+        "pearson": 0.08275129165924612,
+        "ci95": [
+          -0.15468807088403036,
+          0.4561953259289821
+        ]
+      }
+    },
+    "D3-D1|frame|downbeat50": {
+      "recordings": 12,
+      "association": {
+        "pearson": 0.3350661929323537,
+        "ci95": [
+          -0.6123076060668433,
+          0.8672175319090649
+        ]
+      }
+    },
+    "D3-D2|frame|beat50": {
+      "recordings": 12,
+      "association": {
+        "pearson": -0.4112340721596109,
+        "ci95": [
+          -0.9739192914726446,
+          0.5925996013332999
+        ]
+      }
+    },
+    "D3-D2|frame|downbeat50": {
+      "recordings": 12,
+      "association": {
+        "pearson": -0.4435307349193318,
+        "ci95": [
+          -0.899760843962858,
+          -0.08687150718179207
+        ]
+      }
+    }
+  },
+  "note": "Exploratory recording-level association; block differences are averaged within recording. Geometry does not establish information loss."
+}

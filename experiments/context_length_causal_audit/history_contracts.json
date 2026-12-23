@@ -1,0 +1,146 @@
+{
+  "history": {
+    "C1|actual": {
+      "n": 36,
+      "changed": 36,
+      "nonempty_prefix": 26,
+      "replay_n": 36,
+      "replay_equal": 35
+    },
+    "C2|actual": {
+      "n": 36,
+      "changed": 36,
+      "nonempty_prefix": 36,
+      "replay_n": 0,
+      "replay_equal": 0
+    },
+    "C3|actual": {
+      "n": 36,
+      "changed": 36,
+      "nonempty_prefix": 36,
+      "replay_n": 0,
+      "replay_equal": 0
+    },
+    "C4|actual": {
+      "n": 36,
+      "changed": 35,
+      "nonempty_prefix": 33,
+      "replay_n": 0,
+      "replay_equal": 0
+    },
+    "C5|actual": {
+      "n": 36,
+      "changed": 36,
+      "nonempty_prefix": 36,
+      "replay_n": 0,
+      "replay_equal": 0
+    },
+    "C6|actual": {
+      "n": 36,
+      "changed": 32,
+      "nonempty_prefix": 36,
+      "replay_n": 0,
+      "replay_equal": 0
+    },
+    "C7|actual": {
+      "n": 36,
+      "changed": 36,
+      "nonempty_prefix": 36,
+      "replay_n": 0,
+      "replay_equal": 0
+    },
+    "C8|actual": {
+      "n": 36,
+      "changed": 36,
+      "nonempty_prefix": 36,
+      "replay_n": 0,
+      "replay_equal": 0
+    },
+    "C1|zero": {
+      "n": 18,
+      "changed": 18,
+      "nonempty_prefix": 14,
+      "replay_n": 0,
+      "replay_equal": 0
+    },
+    "C2|zero": {
+      "n": 18,
+      "changed": 18,
+      "nonempty_prefix": 18,
+      "replay_n": 0,
+      "replay_equal": 0
+    },
+    "C1|donor": {
+      "n": 18,
+      "changed": 18,
+      "nonempty_prefix": 14,
+      "replay_n": 0,
+      "replay_equal": 0
+    },
+    "C2|donor": {
+      "n": 18,
+      "changed": 18,
+      "nonempty_prefix": 18,
+      "replay_n": 0,
+      "replay_equal": 0
+    }
+  },
+  "full_history": {
+    "C1|actual": {
+      "n": 12,
+      "changed": 12,
+      "nonempty_prefix": 12,
+      "replay_n": 12,
+      "replay_equal": 12
+    },
+    "C2|actual": {
+      "n": 12,
+      "changed": 12,
+      "nonempty_prefix": 12,
+      "replay_n": 0,
+      "replay_equal": 0
+    },
+    "C3|actual": {
+      "n": 12,
+      "changed": 12,
+      "nonempty_prefix": 12,
+      "replay_n": 0,
+      "replay_equal": 0
+    },
+    "C4|actual": {
+      "n": 12,
+      "changed": 12,
+      "nonempty_prefix": 12,
+      "replay_n": 0,
+      "replay_equal": 0
+    },
+    "C5|actual": {
+      "n": 12,
+      "changed": 12,
+      "nonempty_prefix": 12,
+      "replay_n": 0,
+      "replay_equal": 0
+    },
+    "C6|actual": {
+      "n": 12,
+      "changed": 12,
+      "nonempty_prefix": 12,
+      "replay_n": 0,
+      "replay_equal": 0
+    },
+    "C7|actual": {
+      "n": 12,
+      "changed": 12,
+      "nonempty_prefix": 12,
+      "replay_n": 0,
+      "replay_equal": 0
+    },
+    "C8|actual": {
+      "n": 12,
+      "changed": 12,
+      "nonempty_prefix": 12,
+      "replay_n": 0,
+      "replay_equal": 0
+    }
+  }
+}

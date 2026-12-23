@@ -1,0 +1,32 @@
+{
+  "B3": {
+    "n": 59,
+    "beat_agreement": 0.854624202953274,
+    "downbeat_agreement": 0.3276343408447097,
+    "standalone_db_without_beat": 15
+  },
+  "B4": {
+    "n": 59,
+    "beat_agreement": 0.8642193195858872,
+    "downbeat_agreement": 0.34484011059285236,
+    "standalone_db_without_beat": 26
+  },
+  "B6": {
+    "n": 59,
+    "beat_agreement": 0.8515382568669637,
+    "downbeat_agreement": 0.5966560977751092,
+    "standalone_db_without_beat": 17
+  },
+  "D0": {
+    "n": 59,
+    "beat_agreement": 0.8782873154261371,
+    "downbeat_agreement": 0.7003036981850541,
+    "standalone_db_without_beat": 19
+  },
+  "D1": {
+    "n": 59,
+    "beat_agreement": 0.8633419429682564,
+    "downbeat_agreement": 0.6891341783402444,
+    "standalone_db_without_beat": 25
+  }
+}

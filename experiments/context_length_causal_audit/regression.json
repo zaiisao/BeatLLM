@@ -1,0 +1,43 @@
+{
+  "historical_tracking_rows": 510,
+  "canonical_questions": 829,
+  "tracking_macro": {
+    "beat_list": {
+      "beat50": 0.791341324796135
+    },
+    "downbeat_list": {
+      "downbeat50": 0.6925225391779753
+    },
+    "joint_list": {
+      "beat50": 0.7923592819044278,
+      "downbeat50": 0.6929382055852644
+    }
+  },
+  "fresh_joint_subset_n": 23,
+  "same_text": 18,
+  "fresh_minus_historical": {
+    "beat50": {
+      "n": 23,
+      "difference": -0.006191162334829631,
+      "ci95": [
+        -0.04298045999369251,
+        0.032270376126708834
+      ],
+      "wins": 1,
+      "losses": 3,
+      "ties": 19
+    },
+    "downbeat50": {
+      "n": 23,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "ties": 23
+    }
+  },
+  "note": "Historical full panel retained as reference. Fresh five second replay is limited to the frozen broader subset; same frozen checkpoint."
+}

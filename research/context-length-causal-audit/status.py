@@ -20,7 +20,8 @@ def main():
    if int(p.name)!=os.getpid() and len(args)>1 and args[0].endswith('/python') and any('context-length-causal-audit/' in s and s.endswith('.py') for s in args[1:]):
     jobs.append(dict(pid=int(p.name),args=[s for s in args if s]))
   except (OSError,UnicodeDecodeError):pass
- out=dict(updated=datetime.datetime.now().astimezone().isoformat(),phases=phases,live_jobs=jobs,
+ complete=all(v['status']=='complete' for v in phases.values()) and all((D/n).exists() for n in ('REPORT.md','CAUSAL_CONCLUSIONS.md','verification.json','full_token_contrasts.json'))
+ out=dict(status='complete' if complete and not jobs else 'running',updated=datetime.datetime.now().astimezone().isoformat(),phases=phases,live_jobs=jobs,
   protocol='protocol.json',resource='Two A6000 GPUs, sequential per device; frozen inference. CPU readout uses historical training features.',
   commands='research/context-length-causal-audit/README.md')
  t=D/'STATUS.json.tmp';t.write_text(json.dumps(out,indent=2)+'\n');t.replace(D/'STATUS.json')

@@ -1,0 +1,85 @@
+{
+  "status": "complete",
+  "updated": "2026-12-23T15:12:33.783375+09:00",
+  "phases": {
+    "primary": {
+      "rows": 295,
+      "expected": 295,
+      "status": "complete"
+    },
+    "standalone": {
+      "rows": 590,
+      "expected": 590,
+      "status": "complete"
+    },
+    "extended": {
+      "rows": 372,
+      "expected": 372,
+      "status": "complete"
+    },
+    "position": {
+      "rows": 156,
+      "expected": 156,
+      "status": "complete"
+    },
+    "position_extra": {
+      "rows": 96,
+      "expected": 96,
+      "status": "complete"
+    },
+    "history": {
+      "rows": 360,
+      "expected": 360,
+      "status": "complete"
+    },
+    "factorial": {
+      "rows": 96,
+      "expected": 96,
+      "status": "complete"
+    },
+    "duration": {
+      "rows": 236,
+      "expected": 236,
+      "status": "complete"
+    },
+    "broad": {
+      "rows": 92,
+      "expected": 92,
+      "status": "complete"
+    },
+    "surround": {
+      "rows": 36,
+      "expected": 36,
+      "status": "complete"
+    },
+    "scope": {
+      "rows": 36,
+      "expected": 36,
+      "status": "complete"
+    },
+    "full_history": {
+      "rows": 100,
+      "expected": 100,
+      "status": "complete"
+    },
+    "contracts": {
+      "status": "complete"
+    },
+    "mask_layers": {
+      "status": "complete"
+    },
+    "representation_summary": {
+      "status": "complete"
+    },
+    "cost": {
+      "status": "complete"
+    },
+    "provenance": {
+      "status": "complete"
+    }
+  },
+  "live_jobs": [],
+  "protocol": "protocol.json",
+  "resource": "Two A6000 GPUs, sequential per device; frozen inference. CPU readout uses historical training features.",
+  "commands": "research/context-length-causal-audit/README.md"
+}

@@ -73,7 +73,13 @@ def score_row(row,family,tok):
  inrange=[(t,k) for t,k in ev if lo-EPS<=t<hi-EPS]
  # Retain continuous scoring at original coordinates. Parser reproduces historical 20ms extraction.
  gold=[(t,k=='DB') for t,k in g];sc=score(inrange,gold)
- frame_sc=score([(math.floor(t*50+.5)/50,k) for t,k in inrange],[(math.floor(t*50+.5)/50,k) for t,k in gold])
+ # Frame scoring collapses coincident frame events; downbeat wins a tie.
+ pf={};gf={}
+ for t,k in inrange:
+  f=math.floor(t*50+.5)/50;pf[f]=pf.get(f,False) or k=='DB'
+ for t,k in gold:
+  f=math.floor(t*50+.5)/50;gf[f]=gf.get(f,False) or k
+ frame_sc=score([(t,'DB' if k else 'B') for t,k in sorted(pf.items())],sorted(gf.items()))
  for metric,v in sc.items():
   kind='downbeat' if metric.startswith('downbeat') else 'beat'
   v['n_ref']=sum(kind=='beat' or k=='DB' for t,k in g)
