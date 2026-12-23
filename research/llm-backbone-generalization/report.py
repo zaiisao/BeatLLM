@@ -44,8 +44,9 @@ def main():
                 parts=[v for r in rows for v in r.get('windows',[r])]
                 stats[mode]=dict(n_questions=len(rows),n_generations=len(parts),
                     latency_seconds=sum(v.get('seconds',0) for v in parts),
-                    mean_input_tokens=avg([v['input_tokens'] for v in parts]),
-                    mean_output_tokens=avg([v['generated_tokens'] for v in parts]),
+                    timed_generations=sum('seconds' in v for v in parts),
+                    mean_input_tokens=avg([v['input_tokens'] for v in parts if 'input_tokens' in v]),
+                    mean_output_tokens=avg([v['generated_tokens'] for v in parts if 'generated_tokens' in v]),
                     peak_gib=max((max(v.get('peak_gib',[0])) for v in parts),default=0))
             dump(D/(m+'_inference_cost.json'),stats)
     cmp=json.loads((D/'paired_comparisons.json').read_text()) if (D/'paired_comparisons.json').exists() else {}

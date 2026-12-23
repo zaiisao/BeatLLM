@@ -25,8 +25,21 @@ def truth(row,cache):
 def parsed(text,d,eos,task):
     if task=='joint_list':
         q=parse_joint_events(text,duration_s=d,eos=eos)
+        # Match the historical recoverable parser, including '(DB)' and
+        # space-separated event labels. Strict validity remains separate.
+        lines=[v.strip() for v in text.splitlines() if v.strip()]
+        pat=re.compile(r'^([-+]?\d+(?:\.\d{1,3})?)\s*(?:(?::|,)\s*|\s*)\(?\s*(DB|B)\s*\)?$',re.I)
+        typed=[]
+        for line in lines:
+            m=pat.fullmatch(line)
+            if not m:typed=[];break
+            t=float(m[1])
+            if 0<=t<d:typed.append((int(math.floor(t*50+.5))/50,m[2].upper()))
+        if typed:return sorted(dict(typed).items()),q.strict_valid
         db=set(q.recoverable_downbeats)
-        return [(x/50,'DB' if x in db else 'B') for x in q.recoverable_beats],q.strict_valid
+        if q.recoverable_beats:return [(x/50,'DB' if x in db else 'B') for x in q.recoverable_beats],q.strict_valid
+        nums=[float(x) for x in re.findall(r'(?<![A-Za-z])[-+]?(?:\d+(?:\.\d*)?|\.\d+)',text)]
+        return [(v/50,'B') for v in sorted({int(math.floor(t*50+.5)) for t in nums if 0<=t<d})],q.strict_valid
     q=parse_timestamp_list(text,duration_s=d,eos=eos)
     return [(x/50,'DB' if task=='downbeat_list' else 'B') for x in q.recoverable_frames],q.strict_valid
 def track(events,gold,task):

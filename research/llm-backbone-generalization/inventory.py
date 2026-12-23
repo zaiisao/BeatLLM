@@ -16,8 +16,15 @@ def main():
             if f.suffix=='.safetensors':
                 blob=f.resolve().name
                 identity=blob if re.fullmatch('[0-9a-f]{64}',blob) else None
-                files[f.name]=dict(bytes=f.stat().st_size,sha256=identity,
-                    method='HF cache LFS blob name' if identity else 'not independently hashed')
+                if name in ('qwen4','mistral7'):
+                    identity=sha(f)
+                    meta=p/'.cache/huggingface/download'/(f.name+'.metadata')
+                    if meta.exists():
+                        expected=meta.read_text().splitlines()[1]
+                        if re.fullmatch('[0-9a-f]{64}',expected):assert identity==expected,(f,identity,expected)
+                    method='computed; checked against HF metadata when available'
+                else:method='HF cache LFS blob name; weights not rehashed'
+                files[f.name]=dict(bytes=f.stat().st_size,sha256=identity,method=method)
             elif f.name in ('config.json','tokenizer.json','tokenizer_config.json',
                             'model.safetensors.index.json','chat_template.jinja','tokenizer.model'):
                 files[f.name]=dict(bytes=f.stat().st_size,sha256=sha(f),method='computed')
@@ -25,5 +32,6 @@ def main():
             text_config= {k:cfg.get('text_config',cfg).get(k) for k in ('hidden_size','num_hidden_layers')},
             files=files)
     out['canonical_o2']=dict(sha256=sha('/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/continuation_optimizer_audit/runs/O2/step-000250.pt'))
-    (D/'model_hashes.json').write_text(json.dumps(out,indent=2)+'\n')
+    tmp=D/'model_hashes.json.tmp'
+    tmp.write_text(json.dumps(out,indent=2)+'\n');tmp.replace(D/'model_hashes.json')
 if __name__=='__main__':main()
