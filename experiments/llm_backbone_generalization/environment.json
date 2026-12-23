@@ -1,0 +1,21 @@
+{
+  "python": "3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:34:02) [GCC 14.3.0]",
+  "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31",
+  "packages": {
+    "torch": "2.5.1+cu121",
+    "transformers": "5.12.1",
+    "accelerate": "1.14.0",
+    "tokenizers": "0.22.2",
+    "safetensors": "0.8.0",
+    "numpy": "2.4.4",
+    "huggingface-hub": "1.21.0"
+  },
+  "torch_cuda_build": "12.1",
+  "gpu_inventory": [
+    "NVIDIA RTX A6000, GPU-db7c2279-36d6-9564-ce39-a72fe2a3b28f, 550.90.07, 49140 MiB",
+    "NVIDIA RTX A6000, GPU-6ce38b1c-0378-091a-29c1-1a2581c526dd, 550.90.07, 49140 MiB",
+    "NVIDIA RTX A6000, GPU-ff4f7f60-7d43-e46d-4857-b298313a9f82, 550.90.07, 49140 MiB",
+    "NVIDIA RTX A6000, GPU-ba96e2b2-90e4-64e7-c267-22cbfbb30e54, 550.90.07, 49140 MiB"
+  ],
+  "note": "CUDA execution is verified by live training logs; this provenance command hides GPUs."
+}
