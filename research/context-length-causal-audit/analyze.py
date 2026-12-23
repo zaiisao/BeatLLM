@@ -94,7 +94,7 @@ def score_row(row,family,tok):
  return dict(family=family,id=rid or row.get('recording_id'),condition=cond,task=task,block=j,
   offset=row.get('offset_seconds'),duration=row.get('duration'),cut=row.get('cut'),
   audio=row.get('audio'),adapter=row.get('adapter'),scope=row.get('scope'),history=row.get('history'),
-  valid=valid,eos=gen['eos'],out_of_range=len(out),donor_out_matches=donor_matches,donor_out_n=donor_n,
+  valid=valid,target_valid=bool(valid and not out),eos=gen['eos'],out_of_range=len(out),donor_out_matches=donor_matches,donor_out_n=donor_n,
   metrics=sc,frame_f={k:v['f'] for k,v in frame_sc.items()},strict={k:v['f'] if valid else 0 for k,v in sc.items()},
   errors=classify(inrange,g,task,lo,hi),token=token_stats(row,tok),
   input_tokens=row.get('input_tokens'),output_tokens=len(gen['ids']),wall_s=row.get('wall_s'),
@@ -113,7 +113,7 @@ def group_summary(rs):
  for kind in ('timestamp','type','format','mixed','eos'):
   vals=[r['token'].get('kinds',{}).get(kind,{}).get('mean') for r in rs]
   token[kind]=avg(vals)
- return dict(frame_f={k:avg([r['frame_f'][k] for r in rs]) for k in rs[0]['metrics']},n=len(rs),valid=avg([r['valid'] for r in rs]),eos=avg([r['eos'] for r in rs]),
+ return dict(frame_f={k:avg([r['frame_f'][k] for r in rs]) for k in rs[0]['metrics']},n=len(rs),valid=avg([r['valid'] for r in rs]),target_valid=avg([r['target_valid'] for r in rs]),eos=avg([r['eos'] for r in rs]),
   out_of_range=sum(r['out_of_range'] for r in rs),donor_out_matches=sum(r['donor_out_matches'] for r in rs),
   donor_out_n=sum(r['donor_out_n'] for r in rs),metrics=metrics,
   first_logp=avg([r['token'].get('first') for r in rs]),mean_logp=avg([r['token'].get('mean') for r in rs]),

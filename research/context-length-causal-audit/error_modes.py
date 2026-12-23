@@ -3,7 +3,9 @@ from analyze import *
 def main():
  rows=[]
  for fam in ('primary','extended','standalone','duration','history','factorial'):
-  for r in read(D/(fam+'_raw.jsonl')):
+  path=D/(fam+'_raw.jsonl')
+  if not path.exists():continue
+  for r in read(path):
    rid=r['id'];c=r.get('condition','_'.join(str(r.get(k,'')) for k in ('adapter','scope','history')))
    j=r.get('block',0);cut=r.get('cut',2.5) if fam in ('history','factorial') else None
    local=c.startswith('D') and fam in ('primary','extended','standalone')
