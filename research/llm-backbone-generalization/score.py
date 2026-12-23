@@ -63,7 +63,11 @@ def qa(text,eos,row):
     if valid and numeric(p) and numeric(g):
         exact=float(p)==float(g)
         within=abs(float(p)-float(g))<=(.51 if task=='overall_tempo' else .05+1e-9)
-    else:within=exact
+    else:
+        if valid and task=='beats_per_complete_bar':
+            norm=lambda v:tuple(x.strip() for x in v.upper().split(','))
+            exact=norm(p)==norm(g)
+        within=exact
     return dict(valid=valid,exact=bool(exact),within=bool(valid and within))
 def evaluate(raw,manifest):
     out=[];cache={}
@@ -125,6 +129,12 @@ def summarize(rows):
                 npred=sum(r['metrics'][k]['predicted'] for r in rs)
                 nref=sum(r['metrics'][k]['reference'] for r in rs)
                 z['metrics'][k]['pooled_f']=2*ns/(npred+nref) if npred+nref else 1.
+                z['metrics'][k]['pooled_precision']=ns/npred if npred else float(not nref)
+                z['metrics'][k]['pooled_recall']=ns/nref if nref else float(not npred)
+                z['metrics'][k]['pooled_mae_ms']=(sum((r['metrics'][k]['mae_ms'] or 0)*r['metrics'][k]['matches'] for r in rs)/ns if ns else None)
+                valid=[r['metrics'][k]['f'] for r in rs if r['valid']]
+                z['metrics'][k]['strict_valid_f']=statistics.mean(valid) if valid else None
+                z['metrics'][k]['strict_zero_invalid_f']=statistics.mean(r['metrics'][k]['f'] if r['valid'] else 0 for r in rs)
         summary['|'.join(key)]=z
     return summary
 def paired(a,b):
@@ -144,4 +154,6 @@ def main():
     a=p.parse_args();manifest=read(D/'dev.jsonl');rows=evaluate(read(a.raw),manifest)
     write(D/(a.name+'_recordings.jsonl'),rows)
     (D/(a.name+'_summary.json')).write_text(json.dumps(summarize(rows),indent=2)+'\n')
+    corp={c:summarize([r for r in rows if r['corpus']==c]) for c in sorted({r['corpus'] for r in rows})}
+    (D/(a.name+'_corpora.json')).write_text(json.dumps(corp,indent=2)+'\n')
 if __name__=='__main__':main()
