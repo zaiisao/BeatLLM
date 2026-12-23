@@ -1,0 +1,122 @@
+[
+  {
+    "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_YeZ02M",
+    "condition": "B4",
+    "wall_s": 6.369342230958864,
+    "preprocessing_s": 0.39623981108888984,
+    "input_tokens": 10171,
+    "output_tokens": 84,
+    "peak_allocated_bytes": 21625704960,
+    "eos": true
+  },
+  {
+    "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_YeZ02M",
+    "condition": "D0",
+    "wall_s": 3.530800636857748,
+    "preprocessing_s": 0.0645219839643687,
+    "input_tokens": 1562,
+    "output_tokens": 91,
+    "peak_allocated_bytes": 19465189888,
+    "eos": true
+  },
+  {
+    "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_YeZ02M",
+    "condition": "D1",
+    "wall_s": 3.537284622900188,
+    "preprocessing_s": 0.06368258292786777,
+    "input_tokens": 1562,
+    "output_tokens": 91,
+    "peak_allocated_bytes": 19466228224,
+    "eos": true
+  },
+  {
+    "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_YeZ02M",
+    "condition": "B6",
+    "wall_s": 3.5337976859882474,
+    "preprocessing_s": 0.06128108315169811,
+    "input_tokens": 1586,
+    "output_tokens": 91,
+    "peak_allocated_bytes": 19463538176,
+    "eos": true
+  },
+  {
+    "id": "30|candombe/csic.1995_ansina2_03",
+    "condition": "B4",
+    "wall_s": 5.729412268148735,
+    "preprocessing_s": 0.06604826613329351,
+    "input_tokens": 10166,
+    "output_tokens": 77,
+    "peak_allocated_bytes": 21624660992,
+    "eos": true
+  },
+  {
+    "id": "30|candombe/csic.1995_ansina2_03",
+    "condition": "D0",
+    "wall_s": 3.0460322219878435,
+    "preprocessing_s": 0.038328749826177955,
+    "input_tokens": 1560,
+    "output_tokens": 77,
+    "peak_allocated_bytes": 19464829440,
+    "eos": true
+  },
+  {
+    "id": "30|candombe/csic.1995_ansina2_03",
+    "condition": "D1",
+    "wall_s": 3.0555783410090953,
+    "preprocessing_s": 0.040745188016444445,
+    "input_tokens": 1560,
+    "output_tokens": 77,
+    "peak_allocated_bytes": 19466151424,
+    "eos": true
+  },
+  {
+    "id": "30|candombe/csic.1995_ansina2_03",
+    "condition": "B6",
+    "wall_s": 3.055270608048886,
+    "preprocessing_s": 0.03829759103246033,
+    "input_tokens": 1584,
+    "output_tokens": 77,
+    "peak_allocated_bytes": 19465451520,
+    "eos": true
+  },
+  {
+    "id": "30|asap/Chopin_Ballades_3_LinPeng06M",
+    "condition": "B4",
+    "wall_s": 4.343632013071328,
+    "preprocessing_s": 0.09031469793990254,
+    "input_tokens": 10169,
+    "output_tokens": 36,
+    "peak_allocated_bytes": 21624596480,
+    "eos": true
+  },
+  {
+    "id": "30|asap/Chopin_Ballades_3_LinPeng06M",
+    "condition": "D0",
+    "wall_s": 3.313275896012783,
+    "preprocessing_s": 0.06420468306168914,
+    "input_tokens": 1560,
+    "output_tokens": 84,
+    "peak_allocated_bytes": 19464496640,
+    "eos": true
+  },
+  {
+    "id": "30|asap/Chopin_Ballades_3_LinPeng06M",
+    "condition": "D1",
+    "wall_s": 3.446787759894505,
+    "preprocessing_s": 0.19400761788710952,
+    "input_tokens": 1560,
+    "output_tokens": 84,
+    "peak_allocated_bytes": 19465516544,
+    "eos": true
+  },
+  {
+    "id": "30|asap/Chopin_Ballades_3_LinPeng06M",
+    "condition": "B6",
+    "wall_s": 3.3115909930784255,
+    "preprocessing_s": 0.06169950496405363,
+    "input_tokens": 1584,
+    "output_tokens": 84,
+    "peak_allocated_bytes": 19463788544,
+    "eos": true
+  }
+]
