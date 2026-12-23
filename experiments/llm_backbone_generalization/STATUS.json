@@ -2,7 +2,18 @@
   "status": "running",
   "branch": "research/llm-backbone-generalization",
   "training_manifest_rows": 3000,
-  "current_run": "qwen27",
+  "active_training_runs": [
+    "qwen27",
+    "qwen9"
+  ],
+  "queued_runs": [
+    "qwen4",
+    "mistral7"
+  ],
+  "queued_evaluation": [
+    "o2"
+  ],
   "completed_training_runs": [],
-  "completed_full_evaluations": []
+  "completed_full_evaluations": [],
+  "note": "Qwen27 uses GPUs 0,2 and Qwen9 GPU 3; GPU 1 is leased by the separate encoder study. Stage evaluations run at fixed updates."
 }
