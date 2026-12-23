@@ -17,7 +17,7 @@ def main():
     if key in done:continue
     music=local if cond=='S1' else full
     q,ids=l.question(QUEST['joint_list']+(SUFFIX if cond in ('S1','S2') else ''))
-    x=torch.cat((music,q),1);m=torch.ones(x.shape[:2],device=x.device,dtype=torch.long);p=positions(m)
+    x=torch.cat((music.to(q.dtype),q),1);m=torch.ones(x.shape[:2],device=x.device,dtype=torch.long);p=positions(m)
     result,_=measure(b,x,m,p,music.shape[1]-1,target(rid,0),'joint_list',gen=False)
     torch.cuda.synchronize();t=time.perf_counter()
     result['generation']=generate_cached(b,x,m,p,512 if cond=='S1' else 1200)
