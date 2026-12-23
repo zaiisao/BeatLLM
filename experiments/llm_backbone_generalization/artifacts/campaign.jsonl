@@ -1,3 +1,4 @@
 {"time": 1798010687.1488585, "event": "parallel_campaign_started", "lanes": {"qwen9_mistral7": "1", "qwen4_o2": "3", "qwen27": "0,2"}}
 {"time": 1798010765.889767, "event": "parallel_campaign_started", "lanes": {"qwen4_mistral7": "1", "qwen9_o2": "3", "qwen27": "0,2"}}
 {"time": 1798013042.6742272, "event": "adaptive_campaign_started", "qwen9_lease": 2147087, "qwen27_lease": 2057009}
+{"time": 1798013341.0869381, "event": "reserved_campaign_started", "excluded_gpu": 3, "after_large": 2230320}
