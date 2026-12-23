@@ -1,0 +1,132 @@
+# BeatLLM
+
+A small trainable adapter connects a frozen beat-tracking encoder to a frozen
+language model. Timestamp tokens identify local musical frames at 50 Hz.
+Explore This can expose its Transformer, Grid and Subgrid streams; Beat This!
+can expose its hidden states and optionally its beat and downbeat logits.
+
+For long tracking queries, the encoder sees the entire excerpt. The adapter
+and LLM process overlapping five-second windows, and the generated events are
+stitched using midpoint ownership. The model receives continuous features,
+never reference events or the native tracker's decoded list.
+
+## Install
+
+```sh
+git clone --branch paper/beatllm-minimal --recurse-submodules https://github.com/zaiisao/BeatLLM.git
+cd BeatLLM
+# Use an appropriate PyTorch/torchaudio CUDA environment for your hardware.
+python -m pip install -e external/beat-this -e external/explore-this
+python -m pip install -e .
+```
+
+Upstream model, preprocessing, dataset, augmentation and checkpoint code lives
+in the pinned submodules. We do not copy or maintain those implementations.
+
+## Data
+
+Use the Beat This!/Explore This! native data layout, with preprocessed
+spectrograms in `audio/spectrograms/` and annotation datasets in `annotations/`.
+Run the upstream preprocessing scripts for new audio. Use the upstream split
+files and a checked recording-level partition. The annotation submodule can
+serve as the `annotations` directory.
+
+BeatLLM uses explicit JSONL manifests. Use one upstream `corpus/recording` ID per
+line in `train.txt` and `dev.txt`, taken from your authorized split. Keep train,
+development and held-out benchmark recordings disjoint. Then build examples:
+
+```sh
+export BEAT_DATA_ROOT=/path/to/data
+python -m beatllm.data --data-root "$BEAT_DATA_ROOT" --items train.txt --output train.jsonl
+python -m beatllm.data --data-root "$BEAT_DATA_ROOT" --items dev.txt --output dev.jsonl
+export TRAIN_MANIFEST="$PWD/train.jsonl"
+export DEV_MANIFEST="$PWD/dev.jsonl"
+```
+
+One manifest row looks like this (illustrative IDs):
+
+```json
+{"recording_id":"corpus/recording","start_frame":0,"frames":250,"task":"joint_list"}
+```
+
+Optional `question` preserves the exact prompt. Optional `answer` is checked
+against annotations for the five built-in tasks. Additional validated QA tasks
+can supply both explicitly. The native availability mask distinguishes missing
+downbeat annotation from an annotated empty list. The default manifest builder
+uses fixed nonoverlapping crops including the final partial crop. This is a
+simple new data-exposure protocol, not the historical O2 training schedule.
+Existing exact panels can be represented by their original start frames, frame
+counts, task and question. Use a reviewed manifest conversion for old formats.
+
+## Train
+
+```sh
+export EXPLORE_THIS_CHECKPOINT=/path/to/author_fold0.ckpt
+python train.py configs/explore-qwen.yaml
+# Or use a verified Beat This! checkpoint:
+export BEAT_THIS_CHECKPOINT=/path/to/beat_this.ckpt
+python train.py configs/beat-this-qwen.yaml
+```
+
+PyTorch AdamW trains only the adapter; both upstream models remain frozen and
+in evaluation mode. The learning-rate schedule, seed, update count, gradient
+accumulation and checkpoint interval are explicit YAML settings. Validation
+reports response-token cross-entropy. Select final checkpoints on an authorized
+development panel using the evaluation script and prespecified criteria.
+The example schedules are starting points, not claims to reproduce O2 training.
+
+Change `llm.name`, revision, loader and template options for other LLMs.
+Qwen3.5 uses the multimodal loader with thinking disabled. Ordinary causal
+language models use the causal loader. The adapter projection is sized from
+the model's input embeddings. Alternative backbones need separately trained
+adapters and model-specific smoke tests.
+
+## Track or answer questions
+
+Set `adapter_checkpoint` in your configuration to a trusted adapter file.
+For example, the historical O2-250 adapter uses the `adapter` state dictionary.
+No conversion layer or alternate architecture is needed. Use the verified
+checkpoint hashes in PROVENANCE.md.
+
+```sh
+python evaluate.py configs/explore-qwen.yaml dev.jsonl runs/predictions.jsonl
+```
+
+This writes the raw generated windows, stitched events, references and
+per-example scores, with strict validity kept separate. Event F1 is computed
+against continuous reference seconds at 20, 50 and 70 ms using mir_eval's
+one-to-one matching. Both-empty F1 is one, as in the historical development
+audit. Matching-tie timing MAE may differ from the old minimum-error matcher.
+Summary metrics average examples per recording first, then recordings.
+Tempo uses absolute BPM error and ±0.51 BPM accuracy; bar counts use ordered
+exact, first and modal accuracy. MAE is conditional on valid matched values.
+Whole-excerpt QA uses a single prompt; local event stitching is used only for
+tracking questions. Disable `inference.local` for the original full-context
+path and set a sufficient generation budget.
+
+## Implementation
+
+| File | Responsibility |
+| --- | --- |
+| beatllm/encoders.py | Load the frozen upstream trackers, extract feature streams |
+| beatllm/explore_features.py | Explore This V2 feature mathematics |
+| beatllm/adapter.py | Small trainable multistream Transformer |
+| beatllm/llm.py | Hugging Face loading and native chat templates |
+| beatllm/model.py | Timestamp interleaving, answer-only loss and generation |
+| beatllm/data.py, tasks.py | Upstream dataset wrapper and QA targets |
+| beatllm/inference.py | Local window ownership and event parsing |
+| beatllm/metrics.py, evaluate.py | Standard event evaluation |
+| train.py | Adapter training |
+
+## Verification and historical research
+
+```sh
+python -m unittest discover -s tests -v
+```
+
+The experimental history remains in the existing Git branches, including the
+complete [overnight study](https://github.com/zaiisao/BeatLLM/tree/research/overnight-rhythm-evidence-20261223-053250)
+and [causal audit](https://github.com/zaiisao/BeatLLM/tree/research/context-length-causal-audit).
+This branch is a fresh reference implementation for review. It does not
+replace the historical pipeline or change the running experiment branches.
+See PROVENANCE.md for the verification status and remaining server checks.

@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "beatllm"
+version = "0.2.0"
+description = "Temporally grounded frozen music and language models"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.5",
+    "numpy>=1.26,<3",
+    "transformers==5.12.1",
+    "accelerate==1.14.0",
+    "PyYAML>=6,<7",
+    "mir_eval>=0.8",
+    "pandas",
+    "pytorch-lightning",
+]
+
+[tool.setuptools.packages.find]
+include = ["beatllm*"]

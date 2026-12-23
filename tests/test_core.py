@@ -1,0 +1,133 @@
+import unittest
+from types import SimpleNamespace
+
+import torch
+from torch import nn
+
+from beatllm.adapter import RhythmAdapter
+from beatllm.encoders import Stream, slice_features
+from beatllm.inference import parse_events, windows
+from beatllm.llm import LanguageModel
+from beatllm.metrics import event_scores, qa_scores
+from beatllm.model import BeatLLM
+from beatllm.tasks import targets
+
+
+class Tokenizer:
+    eos_token_id = 1
+    pad_token_id = 0
+
+    def __call__(self, text, **kwargs):
+        return {"input_ids": [ord(c) % 60 + 2 for c in text]}
+
+    def decode(self, ids, **kwargs):
+        return str(ids)
+
+    def apply_chat_template(self, messages, **kwargs):
+        return self(messages[0]["content"])["input_ids"]
+
+
+class TinyLM(nn.Module):
+    def __init__(self):
+        super().__init__()
+        self.emb = nn.Embedding(64, 16)
+        self.head = nn.Linear(16, 64)
+
+    def get_input_embeddings(self):
+        return self.emb
+
+    def get_output_embeddings(self):
+        return self.head
+
+    def forward(self, inputs_embeds, logits_to_keep=None, **kwargs):
+        hidden = inputs_embeds.cumsum(1)
+        if logits_to_keep is not None:
+            hidden = hidden[:, logits_to_keep]
+        return SimpleNamespace(logits=self.head(hidden))
+
+
+class TinyEncoder(nn.Module):
+    def __init__(self):
+        super().__init__()
+        self.linear = nn.Linear(4, 8)
+
+    @torch.no_grad()
+    def forward(self, spect):
+        return {"transformer": Stream(self.linear(spect), torch.arange(len(spect)) / 50)}
+
+
+class CoreTests(unittest.TestCase):
+    def test_adapter_only_training(self):
+        torch.manual_seed(0)
+        encoder = TinyEncoder()
+        adapter = RhythmAdapter({"transformer": 8}, 16, width=16, heads=4, layers=1)
+        language = LanguageModel(TinyLM(), Tokenizer(), {}, True)
+        model = BeatLLM(encoder, adapter, language).eval()
+        streams = model.encode(torch.randn(8, 4))
+        loss = model(streams, "beats?", "0.02")
+        language.target_only_logits = False
+        torch.testing.assert_close(loss, model(streams, "beats?", "0.02"))
+        model.train()
+        self.assertFalse(model.encoder.training)
+        self.assertFalse(model.llm.training)
+        before = adapter.output[-1].weight.detach().clone()
+        loss = model(streams, "beats?", "0.02")
+        loss.backward()
+        self.assertTrue(torch.isfinite(loss))
+        self.assertGreater(adapter.output[-1].weight.grad.norm().item(), 0.)
+        self.assertTrue(all(p.grad is None for m in (model.encoder, model.llm) for p in m.parameters()))
+        torch.optim.AdamW(adapter.parameters(), lr=.001).step()
+        self.assertFalse(torch.equal(before, adapter.output[-1].weight))
+
+    def test_qwen35_forward_backward_generation(self):
+        from transformers import Qwen3_5Config, Qwen3_5ForConditionalGeneration
+
+        config = Qwen3_5Config(
+            text_config=dict(vocab_size=64, hidden_size=32, intermediate_size=64,
+                             num_hidden_layers=2, num_attention_heads=4, num_key_value_heads=2,
+                             head_dim=8, layer_types=["linear_attention", "full_attention"],
+                             linear_key_head_dim=8, linear_value_head_dim=8,
+                             linear_num_key_heads=4, linear_num_value_heads=4,
+                             pad_token_id=0, eos_token_id=1),
+            vision_config=dict(depth=1, hidden_size=32, intermediate_size=64,
+                               num_heads=4, out_hidden_size=32, num_position_embeddings=16))
+        llm = Qwen3_5ForConditionalGeneration(config)
+        model = BeatLLM(TinyEncoder(), RhythmAdapter({"transformer": 8}, 32, width=16,
+                        heads=4, layers=1), LanguageModel(llm, Tokenizer(), {}, True)).eval()
+        streams = model.encode(torch.randn(8, 4))
+        loss = model(streams, "beats?", "0.02")
+        loss.backward()
+        self.assertTrue(torch.isfinite(loss))
+        self.assertGreater(model.adapter.output[-1].weight.grad.norm().item(), 0.)
+        self.assertTrue(all(p.grad is None for p in llm.parameters()))
+        outputs = model.generate([model.prompt(streams, q) for q in ("beats?", "beat?")], 4)
+        self.assertEqual(len(outputs), 2)
+        self.assertTrue(all(1 <= len(r["raw_token_ids"]) <= 4 for r in outputs))
+
+    def test_coordinates_and_windows(self):
+        ts = torch.arange(1500) / 50
+        streams = {"transformer": Stream(ts[:, None], ts)}
+        local = slice_features(streams, 4., 9.)["transformer"]
+        self.assertEqual(len(local.values), 250)
+        torch.testing.assert_close(local.times, torch.arange(250)/50)
+        spans = windows(30)
+        self.assertEqual(len(spans), 8)
+        self.assertEqual(spans[0], (0., 5., 0., 4.5))
+        self.assertEqual(spans[-1][-1], 30.)
+        self.assertEqual([s[3] for s in spans[:-1]], [s[2] for s in spans[1:]])
+
+    def test_labels_and_metrics(self):
+        b = [.103, .6, 1.1, 1.6, 2.1]
+        self.assertNotIn("joint_list", targets(b, None, 250))
+        a = targets(b, [.103, 2.1], 250)
+        self.assertEqual(a["beats_per_complete_bar"], "4")
+        self.assertEqual(a["overall_tempo"], "120.0")
+        self.assertEqual(parse_events(a["joint_list"], "joint_list", 5, True)[1], True)
+        self.assertEqual(parse_events("0.03: DB", "joint_list", 5, True)[1], False)
+        self.assertEqual(event_scores([.1], [.15], .05)["f1"], 1.)
+        self.assertEqual(event_scores([], [], .05)["f1"], 1.)
+        self.assertTrue(qa_scores("overall_tempo", "120.0", "120.4 BPM")["within_0_51_bpm"])
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,0 +1,38 @@
+device: cuda:0
+encoder:
+  name: beat_this
+  checkpoint: ${BEAT_THIS_CHECKPOINT}
+  include_logits: false
+llm:
+  name: Qwen/Qwen3.5-9B
+  revision: c202236235762e1c871ad0ccb60c8ee5ba337b9a
+  loader: multimodal
+  dtype: bfloat16
+  template_kwargs: {enable_thinking: false}
+  target_only_logits: true
+  local_files_only: true
+adapter:
+  width: 256
+  heads: 8
+  layers: 2
+data:
+  root: ${BEAT_DATA_ROOT}
+  train_manifest: ${TRAIN_MANIFEST}
+  dev_manifest: ${DEV_MANIFEST}
+  sealed_corpora: [gtzan]
+training:
+  seed: 20261207
+  learning_rate: 0.00002
+  weight_decay: 0.01
+  steps: 1000
+  warmup_steps: 50
+  gradient_accumulation: 1
+  gradient_clip: 1.0
+  save_every: 250
+  output_dir: runs/beat-this-qwen
+inference:
+  local: true
+  length: 5.0
+  overlap: 1.0
+  batch_size: 4
+  max_new_tokens: 512
