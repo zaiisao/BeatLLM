@@ -1,0 +1,141 @@
+{
+  "manifest_sha256": "f07bd017cf0afbe5518ce845d7203551068e447a78cfaf5eaefd2a1a5bca7d19",
+  "examples": 3000,
+  "training_recordings": 242,
+  "development_recordings": 170,
+  "recording_overlap": 0,
+  "models": {
+    "qwen9": {
+      "total_target_tokens": 48615,
+      "including_eos": true,
+      "cumulative": {
+        "250": 4202,
+        "1000": 16234,
+        "2000": 32373,
+        "3000": 48615
+      },
+      "by_task": {
+        "beat_list": 16134,
+        "beat_position": 244,
+        "beats_between_downbeats": 232,
+        "beats_per_complete_bar": 1167,
+        "compare_tempo": 276,
+        "count_beats": 228,
+        "count_beats_and_downbeats": 673,
+        "count_downbeats": 240,
+        "downbeat_list": 4413,
+        "first_after": 552,
+        "is_downbeat": 156,
+        "joint_list": 19803,
+        "last_before": 627,
+        "last_before_is_downbeat": 316,
+        "local_tempo": 458,
+        "nearest": 300,
+        "not_downbeat": 228,
+        "overall_tempo": 2019,
+        "same_bar": 258,
+        "tempo_trend": 291
+      },
+      "verified_logged_updates": 500,
+      "verified_logged_target_tokens": 8059
+    },
+    "qwen27": {
+      "total_target_tokens": 48615,
+      "including_eos": true,
+      "cumulative": {
+        "250": 4202,
+        "1000": 16234,
+        "2000": 32373,
+        "3000": 48615
+      },
+      "by_task": {
+        "beat_list": 16134,
+        "beat_position": 244,
+        "beats_between_downbeats": 232,
+        "beats_per_complete_bar": 1167,
+        "compare_tempo": 276,
+        "count_beats": 228,
+        "count_beats_and_downbeats": 673,
+        "count_downbeats": 240,
+        "downbeat_list": 4413,
+        "first_after": 552,
+        "is_downbeat": 156,
+        "joint_list": 19803,
+        "last_before": 627,
+        "last_before_is_downbeat": 316,
+        "local_tempo": 458,
+        "nearest": 300,
+        "not_downbeat": 228,
+        "overall_tempo": 2019,
+        "same_bar": 258,
+        "tempo_trend": 291
+      },
+      "verified_logged_updates": 393,
+      "verified_logged_target_tokens": 6498
+    },
+    "qwen4": {
+      "total_target_tokens": 48615,
+      "including_eos": true,
+      "cumulative": {
+        "250": 4202,
+        "1000": 16234,
+        "2000": 32373,
+        "3000": 48615
+      },
+      "by_task": {
+        "beat_list": 16134,
+        "beat_position": 244,
+        "beats_between_downbeats": 232,
+        "beats_per_complete_bar": 1167,
+        "compare_tempo": 276,
+        "count_beats": 228,
+        "count_beats_and_downbeats": 673,
+        "count_downbeats": 240,
+        "downbeat_list": 4413,
+        "first_after": 552,
+        "is_downbeat": 156,
+        "joint_list": 19803,
+        "last_before": 627,
+        "last_before_is_downbeat": 316,
+        "local_tempo": 458,
+        "nearest": 300,
+        "not_downbeat": 228,
+        "overall_tempo": 2019,
+        "same_bar": 258,
+        "tempo_trend": 291
+      }
+    },
+    "mistral7": {
+      "total_target_tokens": 51525,
+      "including_eos": true,
+      "cumulative": {
+        "250": 4440,
+        "1000": 17198,
+        "2000": 34313,
+        "3000": 51525
+      },
+      "by_task": {
+        "beat_list": 16416,
+        "beat_position": 366,
+        "beats_between_downbeats": 348,
+        "beats_per_complete_bar": 1473,
+        "compare_tempo": 516,
+        "count_beats": 342,
+        "count_beats_and_downbeats": 673,
+        "count_downbeats": 360,
+        "downbeat_list": 4677,
+        "first_after": 672,
+        "is_downbeat": 178,
+        "joint_list": 20091,
+        "last_before": 759,
+        "last_before_is_downbeat": 383,
+        "local_tempo": 549,
+        "nearest": 360,
+        "not_downbeat": 301,
+        "overall_tempo": 2376,
+        "same_bar": 384,
+        "tempo_trend": 301
+      }
+    }
+  }
+}
