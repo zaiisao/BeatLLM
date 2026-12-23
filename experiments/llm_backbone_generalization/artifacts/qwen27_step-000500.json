@@ -1,0 +1,7 @@
+{
+  "model": "qwen27",
+  "checkpoint": "step-000500.pt",
+  "sha256": "3db7b4508da855c79bc9b8221e6a371f62ae1a036ed2d192bef8ecc19527ab3c",
+  "bytes": 13628294,
+  "location": "/tmp/beatllm-backbone-study/checkpoints/qwen27/step-000500.pt"
+}
