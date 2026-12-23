@@ -116,8 +116,31 @@ def main():
     if 'qwen27' in costs and 'qwen9' in costs and costs['qwen9']['gpu_seconds']:
         ratio=costs['qwen27']['gpu_seconds']/costs['qwen9']['gpu_seconds']
         lines.append(f'- **Compute:** Qwen27 used {ratio:.2f} times the training GPU seconds of Qwen9, excluding loading and evaluation.')
-    lines+=['- **ICME recommendation:** retain Qwen9 as the default unless paired tracking and musical QA gains justify the additional measured cost.',
-       '', 'TABLES.md contains task results; training_cost.json, compute_curves.json and inference cost files contain resource measurements. '
+    candidates=[]
+    if 'qwen9' in models:
+        for m in models:
+            if m in ('qwen9','o2'):continue
+            contrasts=cmp.get(m+'_minus_qwen9',{})
+            beats=contrasts.get('canonical5_official_features|A|joint_list|beat50')
+            downs=contrasts.get('canonical5_official_features|A|joint_list|downbeat50')
+            qa_keys=[k for k in contrasts if k.startswith('relational|A|') and k.endswith('|within')]
+            qa_delta=avg([contrasts[k]['difference'] for k in qa_keys])
+            if beats and downs:
+                lines.append(f"- **{m} vs Qwen9:** beat {100*beats['difference']:+.2f} pp "
+                  f"[{100*beats['ci95'][0]:+.2f}, {100*beats['ci95'][1]:+.2f}], "
+                  f"downbeat {100*downs['difference']:+.2f} pp "
+                  f"[{100*downs['ci95'][0]:+.2f}, {100*downs['ci95'][1]:+.2f}].")
+                if beats['ci95'][0]>0 and downs['ci95'][0]>0 and qa_delta is not None and qa_delta>=-.02:
+                    candidates.append(m)
+                if m=='qwen4':
+                    competitive=beats['ci95'][0]>=-.02 and downs['ci95'][0]>=-.02
+                    lines.append('- Qwen4 meets the prespecified 2 pp tracking competitiveness margin.'
+                        if competitive else '- Qwen4 does not establish competitiveness within the 2 pp tracking margin.')
+        pick=min(candidates,key=lambda m:costs.get(m,{}).get('gpu_seconds',float('inf'))) if candidates else 'qwen9'
+        lines.append(f'- **ICME recommendation:** use {pick}. Selection requires positive paired lower bounds '
+            'for both canonical joint F50 metrics and no more than 2 pp loss in mean relational accuracy; '
+            'among qualifying alternatives prefer lower training GPU time. This is a development recommendation.')
+    lines+=['', 'TABLES.md contains task results; training_cost.json, compute_curves.json and inference cost files contain resource measurements. '
        'Native tokenization, architecture and pretraining vary between families. O2 has a different training lineage. '
        'The finite schedule does not establish convergence. Long tempo and bar results for B are aggregation proxies.']
     if len(models)<5:lines+=['','Some planned evaluations are missing. Conclusions about missing models remain open.']
