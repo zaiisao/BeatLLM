@@ -1,6 +1,6 @@
 # Execution
 
-Worktree: /tmp/beatllm-llm-backbone-generalization. GPU locks: /tmp/beatllm-gpu-leases/<GPU-UUID>.lock, held with exclusive flock for the entire subprocess. Check nvidia-smi before acquisition. Do not interrupt other processes. GPU 0 and 2 were initially idle. GPU 3 later became available for Qwen9; GPU 1 remained leased by the separate encoder study, so Qwen4 and Mistral wait for its lease. The active scheduler uses separate GPU lanes.
+Worktree: /tmp/beatllm-llm-backbone-generalization. GPU locks: /tmp/beatllm-gpu-leases/<GPU-UUID>.lock, held with exclusive flock for the entire subprocess. Check nvidia-smi before acquisition. Do not interrupt other processes. GPU 0 and 2 were initially idle. GPU 3 later became available for Qwen9; GPU 1 remained leased by the separate encoder study, so Qwen4 and Mistral wait for its lease. The adaptive scheduler uses shared GPU leases and allows either GPU 1 or 3 for Qwen4 and Mistral once available.
 
 Use the project Qwen Python environment:
 
@@ -18,3 +18,5 @@ To run the coordinated campaign, launch `parallel_campaign.py --after-pid <qwen2
 For single GPU backbones use `--gpus 0`; for 27B use `--gpus 0,2`. Substitute model names as appropriate. Checkpoints, optimizer states and live logs are under /tmp/beatllm-backbone-study. Resume training with `--resume` from the most recent 250-update checkpoint; discard log lines beyond that checkpoint before resuming. Inference is resumable by index and mode. Copy completed logs and adapter-only checkpoints to the experiment artifact store before cleanup. Model weights are never copied into Git.
 
 The initial Qwen4 launch on GPU 3 was stopped before its first checkpoint when GPU 1 remained reserved by the encoder study, to prioritize the matched Qwen9 reference on GPU 3. Its partial log is retained in the isolated log directory as qwen4_switched_gpu_aborted.jsonl. The queued Qwen4 run restarts from the common seed and does not use those updates.
+
+The running adaptive scheduler is `adaptive_campaign.py --qwen9-lease <pid> --qwen27-lease <pid>`. It waits for the existing training leases, evaluates Qwen9 and O2 on GPU 3, and assigns Qwen4 and Mistral to either GPU 1 or 3 using per-task locks. Start the postprocessor and final verifier as above.
