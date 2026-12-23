@@ -79,5 +79,48 @@ def main():
                 result['|'.join(key)]=dict(n_recordings=len(values),
                     difference=statistics.mean(values),ci95=ci(values))
             out[f'{model}_step{step}_minus_historical_o2']=result
+    # Compare the latest observed stage within each pair's shared GPU-time cap.
+    # No interpolation or extrapolation between measured checkpoints.
+    compute={}
+    for model,step in files:
+        log=ROOT/'logs'/('train_'+model+'.jsonl')
+        if not log.exists():continue
+        updates=read(log)[:step]
+        if len(updates)!=step:continue
+        compute[model,step]=sum(r['seconds'] for r in updates)*(2 if model=='qwen27' else 1)/3600
+    budget_pairs={}
+    for model in sorted({m for m,_ in compute} - {'qwen9'}):
+        base=[(step,h) for (m,step),h in compute.items() if m=='qwen9']
+        alt=[(step,h) for (m,step),h in compute.items() if m==model]
+        if not base or not alt:continue
+        cap=min(max(h for _,h in base),max(h for _,h in alt))
+        choose=lambda xs:max(((s,h) for s,h in xs if h<=cap+1e-9),default=None)
+        b,a=choose(base),choose(alt)
+        entry=dict(cap_gpu_hours=cap,reference=b,alternative=a,
+                   note='Latest observed checkpoint within cap; example exposure can differ.')
+        budget_pairs[model]=entry
+        if a is None or b is None:
+            entry['status']='No observed checkpoint for one model within cap'
+            continue
+        ar,br=files[model,a[0]],files['qwen9',b[0]]
+        assert ar.keys()==br.keys(), model
+        groups=collections.defaultdict(lambda:collections.defaultdict(list))
+        for index in sorted(ar):
+            x,y=ar[index],br[index]
+            assert (x['recording_id'],x['panel'],x['task'])==(y['recording_id'],y['panel'],y['task'])
+            xv={k:v['f'] for k,v in x['metrics'].items()}
+            yv={k:v['f'] for k,v in y['metrics'].items()}
+            for k in ('within','exact'):
+                if k in x.get('qa',{}) and k in y.get('qa',{}):
+                    xv['qa_'+k]=float(x['qa'][k]);yv['qa_'+k]=float(y['qa'][k])
+            for k in xv.keys() & yv.keys():
+                groups[x['panel'],x['task'],k][x['recording_id']].append(xv[k]-yv[k])
+        entry['status']='measured'
+        entry['contrasts']={}
+        for key,by in sorted(groups.items()):
+            values=[statistics.mean(v) for v in by.values()]
+            entry['contrasts']['|'.join(key)]=dict(n_recordings=len(values),
+                difference=statistics.mean(values),ci95=ci(values))
+    (D/'compute_budget_pairs.json').write_text(json.dumps(budget_pairs,indent=2)+'\n')
     (D/'stage_paired_comparisons.json').write_text(json.dumps(out,indent=2)+'\n')
 if __name__=='__main__':main()

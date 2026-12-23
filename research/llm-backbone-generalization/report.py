@@ -158,7 +158,7 @@ def main():
         lines.append(f'- **ICME recommendation:** use {pick}. Selection requires positive paired lower bounds '
             'for both canonical joint F50 metrics and no more than 2 pp loss in mean relational accuracy; '
             'among qualifying alternatives prefer lower training GPU time. This is a development recommendation.')
-    lines+=['', 'TABLES.md contains task results; training_cost.json, compute_curves.json and inference cost files contain resource measurements. '
+    lines+=['', 'TABLES.md contains task results; training_cost.json, compute_curves.json, compute_budget_pairs.json and inference cost files contain resource measurements. '
        'Native tokenization, architecture and pretraining vary between families. O2 has a different training lineage. '
        'The finite schedule does not establish convergence. Long tempo and bar results for B are aggregation proxies.']
     if len(models)<5:lines+=['','Some planned evaluations are missing. Conclusions about missing models remain open.']

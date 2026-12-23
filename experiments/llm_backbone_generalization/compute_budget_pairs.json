@@ -1,0 +1,12 @@
+{
+  "qwen27": {
+    "cap_gpu_hours": 0.23474356995526857,
+    "reference": [
+      250,
+      0.23474356995526857
+    ],
+    "alternative": null,
+    "note": "Latest observed checkpoint within cap; example exposure can differ.",
+    "status": "No observed checkpoint for one model within cap"
+  }
+}
