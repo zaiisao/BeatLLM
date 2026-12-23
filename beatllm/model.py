@@ -109,20 +109,17 @@ def load_model(config):
     llm = load_llm(**config["llm"], device=device)
 
     # The adapter maps encoder features into the LLM embedding space.
-    adapter_input_dimensions = encoder.dimensions
-    adapter_output_dimension = llm.embeddings.weight.shape[-1]
-    adapter_device = llm.embeddings.weight.device
     if config["encoder"]["name"] == "explore_this":
         transformer_chunks = 4
     else:
         transformer_chunks = 1
 
     adapter = RhythmAdapter(
-        input_dimensions=adapter_input_dimensions,
-        output_dimension=adapter_output_dimension,
+        dimensions=encoder.dimensions,
+        llm_dim=llm.embeddings.weight.shape[-1],
         transformer_chunks=transformer_chunks,
         **config.get("adapter", {}),
-    ).to(adapter_device)
+    ).to(device)
 
     # Assemble the frozen base model and trainable adapter.
     model = BeatLLM(encoder=encoder, adapter=adapter, language=llm)
