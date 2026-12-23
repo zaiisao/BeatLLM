@@ -365,7 +365,7 @@
     ],
     "qwen27": [
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1,
         "last_step": 250,
         "task": "beat_list",
@@ -374,7 +374,7 @@
         "mean_example_loss": 0.3946976254765804
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1,
         "last_step": 250,
         "task": "beat_position",
@@ -383,7 +383,7 @@
         "mean_example_loss": 0.9889078080654145
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1,
         "last_step": 250,
         "task": "beats_between_downbeats",
@@ -392,7 +392,7 @@
         "mean_example_loss": 0.9497752544971613
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1,
         "last_step": 250,
         "task": "beats_per_complete_bar",
@@ -401,7 +401,7 @@
         "mean_example_loss": 1.084650000700584
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1,
         "last_step": 250,
         "task": "compare_tempo",
@@ -410,7 +410,7 @@
         "mean_example_loss": 1.2471021190285683
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1,
         "last_step": 250,
         "task": "count_beats",
@@ -419,7 +419,7 @@
         "mean_example_loss": 1.2055224999785423
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1,
         "last_step": 250,
         "task": "count_beats_and_downbeats",
@@ -428,7 +428,7 @@
         "mean_example_loss": 0.4740647460733141
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1,
         "last_step": 250,
         "task": "count_downbeats",
@@ -437,7 +437,7 @@
         "mean_example_loss": 0.8556991951032118
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1,
         "last_step": 250,
         "task": "downbeat_list",
@@ -446,7 +446,7 @@
         "mean_example_loss": 0.9602852852448173
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1,
         "last_step": 250,
         "task": "first_after",
@@ -455,7 +455,7 @@
         "mean_example_loss": 1.1606468201747961
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1,
         "last_step": 250,
         "task": "is_downbeat",
@@ -464,7 +464,7 @@
         "mean_example_loss": 0.4303330510854721
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1,
         "last_step": 250,
         "task": "joint_list",
@@ -473,7 +473,7 @@
         "mean_example_loss": 0.45526278537252673
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1,
         "last_step": 250,
         "task": "last_before",
@@ -482,7 +482,7 @@
         "mean_example_loss": 1.451133267953992
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1,
         "last_step": 250,
         "task": "last_before_is_downbeat",
@@ -491,7 +491,7 @@
         "mean_example_loss": 2.59310511747996
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1,
         "last_step": 250,
         "task": "local_tempo",
@@ -500,7 +500,7 @@
         "mean_example_loss": 1.3927365740140278
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1,
         "last_step": 250,
         "task": "nearest",
@@ -509,7 +509,7 @@
         "mean_example_loss": 1.6783477067947388
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1,
         "last_step": 250,
         "task": "not_downbeat",
@@ -518,7 +518,7 @@
         "mean_example_loss": 0.49930811605670233
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1,
         "last_step": 250,
         "task": "overall_tempo",
@@ -527,7 +527,7 @@
         "mean_example_loss": 1.2819393624862034
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1,
         "last_step": 250,
         "task": "same_bar",
@@ -536,7 +536,7 @@
         "mean_example_loss": 0.9316157177090645
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1,
         "last_step": 250,
         "task": "tempo_trend",
@@ -545,7 +545,7 @@
         "mean_example_loss": 4.116364002227783
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 251,
         "last_step": 500,
         "task": "beat_list",
@@ -554,7 +554,7 @@
         "mean_example_loss": 0.37034611723252703
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 251,
         "last_step": 500,
         "task": "beat_position",
@@ -563,7 +563,7 @@
         "mean_example_loss": 0.848554253578186
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 251,
         "last_step": 500,
         "task": "beats_between_downbeats",
@@ -572,7 +572,7 @@
         "mean_example_loss": 0.8229785164197286
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 251,
         "last_step": 500,
         "task": "beats_per_complete_bar",
@@ -581,7 +581,7 @@
         "mean_example_loss": 0.9210156452655792
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 251,
         "last_step": 500,
         "task": "compare_tempo",
@@ -590,7 +590,7 @@
         "mean_example_loss": 0.8579215928912163
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 251,
         "last_step": 500,
         "task": "count_beats",
@@ -599,7 +599,7 @@
         "mean_example_loss": 0.9125131477009166
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 251,
         "last_step": 500,
         "task": "count_beats_and_downbeats",
@@ -608,7 +608,7 @@
         "mean_example_loss": 0.28298965096473694
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 251,
         "last_step": 500,
         "task": "count_downbeats",
@@ -617,7 +617,7 @@
         "mean_example_loss": 1.1057157731718488
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 251,
         "last_step": 500,
         "task": "downbeat_list",
@@ -626,7 +626,7 @@
         "mean_example_loss": 1.0272068409692674
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 251,
         "last_step": 500,
         "task": "first_after",
@@ -635,7 +635,7 @@
         "mean_example_loss": 1.0478031692596583
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 251,
         "last_step": 500,
         "task": "is_downbeat",
@@ -644,7 +644,7 @@
         "mean_example_loss": 0.5460402369499207
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 251,
         "last_step": 500,
         "task": "joint_list",
@@ -653,7 +653,7 @@
         "mean_example_loss": 0.42175081491470334
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 251,
         "last_step": 500,
         "task": "last_before",
@@ -662,7 +662,7 @@
         "mean_example_loss": 0.623283010774425
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 251,
         "last_step": 500,
         "task": "last_before_is_downbeat",
@@ -671,7 +671,7 @@
         "mean_example_loss": 2.1923166116078696
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 251,
         "last_step": 500,
         "task": "local_tempo",
@@ -680,7 +680,7 @@
         "mean_example_loss": 1.0389232784509659
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 251,
         "last_step": 500,
         "task": "nearest",
@@ -689,7 +689,7 @@
         "mean_example_loss": 1.2321200609207152
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 251,
         "last_step": 500,
         "task": "not_downbeat",
@@ -698,7 +698,7 @@
         "mean_example_loss": 0.4871684666723013
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 251,
         "last_step": 500,
         "task": "overall_tempo",
@@ -707,7 +707,7 @@
         "mean_example_loss": 1.0319092201775517
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 251,
         "last_step": 500,
         "task": "same_bar",
@@ -716,7 +716,7 @@
         "mean_example_loss": 0.7411627528759149
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 251,
         "last_step": 500,
         "task": "tempo_trend",
@@ -725,7 +725,7 @@
         "mean_example_loss": 2.8544398844242096
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 501,
         "last_step": 750,
         "task": "beat_list",
@@ -734,7 +734,7 @@
         "mean_example_loss": 0.34417779829639655
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 501,
         "last_step": 750,
         "task": "beat_position",
@@ -743,7 +743,7 @@
         "mean_example_loss": 0.7712839245796204
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 501,
         "last_step": 750,
         "task": "beats_between_downbeats",
@@ -752,7 +752,7 @@
         "mean_example_loss": 0.7529339629870194
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 501,
         "last_step": 750,
         "task": "beats_per_complete_bar",
@@ -761,7 +761,7 @@
         "mean_example_loss": 0.6292894310676135
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 501,
         "last_step": 750,
         "task": "compare_tempo",
@@ -770,7 +770,7 @@
         "mean_example_loss": 0.45665395153420313
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 501,
         "last_step": 750,
         "task": "count_beats",
@@ -779,7 +779,7 @@
         "mean_example_loss": 0.7160248197615147
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 501,
         "last_step": 750,
         "task": "count_beats_and_downbeats",
@@ -788,7 +788,7 @@
         "mean_example_loss": 0.4692119317395346
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 501,
         "last_step": 750,
         "task": "count_downbeats",
@@ -797,7 +797,7 @@
         "mean_example_loss": 0.7277783724394712
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 501,
         "last_step": 750,
         "task": "downbeat_list",
@@ -806,7 +806,7 @@
         "mean_example_loss": 0.7503771509813226
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 501,
         "last_step": 750,
         "task": "first_after",
@@ -815,7 +815,7 @@
         "mean_example_loss": 0.64938613985266
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 501,
         "last_step": 750,
         "task": "is_downbeat",
@@ -824,7 +824,7 @@
         "mean_example_loss": 0.34391292929649353
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 501,
         "last_step": 750,
         "task": "joint_list",
@@ -833,7 +833,7 @@
         "mean_example_loss": 0.3833338793205178
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 501,
         "last_step": 750,
         "task": "last_before",
@@ -842,7 +842,7 @@
         "mean_example_loss": 0.5976481586694717
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 501,
         "last_step": 750,
         "task": "last_before_is_downbeat",
@@ -851,7 +851,7 @@
         "mean_example_loss": 2.185228625933329
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 501,
         "last_step": 750,
         "task": "local_tempo",
@@ -860,7 +860,7 @@
         "mean_example_loss": 1.1329477056860924
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 501,
         "last_step": 750,
         "task": "nearest",
@@ -869,7 +869,7 @@
         "mean_example_loss": 1.0630778908729552
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 501,
         "last_step": 750,
         "task": "not_downbeat",
@@ -878,7 +878,7 @@
         "mean_example_loss": 0.357962890104814
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 501,
         "last_step": 750,
         "task": "overall_tempo",
@@ -887,7 +887,7 @@
         "mean_example_loss": 1.0989730636278787
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 501,
         "last_step": 750,
         "task": "same_bar",
@@ -896,7 +896,7 @@
         "mean_example_loss": 0.39361878236134845
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 501,
         "last_step": 750,
         "task": "tempo_trend",
@@ -905,7 +905,7 @@
         "mean_example_loss": 2.7835276126861572
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 751,
         "last_step": 1000,
         "task": "beat_list",
@@ -914,7 +914,7 @@
         "mean_example_loss": 0.310782518415224
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 751,
         "last_step": 1000,
         "task": "beat_position",
@@ -923,7 +923,7 @@
         "mean_example_loss": 0.7963488234413995
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 751,
         "last_step": 1000,
         "task": "beats_between_downbeats",
@@ -932,7 +932,7 @@
         "mean_example_loss": 0.7505512634913126
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 751,
         "last_step": 1000,
         "task": "beats_per_complete_bar",
@@ -941,7 +941,7 @@
         "mean_example_loss": 0.5729010701179504
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 751,
         "last_step": 1000,
         "task": "compare_tempo",
@@ -950,7 +950,7 @@
         "mean_example_loss": 0.12830038648098707
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 751,
         "last_step": 1000,
         "task": "count_beats",
@@ -959,7 +959,7 @@
         "mean_example_loss": 0.831268928267739
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 751,
         "last_step": 1000,
         "task": "count_beats_and_downbeats",
@@ -968,7 +968,7 @@
         "mean_example_loss": 0.4960204064846039
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 751,
         "last_step": 1000,
         "task": "count_downbeats",
@@ -977,7 +977,7 @@
         "mean_example_loss": 0.6698172125551436
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 751,
         "last_step": 1000,
         "task": "downbeat_list",
@@ -986,7 +986,7 @@
         "mean_example_loss": 0.7877061409609658
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 751,
         "last_step": 1000,
         "task": "first_after",
@@ -995,7 +995,7 @@
         "mean_example_loss": 0.718374835470548
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 751,
         "last_step": 1000,
         "task": "is_downbeat",
@@ -1004,7 +1004,7 @@
         "mean_example_loss": 0.21216759830713272
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 751,
         "last_step": 1000,
         "task": "joint_list",
@@ -1013,7 +1013,7 @@
         "mean_example_loss": 0.38888545751571657
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 751,
         "last_step": 1000,
         "task": "last_before",
@@ -1022,7 +1022,7 @@
         "mean_example_loss": 0.7253745347261429
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 751,
         "last_step": 1000,
         "task": "last_before_is_downbeat",
@@ -1031,7 +1031,7 @@
         "mean_example_loss": 2.577787717183431
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 751,
         "last_step": 1000,
         "task": "local_tempo",
@@ -1040,7 +1040,7 @@
         "mean_example_loss": 0.9830482304096222
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 751,
         "last_step": 1000,
         "task": "nearest",
@@ -1049,7 +1049,7 @@
         "mean_example_loss": 0.8759971335530281
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 751,
         "last_step": 1000,
         "task": "not_downbeat",
@@ -1058,7 +1058,7 @@
         "mean_example_loss": 0.5296662580221891
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 751,
         "last_step": 1000,
         "task": "overall_tempo",
@@ -1067,7 +1067,7 @@
         "mean_example_loss": 0.9367004119116684
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 751,
         "last_step": 1000,
         "task": "same_bar",
@@ -1076,7 +1076,7 @@
         "mean_example_loss": 0.21634231479122087
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 751,
         "last_step": 1000,
         "task": "tempo_trend",
@@ -1085,7 +1085,7 @@
         "mean_example_loss": 1.6736168507486582
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1001,
         "last_step": 1250,
         "task": "beat_list",
@@ -1094,7 +1094,7 @@
         "mean_example_loss": 0.3374190834852365
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1001,
         "last_step": 1250,
         "task": "beat_position",
@@ -1103,7 +1103,7 @@
         "mean_example_loss": 0.6786010205745697
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1001,
         "last_step": 1250,
         "task": "beats_between_downbeats",
@@ -1112,7 +1112,7 @@
         "mean_example_loss": 0.461737038854223
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1001,
         "last_step": 1250,
         "task": "beats_per_complete_bar",
@@ -1121,7 +1121,7 @@
         "mean_example_loss": 0.5046956831446061
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1001,
         "last_step": 1250,
         "task": "compare_tempo",
@@ -1130,7 +1130,7 @@
         "mean_example_loss": 0.16248839125702425
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1001,
         "last_step": 1250,
         "task": "count_beats",
@@ -1139,7 +1139,7 @@
         "mean_example_loss": 0.6307579949498177
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1001,
         "last_step": 1250,
         "task": "count_beats_and_downbeats",
@@ -1148,7 +1148,7 @@
         "mean_example_loss": 0.456347576209477
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1001,
         "last_step": 1250,
         "task": "count_downbeats",
@@ -1157,7 +1157,7 @@
         "mean_example_loss": 0.5767804438417609
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1001,
         "last_step": 1250,
         "task": "downbeat_list",
@@ -1166,7 +1166,7 @@
         "mean_example_loss": 0.7763894550178362
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1001,
         "last_step": 1250,
         "task": "first_after",
@@ -1175,7 +1175,7 @@
         "mean_example_loss": 1.2851793680872237
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1001,
         "last_step": 1250,
         "task": "is_downbeat",
@@ -1184,7 +1184,7 @@
         "mean_example_loss": 0.33671673238277433
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1001,
         "last_step": 1250,
         "task": "joint_list",
@@ -1193,7 +1193,7 @@
         "mean_example_loss": 0.3401508240596108
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1001,
         "last_step": 1250,
         "task": "last_before",
@@ -1202,7 +1202,7 @@
         "mean_example_loss": 0.7287106513977051
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1001,
         "last_step": 1250,
         "task": "last_before_is_downbeat",
@@ -1211,7 +1211,7 @@
         "mean_example_loss": 2.246453046798706
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1001,
         "last_step": 1250,
         "task": "local_tempo",
@@ -1220,7 +1220,7 @@
         "mean_example_loss": 1.1556048542261124
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1001,
         "last_step": 1250,
         "task": "nearest",
@@ -1229,7 +1229,7 @@
         "mean_example_loss": 0.8173053026199341
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1001,
         "last_step": 1250,
         "task": "not_downbeat",
@@ -1238,7 +1238,7 @@
         "mean_example_loss": 0.5234313541176644
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1001,
         "last_step": 1250,
         "task": "overall_tempo",
@@ -1247,7 +1247,7 @@
         "mean_example_loss": 0.9625248332818349
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1001,
         "last_step": 1250,
         "task": "same_bar",
@@ -1256,7 +1256,7 @@
         "mean_example_loss": 0.05808056813354293
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1001,
         "last_step": 1250,
         "task": "tempo_trend",
@@ -1265,7 +1265,7 @@
         "mean_example_loss": 1.5319644957780838
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1251,
         "last_step": 1500,
         "task": "beat_list",
@@ -1274,7 +1274,7 @@
         "mean_example_loss": 0.27503813945111777
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1251,
         "last_step": 1500,
         "task": "beat_position",
@@ -1283,7 +1283,7 @@
         "mean_example_loss": 0.6312317815091875
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1251,
         "last_step": 1500,
         "task": "beats_between_downbeats",
@@ -1292,7 +1292,7 @@
         "mean_example_loss": 0.3212366042037805
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1251,
         "last_step": 1500,
         "task": "beats_per_complete_bar",
@@ -1301,7 +1301,7 @@
         "mean_example_loss": 0.47991764107719065
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1251,
         "last_step": 1500,
         "task": "compare_tempo",
@@ -1310,7 +1310,7 @@
         "mean_example_loss": 0.08566095244896132
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1251,
         "last_step": 1500,
         "task": "count_beats",
@@ -1319,7 +1319,7 @@
         "mean_example_loss": 0.5116265372119166
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1251,
         "last_step": 1500,
         "task": "count_beats_and_downbeats",
@@ -1328,7 +1328,7 @@
         "mean_example_loss": 0.35794133444627124
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1251,
         "last_step": 1500,
         "task": "count_downbeats",
@@ -1337,7 +1337,7 @@
         "mean_example_loss": 0.44860586937930846
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1251,
         "last_step": 1500,
         "task": "downbeat_list",
@@ -1346,7 +1346,7 @@
         "mean_example_loss": 1.0882510188080015
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1251,
         "last_step": 1500,
         "task": "first_after",
@@ -1355,7 +1355,7 @@
         "mean_example_loss": 0.6761535088477942
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1251,
         "last_step": 1500,
         "task": "is_downbeat",
@@ -1364,7 +1364,7 @@
         "mean_example_loss": 0.38470578234409913
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1251,
         "last_step": 1500,
         "task": "joint_list",
@@ -1373,7 +1373,7 @@
         "mean_example_loss": 0.32667910754680635
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1251,
         "last_step": 1500,
         "task": "last_before",
@@ -1382,7 +1382,7 @@
         "mean_example_loss": 0.8027040404932839
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1251,
         "last_step": 1500,
         "task": "last_before_is_downbeat",
@@ -1391,7 +1391,7 @@
         "mean_example_loss": 2.0437184969584146
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1251,
         "last_step": 1500,
         "task": "local_tempo",
@@ -1400,7 +1400,7 @@
         "mean_example_loss": 0.6256711720488966
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1251,
         "last_step": 1500,
         "task": "nearest",
@@ -1409,7 +1409,7 @@
         "mean_example_loss": 1.2698232650756835
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1251,
         "last_step": 1500,
         "task": "not_downbeat",
@@ -1418,7 +1418,7 @@
         "mean_example_loss": 0.6969372369349003
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1251,
         "last_step": 1500,
         "task": "overall_tempo",
@@ -1427,7 +1427,7 @@
         "mean_example_loss": 0.843586458214398
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1251,
         "last_step": 1500,
         "task": "same_bar",
@@ -1436,13 +1436,193 @@
         "mean_example_loss": 0.010155342523760807
       },
       {
-        "source": "qwen27_train_1500.jsonl.gz",
+        "source": "qwen27_train_1750.jsonl.gz",
         "first_step": 1251,
         "last_step": 1500,
         "task": "tempo_trend",
         "examples": 8,
         "target_tokens": 24,
         "mean_example_loss": 0.6120574260130525
+      },
+      {
+        "source": "qwen27_train_1750.jsonl.gz",
+        "first_step": 1501,
+        "last_step": 1750,
+        "task": "beat_list",
+        "examples": 26,
+        "target_tokens": 1558,
+        "mean_example_loss": 0.3041313204627771
+      },
+      {
+        "source": "qwen27_train_1750.jsonl.gz",
+        "first_step": 1501,
+        "last_step": 1750,
+        "task": "beat_position",
+        "examples": 10,
+        "target_tokens": 22,
+        "mean_example_loss": 0.6623684093356133
+      },
+      {
+        "source": "qwen27_train_1750.jsonl.gz",
+        "first_step": 1501,
+        "last_step": 1750,
+        "task": "beats_between_downbeats",
+        "examples": 13,
+        "target_tokens": 28,
+        "mean_example_loss": 0.4136175588489725
+      },
+      {
+        "source": "qwen27_train_1750.jsonl.gz",
+        "first_step": 1501,
+        "last_step": 1750,
+        "task": "beats_per_complete_bar",
+        "examples": 26,
+        "target_tokens": 109,
+        "mean_example_loss": 0.4525403926292291
+      },
+      {
+        "source": "qwen27_train_1750.jsonl.gz",
+        "first_step": 1501,
+        "last_step": 1750,
+        "task": "compare_tempo",
+        "examples": 14,
+        "target_tokens": 28,
+        "mean_example_loss": 0.24730409581908525
+      },
+      {
+        "source": "qwen27_train_1750.jsonl.gz",
+        "first_step": 1501,
+        "last_step": 1750,
+        "task": "count_beats",
+        "examples": 8,
+        "target_tokens": 16,
+        "mean_example_loss": 0.4893217170611024
+      },
+      {
+        "source": "qwen27_train_1750.jsonl.gz",
+        "first_step": 1501,
+        "last_step": 1750,
+        "task": "count_beats_and_downbeats",
+        "examples": 7,
+        "target_tokens": 79,
+        "mean_example_loss": 0.40567098557949066
+      },
+      {
+        "source": "qwen27_train_1750.jsonl.gz",
+        "first_step": 1501,
+        "last_step": 1750,
+        "task": "count_downbeats",
+        "examples": 11,
+        "target_tokens": 22,
+        "mean_example_loss": 0.5332400893623178
+      },
+      {
+        "source": "qwen27_train_1750.jsonl.gz",
+        "first_step": 1501,
+        "last_step": 1750,
+        "task": "downbeat_list",
+        "examples": 23,
+        "target_tokens": 439,
+        "mean_example_loss": 0.7288762084815813
+      },
+      {
+        "source": "qwen27_train_1750.jsonl.gz",
+        "first_step": 1501,
+        "last_step": 1750,
+        "task": "first_after",
+        "examples": 7,
+        "target_tokens": 29,
+        "mean_example_loss": 0.4701393306854048
+      },
+      {
+        "source": "qwen27_train_1750.jsonl.gz",
+        "first_step": 1501,
+        "last_step": 1750,
+        "task": "is_downbeat",
+        "examples": 5,
+        "target_tokens": 10,
+        "mean_example_loss": 0.08355043567717076
+      },
+      {
+        "source": "qwen27_train_1750.jsonl.gz",
+        "first_step": 1501,
+        "last_step": 1750,
+        "task": "joint_list",
+        "examples": 23,
+        "target_tokens": 1561,
+        "mean_example_loss": 0.28964425461447757
+      },
+      {
+        "source": "qwen27_train_1750.jsonl.gz",
+        "first_step": 1501,
+        "last_step": 1750,
+        "task": "last_before",
+        "examples": 8,
+        "target_tokens": 34,
+        "mean_example_loss": 0.42694891742667096
+      },
+      {
+        "source": "qwen27_train_1750.jsonl.gz",
+        "first_step": 1501,
+        "last_step": 1750,
+        "task": "last_before_is_downbeat",
+        "examples": 3,
+        "target_tokens": 18,
+        "mean_example_loss": 1.5875574350357056
+      },
+      {
+        "source": "qwen27_train_1750.jsonl.gz",
+        "first_step": 1501,
+        "last_step": 1750,
+        "task": "local_tempo",
+        "examples": 6,
+        "target_tokens": 33,
+        "mean_example_loss": 1.2784559230009716
+      },
+      {
+        "source": "qwen27_train_1750.jsonl.gz",
+        "first_step": 1501,
+        "last_step": 1750,
+        "task": "nearest",
+        "examples": 5,
+        "target_tokens": 25,
+        "mean_example_loss": 0.9103529274463653
+      },
+      {
+        "source": "qwen27_train_1750.jsonl.gz",
+        "first_step": 1501,
+        "last_step": 1750,
+        "task": "not_downbeat",
+        "examples": 11,
+        "target_tokens": 22,
+        "mean_example_loss": 0.5393632731654427
+      },
+      {
+        "source": "qwen27_train_1750.jsonl.gz",
+        "first_step": 1501,
+        "last_step": 1750,
+        "task": "overall_tempo",
+        "examples": 30,
+        "target_tokens": 169,
+        "mean_example_loss": 0.8762209107478459
+      },
+      {
+        "source": "qwen27_train_1750.jsonl.gz",
+        "first_step": 1501,
+        "last_step": 1750,
+        "task": "same_bar",
+        "examples": 6,
+        "target_tokens": 16,
+        "mean_example_loss": 0.3633457691175863
+      },
+      {
+        "source": "qwen27_train_1750.jsonl.gz",
+        "first_step": 1501,
+        "last_step": 1750,
+        "task": "tempo_trend",
+        "examples": 8,
+        "target_tokens": 24,
+        "mean_example_loss": 0.6486041266471148
       }
     ]
   }
