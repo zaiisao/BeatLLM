@@ -28,11 +28,11 @@ def train_then_evaluate(name,gpu):
     evaluate(name,gpu,steps[-1])
 
 def lane_a():
-    train_then_evaluate('qwen9','1')
+    train_then_evaluate('qwen4','1')
     train_then_evaluate('mistral7','1')
 
 def lane_b():
-    train_then_evaluate('qwen4','3')
+    train_then_evaluate('qwen9','3')
     evaluate('o2','3',250)
 
 def lane_c(pid):
@@ -41,7 +41,7 @@ def lane_c(pid):
 
 def main():
     p=argparse.ArgumentParser();p.add_argument('--after-pid',type=int,required=True);a=p.parse_args()
-    record('parallel_campaign_started',lanes={'qwen9_mistral7':'1','qwen4_o2':'3','qwen27':'0,2'})
+    record('parallel_campaign_started',lanes={'qwen4_mistral7':'1','qwen9_o2':'3','qwen27':'0,2'})
     with ThreadPoolExecutor(max_workers=3) as pool:
         futures=[pool.submit(lane_a),pool.submit(lane_b),pool.submit(lane_c,a.after_pid)]
         for f in as_completed(futures):
