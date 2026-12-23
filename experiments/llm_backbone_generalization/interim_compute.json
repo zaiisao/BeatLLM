@@ -1,0 +1,84 @@
+{
+  "note": "Training update time only, multiplied by allocated GPU count; excludes loading, evaluation and discarded updates. Stage metrics use the fixed monitoring sample.",
+  "training": {
+    "qwen9": {
+      "source": "qwen9_train_500.jsonl.gz",
+      "points": [
+        {
+          "step": 250,
+          "mean_loss": 1.2555493420436978,
+          "training_gpu_hours": 0.23474356995526857,
+          "target_tokens": 4202
+        },
+        {
+          "step": 500,
+          "mean_loss": 0.8899531763602281,
+          "training_gpu_hours": 0.4836969333398803,
+          "target_tokens": 3857
+        }
+      ]
+    },
+    "qwen27": {
+      "source": "qwen27_train_1250.jsonl.gz",
+      "points": [
+        {
+          "step": 250,
+          "mean_loss": 1.0479018530994653,
+          "training_gpu_hours": 1.3447293321133797,
+          "target_tokens": 4202
+        },
+        {
+          "step": 500,
+          "mean_loss": 0.8953160908669233,
+          "training_gpu_hours": 2.6955579672121286,
+          "target_tokens": 3857
+        },
+        {
+          "step": 750,
+          "mean_loss": 0.7341992547214031,
+          "training_gpu_hours": 4.086835567947192,
+          "target_tokens": 4276
+        },
+        {
+          "step": 1000,
+          "mean_loss": 0.6919029252827168,
+          "training_gpu_hours": 5.420327858847256,
+          "target_tokens": 3899
+        },
+        {
+          "step": 1250,
+          "mean_loss": 0.6349225996490568,
+          "training_gpu_hours": 6.7548975839014425,
+          "target_tokens": 4208
+        }
+      ]
+    }
+  },
+  "stages": {
+    "qwen9": [
+      {
+        "step": 250,
+        "n": 8,
+        "training_gpu_hours": 0.23474356995526857,
+        "beat_f50": 0.4623825248825249,
+        "downbeat_f50": 0.07142857142857144
+      }
+    ],
+    "qwen27": [
+      {
+        "step": 250,
+        "n": 8,
+        "training_gpu_hours": 1.3447293321133797,
+        "beat_f50": 0.4512994235437509,
+        "downbeat_f50": 0.0
+      },
+      {
+        "step": 1000,
+        "n": 8,
+        "training_gpu_hours": 5.420327858847256,
+        "beat_f50": 0.4659361471861472,
+        "downbeat_f50": 0.15130876068376067
+      }
+    ]
+  }
+}
