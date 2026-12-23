@@ -1,0 +1,132 @@
+{
+  "canonical5_official_features|overall_tempo": {
+    "n": 8,
+    "recordings": 8,
+    "macro": {
+      "valid": 0.5,
+      "eos": 0.5,
+      "qa_within": 0.0,
+      "qa_exact": 0.0
+    }
+  },
+  "canonical5_official_features|downbeat_list": {
+    "n": 8,
+    "recordings": 8,
+    "macro": {
+      "valid": 1.0,
+      "eos": 1.0,
+      "downbeat20": 0.041666666666666664,
+      "downbeat50": 0.10541125541125541,
+      "downbeat70": 0.15020292207792207
+    }
+  },
+  "canonical5_official_features|beats_per_complete_bar": {
+    "n": 8,
+    "recordings": 8,
+    "macro": {
+      "valid": 0.0,
+      "eos": 0.0,
+      "qa_within": 0.0,
+      "qa_exact": 0.0
+    }
+  },
+  "canonical5_official_features|beat_list": {
+    "n": 8,
+    "recordings": 8,
+    "macro": {
+      "valid": 0.875,
+      "eos": 0.875,
+      "beat20": 0.23952274415745547,
+      "beat50": 0.4731438489706487,
+      "beat70": 0.5506173939441936
+    }
+  },
+  "canonical5_official_features|joint_list": {
+    "n": 8,
+    "recordings": 8,
+    "macro": {
+      "valid": 0.375,
+      "eos": 1.0,
+      "beat20": 0.2776845943103615,
+      "beat50": 0.4512994235437509,
+      "beat70": 0.5225735127965754,
+      "downbeat20": 0.0,
+      "downbeat50": 0.0,
+      "downbeat70": 0.03125
+    }
+  },
+  "relational|first_after": {
+    "n": 8,
+    "recordings": 7,
+    "macro": {
+      "valid": 1.0,
+      "eos": 1.0,
+      "qa_within": 0.42857142857142855,
+      "qa_exact": 0.2857142857142857
+    }
+  },
+  "relational|previous_downbeat": {
+    "n": 8,
+    "recordings": 8,
+    "macro": {
+      "valid": 1.0,
+      "eos": 1.0,
+      "qa_within": 0.125,
+      "qa_exact": 0.0
+    }
+  },
+  "relational|nearest_downbeat": {
+    "n": 8,
+    "recordings": 7,
+    "macro": {
+      "valid": 0.8571428571428571,
+      "eos": 1.0,
+      "qa_within": 0.07142857142857142,
+      "qa_exact": 0.0
+    }
+  },
+  "relational|next_downbeat": {
+    "n": 8,
+    "recordings": 8,
+    "macro": {
+      "valid": 1.0,
+      "eos": 1.0,
+      "qa_within": 0.375,
+      "qa_exact": 0.25
+    }
+  },
+  "relational|last_before": {
+    "n": 8,
+    "recordings": 7,
+    "macro": {
+      "valid": 1.0,
+      "eos": 1.0,
+      "qa_within": 0.5714285714285714,
+      "qa_exact": 0.42857142857142855
+    }
+  },
+  "matched30|joint_list": {
+    "n": 8,
+    "recordings": 8,
+    "macro": {
+      "valid": 0.5,
+      "eos": 0.5,
+      "beat20": 0.12569391929261875,
+      "beat50": 0.21116291169619228,
+      "beat70": 0.2498306521032201,
+      "downbeat20": 0.010638297872340425,
+      "downbeat50": 0.017991239048811013,
+      "downbeat70": 0.02331038798498123
+    }
+  },
+  "meter96|beats_per_complete_bar": {
+    "n": 8,
+    "recordings": 8,
+    "macro": {
+      "valid": 0.125,
+      "eos": 0.125,
+      "qa_within": 0.0,
+      "qa_exact": 0.0
+    }
+  }
+}
