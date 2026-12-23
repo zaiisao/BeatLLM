@@ -1,0 +1,22 @@
+{
+  "qwen9": {
+    "llm_embedding_width": 4096,
+    "adapter_parameters": 3139066,
+    "output_projection_parameters": 1053184
+  },
+  "qwen27": {
+    "llm_embedding_width": 5120,
+    "adapter_parameters": 3402234,
+    "output_projection_parameters": 1316352
+  },
+  "qwen4": {
+    "llm_embedding_width": 2560,
+    "adapter_parameters": 2744314,
+    "output_projection_parameters": 658432
+  },
+  "mistral7": {
+    "llm_embedding_width": 4096,
+    "adapter_parameters": 3139066,
+    "output_projection_parameters": 1053184
+  }
+}
