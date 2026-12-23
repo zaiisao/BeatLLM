@@ -6,6 +6,8 @@ from train import ROOT,sha
 def dump(p,x):p.write_text(json.dumps(x,indent=2,allow_nan=False)+'\n')
 def avg(v):return statistics.mean(v) if v else None
 def main():
+    from stage_compare import main as stage_compare
+    stage_compare()
     models=[m for m in ('qwen9','qwen27','qwen4','mistral7','o2') if (D/(m+'_summary.json')).exists()]
     summaries={m:json.loads((D/(m+'_summary.json')).read_text()) for m in models}
     costs={};curves={}
