@@ -811,6 +811,352 @@
       ]
     }
   },
+  "qwen27_step1000_minus_historical_o2": {
+    "canonical5_official_features|beat_list|beat20": {
+      "n_recordings": 8,
+      "difference": -0.17442632850241546,
+      "ci95": [
+        -0.349447895100069,
+        0.008907004830917886
+      ]
+    },
+    "canonical5_official_features|beat_list|beat50": {
+      "n_recordings": 8,
+      "difference": -0.16817632850241546,
+      "ci95": [
+        -0.2672489648033126,
+        -0.04384920634920635
+      ]
+    },
+    "canonical5_official_features|beat_list|beat70": {
+      "n_recordings": 8,
+      "difference": -0.12234299516908215,
+      "ci95": [
+        -0.20885093167701865,
+        -0.015299344375431366
+      ]
+    },
+    "canonical5_official_features|beat_list|valid": {
+      "n_recordings": 8,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "canonical5_official_features|beats_per_complete_bar|qa_exact": {
+      "n_recordings": 8,
+      "difference": -0.25,
+      "ci95": [
+        -0.625,
+        0.0
+      ]
+    },
+    "canonical5_official_features|beats_per_complete_bar|qa_within": {
+      "n_recordings": 8,
+      "difference": -0.25,
+      "ci95": [
+        -0.625,
+        0.0
+      ]
+    },
+    "canonical5_official_features|beats_per_complete_bar|valid": {
+      "n_recordings": 8,
+      "difference": 0.125,
+      "ci95": [
+        0.0,
+        0.375
+      ]
+    },
+    "canonical5_official_features|downbeat_list|downbeat20": {
+      "n_recordings": 8,
+      "difference": -0.5117521367521367,
+      "ci95": [
+        -0.7756410256410257,
+        -0.24786324786324787
+      ]
+    },
+    "canonical5_official_features|downbeat_list|downbeat50": {
+      "n_recordings": 8,
+      "difference": -0.4928189865689866,
+      "ci95": [
+        -0.7524038461538461,
+        -0.23769841269841271
+      ]
+    },
+    "canonical5_official_features|downbeat_list|downbeat70": {
+      "n_recordings": 8,
+      "difference": -0.4928189865689866,
+      "ci95": [
+        -0.7142857142857143,
+        -0.264484126984127
+      ]
+    },
+    "canonical5_official_features|downbeat_list|valid": {
+      "n_recordings": 8,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "canonical5_official_features|joint_list|beat20": {
+      "n_recordings": 8,
+      "difference": -0.5051802198701176,
+      "ci95": [
+        -0.7097648270166652,
+        -0.28301246387883217
+      ]
+    },
+    "canonical5_official_features|joint_list|beat50": {
+      "n_recordings": 8,
+      "difference": -0.4170765242856036,
+      "ci95": [
+        -0.6440182100508187,
+        -0.18425532902555247
+      ]
+    },
+    "canonical5_official_features|joint_list|beat70": {
+      "n_recordings": 8,
+      "difference": -0.36840528811436746,
+      "ci95": [
+        -0.6032768157768158,
+        -0.13284136887078066
+      ]
+    },
+    "canonical5_official_features|joint_list|downbeat20": {
+      "n_recordings": 8,
+      "difference": -0.648427960927961,
+      "ci95": [
+        -0.8333333333333333,
+        -0.46253052503052505
+      ]
+    },
+    "canonical5_official_features|joint_list|downbeat50": {
+      "n_recordings": 8,
+      "difference": -0.6760721916971917,
+      "ci95": [
+        -0.892094017094017,
+        -0.44316096230158775
+      ]
+    },
+    "canonical5_official_features|joint_list|downbeat70": {
+      "n_recordings": 8,
+      "difference": -0.634405525030525,
+      "ci95": [
+        -0.8812003968253969,
+        -0.3566463484432235
+      ]
+    },
+    "canonical5_official_features|joint_list|valid": {
+      "n_recordings": 8,
+      "difference": -0.125,
+      "ci95": [
+        -0.375,
+        0.0
+      ]
+    },
+    "canonical5_official_features|overall_tempo|qa_exact": {
+      "n_recordings": 8,
+      "difference": -0.125,
+      "ci95": [
+        -0.375,
+        0.0
+      ]
+    },
+    "canonical5_official_features|overall_tempo|qa_within": {
+      "n_recordings": 8,
+      "difference": -0.125,
+      "ci95": [
+        -0.375,
+        0.0
+      ]
+    },
+    "canonical5_official_features|overall_tempo|valid": {
+      "n_recordings": 8,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "matched30|joint_list|beat20": {
+      "n_recordings": 8,
+      "difference": -0.3393457221056009,
+      "ci95": [
+        -0.49587803767784583,
+        -0.19128947495525123
+      ]
+    },
+    "matched30|joint_list|beat50": {
+      "n_recordings": 8,
+      "difference": -0.2527395844268633,
+      "ci95": [
+        -0.4042200508210815,
+        -0.12236880948953696
+      ]
+    },
+    "matched30|joint_list|beat70": {
+      "n_recordings": 8,
+      "difference": -0.20902919443117507,
+      "ci95": [
+        -0.34276803415128443,
+        -0.09166255175714885
+      ]
+    },
+    "matched30|joint_list|downbeat20": {
+      "n_recordings": 8,
+      "difference": -0.5141447579965086,
+      "ci95": [
+        -0.7261426876031338,
+        -0.293970240154648
+      ]
+    },
+    "matched30|joint_list|downbeat50": {
+      "n_recordings": 8,
+      "difference": -0.5843274916630977,
+      "ci95": [
+        -0.8170011334573355,
+        -0.33329004605244245
+      ]
+    },
+    "matched30|joint_list|downbeat70": {
+      "n_recordings": 8,
+      "difference": -0.590009309844916,
+      "ci95": [
+        -0.8163264599317988,
+        -0.3463402309152674
+      ]
+    },
+    "matched30|joint_list|valid": {
+      "n_recordings": 8,
+      "difference": -0.5,
+      "ci95": [
+        -0.875,
+        -0.125
+      ]
+    },
+    "relational|first_after|qa_exact": {
+      "n_recordings": 7,
+      "difference": -0.14285714285714285,
+      "ci95": [
+        -0.5714285714285714,
+        0.2857142857142857
+      ]
+    },
+    "relational|first_after|qa_within": {
+      "n_recordings": 7,
+      "difference": -0.2857142857142857,
+      "ci95": [
+        -0.5714285714285714,
+        0.0
+      ]
+    },
+    "relational|first_after|valid": {
+      "n_recordings": 7,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "relational|last_before|qa_exact": {
+      "n_recordings": 7,
+      "difference": 0.2857142857142857,
+      "ci95": [
+        0.0,
+        0.5714285714285714
+      ]
+    },
+    "relational|last_before|qa_within": {
+      "n_recordings": 7,
+      "difference": 0.14285714285714285,
+      "ci95": [
+        -0.2857142857142857,
+        0.5714285714285714
+      ]
+    },
+    "relational|last_before|valid": {
+      "n_recordings": 7,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "relational|nearest_downbeat|qa_exact": {
+      "n_recordings": 7,
+      "difference": -0.14285714285714285,
+      "ci95": [
+        -0.42857142857142855,
+        0.0
+      ]
+    },
+    "relational|nearest_downbeat|qa_within": {
+      "n_recordings": 7,
+      "difference": 0.0,
+      "ci95": [
+        -0.42857142857142855,
+        0.42857142857142855
+      ]
+    },
+    "relational|nearest_downbeat|valid": {
+      "n_recordings": 7,
+      "difference": -0.14285714285714285,
+      "ci95": [
+        -0.42857142857142855,
+        0.0
+      ]
+    },
+    "relational|next_downbeat|qa_exact": {
+      "n_recordings": 8,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "relational|next_downbeat|qa_within": {
+      "n_recordings": 8,
+      "difference": -0.125,
+      "ci95": [
+        -0.375,
+        0.0
+      ]
+    },
+    "relational|next_downbeat|valid": {
+      "n_recordings": 8,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "relational|previous_downbeat|qa_exact": {
+      "n_recordings": 8,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "relational|previous_downbeat|qa_within": {
+      "n_recordings": 8,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "relational|previous_downbeat|valid": {
+      "n_recordings": 8,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    }
+  },
   "qwen9_step250_minus_historical_o2": {
     "canonical5_official_features|beat_list|beat20": {
       "n_recordings": 8,

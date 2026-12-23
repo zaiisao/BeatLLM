@@ -7,6 +7,7 @@ These are fixed development monitoring samples, not full-panel results. The comp
 | Backbone | Updates | Joint questions | Beat F50 | Downbeat F50 | Strict validity |
 |---|---:|---:|---:|---:|---:|
 | qwen27 | 250 | 8 | 45.13 | 0.00 | 37.50 |
+| qwen27 | 1000 | 8 | 46.59 | 15.13 | 87.50 |
 | qwen9 | 250 | 8 | 46.24 | 7.14 | 87.50 |
 
 ## Paired stage contrasts
@@ -17,6 +18,10 @@ Differences are percentage points, with recording bootstrap 95% intervals (20,00
 - qwen27_minus_qwen9_step250, canonical5_official_features|joint_list|downbeat50: -7.14 [-21.43, +0.00], n=8 recordings.
 - qwen27_minus_qwen9_step250, matched30|joint_list|beat50: +8.05 [-6.40, +28.62], n=8 recordings.
 - qwen27_minus_qwen9_step250, matched30|joint_list|downbeat50: +1.80 [+0.00, +4.26], n=8 recordings.
+- qwen27_step1000_minus_historical_o2, canonical5_official_features|joint_list|beat50: -41.71 [-64.40, -18.43], n=8 recordings.
+- qwen27_step1000_minus_historical_o2, canonical5_official_features|joint_list|downbeat50: -67.61 [-89.21, -44.32], n=8 recordings.
+- qwen27_step1000_minus_historical_o2, matched30|joint_list|beat50: -25.27 [-40.42, -12.24], n=8 recordings.
+- qwen27_step1000_minus_historical_o2, matched30|joint_list|downbeat50: -58.43 [-81.70, -33.33], n=8 recordings.
 - qwen27_step250_minus_historical_o2, canonical5_official_features|joint_list|beat50: -43.17 [-61.26, -26.45], n=8 recordings.
 - qwen27_step250_minus_historical_o2, canonical5_official_features|joint_list|downbeat50: -82.74 [-100.00, -64.88], n=8 recordings.
 - qwen27_step250_minus_historical_o2, matched30|joint_list|beat50: -43.16 [-58.69, -26.96], n=8 recordings.
