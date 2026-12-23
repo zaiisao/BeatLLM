@@ -46,5 +46,22 @@ def main():
             lines.append(f"| {m} | {panel} | {mode} | {task} | {z['n']} | "
                 f"{pct(met.get('beat50',{}).get('f'))} | {pct(met.get('downbeat50',{}).get('f'))} | "
                 f"{pct(z['validity'])} | {pct(z.get('qa',{}).get('within'))} |")
+    lines+=['','## Tracking detail','',
+        'Recording macro F scores and precision/recall; timing MAE is pooled over matched events in ms. '
+        'Strict F50 assigns zero to invalid outputs. Pooled F50 is computed from event counts.',
+        '', '| Backbone | Panel | Mode | Task | Event | F20 | F50 | F70 | P50 | R50 | MAE ms | Pooled F50 | Strict F50 |',
+        '|---|---|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|']
+    def num(x):return '—' if x is None else f'{x:.2f}'
+    for m in models:
+        summary=json.loads((D/(m+'_summary.json')).read_text())
+        for key,z in sorted(summary.items()):
+            panel,mode,task=key.split('|');met=z.get('metrics',{})
+            for kind in ('beat','downbeat'):
+                if kind+'50' not in met:continue
+                v=met[kind+'50']
+                lines.append(f"| {m} | {panel} | {mode} | {task} | {kind} | "
+                    f"{pct(met[kind+'20']['f'])} | {pct(v['f'])} | {pct(met[kind+'70']['f'])} | "
+                    f"{pct(v['p'])} | {pct(v['r'])} | {num(v.get('pooled_mae_ms'))} | "
+                    f"{pct(v.get('pooled_f'))} | {pct(v.get('strict_zero_invalid_f'))} |")
     (D/'TABLES.md').write_text('\n'.join(lines)+'\n')
 if __name__=='__main__':main()

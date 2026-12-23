@@ -99,6 +99,17 @@ def main():
        'The finite schedule does not establish convergence. Long tempo and bar results for B are aggregation proxies.']
     if len(models)<5:lines+=['','Some planned evaluations are missing. Conclusions about missing models remain open.']
     lines+=['','Protocol and limitations: PROTOCOL.md. Raw generations and stage records are compressed under artifacts/.']
+    diag=D/'diagnostic_summary.json'
+    if diag.exists():
+        lines+=['','## Conditional diagnostics','',
+          'Mean token log probability differences on matched reference strings; intervals resample recordings. '
+          'These small panels diagnose sensitivity and do not establish broad equivalence.','',
+          '| Backbone | Contrast | Recordings | Difference | 95% CI |','|---|---|---:|---:|---|']
+        for m,z in json.loads(diag.read_text()).items():
+            for key,v in z['paired_contrasts'].items():
+                lo,hi=v['ci95']
+                lines.append(f"| {m} | {key} | {v['n_recordings']} | "
+                    f"{v['mean_token_logp_difference']:+.3f} | [{lo:+.3f}, {hi:+.3f}] |")
     (D/'REPORT.md').write_text('\n'.join(lines)+'\n')
     complete=[m for m in models if m=='o2' or (ROOT/'checkpoints'/m/'step-003000.pt').exists()]
     dump(D/'STATUS.json',dict(status='measured' if len(complete)==5 else 'partial',completed_full_evaluations=models,
