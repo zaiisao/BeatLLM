@@ -8,6 +8,7 @@ These are fixed development monitoring samples, not full-panel results. The comp
 |---|---:|---:|---:|---:|---:|
 | qwen27 | 250 | 8 | 45.13 | 0.00 | 37.50 |
 | qwen27 | 1000 | 8 | 46.59 | 15.13 | 87.50 |
+| qwen27 | 2000 | 8 | 46.24 | 35.42 | 75.00 |
 | qwen9 | 250 | 8 | 46.24 | 7.14 | 87.50 |
 
 ## Paired stage contrasts
@@ -26,6 +27,14 @@ Differences are percentage points, with recording bootstrap 95% intervals (20,00
 - qwen27_step1000_minus_qwen27_step250, canonical5_official_features|joint_list|downbeat50: +15.13 [+2.78, +32.69], n=8 recordings.
 - qwen27_step1000_minus_qwen27_step250, matched30|joint_list|beat50: +17.89 [-1.33, +38.97], n=8 recordings.
 - qwen27_step1000_minus_qwen27_step250, matched30|joint_list|downbeat50: +1.44 [-2.41, +5.83], n=8 recordings.
+- qwen27_step2000_minus_historical_o2, canonical5_official_features|joint_list|beat50: -42.06 [-58.59, -24.36], n=8 recordings.
+- qwen27_step2000_minus_historical_o2, canonical5_official_features|joint_list|downbeat50: -47.32 [-74.40, -22.92], n=8 recordings.
+- qwen27_step2000_minus_historical_o2, matched30|joint_list|beat50: -32.86 [-51.84, -13.36], n=8 recordings.
+- qwen27_step2000_minus_historical_o2, matched30|joint_list|downbeat50: -60.04 [-80.63, -37.94], n=8 recordings.
+- qwen27_step2000_minus_qwen27_step1000, canonical5_official_features|joint_list|beat50: -0.36 [-29.80, +28.53], n=8 recordings.
+- qwen27_step2000_minus_qwen27_step1000, canonical5_official_features|joint_list|downbeat50: +20.29 [-3.65, +48.44], n=8 recordings.
+- qwen27_step2000_minus_qwen27_step1000, matched30|joint_list|beat50: -7.59 [-28.10, +11.12], n=8 recordings.
+- qwen27_step2000_minus_qwen27_step1000, matched30|joint_list|downbeat50: -1.61 [-6.53, +3.37], n=8 recordings.
 - qwen27_step250_minus_historical_o2, canonical5_official_features|joint_list|beat50: -43.17 [-61.26, -26.45], n=8 recordings.
 - qwen27_step250_minus_historical_o2, canonical5_official_features|joint_list|downbeat50: -82.74 [-100.00, -64.88], n=8 recordings.
 - qwen27_step250_minus_historical_o2, matched30|joint_list|beat50: -43.16 [-58.69, -26.96], n=8 recordings.

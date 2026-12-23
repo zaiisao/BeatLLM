@@ -19,7 +19,7 @@
       ]
     },
     "qwen27": {
-      "source": "qwen27_train_1750.jsonl.gz",
+      "source": "qwen27_train_2000.jsonl.gz",
       "points": [
         {
           "step": 250,
@@ -62,6 +62,12 @@
           "mean_loss": 0.5395213551122869,
           "training_gpu_hours": 9.42192546747017,
           "target_tokens": 4242
+        },
+        {
+          "step": 2000,
+          "mean_loss": 0.5733681237743585,
+          "training_gpu_hours": 10.753422428961818,
+          "target_tokens": 3814
         }
       ]
     }
@@ -90,6 +96,13 @@
         "training_gpu_hours": 5.420327858847256,
         "beat_f50": 0.4659361471861472,
         "downbeat_f50": 0.15130876068376067
+      },
+      {
+        "step": 2000,
+        "n": 8,
+        "training_gpu_hours": 10.753422428961818,
+        "beat_f50": 0.46236974697652444,
+        "downbeat_f50": 0.35416666666666663
       }
     ]
   }
