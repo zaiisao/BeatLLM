@@ -42,8 +42,9 @@ def main():
         if not path.exists():continue
         updates=read(path)[:step]
         seconds=sum(r['seconds'] for r in updates)*(2 if model=='qwen27' else 1)
-        joint=groups.get('canonical5_official_features|joint_list',{})
-        beat=joint.get('beat50',{}).get('mean');down=joint.get('downbeat50',{}).get('mean')
+        joint='canonical5_official_features|joint_list|'
+        beat=groups.get(joint+'beat50',{}).get('mean')
+        down=groups.get(joint+'downbeat50',{}).get('mean')
         if beat is not None and down is not None:
             compute.setdefault(model,[]).append(dict(step=step,training_gpu_hours=seconds/3600,
                 beat_f50=beat,downbeat_f50=down,mean_f50=(beat+down)/2))
