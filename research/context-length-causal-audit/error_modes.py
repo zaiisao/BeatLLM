@@ -12,7 +12,7 @@ def main():
    gold=[(t,k) for t,k in gold if lo-EPS<=t<hi-EPS]
    task=r.get('task','joint_list')
    if task=='downbeat_list':gold=[(t,k) for t,k in gold if k=='DB']
-   ev,_=parse(r['generation']['text'],5 if local else 30,task,r['generation']['eos'])
+   ev,_=parse_cont(r['generation']['text'],5 if local else 30,task,r['generation']['eos'])
    ev=[(t,k) for t,k in ev if lo-EPS<=t<hi-EPS]
    gt=[t for t,k in gold];pt=[t for t,k in ev];pairs=match(gt,pt,.05)
    dif=lambda ts:[b-a for a,b in zip(ts,ts[1:]) if b>a]

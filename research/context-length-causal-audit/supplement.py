@@ -1,7 +1,7 @@
 """Consistency, corpus sensitivity, interactions and output order diagnostics."""
 from analyze import *
 def events(row,d=30):
- return parse(row['generation']['text'],d,row.get('task','joint_list'),row['generation']['eos'])[0]
+ return parse_cont(row['generation']['text'],d,row.get('task','joint_list'),row['generation']['eos'])[0]
 def cluster(v,labels):
  by=collections.defaultdict(list)
  for x,k in zip(v,labels):by[k].append(x)

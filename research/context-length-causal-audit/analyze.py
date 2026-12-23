@@ -4,6 +4,7 @@ from pathlib import Path
 import numpy as np
 sys.path.insert(0,str(Path('research/overnight-rhythm-evidence').resolve()))
 from timing import parse,score,match,paired,lines,dump,EPS
+from continuous import parse_cont
 D=Path('experiments/context_length_causal_audit')
 OLD=Path('experiments/joint_tracking_mode_recovery')
 def read(p):return [json.loads(s) for s in p.read_text().splitlines()]
@@ -67,11 +68,12 @@ def score_row(row,family,tok):
  if family=='history' and row['condition']=='C0':pass
  gen=row['generation'];txt=gen['text']
  dur=30 if not local else 5
- ev,valid=parse(txt,dur,task,gen['eos'])
+ ev,valid=parse_cont(txt,dur,task,gen['eos'])
  out=[(t,k) for t,k in ev if not lo-EPS<=t<hi-EPS and not (family=='history' and cond=='C0' and t<lo)]
  inrange=[(t,k) for t,k in ev if lo-EPS<=t<hi-EPS]
  # Retain continuous scoring at original coordinates. Parser reproduces historical 20ms extraction.
  gold=[(t,k=='DB') for t,k in g];sc=score(inrange,gold)
+ frame_sc=score([(math.floor(t*50+.5)/50,k) for t,k in inrange],[(math.floor(t*50+.5)/50,k) for t,k in gold])
  for metric,v in sc.items():
   kind='downbeat' if metric.startswith('downbeat') else 'beat'
   v['n_ref']=sum(kind=='beat' or k=='DB' for t,k in g)
@@ -93,7 +95,7 @@ def score_row(row,family,tok):
   offset=row.get('offset_seconds'),duration=row.get('duration'),cut=row.get('cut'),
   audio=row.get('audio'),adapter=row.get('adapter'),scope=row.get('scope'),history=row.get('history'),
   valid=valid,eos=gen['eos'],out_of_range=len(out),donor_out_matches=donor_matches,donor_out_n=donor_n,
-  metrics=sc,strict={k:v['f'] if valid else 0 for k,v in sc.items()},
+  metrics=sc,frame_f={k:v['f'] for k,v in frame_sc.items()},strict={k:v['f'] if valid else 0 for k,v in sc.items()},
   errors=classify(inrange,g,task,lo,hi),token=token_stats(row,tok),
   input_tokens=row.get('input_tokens'),output_tokens=len(gen['ids']),wall_s=row.get('wall_s'),
   peak_bytes=row.get('peak_allocated_bytes'))
@@ -111,7 +113,7 @@ def group_summary(rs):
  for kind in ('timestamp','type','format','mixed','eos'):
   vals=[r['token'].get('kinds',{}).get(kind,{}).get('mean') for r in rs]
   token[kind]=avg(vals)
- return dict(n=len(rs),valid=avg([r['valid'] for r in rs]),eos=avg([r['eos'] for r in rs]),
+ return dict(frame_f={k:avg([r['frame_f'][k] for r in rs]) for k in rs[0]['metrics']},n=len(rs),valid=avg([r['valid'] for r in rs]),eos=avg([r['eos'] for r in rs]),
   out_of_range=sum(r['out_of_range'] for r in rs),donor_out_matches=sum(r['donor_out_matches'] for r in rs),
   donor_out_n=sum(r['donor_out_n'] for r in rs),metrics=metrics,
   first_logp=avg([r['token'].get('first') for r in rs]),mean_logp=avg([r['token'].get('mean') for r in rs]),
