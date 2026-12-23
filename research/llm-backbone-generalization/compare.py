@@ -60,6 +60,30 @@ def main():
             lines.append(f"| {m} | {panel} | {mode} | {task} | {z['n']} | "
                 f"{pct(met.get('beat50',{}).get('f'))} | {pct(met.get('downbeat50',{}).get('f'))} | "
                 f"{pct(z['validity'])} | {pct(z.get('qa',{}).get('within'))} |")
+    lines+=['','## Matched duration comparison','',
+        'Joint tracking F50, recording macro (%). Delta is local minus full in percentage points; '
+        'intervals use paired recording resampling. At 5s only the shared input is evaluated.',
+        '', '| Backbone | Duration | Beat full | Beat local | Beat delta [95% CI] | '
+        'Downbeat full | Downbeat local | Downbeat delta [95% CI] |',
+        '|---|---:|---:|---:|---|---:|---:|---|']
+    for m in models:
+        summary=json.loads((D/(m+'_summary.json')).read_text())
+        for duration in (5,10,20,30):
+            panel='matched'+str(duration)
+            full=summary.get(panel+'|A|joint_list')
+            if full is None:continue
+            local=summary.get(panel+'|B|joint_list')
+            cells=[]
+            for kind in ('beat50','downbeat50'):
+                a=full['metrics'][kind]['f']
+                b=local['metrics'][kind]['f'] if local else None
+                contrast=result[m+'_B_minus_A'].get(panel+'|B|joint_list|'+kind)
+                delta='—'
+                if contrast:
+                    lo,hi=contrast['ci95']
+                    delta=f"{100*contrast['difference']:+.2f} [{100*lo:+.2f}, {100*hi:+.2f}]"
+                cells.extend([pct(a),pct(b),delta])
+            lines.append(f"| {m} | {duration}s | " + ' | '.join(cells) + ' |')
     lines+=['','## Tracking detail','',
         'Recording macro F scores and precision/recall; timing MAE is pooled over matched events in ms. '
         'Strict F50 assigns zero to invalid outputs. Pooled F50 is computed from event counts.',
