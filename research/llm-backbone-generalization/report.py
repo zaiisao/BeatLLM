@@ -1,7 +1,7 @@
 """Build the study report from completed measurements only."""
 import collections, json, statistics, time
 from pathlib import Path
-from score import D,read,qa
+from score import D,read,qa,recording_mean
 from train import ROOT,sha
 def dump(p,x):p.write_text(json.dumps(x,indent=2,allow_nan=False)+'\n')
 def avg(v):return statistics.mean(v) if v else None
@@ -77,8 +77,8 @@ def main():
         '| Backbone | Relational within 50 ms | Tempo within 0.51 BPM | Complete bars exact | Beat position exact |',
         '|---|---:|---:|---:|---:|']
     def qa_group(m,panel,field):
-        group=[z for k,z in summaries[m].items() if k.split('|')[0]==panel and k.split('|')[1]=='A' and 'qa' in z]
-        return sum(z['n']*z['qa'][field] for z in group)/sum(z['n'] for z in group) if group else None
+        group=[r for r in read(D/(m+'_recordings.jsonl')) if r['panel']==panel and r['mode']=='A' and 'qa' in r]
+        return recording_mean(group,lambda r:r['qa'][field])
     for m in models:
         tempo=summaries[m].get('canonical5_official_features|A|overall_tempo',{}).get('qa',{}).get('within')
         lines.append(f"| {m} | {pct(qa_group(m,'relational','within'))} | {pct(tempo)} | "

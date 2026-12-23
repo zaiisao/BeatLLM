@@ -109,22 +109,30 @@ def ci(vals):
     means=np.concatenate([x[rng.integers(len(x),size=(min(500,20000-i),len(x)))].mean(1)
                           for i in range(0,20000,500)])
     return [float(v) for v in np.quantile(means,[.025,.975])]
+def recording_mean(rows, getter):
+    groups=collections.defaultdict(list)
+    for r in rows:
+        value=getter(r)
+        if value is not None:groups[r['recording_id']].append(value)
+    return statistics.mean(statistics.mean(v) for v in groups.values()) if groups else None
 def summarize(rows):
     groups=collections.defaultdict(list)
     for r in rows:groups[r['panel'],r['mode'],r['task']].append(r)
     summary={}
     for key,rs in sorted(groups.items()):
         z=dict(n=len(rs),recordings=len({r['recording_id'] for r in rs}),
-            validity=statistics.mean(r['valid'] for r in rs),eos=statistics.mean(r['eos'] for r in rs))
+            validity=recording_mean(rs,lambda r:r['valid']),eos=recording_mean(rs,lambda r:r['eos']))
         if 'qa' in rs[0]:
-            z['qa']={k:statistics.mean(r['qa'][k] for r in rs) for k in rs[0]['qa']}
+            z['qa']={k:recording_mean(rs,lambda r:r['qa'][k]) for k in rs[0]['qa']}
         else:
             z['metrics']={}
             for k in rs[0]['metrics']:
                 z['metrics'][k]={}
                 for field in rs[0]['metrics'][k]:
                     vs=[r['metrics'][k][field] for r in rs if r['metrics'][k][field] is not None]
-                    if vs:z['metrics'][k][field]=statistics.mean(vs)
+                    if vs:
+                        z['metrics'][k][field]=recording_mean(rs,lambda r:r['metrics'][k][field])
+                z['metrics'][k]['question_macro_f']=statistics.mean(r['metrics'][k]['f'] for r in rs)
                 ns=sum(r['metrics'][k]['matches'] for r in rs)
                 npred=sum(r['metrics'][k]['predicted'] for r in rs)
                 nref=sum(r['metrics'][k]['reference'] for r in rs)
@@ -133,8 +141,8 @@ def summarize(rows):
                 z['metrics'][k]['pooled_recall']=ns/nref if nref else float(not npred)
                 z['metrics'][k]['pooled_mae_ms']=(sum((r['metrics'][k]['mae_ms'] or 0)*r['metrics'][k]['matches'] for r in rs)/ns if ns else None)
                 valid=[r['metrics'][k]['f'] for r in rs if r['valid']]
-                z['metrics'][k]['strict_valid_f']=statistics.mean(valid) if valid else None
-                z['metrics'][k]['strict_zero_invalid_f']=statistics.mean(r['metrics'][k]['f'] if r['valid'] else 0 for r in rs)
+                z['metrics'][k]['strict_valid_f']=recording_mean([r for r in rs if r['valid']],lambda r:r['metrics'][k]['f'])
+                z['metrics'][k]['strict_zero_invalid_f']=recording_mean(rs,lambda r:r['metrics'][k]['f'] if r['valid'] else 0)
         summary['|'.join(key)]=z
     return summary
 def paired(a,b):
