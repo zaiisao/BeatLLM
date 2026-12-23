@@ -3,8 +3,7 @@
   "branch": "research/llm-backbone-generalization",
   "training_manifest_rows": 3000,
   "active_training_runs": [
-    "qwen27",
-    "qwen9"
+    "qwen27"
   ],
   "queued_runs": [
     "qwen4",
@@ -15,5 +14,11 @@
   ],
   "completed_training_runs": [],
   "completed_full_evaluations": [],
-  "note": "Qwen27 uses GPUs 0,2 and Qwen9 GPU 3; GPU 1 is leased by the separate encoder study. Stage evaluations run at fixed updates."
+  "note": "Qwen9 stopped at its last complete checkpoint (500); 53 subsequent updates are archived and will be discarded on resume. Qwen27 continues on GPUs 0,2.",
+  "paused_training_runs": {
+    "qwen9": 500
+  },
+  "gpu_reservation": {
+    "3": "Reserved for user PhysMARD smoke test; no automatic reacquisition."
+  }
 }
