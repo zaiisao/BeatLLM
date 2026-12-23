@@ -31,5 +31,28 @@ def main():
             result['|'.join(key)]=dict(n_recordings=len(values),
                 difference=statistics.mean(values),ci95=ci(values))
         out[f'{model}_minus_qwen9_step{step}']=result
+    # Historical O2 is an additional reference, not a matched fresh training run.
+    historical=D/'historical_o2_partial_recordings.jsonl'
+    if historical.exists():
+        baseline={r['index']:r for r in read(historical) if r['mode']=='A'}
+        for (model,step),rows in sorted(files.items()):
+            groups=collections.defaultdict(lambda:collections.defaultdict(list))
+            for index in sorted(rows.keys() & baseline.keys()):
+                a,b=rows[index],baseline[index]
+                assert (a['recording_id'],a['panel'],a['task'])==(b['recording_id'],b['panel'],b['task'])
+                av={k:v['f'] for k,v in a['metrics'].items()}
+                bv={k:v['f'] for k,v in b.get('metrics',{}).items()}
+                av['valid']=float(a['valid']);bv['valid']=float(b['valid'])
+                if 'qa' in a and 'qa' in b:
+                    for k in ('within','exact'):
+                        av['qa_'+k]=float(a['qa'][k]);bv['qa_'+k]=float(b['qa'][k])
+                for k in av.keys() & bv.keys():
+                    groups[a['panel'],a['task'],k][a['recording_id']].append(av[k]-bv[k])
+            result={}
+            for key,by in sorted(groups.items()):
+                values=[statistics.mean(v) for v in by.values()]
+                result['|'.join(key)]=dict(n_recordings=len(values),
+                    difference=statistics.mean(values),ci95=ci(values))
+            out[f'{model}_step{step}_minus_historical_o2']=result
     (D/'stage_paired_comparisons.json').write_text(json.dumps(out,indent=2)+'\n')
 if __name__=='__main__':main()

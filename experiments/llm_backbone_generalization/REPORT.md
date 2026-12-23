@@ -17,5 +17,13 @@ Differences are percentage points, with recording bootstrap 95% intervals (20,00
 - qwen27_minus_qwen9_step250, canonical5_official_features|joint_list|downbeat50: -7.14 [-21.43, +0.00], n=8 recordings.
 - qwen27_minus_qwen9_step250, matched30|joint_list|beat50: +8.05 [-6.40, +28.62], n=8 recordings.
 - qwen27_minus_qwen9_step250, matched30|joint_list|downbeat50: +1.80 [+0.00, +4.26], n=8 recordings.
+- qwen27_step250_minus_historical_o2, canonical5_official_features|joint_list|beat50: -43.17 [-61.26, -26.45], n=8 recordings.
+- qwen27_step250_minus_historical_o2, canonical5_official_features|joint_list|downbeat50: -82.74 [-100.00, -64.88], n=8 recordings.
+- qwen27_step250_minus_historical_o2, matched30|joint_list|beat50: -43.16 [-58.69, -26.96], n=8 recordings.
+- qwen27_step250_minus_historical_o2, matched30|joint_list|downbeat50: -59.87 [-81.53, -37.02], n=8 recordings.
+- qwen9_step250_minus_historical_o2, canonical5_official_features|joint_list|beat50: -42.06 [-60.09, -23.52], n=8 recordings.
+- qwen9_step250_minus_historical_o2, canonical5_official_features|joint_list|downbeat50: -75.60 [-92.86, -55.95], n=8 recordings.
+- qwen9_step250_minus_historical_o2, matched30|joint_list|beat50: -51.21 [-64.18, -36.92], n=8 recordings.
+- qwen9_step250_minus_historical_o2, matched30|joint_list|downbeat50: -61.67 [-82.92, -38.33], n=8 recordings.
 
 Full metrics, training costs and recommendations will be generated after all scheduled evaluations. See HISTORICAL_EVIDENCE.md, PROTOCOL.md, MODEL_INVENTORY.md and artifacts/ for provenance.
