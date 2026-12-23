@@ -1,0 +1,31 @@
+{
+  "opening": {
+    "D0": {
+      "n": 59,
+      "position_accuracy": 0.3330877513768521,
+      "meter_accuracy": 0.46938775510204084
+    },
+    "D1": {
+      "n": 59,
+      "position_accuracy": 0.31692012593655394,
+      "meter_accuracy": 0.4897959183673469
+    },
+    "D2": {
+      "n": 12,
+      "position_accuracy": 0.404526712112919,
+      "meter_accuracy": 0.7272727272727273
+    },
+    "D3": {
+      "n": 12,
+      "position_accuracy": 0.404526712112919,
+      "meter_accuracy": 0.7272727272727273
+    },
+    "D4": {
+      "n": 12,
+      "position_accuracy": 0.40593111231042267,
+      "meter_accuracy": 0.7272727272727273
+    }
+  },
+  "historical_R4_prediction_mismatches": 0,
+  "note": "Same historical alpha 10 ridge fit reconstructed from the original 24 train crops, applied to quantized projected frame embeddings. Complete-bar labels only. No adapter updates."
+}

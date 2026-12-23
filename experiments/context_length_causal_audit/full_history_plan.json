@@ -1,0 +1,26 @@
+{
+  "ids": [
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Song03M",
+    "30|ballroom/ballroom_Media-105119",
+    "30|candombe/csic.1995_ansina2_03",
+    "30|guitarset/03_SS3-84-Bb_comp_mix"
+  ],
+  "cuts": [
+    5,
+    15,
+    25
+  ],
+  "conditions": [
+    "C0",
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8"
+  ],
+  "budget": 1200,
+  "scope": "Original full 30 second adapter, original full question, full suffix. One recording per corpus chosen by fixed hash. C8 uses canonical reencoding of saved local B events."
+}

@@ -1,0 +1,152 @@
+{
+  "selection": "Up to six per corpus by fixed recording hash, canonical 5s joint rows only; no outcome selection",
+  "manifest_sha256": "fe417a6314410a729f27bdf2f4db74a051e4cb36079b06c76ddf16583dc63608",
+  "rows": [
+    {
+      "index": 202,
+      "recording_id": "asap/Chopin_Etudes_op_10_1_MunA07M",
+      "corpus": "asap",
+      "cache_sha256": "f4e0da8b72356c508b4e77b857051313e69398ccf05e68cdbe2383202cd583d9"
+    },
+    {
+      "index": 162,
+      "recording_id": "asap/Beethoven_Piano_Sonatas_21-1_no_repeat_ZhangW01M",
+      "corpus": "asap",
+      "cache_sha256": "0bcde295fd3437a809874871f4774bce9117b47f8b6a0076b04d645c227506aa"
+    },
+    {
+      "index": 172,
+      "recording_id": "asap/Chopin_Ballades_3_Ko11M",
+      "corpus": "asap",
+      "cache_sha256": "f6df67fe7def1336330a77829b00519895676ac43713a1a3d7af65a61b59075b"
+    },
+    {
+      "index": 132,
+      "recording_id": "asap/Beethoven_Piano_Sonatas_21-1_no_repeat_SunY02M",
+      "corpus": "asap",
+      "cache_sha256": "b630fdc4a2e3f7dca17b137f2c9a0b88b897e1a5ba7e3db8ac8f341e48b264c7"
+    },
+    {
+      "index": 157,
+      "recording_id": "asap/Beethoven_Piano_Sonatas_21-1_no_repeat_YeZ02M",
+      "corpus": "asap",
+      "cache_sha256": "ceaa8679655fb44a87f6e1483b87196f7c890444d14bc595ef6b4b13a385fb22"
+    },
+    {
+      "index": 23,
+      "recording_id": "asap/Bach_Fugue_bwv_873_Lisiecki13M",
+      "corpus": "asap",
+      "cache_sha256": "065bdf13085422f0297bc37b3daaf56e0a31858b28c34e2aef81fd654ae39e4d"
+    },
+    {
+      "index": 398,
+      "recording_id": "ballroom/ballroom_Albums-Step_By_Step-16",
+      "corpus": "ballroom",
+      "cache_sha256": "7d081332f620cbc5040b66f0dcbfa9e2513812768d041230584c80e2e2700b24"
+    },
+    {
+      "index": 423,
+      "recording_id": "ballroom/ballroom_Media-100605",
+      "corpus": "ballroom",
+      "cache_sha256": "1bf62001b0f74d73c6371147a206465a2c12c14a554c6c92baf773f0c0494c79"
+    },
+    {
+      "index": 656,
+      "recording_id": "ballroom/ballroom_Media-105817",
+      "corpus": "ballroom",
+      "cache_sha256": "1bf49b4ecc2d5bfb0796266d8706e375b9098a23e149d6a04691a83785d0af97"
+    },
+    {
+      "index": 338,
+      "recording_id": "ballroom/ballroom_Albums-Latino_Latino-05",
+      "corpus": "ballroom",
+      "cache_sha256": "3d75d8ff10b75eb00a848d8fe05d084246ac41b7a8a17dfa34723c2752b18aa1"
+    },
+    {
+      "index": 626,
+      "recording_id": "ballroom/ballroom_Media-105508",
+      "corpus": "ballroom",
+      "cache_sha256": "7aee399d3c79ac4935bd24cb4e2792046a10b5d3c78e9ac2d4bba942de9469b2"
+    },
+    {
+      "index": 547,
+      "recording_id": "ballroom/ballroom_Media-104711",
+      "corpus": "ballroom",
+      "cache_sha256": "da3a935c65e60915f7eb7bf2fad9f2611b4e0a234465f8d6226fa1506cf8b461"
+    },
+    {
+      "index": 701,
+      "recording_id": "candombe/proyecto.1992_lobo_01",
+      "corpus": "candombe",
+      "cache_sha256": "cea3c4bbbe36ef8a80678f573d7ebb9162ddf7609455681b06ba963648bf959b"
+    },
+    {
+      "index": 691,
+      "recording_id": "candombe/csic.1995_ansina1_04",
+      "corpus": "candombe",
+      "cache_sha256": "0dc85496b991009b9834aa49b02438cd36c04739e4d57e0f8876a50a5c0d7e8f"
+    },
+    {
+      "index": 696,
+      "recording_id": "candombe/csic.1995_ansina2_03",
+      "corpus": "candombe",
+      "cache_sha256": "f1ffaaf8b2937f645fe15112251649d5515192cbb55950e1ca64f8c09d381e9b"
+    },
+    {
+      "index": 706,
+      "recording_id": "candombe/zavala.muniz.2014_44",
+      "corpus": "candombe",
+      "cache_sha256": "274b7c700a7b38a5f22912f08c13bb96cf66e98f72ae32be110c0fefbf09f5d9"
+    },
+    {
+      "index": 711,
+      "recording_id": "candombe/zavala.muniz.2014_49",
+      "corpus": "candombe",
+      "cache_sha256": "d94e03ba961e129027fd1b3323b1b3fc93528f58b7e754528dae8b0ff9191f41"
+    },
+    {
+      "index": 796,
+      "recording_id": "guitarset/04_BN1-129-Eb_comp_mix",
+      "corpus": "guitarset",
+      "cache_sha256": "39cf346cf5aeb7cc75d4cf5b93c7eaa5ea55daab22a24e386214cd707f2bb20e"
+    },
+    {
+      "index": 761,
+      "recording_id": "guitarset/02_Funk2-119-G_comp_mix",
+      "corpus": "guitarset",
+      "cache_sha256": "24013742a536d7bb6c4876e79f26b0b60a7224290c9d4a2bfde2a5d97265ab26"
+    },
+    {
+      "index": 786,
+      "recording_id": "guitarset/03_Rock3-148-C_comp_mix",
+      "corpus": "guitarset",
+      "cache_sha256": "56b1370eedc294cba183859868a6bc1a7e6e453aa1a61766f364918df92b3456"
+    },
+    {
+      "index": 771,
+      "recording_id": "guitarset/03_BN2-166-Ab_comp_mix",
+      "corpus": "guitarset",
+      "cache_sha256": "8ef200cc85bcaf92b53bad0d9e2ae2cea0489121a5698301010e4f67d4975ee1"
+    },
+    {
+      "index": 776,
+      "recording_id": "guitarset/03_Funk1-114-Ab_comp_mix",
+      "corpus": "guitarset",
+      "cache_sha256": "521c2f6090701d9b8ea9c55ba3b9c1b2bc08f257c2e7c3a15dcba6cbccbf57cb"
+    },
+    {
+      "index": 781,
+      "recording_id": "guitarset/03_Funk1-97-C_comp_mix",
+      "corpus": "guitarset",
+      "cache_sha256": "4c54d998cb5060d9f3f4d7c972f830005713ba09e616cbb5fb1fcea3d53f5daf"
+    }
+  ],
+  "conditions": [
+    "A0",
+    "A1",
+    "A2",
+    "A4"
+  ],
+  "offset": "median extra token count from frozen 30s projected panel",
+  "scope": "5s only; tests position controls across corpora, cannot replicate 30s context effects"
+}
