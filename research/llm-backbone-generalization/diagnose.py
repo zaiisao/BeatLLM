@@ -60,4 +60,20 @@ def main():
                         out.write(json.dumps(dict(index=row['index'],recording_id=r['recording_id'],position=pos,
                             context=context,history=history,target=target,prefix=prefix,**z))+'\n');out.flush()
             del f,layouts
+        # Measure answer accessibility with the same prompt and reference answer;
+        # time_only retains native timestamp anchors and zeros musical latents.
+        metric_rows=[r for r in read(D/'dev.jsonl') if r['index'] in ids
+                     and r['panel'] in ('meter96','phase96')]
+        for row in metric_rows:
+            r=row['row'];f=load_feature_cache(r['feature_cache'],device=dev)
+            target=str(r['target_response'])
+            for condition in ('actual','time_only'):
+                key=(row['index'],0,condition,'metrical_answer')
+                if key in done:continue
+                x=model.build_input(f,r['question'],condition=condition).inputs_embeds
+                z=conditional(b,x,'',target)
+                out.write(json.dumps(dict(index=row['index'],recording_id=r['recording_id'],
+                    panel=row['panel'],task=r['task'],position=0,context=condition,
+                    history='metrical_answer',target=target,**z))+'\n');out.flush()
+            del f
 if __name__=='__main__':main()

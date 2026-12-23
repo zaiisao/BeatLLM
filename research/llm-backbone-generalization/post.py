@@ -22,6 +22,7 @@ def main():
     for m in selected:
         rc=run('diagnose_'+m,'0,2' if m=='qwen27' else '0',[S/'diagnose.py','--model',m])
         record('diagnostic_finished',model=m,exit=rc)
+    subprocess.run([PYTHON,str(S/'diagnostic_summary.py')],check=True)
     subprocess.run([PYTHON,str(S/'compare.py')],check=True)
     subprocess.run([PYTHON,str(S/'report.py')],check=True)
 if __name__=='__main__':main()
