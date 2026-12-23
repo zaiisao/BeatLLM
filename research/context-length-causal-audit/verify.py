@@ -1,7 +1,7 @@
 """Verify complete coverage, immutable input contracts and matched contrasts."""
 from analyze import *
 EXPECTED=dict(primary=295,standalone=590,extended=372,position=156,position_extra=96,
- history=360,factorial=96,duration=236,broad=92,surround=36,full_history=100)
+ history=360,factorial=96,duration=236,broad=92,surround=36,scope=36,full_history=100)
 def sha(p):
  h=hashlib.sha256()
  with Path(p).open('rb') as f:

@@ -2,7 +2,7 @@ import json,os,sys,datetime
 from pathlib import Path
 D=Path('experiments/context_length_causal_audit')
 EXPECTED=dict(primary=295,standalone=590,extended=372,position=156,position_extra=96,
- history=360,factorial=96,duration=236,broad=92,surround=36,full_history=100)
+ history=360,factorial=96,duration=236,broad=92,surround=36,scope=36,full_history=100)
 def main():
  phases={}
  for name,n in EXPECTED.items():

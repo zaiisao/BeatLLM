@@ -24,3 +24,18 @@ CUDA_VISIBLE_DEVICES="" "$PY" research/context-length-causal-audit/analyze.py
 ~~~
 
 The projection cache is outside Git under /tmp/beatllm-context-projections. Inference runners resume by stable keys and reject changed configurations. The source panel and donor assignments are already frozen in the experiment directory. Rebuilding them is unnecessary. See PROTOCOL.md and EXECUTION.md for scope and execution details.
+
+Additional runs and final analyses (after the preceding jobs finish):
+
+~~~sh
+. research/context-length-causal-audit/env.sh
+CUDA_VISIBLE_DEVICES=0 "$PY" research/context-length-causal-audit/full_history.py
+CUDA_VISIBLE_DEVICES=2 "$PY" research/context-length-causal-audit/surround_fixed.py
+CUDA_VISIBLE_DEVICES=2 "$PY" research/context-length-causal-audit/scope_control.py
+CUDA_VISIBLE_DEVICES="" "$PY" research/context-length-causal-audit/adapter_details.py
+CUDA_VISIBLE_DEVICES="" "$PY" research/context-length-causal-audit/analyze.py
+CUDA_VISIBLE_DEVICES="" "$PY" research/context-length-causal-audit/supplement.py
+CUDA_VISIBLE_DEVICES="" "$PY" research/context-length-causal-audit/regression.py
+CUDA_VISIBLE_DEVICES="" "$PY" research/context-length-causal-audit/tables.py
+CUDA_VISIBLE_DEVICES="" "$PY" research/context-length-causal-audit/verify.py
+~~~

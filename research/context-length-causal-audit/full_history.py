@@ -22,7 +22,7 @@ def main():
  model,a,b,cfg=setup();restore(a,'O2');a.requires_grad_(False);l=Layout(b,cfg)
  man={r['id']:r for r in read(OLD/'manifest.jsonl')}
  win=collections.defaultdict(list)
- for r in read('experiments/overnight_rhythm_evidence/windows_B.jsonl'):win[r['id']]+=r['events']
+ for r in read(Path('experiments/overnight_rhythm_evidence/windows_B.jsonl')):win[r['id']]+=r['events']
  path=D/'full_history_raw.jsonl';source=hashlib.sha256((sha(D/'full_history_plan.json')+sha(Path(__file__))+sha(Path(__file__).with_name('history.py'))+sha(Path(__file__).with_name('run.py'))+sha(Path(__file__).with_name('core.py'))).encode()).hexdigest()
  old=read(path) if path.exists() else [];assert all(r['config']==source for r in old)
  done={r['key'] for r in old};assert len(done)==len(old)

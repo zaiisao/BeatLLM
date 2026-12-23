@@ -18,9 +18,16 @@ def dif(a,b):
 def main():
  model,a,b,cfg=setup();restore(a,'O2');a.requires_grad_(False);l=Layout(b,cfg)
  selected=sorted(SMOKE,key=lambda s:hashlib.sha256(('mask|'+s).encode()).hexdigest())[:3]
- out=[]
+ out=[];text_positions=[]
  with torch.inference_mode():
   for rid in selected:
+   for cond in ('A1','A2','A3','A4'):
+    ax,am,ap,ae,_=ainput(l,rid,cond,30)
+    af=ap.clone();af[0]=af[1]
+    h1,_=forward(b,ax,am,ap);h2,_=forward(b,ax,am,af)
+    text_positions.append(dict(id=rid,condition=cond,visible_position_ids_equal=bool(torch.equal(ap[0],af[0])),
+      hidden_difference=dif(h1[0,-1:].float().cpu(),h2[0,-1:].float().cpu())))
+    del h1,h2
    x,m,p,end,meta=binput(l,rid,0,'B0','joint_list')
    # Preserve batch size and all positions while perturbing only masked values.
    rand=x.clone();masked=m[0]==0
@@ -49,4 +56,5 @@ def main():
      cache_vs_full=dif(hc[0,-1:].float().cpu(),hf[0,-1:].float().cpu()),
      cache_top=int(b.model.lm_head(hc[0,-1]).argmax()),full_top=int(b.model.lm_head(hf[0,-1]).argmax())))
  write(D/'mask_layers.json',out)
+ write(D/'text_position_contract.json',text_positions)
 if __name__=='__main__':main()

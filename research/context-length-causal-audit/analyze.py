@@ -37,7 +37,7 @@ def token_stats(row,tok):
  by={}
  for k in sorted(set(kinds)):
   v=[p for p,c in zip(lp,kinds) if c==k];by[k]=dict(n=len(v),mean=avg(v),sum=sum(v))
- return dict(first=lp[0],mean=avg(lp),kinds=by,events=event)
+ return dict(first=lp[0],mean=avg(lp[:-1]),kinds=by,events=event)
 def classify(ev,g,task,lo,hi):
  kinds=('beat','downbeat') if task=='joint_list' else ('beat',) if task=='beat_list' else ('downbeat',)
  result={};errs={}
@@ -137,7 +137,7 @@ def main():
  from common import QWEN
  tok=AutoTokenizer.from_pretrained(QWEN,local_files_only=True)
  allrows=[]
- for family in ('primary','standalone','extended','position','duration','history','factorial','broad','surround'):
+ for family in ('primary','standalone','extended','position','duration','history','factorial','broad','surround','scope'):
   p=D/(family+'_raw.jsonl')
   if not p.exists():continue
   raw=read(p);assert len(raw)==len({r['key'] for r in raw})
@@ -168,7 +168,7 @@ def main():
  summaries={fmtkey(k):group_summary(list(v.values())) for k,v in groups.items()}
  dump(D/'summary.json',summaries)
  contrasts={}
- pairs=[('B4','B3'),('B4','B6'),('B3','B6'),('B6','D0'),('D1','D0'),('D2','D0'),('D3','D1'),('D4','D0'),('D4c','D0'),('B4','B0'),('B4','B1'),('B4','B2'),('B4','B5'),('B0','B6'),
+ pairs=[('B4','B3'),('B4','B6'),('B3','B6'),('B6','D0'),('D1','D0'),('D2','D0'),('D3','D1'),('D4','D0'),('D4c','D0'),('D3','D2'),('D1','D3'),('S2','S3'),('S1','D0'),('B4','B0'),('B4','B1'),('B4','B2'),('B4','B5'),('B0','B6'),
         ('A1','A0'),('A2','A0'),('A3','A2'),('A4','A0'),('C1','C0'),('C2','C1'),
         ('C3','C2'),('C4','C2'),('C5','C2'),('C6','C2'),('C7','C2'),('C8','C1')]
  for k,a in groups.items():
@@ -178,6 +178,8 @@ def main():
    kk=(fam,right,task,block,offset,dur,cut,audio,ad,scope,hist)
    if kk not in groups and right=='A0' and fam=='position':
     kk=(fam,right,task,block,10,dur,cut,audio,ad,scope,hist)
+   if kk not in groups and fam=='scope' and right=='D0':
+    kk=('primary',right,task,block,offset,dur,cut,audio,ad,scope,hist)
    if kk not in groups and fam=='surround':
     kk=('extended',right,task,block,offset,dur,cut,audio,ad,scope,hist)
     if kk not in groups and block==0:kk=('primary',right,task,block,offset,dur,cut,audio,ad,scope,hist)

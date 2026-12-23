@@ -21,3 +21,9 @@ Qwen uses four dimensional position IDs here. The first row tracks physical text
 ## Scoring
 
 All generated strings and token IDs are saved before scoring. Teacher forcing scores identical reference strings within each contrast, including EOS. Token categories distinguish timestamps, event types, formatting, mixed tokens and EOS. The historical parser is retained. Scores use continuous one to one matching with inclusive 20, 50 and 70 ms tolerances and minimum total absolute error after maximum cardinality. Recording macro and pooled scores, strict validity, recoverable scores and truncation are separate. Paired intervals use 20,000 recording bootstrap draws with seed 20261223. A 1 pp F50 and 0.02 nat per token margin are the prespecified equivalence bounds. Composition proxy sensitivity is exploratory.
+
+## Additional controls
+
+S1 compares the interval wording with the ordinary question on identical local input. S2 and S3 compare interval versus ordinary wording on identical original full-context musical input. D4c rebases the target timestamps after surrounding-context adaptation, unlike D4. Full-history interventions replay the original 30-second input on four prespecified recordings, with cuts at 5, 15 and 25 seconds; supplied events are excluded from scoring. The short factorial holds the extended context fixed while crossing target representation, visible scope and output history. Its short and long cells use the same interval question.
+
+The 10/20-second duration controls vary visible blocks while holding the 30-second encoder fixed. They do not reproduce separate 10/20-second Explore This encodings. The broader corpus panel tests positional interventions on available five-second development caches, not 30-second recordings. The historical 829-question results are a separate regression reference.
