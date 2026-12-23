@@ -108,16 +108,11 @@ def load_model(config):
     encoder = load_encoder(**config["encoder"], device=device)
     llm = load_llm(**config["llm"], device=device)
 
-    # The adapter maps encoder features into the LLM embedding space.
-    if config["encoder"]["name"] == "explore_this":
-        transformer_chunks = 4
-    else:
-        transformer_chunks = 1
-
+    # Normalize each selected Transformer representation independently.
     adapter = RhythmAdapter(
         dimensions=encoder.dimensions,
         llm_dim=llm.embeddings.weight.shape[-1],
-        transformer_chunks=transformer_chunks,
+        transformer_chunks=len(encoder.transformer_layers),
         **config.get("adapter", {}),
     ).to(device)
 

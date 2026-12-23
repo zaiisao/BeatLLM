@@ -3,6 +3,7 @@ encoder:
   name: beat_this
   checkpoint: ${BEAT_THIS_CHECKPOINT}
   include_logits: false
+  transformer_layers: [5]
 llm:
   name: Qwen/Qwen3.5-9B
   revision: c202236235762e1c871ad0ccb60c8ee5ba337b9a

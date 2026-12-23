@@ -77,10 +77,10 @@ def _v2_beat_features(grid_probabilities: Tensor, grid_frequencies_hz: Tensor,
     return fbeat, derivative, reliability
 
 
-def v2_features(model: nn.Module, spect: Tensor):
-    """Extract four Transformer states, Grid features and valid Subgrid states."""
+def v2_features(model: nn.Module, spect: Tensor, transformer_layers):
+    """Extract selected Transformer states, Grid features and valid Subgrid states."""
     captured = {}
-    layers = [None] * len(model.transformer_blocks.layers)
+    layers = {}
     handles = []
 
     def record_layer(index):
@@ -88,8 +88,11 @@ def v2_features(model: nn.Module, spect: Tensor):
             layers[index] = output + inputs[0]
         return hook
 
-    for i, layer in enumerate(model.transformer_blocks.layers):
-        handles.append(layer[1].register_forward_hook(record_layer(i)))
+    for index in transformer_layers:
+        if index == "pre_grid":
+            continue
+        layer = model.transformer_blocks.layers[index]
+        handles.append(layer[1].register_forward_hook(record_layer(index)))
 
     def record(name):
         def hook(module, inputs, output):
@@ -111,7 +114,9 @@ def v2_features(model: nn.Module, spect: Tensor):
         for handle in handles:
             handle.remove()
 
-    transformer = torch.cat((*layers, pre_grid), dim=-1)
+    layer_representations = [pre_grid if index == "pre_grid" else layers[index]
+                             for index in transformer_layers]
+    transformer = torch.cat(layer_representations, dim=-1)
     probabilities = torch.softmax(captured["subgrid_logits"], dim=-1)
     subgrid = torch.cat((probabilities, captured["subgrid_hidden"]), dim=-1)
     frames = torch.arange(pre_grid.shape[1], device=spect.device, dtype=pre_grid.dtype) / FPS
