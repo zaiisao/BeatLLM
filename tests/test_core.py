@@ -18,7 +18,10 @@ class Tokenizer:
     pad_token_id = 0
 
     def __call__(self, text, **kwargs):
-        return {"input_ids": [ord(c) % 60 + 2 for c in text]}
+        encode = lambda value: [ord(c) % 60 + 2 for c in value]
+        if isinstance(text, list):
+            return {"input_ids": [encode(value) for value in text]}
+        return {"input_ids": encode(text)}
 
     def decode(self, ids, **kwargs):
         return str(ids)

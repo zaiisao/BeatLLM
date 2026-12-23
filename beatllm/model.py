@@ -1,6 +1,4 @@
 """Continuous audio features, native timestamp tokens, and response-only CE."""
-from functools import lru_cache
-
 import torch
 from torch import nn
 from torch.nn import functional as F
@@ -31,10 +29,6 @@ class BeatLLM(nn.Module):
     def encode(self, spect):
         return self.encoder(spect.to(self.device, dtype=torch.float32))
 
-    @lru_cache(maxsize=32768)
-    def timestamp_ids(self, frame):
-        return self.language.tokenizer(f"{frame / FPS:.2f}:", add_special_tokens=False)["input_ids"]
-
     def music_embeddings(self, streams):
         frame, frame_times, aux, aux_times = self.adapter(streams)
         n = len(frame)
@@ -43,7 +37,8 @@ class BeatLLM(nn.Module):
             raise ValueError("Expected contiguous crop-relative 50 Hz frames")
 
         # Stable time order, retaining V2 float64 anchor and float32 auxiliary times.
-        groups = [self.timestamp_ids(i) for i in range(n)]
+        timestamps = [f"{i / FPS:.2f}:" for i in range(n)]
+        groups = self.language.tokenizer(timestamps, add_special_tokens=False)["input_ids"]
         ids = torch.tensor([t for group in groups for t in group], device=self.device)
         anchors = self.language.embeddings(ids)
         times = torch.tensor([i / FPS for i in range(n)], dtype=torch.float64, device=self.device)
