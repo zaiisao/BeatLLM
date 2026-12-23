@@ -1,0 +1,175 @@
+{
+  "id": "30|asap/Bach_Fugue_bwv_863_LeeN01M",
+  "music": {
+    "shape": [
+      1,
+      1515,
+      4096
+    ],
+    "dtype": "torch.bfloat16",
+    "sha256": "c566e10493b6bb417d2edaab73c6f45d3ecd6c0449cee8e9546c3b33463baf31"
+  },
+  "timestamps": {
+    "shape": [
+      1,
+      1515,
+      4096
+    ],
+    "dtype": "torch.bfloat16",
+    "sha256": "c566e10493b6bb417d2edaab73c6f45d3ecd6c0449cee8e9546c3b33463baf31"
+  },
+  "question_ids": [
+    248045,
+    846,
+    198,
+    826,
+    660,
+    32224,
+    321,
+    1441,
+    1323,
+    1798,
+    11,
+    52478,
+    18541,
+    32224,
+    417,
+    321,
+    1441,
+    1323,
+    1798,
+    5767,
+    1881,
+    220,
+    15,
+    13,
+    15,
+    15,
+    321,
+    220,
+    20,
+    13,
+    15,
+    15,
+    6283,
+    303,
+    34217,
+    1906,
+    11,
+    1608,
+    6283,
+    8410,
+    310,
+    279,
+    47801,
+    1151,
+    13,
+    3301,
+    1132,
+    279,
+    11112,
+    1103,
+    440,
+    417,
+    466,
+    5767,
+    8928,
+    11,
+    466,
+    41451,
+    13,
+    248046,
+    198,
+    248045,
+    74455,
+    198,
+    248068,
+    271,
+    248069,
+    271
+  ],
+  "layout": {
+    "music_tokens": 1515,
+    "question_tokens": 68,
+    "pad": 2500
+  },
+  "layer_types": [
+    "linear_attention",
+    "linear_attention",
+    "linear_attention",
+    "full_attention",
+    "linear_attention",
+    "linear_attention",
+    "linear_attention",
+    "full_attention",
+    "linear_attention",
+    "linear_attention",
+    "linear_attention",
+    "full_attention",
+    "linear_attention",
+    "linear_attention",
+    "linear_attention",
+    "full_attention",
+    "linear_attention",
+    "linear_attention",
+    "linear_attention",
+    "full_attention",
+    "linear_attention",
+    "linear_attention",
+    "linear_attention",
+    "full_attention",
+    "linear_attention",
+    "linear_attention",
+    "linear_attention",
+    "full_attention",
+    "linear_attention",
+    "linear_attention",
+    "linear_attention",
+    "full_attention"
+  ],
+  "rope": {
+    "mrope_interleaved": true,
+    "mrope_section": [
+      11,
+      11,
+      10
+    ],
+    "rope_type": "default",
+    "rope_theta": 10000000,
+    "partial_rotary_factor": 0.25
+  },
+  "conv_kernel": 4,
+  "source_sha256": "395439341ea5ba4dd14c103e830383caa75686cfaf6b693dd7efb58622224da6",
+  "transformers": "5.12.1",
+  "diffs": {
+    "batch1_vs2": {
+      "max": 0.2890625,
+      "mae": 0.048719871789216995
+    },
+    "uniform_offset": {
+      "max": 0.24609375,
+      "mae": 0.044504232704639435
+    },
+    "masked_vs_base_batch2": {
+      "max": 0.3125,
+      "mae": 0.044459979981184006
+    },
+    "masked_content_change": {
+      "max": 0.0,
+      "mae": 0.0
+    },
+    "masked_batch1_vs_base": {
+      "max": 0.25,
+      "mae": 0.05039019510149956
+    },
+    "cached_vs_prefill": {
+      "max": 0.25,
+      "mae": 0.014097604900598526
+    }
+  },
+  "first_ids": [
+    15,
+    13,
+    13
+  ]
+}

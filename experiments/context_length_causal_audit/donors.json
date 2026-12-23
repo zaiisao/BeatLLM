@@ -1,0 +1,2130 @@
+{
+  "protocol": "3ef2f62f87be7e388c44f7821b8b5b96996ee1c9521ad7592b55b384308c9645",
+  "rule": "exact auxiliary token count, nearest mean projected norm, stable hash tie; independent recording; reanchor at destination",
+  "blocks": {
+    "30|asap/Bach_Fugue_bwv_863_LeeN01M|0": {
+      "id": "30|asap/Haydn_Keyboard_Sonatas_39-3_Yarden07M",
+      "block": 4,
+      "aux": 15,
+      "norm_log_distance": 0.00019910376998227792
+    },
+    "30|asap/Bach_Fugue_bwv_863_LeeN01M|1": {
+      "id": "30|asap/Chopin_Ballades_3_Ko11M",
+      "block": 1,
+      "aux": 16,
+      "norm_log_distance": 7.365356737160804e-05
+    },
+    "30|asap/Bach_Fugue_bwv_863_LeeN01M|2": {
+      "id": "30|asap/Bach_Fugue_bwv_863_TongB01M",
+      "block": 4,
+      "aux": 14,
+      "norm_log_distance": 8.134108046488693e-06
+    },
+    "30|asap/Bach_Fugue_bwv_863_LeeN01M|3": {
+      "id": "30|asap/Bach_Fugue_bwv_888_ZhaoK01M",
+      "block": 4,
+      "aux": 15,
+      "norm_log_distance": 0.00022295020639581683
+    },
+    "30|asap/Bach_Fugue_bwv_863_LeeN01M|4": {
+      "id": "30|asap/Haydn_Keyboard_Sonatas_39-3_Yarden07M",
+      "block": 4,
+      "aux": 15,
+      "norm_log_distance": 0.00028218527628453465
+    },
+    "30|asap/Bach_Fugue_bwv_863_LeeN01M|5": {
+      "id": "30|asap/Bach_Fugue_bwv_888_ZhaoK01M",
+      "block": 4,
+      "aux": 15,
+      "norm_log_distance": 0.00035027259387418713
+    },
+    "30|asap/Bach_Fugue_bwv_863_Shychko01M|0": {
+      "id": "30|asap/Schubert_Impromptu_op142_3_YoungS06M",
+      "block": 2,
+      "aux": 13,
+      "norm_log_distance": 4.7163963191939255e-05
+    },
+    "30|asap/Bach_Fugue_bwv_863_Shychko01M|1": {
+      "id": "30|asap/Schubert_Impromptu_op142_3_YoungS06M",
+      "block": 2,
+      "aux": 13,
+      "norm_log_distance": 0.00022347535086330005
+    },
+    "30|asap/Bach_Fugue_bwv_863_Shychko01M|2": {
+      "id": "30|asap/Schubert_Impromptu_op142_3_YoungS06M",
+      "block": 0,
+      "aux": 14,
+      "norm_log_distance": 0.00011799181371538918
+    },
+    "30|asap/Bach_Fugue_bwv_863_Shychko01M|3": {
+      "id": "30|asap/Schubert_Impromptu_op142_3_YoungS06M",
+      "block": 2,
+      "aux": 13,
+      "norm_log_distance": 9.930634989769582e-05
+    },
+    "30|asap/Bach_Fugue_bwv_863_Shychko01M|4": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_WangH03M",
+      "block": 1,
+      "aux": 14,
+      "norm_log_distance": 0.0003618555101758466
+    },
+    "30|asap/Bach_Fugue_bwv_863_Shychko01M|5": {
+      "id": "30|asap/Schubert_Impromptu_op142_3_YoungS06M",
+      "block": 4,
+      "aux": 13,
+      "norm_log_distance": 0.00023122389914382156
+    },
+    "30|asap/Bach_Fugue_bwv_863_TongB01M|0": {
+      "id": "30|asap/Haydn_Keyboard_Sonatas_39-3_Yarden07M",
+      "block": 1,
+      "aux": 14,
+      "norm_log_distance": 0.0002096321684399924
+    },
+    "30|asap/Bach_Fugue_bwv_863_TongB01M|1": {
+      "id": "30|asap/Schubert_Impromptu_op142_3_Richardson07M",
+      "block": 2,
+      "aux": 14,
+      "norm_log_distance": 5.4489156613160354e-05
+    },
+    "30|asap/Bach_Fugue_bwv_863_TongB01M|2": {
+      "id": "30|asap/Bach_Fugue_bwv_888_ZhaoK01M",
+      "block": 1,
+      "aux": 14,
+      "norm_log_distance": 0.00034508730017438665
+    },
+    "30|asap/Bach_Fugue_bwv_863_TongB01M|3": {
+      "id": "30|asap/Liszt_Annees_de_pelerinage_2_1_Gondoliera_LeungM12M",
+      "block": 5,
+      "aux": 14,
+      "norm_log_distance": 1.619229504782323e-05
+    },
+    "30|asap/Bach_Fugue_bwv_863_TongB01M|4": {
+      "id": "30|asap/Bach_Fugue_bwv_863_LeeN01M",
+      "block": 2,
+      "aux": 14,
+      "norm_log_distance": 8.134108046461252e-06
+    },
+    "30|asap/Bach_Fugue_bwv_863_TongB01M|5": {
+      "id": "30|asap/Haydn_Keyboard_Sonatas_39-3_Yarden07M",
+      "block": 4,
+      "aux": 15,
+      "norm_log_distance": 0.0003131960111915045
+    },
+    "30|asap/Bach_Fugue_bwv_868_GonzalezJ05M|0": {
+      "id": "30|asap/Bach_Prelude_bwv_880_LeungR01M",
+      "block": 1,
+      "aux": 16,
+      "norm_log_distance": 0.00011279262303122439
+    },
+    "30|asap/Bach_Fugue_bwv_868_GonzalezJ05M|1": {
+      "id": "30|asap/Bach_Fugue_bwv_888_ZhaoK01M",
+      "block": 0,
+      "aux": 16,
+      "norm_log_distance": 0.00015298578782528405
+    },
+    "30|asap/Bach_Fugue_bwv_868_GonzalezJ05M|2": {
+      "id": "30|asap/Bach_Prelude_bwv_891_Duepree06M",
+      "block": 4,
+      "aux": 17,
+      "norm_log_distance": 0.0007574820565166366
+    },
+    "30|asap/Bach_Fugue_bwv_868_GonzalezJ05M|3": {
+      "id": "30|asap/Bach_Prelude_bwv_880_LeungR01M",
+      "block": 5,
+      "aux": 16,
+      "norm_log_distance": 7.776502085907643e-06
+    },
+    "30|asap/Bach_Fugue_bwv_868_GonzalezJ05M|4": {
+      "id": "30|asap/Bach_Prelude_bwv_880_LeungR01M",
+      "block": 0,
+      "aux": 16,
+      "norm_log_distance": 0.00011062145698806749
+    },
+    "30|asap/Bach_Fugue_bwv_868_GonzalezJ05M|5": {
+      "id": "30|asap/Bach_Prelude_bwv_867_HuNY01M",
+      "block": 5,
+      "aux": 17,
+      "norm_log_distance": 0.0007070663783400241
+    },
+    "30|asap/Bach_Fugue_bwv_888_ZhaoK01M|0": {
+      "id": "30|asap/Bach_Fugue_bwv_868_GonzalezJ05M",
+      "block": 3,
+      "aux": 16,
+      "norm_log_distance": 6.33807469489786e-05
+    },
+    "30|asap/Bach_Fugue_bwv_888_ZhaoK01M|1": {
+      "id": "30|asap/Bach_Fugue_bwv_863_TongB01M",
+      "block": 2,
+      "aux": 14,
+      "norm_log_distance": 0.0003450873001743125
+    },
+    "30|asap/Bach_Fugue_bwv_888_ZhaoK01M|2": {
+      "id": "30|asap/Bach_Prelude_bwv_880_LeungR01M",
+      "block": 5,
+      "aux": 16,
+      "norm_log_distance": 0.00015994923337201743
+    },
+    "30|asap/Bach_Fugue_bwv_888_ZhaoK01M|3": {
+      "id": "30|asap/Schubert_Impromptu_op142_3_YoungS06M",
+      "block": 0,
+      "aux": 14,
+      "norm_log_distance": 4.5923111557925086e-06
+    },
+    "30|asap/Bach_Fugue_bwv_888_ZhaoK01M|4": {
+      "id": "30|asap/Bach_Fugue_bwv_863_LeeN01M",
+      "block": 3,
+      "aux": 15,
+      "norm_log_distance": 0.0002229502063958703
+    },
+    "30|asap/Bach_Fugue_bwv_888_ZhaoK01M|5": {
+      "id": "30|asap/Rachmaninoff_Preludes_op_23_6_Nikiforov14M",
+      "block": 0,
+      "aux": 16,
+      "norm_log_distance": 0.0009207385236641785
+    },
+    "30|asap/Bach_Prelude_bwv_867_HuNY01M|0": {
+      "id": "30|asap/Chopin_Ballades_3_LinPeng06M",
+      "block": 2,
+      "aux": 17,
+      "norm_log_distance": 0.00012260685634623498
+    },
+    "30|asap/Bach_Prelude_bwv_867_HuNY01M|1": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_YeZ02M",
+      "block": 1,
+      "aux": 17,
+      "norm_log_distance": 6.61595705962676e-05
+    },
+    "30|asap/Bach_Prelude_bwv_867_HuNY01M|2": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Shychko02M",
+      "block": 4,
+      "aux": 16,
+      "norm_log_distance": 0.00011304242383426667
+    },
+    "30|asap/Bach_Prelude_bwv_867_HuNY01M|3": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_RichardsonC02M",
+      "block": 2,
+      "aux": 17,
+      "norm_log_distance": 6.73301245803651e-05
+    },
+    "30|asap/Bach_Prelude_bwv_867_HuNY01M|4": {
+      "id": "30|asap/Chopin_Ballades_3_LinPeng06M",
+      "block": 5,
+      "aux": 17,
+      "norm_log_distance": 1.6357494443394823e-05
+    },
+    "30|asap/Bach_Prelude_bwv_867_HuNY01M|5": {
+      "id": "30|asap/Schubert_Impromptu_op142_3_RichardsonC06M",
+      "block": 4,
+      "aux": 17,
+      "norm_log_distance": 0.00011878826332996677
+    },
+    "30|asap/Bach_Prelude_bwv_867_Sham01M|0": {
+      "id": "30|asap/Bach_Prelude_bwv_891_BLINOV04M",
+      "block": 1,
+      "aux": 16,
+      "norm_log_distance": 2.718072452217382e-05
+    },
+    "30|asap/Bach_Prelude_bwv_867_Sham01M|1": {
+      "id": "30|asap/Bach_Prelude_bwv_891_BLINOV04M",
+      "block": 4,
+      "aux": 16,
+      "norm_log_distance": 0.00018096809089175516
+    },
+    "30|asap/Bach_Prelude_bwv_867_Sham01M|2": {
+      "id": "30|asap/Bach_Prelude_bwv_868_GonzalezJ05M",
+      "block": 0,
+      "aux": 17,
+      "norm_log_distance": 9.079225837416819e-05
+    },
+    "30|asap/Bach_Prelude_bwv_867_Sham01M|3": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_RichardsonC02M",
+      "block": 1,
+      "aux": 17,
+      "norm_log_distance": 2.826125957661501e-05
+    },
+    "30|asap/Bach_Prelude_bwv_867_Sham01M|4": {
+      "id": "30|asap/Bach_Prelude_bwv_891_BLINOV04M",
+      "block": 4,
+      "aux": 16,
+      "norm_log_distance": 3.313474963506251e-05
+    },
+    "30|asap/Bach_Prelude_bwv_867_Sham01M|5": {
+      "id": "30|asap/Bach_Prelude_bwv_868_GonzalezJ05M",
+      "block": 5,
+      "aux": 17,
+      "norm_log_distance": 5.841742068340761e-05
+    },
+    "30|asap/Bach_Prelude_bwv_868_GonzalezJ05M|0": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_YeZ02M",
+      "block": 1,
+      "aux": 17,
+      "norm_log_distance": 8.806020855714276e-06
+    },
+    "30|asap/Bach_Prelude_bwv_868_GonzalezJ05M|1": {
+      "id": "30|asap/Bach_Prelude_bwv_867_HuNY01M",
+      "block": 1,
+      "aux": 17,
+      "norm_log_distance": 0.00010947707177303146
+    },
+    "30|asap/Bach_Prelude_bwv_868_GonzalezJ05M|2": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Song03M",
+      "block": 4,
+      "aux": 17,
+      "norm_log_distance": 0.00036404533374706396
+    },
+    "30|asap/Bach_Prelude_bwv_868_GonzalezJ05M|3": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_RichardsonC02M",
+      "block": 0,
+      "aux": 17,
+      "norm_log_distance": 0.00013134204478715942
+    },
+    "30|asap/Bach_Prelude_bwv_868_GonzalezJ05M|4": {
+      "id": "30|asap/Liszt_Annees_de_pelerinage_2_1_Gondoliera_LeungM12M",
+      "block": 1,
+      "aux": 18,
+      "norm_log_distance": 0.00022600284769417378
+    },
+    "30|asap/Bach_Prelude_bwv_868_GonzalezJ05M|5": {
+      "id": "30|asap/Chopin_Ballades_3_LinPeng06M",
+      "block": 5,
+      "aux": 17,
+      "norm_log_distance": 3.1156872595108444e-07
+    },
+    "30|asap/Bach_Prelude_bwv_880_LeungR01M|0": {
+      "id": "30|asap/Bach_Fugue_bwv_868_GonzalezJ05M",
+      "block": 4,
+      "aux": 16,
+      "norm_log_distance": 0.00011062145698797018
+    },
+    "30|asap/Bach_Prelude_bwv_880_LeungR01M|1": {
+      "id": "30|asap/Bach_Fugue_bwv_868_GonzalezJ05M",
+      "block": 0,
+      "aux": 16,
+      "norm_log_distance": 0.00011279262303126898
+    },
+    "30|asap/Bach_Prelude_bwv_880_LeungR01M|2": {
+      "id": "30|asap/Haydn_Keyboard_Sonatas_39-3_Yarden07M",
+      "block": 5,
+      "aux": 15,
+      "norm_log_distance": 0.00023729444674180502
+    },
+    "30|asap/Bach_Prelude_bwv_880_LeungR01M|3": {
+      "id": "30|asap/Haydn_Keyboard_Sonatas_39-3_Yarden07M",
+      "block": 3,
+      "aux": 15,
+      "norm_log_distance": 6.263116802493497e-05
+    },
+    "30|asap/Bach_Prelude_bwv_880_LeungR01M|4": {
+      "id": "30|asap/Bach_Prelude_bwv_891_BLINOV04M",
+      "block": 2,
+      "aux": 16,
+      "norm_log_distance": 0.00013638530239084234
+    },
+    "30|asap/Bach_Prelude_bwv_880_LeungR01M|5": {
+      "id": "30|asap/Bach_Fugue_bwv_868_GonzalezJ05M",
+      "block": 3,
+      "aux": 16,
+      "norm_log_distance": 7.776502085822138e-06
+    },
+    "30|asap/Bach_Prelude_bwv_880_WangA04M|0": {
+      "id": "30|asap/Bach_Prelude_bwv_891_Duepree06M",
+      "block": 2,
+      "aux": 18,
+      "norm_log_distance": 0.00331872089374451
+    },
+    "30|asap/Bach_Prelude_bwv_880_WangA04M|1": {
+      "id": "30|asap/Bach_Prelude_bwv_891_Duepree06M",
+      "block": 2,
+      "aux": 18,
+      "norm_log_distance": 0.0026930301129001353
+    },
+    "30|asap/Bach_Prelude_bwv_880_WangA04M|2": {
+      "id": "30|asap/Bach_Prelude_bwv_891_Duepree06M",
+      "block": 2,
+      "aux": 18,
+      "norm_log_distance": 0.0017867800520862526
+    },
+    "30|asap/Bach_Prelude_bwv_880_WangA04M|3": {
+      "id": "30|asap/Bach_Prelude_bwv_891_Duepree06M",
+      "block": 2,
+      "aux": 18,
+      "norm_log_distance": 0.0005899725795069815
+    },
+    "30|asap/Bach_Prelude_bwv_880_WangA04M|4": {
+      "id": "30|asap/Bach_Prelude_bwv_891_Duepree06M",
+      "block": 2,
+      "aux": 18,
+      "norm_log_distance": 0.001270415150200119
+    },
+    "30|asap/Bach_Prelude_bwv_880_WangA04M|5": {
+      "id": "30|asap/Bach_Prelude_bwv_891_Duepree06M",
+      "block": 2,
+      "aux": 18,
+      "norm_log_distance": 0.0017503486293134701
+    },
+    "30|asap/Bach_Prelude_bwv_891_BLINOV04M|0": {
+      "id": "30|asap/Bach_Prelude_bwv_880_LeungR01M",
+      "block": 0,
+      "aux": 16,
+      "norm_log_distance": 0.00020439405268122467
+    },
+    "30|asap/Bach_Prelude_bwv_891_BLINOV04M|1": {
+      "id": "30|asap/Bach_Prelude_bwv_867_Sham01M",
+      "block": 0,
+      "aux": 16,
+      "norm_log_distance": 2.7180724522153905e-05
+    },
+    "30|asap/Bach_Prelude_bwv_891_BLINOV04M|2": {
+      "id": "30|asap/Bach_Prelude_bwv_880_LeungR01M",
+      "block": 4,
+      "aux": 16,
+      "norm_log_distance": 0.0001363853023908849
+    },
+    "30|asap/Bach_Prelude_bwv_891_BLINOV04M|3": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_GonzalezJ06M",
+      "block": 3,
+      "aux": 16,
+      "norm_log_distance": 0.0001153880571368909
+    },
+    "30|asap/Bach_Prelude_bwv_891_BLINOV04M|4": {
+      "id": "30|asap/Chopin_Ballades_3_LinPeng06M",
+      "block": 0,
+      "aux": 16,
+      "norm_log_distance": 2.8533986904001337e-05
+    },
+    "30|asap/Bach_Prelude_bwv_891_BLINOV04M|5": {
+      "id": "30|asap/Bach_Prelude_bwv_880_LeungR01M",
+      "block": 4,
+      "aux": 16,
+      "norm_log_distance": 0.00020162640175297843
+    },
+    "30|asap/Bach_Prelude_bwv_891_Duepree06M|0": {
+      "id": "30|asap/Bach_Prelude_bwv_880_WangA04M",
+      "block": 3,
+      "aux": 18,
+      "norm_log_distance": 0.0009107998023554448
+    },
+    "30|asap/Bach_Prelude_bwv_891_Duepree06M|1": {
+      "id": "30|asap/Bach_Fugue_bwv_868_GonzalezJ05M",
+      "block": 2,
+      "aux": 17,
+      "norm_log_distance": 0.001726685326103132
+    },
+    "30|asap/Bach_Prelude_bwv_891_Duepree06M|2": {
+      "id": "30|asap/Bach_Prelude_bwv_880_WangA04M",
+      "block": 3,
+      "aux": 18,
+      "norm_log_distance": 0.000589972579506903
+    },
+    "30|asap/Bach_Prelude_bwv_891_Duepree06M|3": {
+      "id": "30|asap/Bach_Fugue_bwv_868_GonzalezJ05M",
+      "block": 2,
+      "aux": 17,
+      "norm_log_distance": 0.002348090543036616
+    },
+    "30|asap/Bach_Prelude_bwv_891_Duepree06M|4": {
+      "id": "30|asap/Bach_Fugue_bwv_868_GonzalezJ05M",
+      "block": 2,
+      "aux": 17,
+      "norm_log_distance": 0.0007574820565166674
+    },
+    "30|asap/Bach_Prelude_bwv_891_Duepree06M|5": {
+      "id": "30|asap/Bach_Fugue_bwv_868_GonzalezJ05M",
+      "block": 2,
+      "aux": 17,
+      "norm_log_distance": 0.000985788088921727
+    },
+    "30|asap/Beethoven_Piano_Sonatas_17-1_KaszoS09M|0": {
+      "id": "30|asap/Rachmaninoff_Preludes_op_23_6_Nikiforov14M",
+      "block": 5,
+      "aux": 15,
+      "norm_log_distance": 0.00014461074705523355
+    },
+    "30|asap/Beethoven_Piano_Sonatas_17-1_KaszoS09M|1": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_GuoE02M",
+      "block": 0,
+      "aux": 15,
+      "norm_log_distance": 0.0003215298235693581
+    },
+    "30|asap/Beethoven_Piano_Sonatas_17-1_KaszoS09M|2": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_GuoE02M",
+      "block": 3,
+      "aux": 16,
+      "norm_log_distance": 9.381284688777128e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_17-1_KaszoS09M|3": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_GuoE02M",
+      "block": 5,
+      "aux": 16,
+      "norm_log_distance": 5.768369223134252e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_17-1_KaszoS09M|4": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_RichardsonC02M",
+      "block": 2,
+      "aux": 17,
+      "norm_log_distance": 6.553134140161535e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_17-1_KaszoS09M|5": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_WangH03M",
+      "block": 0,
+      "aux": 16,
+      "norm_log_distance": 8.046659379007291e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_GuoE02M|0": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_KaszoS09M",
+      "block": 1,
+      "aux": 15,
+      "norm_log_distance": 0.0003215298235694408
+    },
+    "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_GuoE02M|1": {
+      "id": "30|asap/Haydn_Keyboard_Sonatas_39-3_Yarden07M",
+      "block": 2,
+      "aux": 15,
+      "norm_log_distance": 0.0009188058970139214
+    },
+    "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_GuoE02M|2": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_WangH03M",
+      "block": 2,
+      "aux": 15,
+      "norm_log_distance": 0.0005219130228075903
+    },
+    "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_GuoE02M|3": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_KaszoS09M",
+      "block": 2,
+      "aux": 16,
+      "norm_log_distance": 9.381284688785919e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_GuoE02M|4": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_WangH03M",
+      "block": 2,
+      "aux": 15,
+      "norm_log_distance": 0.0006499305176145656
+    },
+    "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_GuoE02M|5": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_KaszoS09M",
+      "block": 3,
+      "aux": 16,
+      "norm_log_distance": 5.7683692231233004e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_KabuliL02M|0": {
+      "id": "30|asap/Chopin_Etudes_op_10_1_YeF03M",
+      "block": 3,
+      "aux": 15,
+      "norm_log_distance": 0.00028355085531313036
+    },
+    "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_KabuliL02M|1": {
+      "id": "30|asap/Chopin_Etudes_op_10_1_YeF03M",
+      "block": 3,
+      "aux": 15,
+      "norm_log_distance": 0.0003134324366731381
+    },
+    "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_KabuliL02M|2": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_ToA02M",
+      "block": 0,
+      "aux": 17,
+      "norm_log_distance": 0.0004954628967096388
+    },
+    "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_KabuliL02M|3": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_Richardson02M",
+      "block": 3,
+      "aux": 16,
+      "norm_log_distance": 0.00013591080148610211
+    },
+    "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_KabuliL02M|4": {
+      "id": "30|candombe/proyecto.1992_lobo_01",
+      "block": 0,
+      "aux": 16,
+      "norm_log_distance": 0.0002860175377536667
+    },
+    "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_KabuliL02M|5": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_KimSY02M",
+      "block": 1,
+      "aux": 16,
+      "norm_log_distance": 0.00014691248482609381
+    },
+    "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_Richardson02M|0": {
+      "id": "30|asap/Chopin_Etudes_op_10_1_LuM02M",
+      "block": 2,
+      "aux": 16,
+      "norm_log_distance": 5.083166426635676e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_Richardson02M|1": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Tetzloff05M",
+      "block": 3,
+      "aux": 15,
+      "norm_log_distance": 0.0008474068951157102
+    },
+    "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_Richardson02M|2": {
+      "id": "30|candombe/proyecto.1992_lobo_01",
+      "block": 4,
+      "aux": 15,
+      "norm_log_distance": 0.0002476244234685178
+    },
+    "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_Richardson02M|3": {
+      "id": "30|asap/Chopin_Etudes_op_10_1_LuM02M",
+      "block": 2,
+      "aux": 16,
+      "norm_log_distance": 4.4381460549230616e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_Richardson02M|4": {
+      "id": "30|asap/Liszt_Annees_de_pelerinage_2_1_Gondoliera_LeungM12M",
+      "block": 3,
+      "aux": 16,
+      "norm_log_distance": 0.00040590443689968414
+    },
+    "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_Richardson02M|5": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_YeZ02M",
+      "block": 2,
+      "aux": 16,
+      "norm_log_distance": 1.6777252805252645e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_TuanS02M|0": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_WangH03M",
+      "block": 4,
+      "aux": 14,
+      "norm_log_distance": 0.001154299851699701
+    },
+    "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_TuanS02M|1": {
+      "id": "30|candombe/proyecto.1992_lobo_01",
+      "block": 2,
+      "aux": 15,
+      "norm_log_distance": 0.000510582947356892
+    },
+    "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_TuanS02M|2": {
+      "id": "30|guitarset/01_SS2-107-Ab_comp_mix",
+      "block": 1,
+      "aux": 14,
+      "norm_log_distance": 0.0017980168301767255
+    },
+    "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_TuanS02M|3": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_Richardson02M",
+      "block": 2,
+      "aux": 15,
+      "norm_log_distance": 0.0024253841793727858
+    },
+    "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_TuanS02M|4": {
+      "id": "30|guitarset/01_SS2-107-Ab_comp_mix",
+      "block": 1,
+      "aux": 14,
+      "norm_log_distance": 0.012807740687946198
+    },
+    "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_TuanS02M|5": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Song03M",
+      "block": 5,
+      "aux": 17,
+      "norm_log_distance": 4.9520432890603375e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_WangH03M|0": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_KaszoS09M",
+      "block": 5,
+      "aux": 16,
+      "norm_log_distance": 8.046659379015454e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_WangH03M|1": {
+      "id": "30|asap/Bach_Fugue_bwv_863_Shychko01M",
+      "block": 4,
+      "aux": 14,
+      "norm_log_distance": 0.00036185551017587335
+    },
+    "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_WangH03M|2": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_GuoE02M",
+      "block": 2,
+      "aux": 15,
+      "norm_log_distance": 0.0005219130228075748
+    },
+    "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_WangH03M|3": {
+      "id": "30|asap/Schubert_Impromptu_op142_3_Richardson07M",
+      "block": 5,
+      "aux": 14,
+      "norm_log_distance": 5.339830672671495e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_WangH03M|4": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_TuanS02M",
+      "block": 0,
+      "aux": 14,
+      "norm_log_distance": 0.0011542998516998041
+    },
+    "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_WangH03M|5": {
+      "id": "30|asap/Chopin_Ballades_3_LinPeng06M",
+      "block": 1,
+      "aux": 17,
+      "norm_log_distance": 0.00010140151499746342
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_KaiRuiR02M|0": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_9-3_Tysman05M",
+      "block": 2,
+      "aux": 19,
+      "norm_log_distance": 0.00011220121127488846
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_KaiRuiR02M|1": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_9-3_Tysman05M",
+      "block": 5,
+      "aux": 19,
+      "norm_log_distance": 8.614182437061957e-06
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_KaiRuiR02M|2": {
+      "id": "30|candombe/csic.1995_ansina1_04",
+      "block": 3,
+      "aux": 16,
+      "norm_log_distance": 0.0007209077593955549
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_KaiRuiR02M|3": {
+      "id": "30|asap/Chopin_Etudes_op_10_1_ChenW03M",
+      "block": 1,
+      "aux": 19,
+      "norm_log_distance": 0.0006486993371920114
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_KaiRuiR02M|4": {
+      "id": "30|asap/Chopin_Etudes_op_10_1_YuP02M",
+      "block": 1,
+      "aux": 19,
+      "norm_log_distance": 0.00012530546168689684
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_KaiRuiR02M|5": {
+      "id": "30|asap/Chopin_Etudes_op_10_1_MunA07M",
+      "block": 1,
+      "aux": 18,
+      "norm_log_distance": 5.6040323581851335e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_Sekino05M|0": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Sladek02M",
+      "block": 1,
+      "aux": 19,
+      "norm_log_distance": 0.0003310048154222614
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_Sekino05M|1": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_SunY02M",
+      "block": 2,
+      "aux": 18,
+      "norm_log_distance": 4.774758777839603e-06
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_Sekino05M|2": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_ToA02M",
+      "block": 4,
+      "aux": 18,
+      "norm_log_distance": 0.00014899395459560063
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_Sekino05M|3": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_GonzalezJ06M",
+      "block": 1,
+      "aux": 19,
+      "norm_log_distance": 0.0002189849494085989
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_Sekino05M|4": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Song03M",
+      "block": 1,
+      "aux": 18,
+      "norm_log_distance": 1.2303734375505073e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_Sekino05M|5": {
+      "id": "30|asap/Chopin_Etudes_op_10_1_LuM02M",
+      "block": 0,
+      "aux": 20,
+      "norm_log_distance": 0.00018101211263896275
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_GonzalezJ06M|0": {
+      "id": "30|ballroom/ballroom_Media-106017",
+      "block": 3,
+      "aux": 19,
+      "norm_log_distance": 0.00015486781531617223
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_GonzalezJ06M|1": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_Sekino05M",
+      "block": 3,
+      "aux": 19,
+      "norm_log_distance": 0.00021898494940856192
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_GonzalezJ06M|2": {
+      "id": "30|asap/Schubert_Impromptu_op142_3_RichardsonC06M",
+      "block": 2,
+      "aux": 18,
+      "norm_log_distance": 8.44230671915868e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_GonzalezJ06M|3": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Shychko02M",
+      "block": 3,
+      "aux": 16,
+      "norm_log_distance": 5.48549002316118e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_GonzalezJ06M|4": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Shychko02M",
+      "block": 2,
+      "aux": 16,
+      "norm_log_distance": 3.491842086417756e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_GonzalezJ06M|5": {
+      "id": "30|asap/Liszt_Annees_de_pelerinage_2_1_Gondoliera_LeungM12M",
+      "block": 0,
+      "aux": 18,
+      "norm_log_distance": 0.00017345731009805554
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_KimSY02M|0": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Tetzloff05M",
+      "block": 5,
+      "aux": 16,
+      "norm_log_distance": 0.0001424909219101435
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_KimSY02M|1": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_KabuliL02M",
+      "block": 5,
+      "aux": 16,
+      "norm_log_distance": 0.00014691248482613295
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_KimSY02M|2": {
+      "id": "30|asap/Chopin_Ballades_3_LinPeng06M",
+      "block": 2,
+      "aux": 17,
+      "norm_log_distance": 0.00017131531438233482
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_KimSY02M|3": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_GonzalezJ06M",
+      "block": 0,
+      "aux": 19,
+      "norm_log_distance": 0.0003125434642760756
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_KimSY02M|4": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_SunY02M",
+      "block": 0,
+      "aux": 19,
+      "norm_log_distance": 0.00019151284338084822
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_KimSY02M|5": {
+      "id": "30|asap/Chopin_Etudes_op_10_1_ChenW03M",
+      "block": 3,
+      "aux": 19,
+      "norm_log_distance": 0.0003190014965696476
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_LeeN02M|0": {
+      "id": "30|asap/Chopin_Etudes_op_10_1_MunA07M",
+      "block": 1,
+      "aux": 18,
+      "norm_log_distance": 0.00016342302652671157
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_LeeN02M|1": {
+      "id": "30|guitarset/03_SS3-84-Bb_comp_mix",
+      "block": 2,
+      "aux": 19,
+      "norm_log_distance": 0.00044805458400496085
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_LeeN02M|2": {
+      "id": "30|candombe/csic.1995_ansina2_03",
+      "block": 4,
+      "aux": 17,
+      "norm_log_distance": 0.001133368085120817
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_LeeN02M|3": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Tetzloff05M",
+      "block": 4,
+      "aux": 16,
+      "norm_log_distance": 0.0001778856677775459
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_LeeN02M|4": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_ToA02M",
+      "block": 1,
+      "aux": 16,
+      "norm_log_distance": 7.40371338043926e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_LeeN02M|5": {
+      "id": "30|asap/Liszt_Annees_de_pelerinage_2_1_Gondoliera_LeungM12M",
+      "block": 2,
+      "aux": 15,
+      "norm_log_distance": 1.829163479036331e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_RichardsonC02M|0": {
+      "id": "30|asap/Rachmaninoff_Preludes_op_23_6_Nikiforov14M",
+      "block": 2,
+      "aux": 17,
+      "norm_log_distance": 1.6358241755296334e-06
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_RichardsonC02M|1": {
+      "id": "30|asap/Bach_Prelude_bwv_867_Sham01M",
+      "block": 3,
+      "aux": 17,
+      "norm_log_distance": 2.826125957652311e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_RichardsonC02M|2": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_KaszoS09M",
+      "block": 4,
+      "aux": 17,
+      "norm_log_distance": 6.553134140155599e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_RichardsonC02M|3": {
+      "id": "30|asap/Schubert_Impromptu_op142_3_RichardsonC06M",
+      "block": 0,
+      "aux": 18,
+      "norm_log_distance": 2.7375188542386044e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_RichardsonC02M|4": {
+      "id": "30|asap/Bach_Prelude_bwv_867_Sham01M",
+      "block": 5,
+      "aux": 17,
+      "norm_log_distance": 0.00012118579222014875
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_RichardsonC02M|5": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_GonzalezJ06M",
+      "block": 5,
+      "aux": 18,
+      "norm_log_distance": 0.0002218007687207246
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Shychko02M|0": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Sladek02M",
+      "block": 5,
+      "aux": 17,
+      "norm_log_distance": 0.00012294934157611125
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Shychko02M|1": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_YeZ02M",
+      "block": 5,
+      "aux": 17,
+      "norm_log_distance": 3.511200122700784e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Shychko02M|2": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_GonzalezJ06M",
+      "block": 4,
+      "aux": 16,
+      "norm_log_distance": 3.491842086418481e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Shychko02M|3": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_GonzalezJ06M",
+      "block": 3,
+      "aux": 16,
+      "norm_log_distance": 5.485490023153279e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Shychko02M|4": {
+      "id": "30|asap/Bach_Prelude_bwv_867_HuNY01M",
+      "block": 2,
+      "aux": 16,
+      "norm_log_distance": 0.0001130424238342357
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Shychko02M|5": {
+      "id": "30|asap/Chopin_Ballades_3_Ko11M",
+      "block": 2,
+      "aux": 16,
+      "norm_log_distance": 3.0557772901962056e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Sladek02M|0": {
+      "id": "30|asap/Chopin_Etudes_op_10_1_YeF03M",
+      "block": 1,
+      "aux": 18,
+      "norm_log_distance": 0.00015510431618450443
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Sladek02M|1": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_Sekino05M",
+      "block": 0,
+      "aux": 19,
+      "norm_log_distance": 0.00033100481542226175
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Sladek02M|2": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_SunY02M",
+      "block": 4,
+      "aux": 17,
+      "norm_log_distance": 6.484922909809305e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Sladek02M|3": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_TongB03M",
+      "block": 3,
+      "aux": 17,
+      "norm_log_distance": 3.705760857439416e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Sladek02M|4": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_SunY02M",
+      "block": 4,
+      "aux": 17,
+      "norm_log_distance": 0.0001158911773721058
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Sladek02M|5": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Shychko02M",
+      "block": 0,
+      "aux": 17,
+      "norm_log_distance": 0.00012294934157614944
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Song03M|0": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_TongB03M",
+      "block": 0,
+      "aux": 18,
+      "norm_log_distance": 0.0002507268208760302
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Song03M|1": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_Sekino05M",
+      "block": 4,
+      "aux": 18,
+      "norm_log_distance": 1.2303734375532496e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Song03M|2": {
+      "id": "30|asap/Chopin_Etudes_op_10_1_YuP02M",
+      "block": 4,
+      "aux": 18,
+      "norm_log_distance": 5.527028208107818e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Song03M|3": {
+      "id": "30|asap/Chopin_Etudes_op_10_1_YuP02M",
+      "block": 4,
+      "aux": 18,
+      "norm_log_distance": 0.00010339818253396505
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Song03M|4": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_KaszoS09M",
+      "block": 4,
+      "aux": 17,
+      "norm_log_distance": 0.00011942762588917842
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Song03M|5": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_TuanS02M",
+      "block": 5,
+      "aux": 17,
+      "norm_log_distance": 4.9520432890604216e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_SunY02M|0": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_KimSY02M",
+      "block": 4,
+      "aux": 19,
+      "norm_log_distance": 0.00019151284338085798
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_SunY02M|1": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_TongB03M",
+      "block": 5,
+      "aux": 18,
+      "norm_log_distance": 0.0001356936190590658
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_SunY02M|2": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_Sekino05M",
+      "block": 1,
+      "aux": 18,
+      "norm_log_distance": 4.774758777842202e-06
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_SunY02M|3": {
+      "id": "30|asap/Chopin_Etudes_op_10_1_ChenW03M",
+      "block": 2,
+      "aux": 19,
+      "norm_log_distance": 0.0002982852171395679
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_SunY02M|4": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Sladek02M",
+      "block": 2,
+      "aux": 17,
+      "norm_log_distance": 6.48492290981427e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_SunY02M|5": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_TongB03M",
+      "block": 3,
+      "aux": 17,
+      "norm_log_distance": 0.0006520206854691333
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Tetzloff05M|0": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_SunY02M",
+      "block": 0,
+      "aux": 19,
+      "norm_log_distance": 0.00026069214618339783
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Tetzloff05M|1": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_ZhangW01M",
+      "block": 3,
+      "aux": 19,
+      "norm_log_distance": 0.00019505158651656688
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Tetzloff05M|2": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Shychko02M",
+      "block": 1,
+      "aux": 17,
+      "norm_log_distance": 0.0004963919386066286
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Tetzloff05M|3": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_Richardson02M",
+      "block": 1,
+      "aux": 15,
+      "norm_log_distance": 0.0008474068951155664
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Tetzloff05M|4": {
+      "id": "30|asap/Schubert_Impromptu_op142_3_RichardsonC06M",
+      "block": 1,
+      "aux": 16,
+      "norm_log_distance": 6.635167443326854e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Tetzloff05M|5": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_KimSY02M",
+      "block": 0,
+      "aux": 16,
+      "norm_log_distance": 0.0001424909219102536
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_ToA02M|0": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_TongB03M",
+      "block": 4,
+      "aux": 17,
+      "norm_log_distance": 0.00010299432090263511
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_ToA02M|1": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_LeeN02M",
+      "block": 4,
+      "aux": 16,
+      "norm_log_distance": 7.403713380432097e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_ToA02M|2": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_9-3_Tysman05M",
+      "block": 3,
+      "aux": 18,
+      "norm_log_distance": 2.2374402932932967e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_ToA02M|3": {
+      "id": "30|asap/Chopin_Etudes_op_10_1_LiYZ02M",
+      "block": 1,
+      "aux": 19,
+      "norm_log_distance": 5.025395299165831e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_ToA02M|4": {
+      "id": "30|asap/Chopin_Etudes_op_10_1_SunY03M",
+      "block": 0,
+      "aux": 18,
+      "norm_log_distance": 1.5336352821605364e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_ToA02M|5": {
+      "id": "30|asap/Schubert_Impromptu_op142_3_RichardsonC06M",
+      "block": 5,
+      "aux": 18,
+      "norm_log_distance": 0.0003435566392842634
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_TongB03M|0": {
+      "id": "30|asap/Chopin_Etudes_op_10_1_YeF03M",
+      "block": 4,
+      "aux": 18,
+      "norm_log_distance": 0.00010577735288517605
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_TongB03M|1": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_KaiRuiR02M",
+      "block": 5,
+      "aux": 18,
+      "norm_log_distance": 0.0005886658889301875
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_TongB03M|2": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_ZhangW01M",
+      "block": 1,
+      "aux": 18,
+      "norm_log_distance": 0.00033925437696305755
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_TongB03M|3": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Sladek02M",
+      "block": 3,
+      "aux": 17,
+      "norm_log_distance": 3.7057608574469106e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_TongB03M|4": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_ToA02M",
+      "block": 0,
+      "aux": 17,
+      "norm_log_distance": 0.00010299432090276836
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_TongB03M|5": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_SunY02M",
+      "block": 1,
+      "aux": 18,
+      "norm_log_distance": 0.0001356936190591404
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_YeZ02M|0": {
+      "id": "30|asap/Schubert_Impromptu_op142_3_RichardsonC06M",
+      "block": 3,
+      "aux": 18,
+      "norm_log_distance": 2.0095425230368194e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_YeZ02M|1": {
+      "id": "30|asap/Bach_Prelude_bwv_868_GonzalezJ05M",
+      "block": 0,
+      "aux": 17,
+      "norm_log_distance": 8.806020855747942e-06
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_YeZ02M|2": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_Richardson02M",
+      "block": 5,
+      "aux": 16,
+      "norm_log_distance": 1.677725280510563e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_YeZ02M|3": {
+      "id": "30|guitarset/03_SS3-84-Bb_comp_mix",
+      "block": 1,
+      "aux": 17,
+      "norm_log_distance": 6.323983512446835e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_YeZ02M|4": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_9-3_Tysman05M",
+      "block": 3,
+      "aux": 18,
+      "norm_log_distance": 6.955160303415714e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_YeZ02M|5": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Shychko02M",
+      "block": 1,
+      "aux": 17,
+      "norm_log_distance": 3.5112001226929317e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_ZhangW01M|0": {
+      "id": "30|asap/Liszt_Annees_de_pelerinage_2_1_Gondoliera_LeungM12M",
+      "block": 4,
+      "aux": 19,
+      "norm_log_distance": 0.00010259521099698157
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_ZhangW01M|1": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_TongB03M",
+      "block": 2,
+      "aux": 18,
+      "norm_log_distance": 0.00033925437696314656
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_ZhangW01M|2": {
+      "id": "30|candombe/csic.1995_ansina1_04",
+      "block": 4,
+      "aux": 16,
+      "norm_log_distance": 0.00038063626895362256
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_ZhangW01M|3": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_9-3_Tysman05M",
+      "block": 5,
+      "aux": 19,
+      "norm_log_distance": 3.210721743181091e-06
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_ZhangW01M|4": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_KimSY02M",
+      "block": 4,
+      "aux": 19,
+      "norm_log_distance": 0.0001931232897393247
+    },
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_ZhangW01M|5": {
+      "id": "30|asap/Chopin_Etudes_op_10_1_YuP02M",
+      "block": 2,
+      "aux": 19,
+      "norm_log_distance": 8.551085234721096e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_9-3_Tysman05M|0": {
+      "id": "30|asap/Chopin_Etudes_op_10_1_SunY03M",
+      "block": 3,
+      "aux": 20,
+      "norm_log_distance": 0.00014324785644463187
+    },
+    "30|asap/Beethoven_Piano_Sonatas_9-3_Tysman05M|1": {
+      "id": "30|asap/Chopin_Ballades_3_LinPeng06M",
+      "block": 0,
+      "aux": 16,
+      "norm_log_distance": 3.3522496365733165e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_9-3_Tysman05M|2": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_KaiRuiR02M",
+      "block": 0,
+      "aux": 19,
+      "norm_log_distance": 0.00011220121127484913
+    },
+    "30|asap/Beethoven_Piano_Sonatas_9-3_Tysman05M|3": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_ToA02M",
+      "block": 2,
+      "aux": 18,
+      "norm_log_distance": 2.2374402932910022e-05
+    },
+    "30|asap/Beethoven_Piano_Sonatas_9-3_Tysman05M|4": {
+      "id": "30|guitarset/03_SS3-84-Bb_comp_mix",
+      "block": 3,
+      "aux": 18,
+      "norm_log_distance": 0.0011734544134857586
+    },
+    "30|asap/Beethoven_Piano_Sonatas_9-3_Tysman05M|5": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_ZhangW01M",
+      "block": 3,
+      "aux": 19,
+      "norm_log_distance": 3.210721743311851e-06
+    },
+    "30|asap/Chopin_Ballades_3_Ko11M|0": {
+      "id": "30|ballroom/ballroom_Media-106017",
+      "block": 5,
+      "aux": 19,
+      "norm_log_distance": 0.00028144126114634154
+    },
+    "30|asap/Chopin_Ballades_3_Ko11M|1": {
+      "id": "30|asap/Schubert_Impromptu_op142_3_SunY08M",
+      "block": 2,
+      "aux": 16,
+      "norm_log_distance": 1.639409540660032e-05
+    },
+    "30|asap/Chopin_Ballades_3_Ko11M|2": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Shychko02M",
+      "block": 5,
+      "aux": 16,
+      "norm_log_distance": 3.0557772901977024e-05
+    },
+    "30|asap/Chopin_Ballades_3_Ko11M|3": {
+      "id": "30|asap/Schubert_Impromptu_op142_3_SunY08M",
+      "block": 1,
+      "aux": 13,
+      "norm_log_distance": 0.0003680388472188085
+    },
+    "30|asap/Chopin_Ballades_3_Ko11M|4": {
+      "id": "30|asap/Schubert_Impromptu_op142_3_YoungS06M",
+      "block": 3,
+      "aux": 14,
+      "norm_log_distance": 0.00019714465012642452
+    },
+    "30|asap/Chopin_Ballades_3_Ko11M|5": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_LeeN02M",
+      "block": 5,
+      "aux": 15,
+      "norm_log_distance": 0.0001347536979578839
+    },
+    "30|asap/Chopin_Ballades_3_LinPeng06M|0": {
+      "id": "30|asap/Bach_Prelude_bwv_891_BLINOV04M",
+      "block": 4,
+      "aux": 16,
+      "norm_log_distance": 2.8533986903915624e-05
+    },
+    "30|asap/Chopin_Ballades_3_LinPeng06M|1": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_RichardsonC02M",
+      "block": 1,
+      "aux": 17,
+      "norm_log_distance": 4.488848043292758e-05
+    },
+    "30|asap/Chopin_Ballades_3_LinPeng06M|2": {
+      "id": "30|asap/Bach_Prelude_bwv_867_HuNY01M",
+      "block": 0,
+      "aux": 17,
+      "norm_log_distance": 0.0001226068563462848
+    },
+    "30|asap/Chopin_Ballades_3_LinPeng06M|3": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_TuanS02M",
+      "block": 5,
+      "aux": 17,
+      "norm_log_distance": 5.061647825205875e-05
+    },
+    "30|asap/Chopin_Ballades_3_LinPeng06M|4": {
+      "id": "30|asap/Bach_Prelude_bwv_867_HuNY01M",
+      "block": 3,
+      "aux": 17,
+      "norm_log_distance": 0.00011703881512038429
+    },
+    "30|asap/Chopin_Ballades_3_LinPeng06M|5": {
+      "id": "30|asap/Bach_Prelude_bwv_868_GonzalezJ05M",
+      "block": 5,
+      "aux": 17,
+      "norm_log_distance": 3.1156872602052807e-07
+    },
+    "30|asap/Chopin_Etudes_op_10_1_ChenW03M|0": {
+      "id": "30|guitarset/03_SS3-84-Bb_comp_mix",
+      "block": 0,
+      "aux": 18,
+      "norm_log_distance": 0.00030952656551220663
+    },
+    "30|asap/Chopin_Etudes_op_10_1_ChenW03M|1": {
+      "id": "30|guitarset/03_SS3-84-Bb_comp_mix",
+      "block": 2,
+      "aux": 19,
+      "norm_log_distance": 0.0003463558368365717
+    },
+    "30|asap/Chopin_Etudes_op_10_1_ChenW03M|2": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_SunY02M",
+      "block": 3,
+      "aux": 19,
+      "norm_log_distance": 0.0002982852171394367
+    },
+    "30|asap/Chopin_Etudes_op_10_1_ChenW03M|3": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_KimSY02M",
+      "block": 5,
+      "aux": 19,
+      "norm_log_distance": 0.0003190014965697218
+    },
+    "30|asap/Chopin_Etudes_op_10_1_ChenW03M|4": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Song03M",
+      "block": 0,
+      "aux": 18,
+      "norm_log_distance": 0.0005878898857723972
+    },
+    "30|asap/Chopin_Etudes_op_10_1_ChenW03M|5": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_SunY02M",
+      "block": 3,
+      "aux": 19,
+      "norm_log_distance": 0.00030806355406998637
+    },
+    "30|asap/Chopin_Etudes_op_10_1_LiYZ02M|0": {
+      "id": "30|asap/Chopin_Etudes_op_10_1_YuP02M",
+      "block": 5,
+      "aux": 20,
+      "norm_log_distance": 0.00042829823518102203
+    },
+    "30|asap/Chopin_Etudes_op_10_1_LiYZ02M|1": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_ToA02M",
+      "block": 3,
+      "aux": 19,
+      "norm_log_distance": 5.0253952991596723e-05
+    },
+    "30|asap/Chopin_Etudes_op_10_1_LiYZ02M|2": {
+      "id": "30|asap/Chopin_Etudes_op_10_1_SunY03M",
+      "block": 1,
+      "aux": 20,
+      "norm_log_distance": 0.00021421856364660372
+    },
+    "30|asap/Chopin_Etudes_op_10_1_LiYZ02M|3": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Tetzloff05M",
+      "block": 0,
+      "aux": 19,
+      "norm_log_distance": 0.000454294058056641
+    },
+    "30|asap/Chopin_Etudes_op_10_1_LiYZ02M|4": {
+      "id": "30|asap/Chopin_Etudes_op_10_1_ChenW03M",
+      "block": 5,
+      "aux": 19,
+      "norm_log_distance": 0.0008691013821776898
+    },
+    "30|asap/Chopin_Etudes_op_10_1_LiYZ02M|5": {
+      "id": "30|asap/Chopin_Etudes_op_10_1_LuM02M",
+      "block": 1,
+      "aux": 19,
+      "norm_log_distance": 0.0005405380004012611
+    },
+    "30|asap/Chopin_Etudes_op_10_1_LuM02M|0": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_Sekino05M",
+      "block": 5,
+      "aux": 20,
+      "norm_log_distance": 0.0001810121126390135
+    },
+    "30|asap/Chopin_Etudes_op_10_1_LuM02M|1": {
+      "id": "30|asap/Chopin_Etudes_op_10_1_LiYZ02M",
+      "block": 5,
+      "aux": 19,
+      "norm_log_distance": 0.0005405380004012392
+    },
+    "30|asap/Chopin_Etudes_op_10_1_LuM02M|2": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_Richardson02M",
+      "block": 3,
+      "aux": 16,
+      "norm_log_distance": 4.4381460549212896e-05
+    },
+    "30|asap/Chopin_Etudes_op_10_1_LuM02M|3": {
+      "id": "30|asap/Chopin_Etudes_op_10_1_SunY03M",
+      "block": 5,
+      "aux": 20,
+      "norm_log_distance": 0.0018498544945097968
+    },
+    "30|asap/Chopin_Etudes_op_10_1_LuM02M|4": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_YeZ02M",
+      "block": 3,
+      "aux": 17,
+      "norm_log_distance": 7.428431560267501e-05
+    },
+    "30|asap/Chopin_Etudes_op_10_1_LuM02M|5": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Sladek02M",
+      "block": 3,
+      "aux": 17,
+      "norm_log_distance": 0.0004640051041964306
+    },
+    "30|asap/Chopin_Etudes_op_10_1_MunA07M|0": {
+      "id": "30|asap/Chopin_Etudes_op_10_1_YeF03M",
+      "block": 2,
+      "aux": 13,
+      "norm_log_distance": 0.0002855955965471959
+    },
+    "30|asap/Chopin_Etudes_op_10_1_MunA07M|1": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_KaiRuiR02M",
+      "block": 5,
+      "aux": 18,
+      "norm_log_distance": 5.6040323581940145e-05
+    },
+    "30|asap/Chopin_Etudes_op_10_1_MunA07M|2": {
+      "id": "30|ballroom/ballroom_Media-105516",
+      "block": 3,
+      "aux": 21,
+      "norm_log_distance": 0.004378660587141762
+    },
+    "30|asap/Chopin_Etudes_op_10_1_MunA07M|3": {
+      "id": "30|asap/Chopin_Etudes_op_10_1_LiYZ02M",
+      "block": 0,
+      "aux": 20,
+      "norm_log_distance": 0.000991546360237815
+    },
+    "30|asap/Chopin_Etudes_op_10_1_MunA07M|4": {
+      "id": "30|ballroom/ballroom_Media-105516",
+      "block": 3,
+      "aux": 21,
+      "norm_log_distance": 0.008785024483305173
+    },
+    "30|asap/Chopin_Etudes_op_10_1_MunA07M|5": {
+      "id": "30|asap/Chopin_Etudes_op_10_1_LiYZ02M",
+      "block": 0,
+      "aux": 20,
+      "norm_log_distance": 0.000720719390798186
+    },
+    "30|asap/Chopin_Etudes_op_10_1_SunY03M|0": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_ToA02M",
+      "block": 4,
+      "aux": 18,
+      "norm_log_distance": 1.533635282157787e-05
+    },
+    "30|asap/Chopin_Etudes_op_10_1_SunY03M|1": {
+      "id": "30|asap/Chopin_Etudes_op_10_1_LiYZ02M",
+      "block": 2,
+      "aux": 20,
+      "norm_log_distance": 0.0002142185636466539
+    },
+    "30|asap/Chopin_Etudes_op_10_1_SunY03M|2": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Sladek02M",
+      "block": 4,
+      "aux": 17,
+      "norm_log_distance": 0.0003059669868531061
+    },
+    "30|asap/Chopin_Etudes_op_10_1_SunY03M|3": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_9-3_Tysman05M",
+      "block": 0,
+      "aux": 20,
+      "norm_log_distance": 0.00014324785644462794
+    },
+    "30|asap/Chopin_Etudes_op_10_1_SunY03M|4": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_LeeN02M",
+      "block": 0,
+      "aux": 18,
+      "norm_log_distance": 0.0003203992067827977
+    },
+    "30|asap/Chopin_Etudes_op_10_1_SunY03M|5": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_9-3_Tysman05M",
+      "block": 0,
+      "aux": 20,
+      "norm_log_distance": 0.00043154019317713624
+    },
+    "30|asap/Chopin_Etudes_op_10_1_YeF03M|0": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Shychko02M",
+      "block": 0,
+      "aux": 17,
+      "norm_log_distance": 0.00038039183326830705
+    },
+    "30|asap/Chopin_Etudes_op_10_1_YeF03M|1": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Sladek02M",
+      "block": 0,
+      "aux": 18,
+      "norm_log_distance": 0.0001551043161845589
+    },
+    "30|asap/Chopin_Etudes_op_10_1_YeF03M|2": {
+      "id": "30|asap/Chopin_Etudes_op_10_1_MunA07M",
+      "block": 0,
+      "aux": 13,
+      "norm_log_distance": 0.0002855955965470841
+    },
+    "30|asap/Chopin_Etudes_op_10_1_YeF03M|3": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_KabuliL02M",
+      "block": 0,
+      "aux": 15,
+      "norm_log_distance": 0.0002835508553130973
+    },
+    "30|asap/Chopin_Etudes_op_10_1_YeF03M|4": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Song03M",
+      "block": 2,
+      "aux": 18,
+      "norm_log_distance": 9.949420650460121e-05
+    },
+    "30|asap/Chopin_Etudes_op_10_1_YeF03M|5": {
+      "id": "30|ballroom/ballroom_Albums-Step_By_Step-09",
+      "block": 3,
+      "aux": 20,
+      "norm_log_distance": 0.0005691575041381371
+    },
+    "30|asap/Chopin_Etudes_op_10_1_YuP02M|0": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_ZhangW01M",
+      "block": 5,
+      "aux": 19,
+      "norm_log_distance": 0.0002902839309122885
+    },
+    "30|asap/Chopin_Etudes_op_10_1_YuP02M|1": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_KaiRuiR02M",
+      "block": 4,
+      "aux": 19,
+      "norm_log_distance": 0.00012530546168705855
+    },
+    "30|asap/Chopin_Etudes_op_10_1_YuP02M|2": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_ZhangW01M",
+      "block": 5,
+      "aux": 19,
+      "norm_log_distance": 8.551085234727483e-05
+    },
+    "30|asap/Chopin_Etudes_op_10_1_YuP02M|3": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_Sekino05M",
+      "block": 5,
+      "aux": 20,
+      "norm_log_distance": 0.00034908072099840484
+    },
+    "30|asap/Chopin_Etudes_op_10_1_YuP02M|4": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Song03M",
+      "block": 2,
+      "aux": 18,
+      "norm_log_distance": 5.527028208108391e-05
+    },
+    "30|asap/Chopin_Etudes_op_10_1_YuP02M|5": {
+      "id": "30|asap/Chopin_Etudes_op_10_1_LiYZ02M",
+      "block": 0,
+      "aux": 20,
+      "norm_log_distance": 0.0004282982351809558
+    },
+    "30|asap/Haydn_Keyboard_Sonatas_39-3_Yarden07M|0": {
+      "id": "30|asap/Bach_Fugue_bwv_888_ZhaoK01M",
+      "block": 4,
+      "aux": 15,
+      "norm_log_distance": 0.00040132697710533244
+    },
+    "30|asap/Haydn_Keyboard_Sonatas_39-3_Yarden07M|1": {
+      "id": "30|asap/Rachmaninoff_Preludes_op_23_6_Nikiforov14M",
+      "block": 4,
+      "aux": 14,
+      "norm_log_distance": 0.00011491841038140448
+    },
+    "30|asap/Haydn_Keyboard_Sonatas_39-3_Yarden07M|2": {
+      "id": "30|asap/Bach_Prelude_bwv_880_LeungR01M",
+      "block": 3,
+      "aux": 15,
+      "norm_log_distance": 0.00034234352544435155
+    },
+    "30|asap/Haydn_Keyboard_Sonatas_39-3_Yarden07M|3": {
+      "id": "30|asap/Bach_Prelude_bwv_880_LeungR01M",
+      "block": 3,
+      "aux": 15,
+      "norm_log_distance": 6.263116802503081e-05
+    },
+    "30|asap/Haydn_Keyboard_Sonatas_39-3_Yarden07M|4": {
+      "id": "30|asap/Bach_Fugue_bwv_863_LeeN01M",
+      "block": 0,
+      "aux": 15,
+      "norm_log_distance": 0.00019910376998219653
+    },
+    "30|asap/Haydn_Keyboard_Sonatas_39-3_Yarden07M|5": {
+      "id": "30|asap/Bach_Prelude_bwv_880_LeungR01M",
+      "block": 2,
+      "aux": 15,
+      "norm_log_distance": 0.0002372944467417848
+    },
+    "30|asap/Liszt_Annees_de_pelerinage_2_1_Gondoliera_LeungM12M|0": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_GonzalezJ06M",
+      "block": 5,
+      "aux": 18,
+      "norm_log_distance": 0.00017345731009801683
+    },
+    "30|asap/Liszt_Annees_de_pelerinage_2_1_Gondoliera_LeungM12M|1": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_YeZ02M",
+      "block": 0,
+      "aux": 18,
+      "norm_log_distance": 8.116470262150878e-05
+    },
+    "30|asap/Liszt_Annees_de_pelerinage_2_1_Gondoliera_LeungM12M|2": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_LeeN02M",
+      "block": 5,
+      "aux": 15,
+      "norm_log_distance": 1.8291634790265107e-05
+    },
+    "30|asap/Liszt_Annees_de_pelerinage_2_1_Gondoliera_LeungM12M|3": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_Richardson02M",
+      "block": 4,
+      "aux": 16,
+      "norm_log_distance": 0.0004059044368997071
+    },
+    "30|asap/Liszt_Annees_de_pelerinage_2_1_Gondoliera_LeungM12M|4": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_ZhangW01M",
+      "block": 0,
+      "aux": 19,
+      "norm_log_distance": 0.00010259521099694949
+    },
+    "30|asap/Liszt_Annees_de_pelerinage_2_1_Gondoliera_LeungM12M|5": {
+      "id": "30|asap/Bach_Fugue_bwv_863_TongB01M",
+      "block": 3,
+      "aux": 14,
+      "norm_log_distance": 1.619229504778483e-05
+    },
+    "30|asap/Rachmaninoff_Preludes_op_23_6_Nikiforov14M|0": {
+      "id": "30|asap/Bach_Fugue_bwv_888_ZhaoK01M",
+      "block": 5,
+      "aux": 16,
+      "norm_log_distance": 0.00092073852366427
+    },
+    "30|asap/Rachmaninoff_Preludes_op_23_6_Nikiforov14M|1": {
+      "id": "30|asap/Bach_Fugue_bwv_863_TongB01M",
+      "block": 5,
+      "aux": 15,
+      "norm_log_distance": 0.000515214595713369
+    },
+    "30|asap/Rachmaninoff_Preludes_op_23_6_Nikiforov14M|2": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_RichardsonC02M",
+      "block": 0,
+      "aux": 17,
+      "norm_log_distance": 1.6358241755908328e-06
+    },
+    "30|asap/Rachmaninoff_Preludes_op_23_6_Nikiforov14M|3": {
+      "id": "30|asap/Bach_Fugue_bwv_863_LeeN01M",
+      "block": 1,
+      "aux": 16,
+      "norm_log_distance": 0.0008015251850447631
+    },
+    "30|asap/Rachmaninoff_Preludes_op_23_6_Nikiforov14M|4": {
+      "id": "30|asap/Haydn_Keyboard_Sonatas_39-3_Yarden07M",
+      "block": 1,
+      "aux": 14,
+      "norm_log_distance": 0.00011491841038147395
+    },
+    "30|asap/Rachmaninoff_Preludes_op_23_6_Nikiforov14M|5": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_KaszoS09M",
+      "block": 0,
+      "aux": 15,
+      "norm_log_distance": 0.00014461074705517262
+    },
+    "30|asap/Schubert_Impromptu_op142_3_Richardson07M|0": {
+      "id": "30|asap/Schubert_Impromptu_op142_3_SunY08M",
+      "block": 5,
+      "aux": 13,
+      "norm_log_distance": 0.00016350395450985696
+    },
+    "30|asap/Schubert_Impromptu_op142_3_Richardson07M|1": {
+      "id": "30|asap/Schubert_Impromptu_op142_3_SunY08M",
+      "block": 0,
+      "aux": 13,
+      "norm_log_distance": 0.00014676911911093462
+    },
+    "30|asap/Schubert_Impromptu_op142_3_Richardson07M|2": {
+      "id": "30|asap/Bach_Fugue_bwv_863_TongB01M",
+      "block": 1,
+      "aux": 14,
+      "norm_log_distance": 5.448915661329573e-05
+    },
+    "30|asap/Schubert_Impromptu_op142_3_Richardson07M|3": {
+      "id": "30|asap/Schubert_Impromptu_op142_3_SunY08M",
+      "block": 5,
+      "aux": 13,
+      "norm_log_distance": 0.00012369743282290594
+    },
+    "30|asap/Schubert_Impromptu_op142_3_Richardson07M|4": {
+      "id": "30|asap/Bach_Fugue_bwv_863_Shychko01M",
+      "block": 2,
+      "aux": 14,
+      "norm_log_distance": 0.00025640517979335335
+    },
+    "30|asap/Schubert_Impromptu_op142_3_Richardson07M|5": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_WangH03M",
+      "block": 3,
+      "aux": 14,
+      "norm_log_distance": 5.33983067267441e-05
+    },
+    "30|asap/Schubert_Impromptu_op142_3_RichardsonC06M|0": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_RichardsonC02M",
+      "block": 3,
+      "aux": 18,
+      "norm_log_distance": 2.7375188542459136e-05
+    },
+    "30|asap/Schubert_Impromptu_op142_3_RichardsonC06M|1": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_Tetzloff05M",
+      "block": 4,
+      "aux": 16,
+      "norm_log_distance": 6.635167443311797e-05
+    },
+    "30|asap/Schubert_Impromptu_op142_3_RichardsonC06M|2": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_GonzalezJ06M",
+      "block": 2,
+      "aux": 18,
+      "norm_log_distance": 8.442306719163382e-05
+    },
+    "30|asap/Schubert_Impromptu_op142_3_RichardsonC06M|3": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_YeZ02M",
+      "block": 0,
+      "aux": 18,
+      "norm_log_distance": 2.0095425230399713e-05
+    },
+    "30|asap/Schubert_Impromptu_op142_3_RichardsonC06M|4": {
+      "id": "30|asap/Bach_Prelude_bwv_867_HuNY01M",
+      "block": 5,
+      "aux": 17,
+      "norm_log_distance": 0.00011878826332987033
+    },
+    "30|asap/Schubert_Impromptu_op142_3_RichardsonC06M|5": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_ToA02M",
+      "block": 5,
+      "aux": 18,
+      "norm_log_distance": 0.0003435566392842016
+    },
+    "30|asap/Schubert_Impromptu_op142_3_SunY08M|0": {
+      "id": "30|asap/Schubert_Impromptu_op142_3_Richardson07M",
+      "block": 1,
+      "aux": 13,
+      "norm_log_distance": 0.00014676911911100913
+    },
+    "30|asap/Schubert_Impromptu_op142_3_SunY08M|1": {
+      "id": "30|asap/Chopin_Ballades_3_Ko11M",
+      "block": 3,
+      "aux": 13,
+      "norm_log_distance": 0.00036803884721891357
+    },
+    "30|asap/Schubert_Impromptu_op142_3_SunY08M|2": {
+      "id": "30|asap/Chopin_Ballades_3_Ko11M",
+      "block": 1,
+      "aux": 16,
+      "norm_log_distance": 1.639409540668965e-05
+    },
+    "30|asap/Schubert_Impromptu_op142_3_SunY08M|3": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_LeeN02M",
+      "block": 3,
+      "aux": 16,
+      "norm_log_distance": 0.0005490214304585064
+    },
+    "30|asap/Schubert_Impromptu_op142_3_SunY08M|4": {
+      "id": "30|asap/Bach_Fugue_bwv_863_TongB01M",
+      "block": 0,
+      "aux": 14,
+      "norm_log_distance": 0.0004755773291855167
+    },
+    "30|asap/Schubert_Impromptu_op142_3_SunY08M|5": {
+      "id": "30|asap/Schubert_Impromptu_op142_3_Richardson07M",
+      "block": 3,
+      "aux": 13,
+      "norm_log_distance": 0.00012369743282286704
+    },
+    "30|asap/Schubert_Impromptu_op142_3_YoungS06M|0": {
+      "id": "30|asap/Bach_Fugue_bwv_888_ZhaoK01M",
+      "block": 3,
+      "aux": 14,
+      "norm_log_distance": 4.592311155761774e-06
+    },
+    "30|asap/Schubert_Impromptu_op142_3_YoungS06M|1": {
+      "id": "30|asap/Bach_Fugue_bwv_863_Shychko01M",
+      "block": 5,
+      "aux": 13,
+      "norm_log_distance": 0.0007312095459543087
+    },
+    "30|asap/Schubert_Impromptu_op142_3_YoungS06M|2": {
+      "id": "30|asap/Bach_Fugue_bwv_863_Shychko01M",
+      "block": 0,
+      "aux": 13,
+      "norm_log_distance": 4.71639631918143e-05
+    },
+    "30|asap/Schubert_Impromptu_op142_3_YoungS06M|3": {
+      "id": "30|asap/Chopin_Ballades_3_Ko11M",
+      "block": 4,
+      "aux": 14,
+      "norm_log_distance": 0.0001971446501265493
+    },
+    "30|asap/Schubert_Impromptu_op142_3_YoungS06M|4": {
+      "id": "30|asap/Bach_Fugue_bwv_863_Shychko01M",
+      "block": 5,
+      "aux": 13,
+      "norm_log_distance": 0.00023122389914387233
+    },
+    "30|asap/Schubert_Impromptu_op142_3_YoungS06M|5": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_WangH03M",
+      "block": 3,
+      "aux": 14,
+      "norm_log_distance": 9.164653500311402e-05
+    },
+    "30|ballroom/ballroom_Albums-Step_By_Step-09|0": {
+      "id": "30|ballroom/ballroom_Media-106017",
+      "block": 1,
+      "aux": 20,
+      "norm_log_distance": 0.0009717917508744328
+    },
+    "30|ballroom/ballroom_Albums-Step_By_Step-09|1": {
+      "id": "30|ballroom/ballroom_Media-106017",
+      "block": 1,
+      "aux": 20,
+      "norm_log_distance": 0.0010626804692576736
+    },
+    "30|ballroom/ballroom_Albums-Step_By_Step-09|2": {
+      "id": "30|ballroom/ballroom_Media-106017",
+      "block": 1,
+      "aux": 20,
+      "norm_log_distance": 0.0002647015567942446
+    },
+    "30|ballroom/ballroom_Albums-Step_By_Step-09|3": {
+      "id": "30|asap/Chopin_Etudes_op_10_1_YeF03M",
+      "block": 5,
+      "aux": 20,
+      "norm_log_distance": 0.0005691575041382373
+    },
+    "30|ballroom/ballroom_Albums-Step_By_Step-09|4": {
+      "id": "30|ballroom/ballroom_Media-106017",
+      "block": 4,
+      "aux": 20,
+      "norm_log_distance": 0.00011971515938593449
+    },
+    "30|ballroom/ballroom_Albums-Step_By_Step-09|5": {
+      "id": "30|ballroom/ballroom_Media-106017",
+      "block": 1,
+      "aux": 20,
+      "norm_log_distance": 0.0031598046408046416
+    },
+    "30|ballroom/ballroom_Media-105119|0": {
+      "id": "30|ballroom/ballroom_Media-105516",
+      "block": 0,
+      "aux": 21,
+      "norm_log_distance": 0.00015366253187688422
+    },
+    "30|ballroom/ballroom_Media-105119|1": {
+      "id": "30|ballroom/ballroom_Media-105516",
+      "block": 5,
+      "aux": 22,
+      "norm_log_distance": 0.00016857723514715142
+    },
+    "30|ballroom/ballroom_Media-105119|2": {
+      "id": "30|ballroom/ballroom_Media-105516",
+      "block": 4,
+      "aux": 22,
+      "norm_log_distance": 6.0169546518380985e-05
+    },
+    "30|ballroom/ballroom_Media-105119|3": {
+      "id": "30|ballroom/ballroom_Media-105516",
+      "block": 1,
+      "aux": 22,
+      "norm_log_distance": 0.00029442022175071815
+    },
+    "30|ballroom/ballroom_Media-105119|4": {
+      "id": "30|ballroom/ballroom_Media-105516",
+      "block": 1,
+      "aux": 22,
+      "norm_log_distance": 0.0005446319074714975
+    },
+    "30|ballroom/ballroom_Media-105119|5": {
+      "id": "30|ballroom/ballroom_Media-105516",
+      "block": 1,
+      "aux": 22,
+      "norm_log_distance": 2.0450666079235285e-05
+    },
+    "30|ballroom/ballroom_Media-105516|0": {
+      "id": "30|ballroom/ballroom_Media-105119",
+      "block": 0,
+      "aux": 21,
+      "norm_log_distance": 0.00015366253187701774
+    },
+    "30|ballroom/ballroom_Media-105516|1": {
+      "id": "30|ballroom/ballroom_Media-105119",
+      "block": 5,
+      "aux": 22,
+      "norm_log_distance": 2.045066607930527e-05
+    },
+    "30|ballroom/ballroom_Media-105516|2": {
+      "id": "30|ballroom/ballroom_Media-105119",
+      "block": 2,
+      "aux": 22,
+      "norm_log_distance": 0.00027447762474699775
+    },
+    "30|ballroom/ballroom_Media-105516|3": {
+      "id": "30|ballroom/ballroom_Media-105119",
+      "block": 0,
+      "aux": 21,
+      "norm_log_distance": 0.0001740848393754494
+    },
+    "30|ballroom/ballroom_Media-105516|4": {
+      "id": "30|ballroom/ballroom_Media-105119",
+      "block": 2,
+      "aux": 22,
+      "norm_log_distance": 6.016954651838532e-05
+    },
+    "30|ballroom/ballroom_Media-105516|5": {
+      "id": "30|ballroom/ballroom_Media-105119",
+      "block": 1,
+      "aux": 22,
+      "norm_log_distance": 0.00016857723514715562
+    },
+    "30|ballroom/ballroom_Media-106017|0": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_KaiRuiR02M",
+      "block": 0,
+      "aux": 19,
+      "norm_log_distance": 0.00021640689540443407
+    },
+    "30|ballroom/ballroom_Media-106017|1": {
+      "id": "30|ballroom/ballroom_Albums-Step_By_Step-09",
+      "block": 2,
+      "aux": 20,
+      "norm_log_distance": 0.00026470155679415885
+    },
+    "30|ballroom/ballroom_Media-106017|2": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_GonzalezJ06M",
+      "block": 0,
+      "aux": 19,
+      "norm_log_distance": 0.00023862083832570442
+    },
+    "30|ballroom/ballroom_Media-106017|3": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_GonzalezJ06M",
+      "block": 0,
+      "aux": 19,
+      "norm_log_distance": 0.00015486781531613163
+    },
+    "30|ballroom/ballroom_Media-106017|4": {
+      "id": "30|ballroom/ballroom_Albums-Step_By_Step-09",
+      "block": 4,
+      "aux": 20,
+      "norm_log_distance": 0.00011971515938586055
+    },
+    "30|ballroom/ballroom_Media-106017|5": {
+      "id": "30|asap/Chopin_Ballades_3_Ko11M",
+      "block": 0,
+      "aux": 19,
+      "norm_log_distance": 0.0002814412611463327
+    },
+    "30|candombe/csic.1995_ansina1_04|0": {
+      "id": "30|candombe/csic.1995_ansina2_03",
+      "block": 2,
+      "aux": 17,
+      "norm_log_distance": 0.0002647379748357261
+    },
+    "30|candombe/csic.1995_ansina1_04|1": {
+      "id": "30|candombe/csic.1995_ansina2_03",
+      "block": 5,
+      "aux": 16,
+      "norm_log_distance": 0.0001428331828166835
+    },
+    "30|candombe/csic.1995_ansina1_04|2": {
+      "id": "30|candombe/csic.1995_ansina2_03",
+      "block": 2,
+      "aux": 17,
+      "norm_log_distance": 0.00035939494593805957
+    },
+    "30|candombe/csic.1995_ansina1_04|3": {
+      "id": "30|candombe/csic.1995_ansina2_03",
+      "block": 5,
+      "aux": 16,
+      "norm_log_distance": 0.00048707998342071223
+    },
+    "30|candombe/csic.1995_ansina1_04|4": {
+      "id": "30|candombe/csic.1995_ansina2_03",
+      "block": 3,
+      "aux": 16,
+      "norm_log_distance": 9.741502113535084e-06
+    },
+    "30|candombe/csic.1995_ansina1_04|5": {
+      "id": "30|candombe/csic.1995_ansina2_03",
+      "block": 1,
+      "aux": 16,
+      "norm_log_distance": 0.00013362266713374627
+    },
+    "30|candombe/csic.1995_ansina2_03|0": {
+      "id": "30|candombe/csic.1995_ansina1_04",
+      "block": 1,
+      "aux": 16,
+      "norm_log_distance": 0.0002093284649850178
+    },
+    "30|candombe/csic.1995_ansina2_03|1": {
+      "id": "30|candombe/csic.1995_ansina1_04",
+      "block": 4,
+      "aux": 16,
+      "norm_log_distance": 3.991700115508492e-05
+    },
+    "30|candombe/csic.1995_ansina2_03|2": {
+      "id": "30|candombe/csic.1995_ansina1_04",
+      "block": 0,
+      "aux": 17,
+      "norm_log_distance": 0.00026473797483584353
+    },
+    "30|candombe/csic.1995_ansina2_03|3": {
+      "id": "30|candombe/csic.1995_ansina1_04",
+      "block": 4,
+      "aux": 16,
+      "norm_log_distance": 9.741502113539796e-06
+    },
+    "30|candombe/csic.1995_ansina2_03|4": {
+      "id": "30|candombe/csic.1995_ansina1_04",
+      "block": 2,
+      "aux": 17,
+      "norm_log_distance": 0.0006945381876043635
+    },
+    "30|candombe/csic.1995_ansina2_03|5": {
+      "id": "30|candombe/csic.1995_ansina1_04",
+      "block": 1,
+      "aux": 16,
+      "norm_log_distance": 0.00014283318281664136
+    },
+    "30|candombe/proyecto.1992_lobo_01|0": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_KabuliL02M",
+      "block": 4,
+      "aux": 16,
+      "norm_log_distance": 0.00028601753775362343
+    },
+    "30|candombe/proyecto.1992_lobo_01|1": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_KabuliL02M",
+      "block": 4,
+      "aux": 16,
+      "norm_log_distance": 0.0012953063060684364
+    },
+    "30|candombe/proyecto.1992_lobo_01|2": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_TuanS02M",
+      "block": 1,
+      "aux": 15,
+      "norm_log_distance": 0.0005105829473569449
+    },
+    "30|candombe/proyecto.1992_lobo_01|3": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_KabuliL02M",
+      "block": 4,
+      "aux": 16,
+      "norm_log_distance": 0.00046431277295629975
+    },
+    "30|candombe/proyecto.1992_lobo_01|4": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_Richardson02M",
+      "block": 2,
+      "aux": 15,
+      "norm_log_distance": 0.00024762442346846944
+    },
+    "30|candombe/proyecto.1992_lobo_01|5": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_KabuliL02M",
+      "block": 4,
+      "aux": 16,
+      "norm_log_distance": 0.0005626417408835566
+    },
+    "30|guitarset/01_SS2-107-Ab_comp_mix|0": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_TuanS02M",
+      "block": 0,
+      "aux": 14,
+      "norm_log_distance": 0.0017267531305376037
+    },
+    "30|guitarset/01_SS2-107-Ab_comp_mix|1": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_TuanS02M",
+      "block": 2,
+      "aux": 14,
+      "norm_log_distance": 0.0017980168301766645
+    },
+    "30|guitarset/01_SS2-107-Ab_comp_mix|2": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_TuanS02M",
+      "block": 0,
+      "aux": 14,
+      "norm_log_distance": 0.0024598063187978394
+    },
+    "30|guitarset/01_SS2-107-Ab_comp_mix|3": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_TuanS02M",
+      "block": 0,
+      "aux": 14,
+      "norm_log_distance": 0.0017452196287110744
+    },
+    "30|guitarset/01_SS2-107-Ab_comp_mix|4": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_TuanS02M",
+      "block": 0,
+      "aux": 14,
+      "norm_log_distance": 0.0023692903770856453
+    },
+    "30|guitarset/01_SS2-107-Ab_comp_mix|5": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_17-1_no_repeat_TuanS02M",
+      "block": 2,
+      "aux": 14,
+      "norm_log_distance": 0.00200623381606691
+    },
+    "30|guitarset/03_SS3-84-Bb_comp_mix|0": {
+      "id": "30|asap/Chopin_Etudes_op_10_1_ChenW03M",
+      "block": 0,
+      "aux": 18,
+      "norm_log_distance": 0.0003095265655122634
+    },
+    "30|guitarset/03_SS3-84-Bb_comp_mix|1": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_YeZ02M",
+      "block": 3,
+      "aux": 17,
+      "norm_log_distance": 6.323983512441763e-05
+    },
+    "30|guitarset/03_SS3-84-Bb_comp_mix|2": {
+      "id": "30|asap/Chopin_Etudes_op_10_1_ChenW03M",
+      "block": 1,
+      "aux": 19,
+      "norm_log_distance": 0.00034635583683647974
+    },
+    "30|guitarset/03_SS3-84-Bb_comp_mix|3": {
+      "id": "30|asap/Beethoven_Piano_Sonatas_9-3_Tysman05M",
+      "block": 4,
+      "aux": 18,
+      "norm_log_distance": 0.0011734544134858304
+    },
+    "30|guitarset/03_SS3-84-Bb_comp_mix|4": {
+      "id": "30|asap/Chopin_Etudes_op_10_1_LuM02M",
+      "block": 4,
+      "aux": 17,
+      "norm_log_distance": 0.0008549032683611346
+    },
+    "30|guitarset/03_SS3-84-Bb_comp_mix|5": {
+      "id": "30|asap/Chopin_Etudes_op_10_1_LuM02M",
+      "block": 4,
+      "aux": 17,
+      "norm_log_distance": 0.000769664163544255
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "audio_controls": [
+    "30|asap/Chopin_Etudes_op_10_1_LuM02M",
+    "30|asap/Beethoven_Piano_Sonatas_21-1_no_repeat_YeZ02M",
+    "30|ballroom/ballroom_Albums-Step_By_Step-09",
+    "30|ballroom/ballroom_Media-105516",
+    "30|asap/Chopin_Ballades_3_LinPeng06M",
+    "30|asap/Bach_Prelude_bwv_867_Sham01M"
+  ],
+  "cuts": [
+    1,
+    2.5,
+    4
+  ],
+  "conditions": [
+    "C0",
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8"
+  ],
+  "reference": "B4 opening target, identical suffix strings, 512 new tokens; C0 from primary, C1 exact completed lines, C8 D0 generated lines; zero/donor replace music only"
+}
