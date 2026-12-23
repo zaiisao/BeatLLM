@@ -92,6 +92,7 @@ def sync(push):
         changed=changed or bool(pending)
     if changed and push:
         subprocess.run(['git','add',str(D)],check=True)
+        subprocess.run(['git','add','-f',str(OUT)],check=True)
         dirty=subprocess.run(['git','diff','--cached','--quiet']).returncode
         if dirty:
             subprocess.run(['git','commit','-m','Record completed backbone study stages'],check=True)
