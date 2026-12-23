@@ -159,7 +159,7 @@ def main():
   for r in read(pp):
    if r['condition']!='B4':continue
    for cut in (1.,2.5,4.):
-    z={k:v for k,v in r.items() if k not in ('reference_ids','logp','token_kinds')};z.update(condition='C0',cut=cut)
+    z={k:v for k,v in r.items() if k not in ('reference_ids','logp','token_kinds')};z.update(condition='C0',cut=cut,audio='actual')
     allrows.append(score_row(z,'history',tok))
  lines(D/'scored.jsonl',allrows)
  groups=collections.defaultdict(dict)
