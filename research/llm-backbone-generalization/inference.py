@@ -30,10 +30,15 @@ def clear(b):
     for mod in b.model.modules():
         if 'rope_deltas' in mod.__dict__:mod.__dict__['rope_deltas']=None
 def one(model,b,f,q,limit):
-    clear(b);torch.cuda.synchronize();t=time.perf_counter()
+    clear(b)
+    for i in range(torch.cuda.device_count()):
+        torch.cuda.synchronize(i);torch.cuda.reset_peak_memory_stats(i)
+    t=time.perf_counter()
     pred=model.generate(f,q,max_new_tokens=limit)
-    torch.cuda.synchronize()
-    return {k:pred[k] for k in ('text','raw_token_ids','eos','truncated','generated_tokens','input_tokens')}|{'seconds':time.perf_counter()-t}
+    for i in range(torch.cuda.device_count()):torch.cuda.synchronize(i)
+    return {k:pred[k] for k in ('text','raw_token_ids','eos','truncated','generated_tokens','input_tokens','musical_tokens')}|{
+        'seconds':time.perf_counter()-t,
+        'peak_gib':[torch.cuda.max_memory_allocated(i)/2**30 for i in range(torch.cuda.device_count())]}
 def main():
     p=argparse.ArgumentParser();p.add_argument('--model',choices=[*MODELS,'o2'],required=True)
     p.add_argument('--step',type=int,default=3000);p.add_argument('--diagnostic',action='store_true')

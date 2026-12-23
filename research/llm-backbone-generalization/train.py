@@ -95,13 +95,16 @@ def main():
         assert ck['manifest_sha']==sha(MANIFEST) and ck['steps']==a0.steps
         adapter.load_state_dict(ck['adapter']);opt.load_state_dict(ck['optimizer']);sched.load_state_dict(ck['scheduler'])
         start=ck['step'];torch.set_rng_state(ck['rng']);torch.cuda.set_rng_state_all(ck['cuda_rng'])
-    elif (out/'resume.pt').exists() or log.exists():
+    elif (out/'resume.pt').exists() or (log.exists() and log.stat().st_size):
         raise RuntimeError('Existing run: use --resume')
     for i in range(torch.cuda.device_count()):torch.cuda.reset_peak_memory_stats(i)
     with log.open('a' if start else 'w') as f:
         for i in range(start,a0.steps):
             r=rows[i];t=time.perf_counter()
             feat=load_feature_cache(r['feature_cache'],device=dev)
+            if r.get('source_duration_s',5)>5:
+                from local_features import sliced
+                start=float(r['window_start_s']);feat=sliced(feat,start,start+5)
             target=b.tokenizer(row_target(r),add_special_tokens=False)['input_ids']+[b.eos_token_id]
             ids=torch.tensor([target],device=dev,dtype=torch.long)
             opt.zero_grad(set_to_none=True)

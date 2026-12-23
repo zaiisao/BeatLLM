@@ -41,6 +41,10 @@ def sync(push):
                             if i>=n:break
                             dst.write(line)
                     gz(tmp,dest);tmp.unlink();changed=True
+    for p in sorted((R/'logs').glob('diagnostic_*.jsonl')):
+        dest=OUT/(p.name+'.gz')
+        if (R/'logs'/'campaign.jsonl').exists() and 'diagnostic_finished' in (R/'logs'/'campaign.jsonl').read_text() and not dest.exists():
+            gz(p,dest);changed=True
     # Full generation files are safe to archive only after scoring succeeded.
     for name in ('qwen27','qwen9','qwen4','mistral7','o2'):
         summary=D/(name+'_summary.json')
