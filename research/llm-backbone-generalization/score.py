@@ -97,7 +97,14 @@ def evaluate(raw,manifest):
                 elif task=='beats_per_complete_bar':
                     text=', '.join(t for t in texts if t.upper()!='NONE') or 'NONE'
                 else:text='INVALID'
-            else:text=z['text'];eos=z['eos']
+            else:
+                text=z['text'];eos=z['eos']
+                if 'local_offset_s' in z and task in ('first_after','last_before','next_downbeat',
+                                                       'previous_downbeat','nearest_downbeat'):
+                    answer=text.strip()
+                    if re.fullmatch(r'\d+(?:\.\d+)?',answer):
+                        value=float(answer)
+                        text=f"{value+z['local_offset_s']:.2f}" if 0<=value<5 else 'INVALID'
             met=qa(text,eos,row)
             out.append(dict(index=z['index'],panel=z['panel'],mode=z['mode'],task=task,
                 recording_id=z['recording_id'],corpus=row['corpus'],valid=met['valid'],

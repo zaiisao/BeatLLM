@@ -71,7 +71,7 @@ def sync(push):
             except json.JSONDecodeError: continue
             if event.get('event')=='diagnostic_finished':finished.add(event['model'])
     for p in sorted((R/'logs').glob('diagnostic_*.jsonl')):
-        model=p.stem.removeprefix('diagnostic_');dest=OUT/(p.name+'.gz')
+        model=p.stem[len('diagnostic_'):];dest=OUT/(p.name+'.gz')
         if model in finished and not dest.exists():
             gz(p,dest);changed=True
     # Full generation files are safe to archive only after scoring succeeded.

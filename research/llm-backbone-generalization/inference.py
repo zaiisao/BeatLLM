@@ -42,7 +42,7 @@ def one(model,b,f,q,limit):
 def main():
     p=argparse.ArgumentParser();p.add_argument('--model',choices=[*MODELS,'o2'],required=True)
     p.add_argument('--step',type=int,default=3000);p.add_argument('--diagnostic',action='store_true')
-    p.add_argument('--panels',default='canonical5_official_features,relational,matched5,matched10,matched20,matched30,meter96,phase96')
+    p.add_argument('--panels',default='canonical5_official_features,relational,matched5,matched10,matched20,matched30,meter96,phase96,matchedqa5,matchedqa10,matchedqa20,matchedqa30')
     a=p.parse_args()
     if a.model=='o2':
         ck=Path('/disk3/jaehoon/BeatLLM-migration/length-agnostic-temporal-grounding/research/continuation_optimizer_audit/runs/O2/step-000250.pt')
@@ -71,6 +71,13 @@ def main():
                 limit=1200 if d>=20 and task.endswith('_list') else 512 if task.endswith('_list') else 64
                 if mode=='A':
                     pred=one(model,b,f,row_question(row),limit);parts=None
+                elif 'reference_template' in row:
+                    # Select a window using only the question reference, never the answer.
+                    start=min(max(int(row['reference_frame'])-125,0),round(d*50)-250)/50
+                    local_ref=(int(row['reference_frame'])-round(start*50))/50
+                    question=row['reference_template'].format(t=f'{local_ref:.2f}')
+                    pred=one(model,b,sliced(f,start,start+5),question,limit)
+                    pred.update(local_offset_s=start,local_question=question);parts=None
                 else:
                     parts=[]
                     for s,e,lo,hi in (windows(d) if task.endswith('_list') else [(s,min(s+5,d),s,min(s+5,d)) for s in range(0,int(d),5)]):
