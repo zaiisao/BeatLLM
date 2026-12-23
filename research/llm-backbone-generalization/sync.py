@@ -58,6 +58,9 @@ def sync(push):
         dest=OUT/'campaign.jsonl'
         if not dest.exists() or dest.read_bytes()!=log.read_bytes():
             shutil.copyfile(log,dest);changed=True
+    if push:
+        pending=subprocess.run(['git','status','--porcelain','--',str(D)],capture_output=True,text=True,check=True).stdout
+        changed=changed or bool(pending)
     if changed and push:
         subprocess.run(['git','add',str(D)],check=True)
         dirty=subprocess.run(['git','diff','--cached','--quiet']).returncode

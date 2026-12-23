@@ -34,7 +34,7 @@ def one(model,b,f,q,limit):
     for i in range(torch.cuda.device_count()):
         torch.cuda.synchronize(i);torch.cuda.reset_peak_memory_stats(i)
     t=time.perf_counter()
-    pred=model.generate(f,q,max_new_tokens=limit)
+    pred=model.generate(f,q,max_new_tokens=limit,use_cache=True)
     for i in range(torch.cuda.device_count()):torch.cuda.synchronize(i)
     return {k:pred[k] for k in ('text','raw_token_ids','eos','truncated','generated_tokens','input_tokens','musical_tokens')}|{
         'seconds':time.perf_counter()-t,

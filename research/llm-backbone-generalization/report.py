@@ -1,7 +1,7 @@
 """Build the study report from completed measurements only."""
 import collections, json, statistics, time
 from pathlib import Path
-from score import D,read
+from score import D,read,qa
 from train import ROOT,sha
 def dump(p,x):p.write_text(json.dumps(x,indent=2,allow_nan=False)+'\n')
 def avg(v):return statistics.mean(v) if v else None
@@ -22,7 +22,19 @@ def main():
             curves[m]=[dict(step=i+len(rs[i:i+250]),mean_loss=avg([r['loss'] for r in rs[i:i+250]]),
                           mean_seconds=avg([r['seconds'] for r in rs[i:i+250]]))
                        for i in range(0,len(rs),250)]
-    dump(D/'training_cost.json',costs);dump(D/'learning_curves.json',curves)
+    stages={}
+    manifest=read(D/'dev.jsonl')
+    for path in sorted((ROOT/'logs').glob('stage_*.jsonl')):
+        rs=read(path);groups=collections.defaultdict(list)
+        for r in rs:
+            if r['metrics']:
+                for k,v in r['metrics'].items():
+                    if k.endswith('50'):groups[r['panel']+'|'+r['task']+'|'+k].append(v['f'])
+            else:
+                met=qa(r['text'],r['eos'],manifest[r['index']]['row'])
+                groups[r['panel']+'|'+r['task']+'|within'].append(met['within'])
+        stages[path.stem]={k:dict(n=len(v),mean=avg(v)) for k,v in groups.items()}
+    dump(D/'training_cost.json',costs);dump(D/'learning_curves.json',dict(training=curves,development=stages))
     for m in models:
         raw=sorted((ROOT/'logs').glob('eval_'+m+'_*.jsonl'))
         if raw:
@@ -60,16 +72,30 @@ def main():
     for m in models:
         a=pair(m,'matched30|A|joint_list');b=pair(m,'matched30|B|joint_list')
         if None not in a+b:lines.append(f"- {m} local minus full at 30s: beat {100*(b[0]-a[0]):+.2f} pp, downbeat {100*(b[1]-a[1]):+.2f} pp.")
-    lines+=['','See paired_comparisons.json for recording-clustered intervals and TABLES.md for task results. '
-       'Differences between families also include tokenizer, pretraining and architecture effects. '
-       'O2 is historical and has a different training lineage.','','## Conclusions and limits','',
-       '1. Interface generalization is assessed from the independently trained adapters and their tracking and QA validity.',
-       '2. Capacity effects require comparing the matched Qwen runs; paired intervals are in the comparison file.',
-       '3. Broader understanding is assessed by relational, tempo, complete-bar and beat-position panels.',
-       '4. The 4B comparison measures the smaller model at matched examples and updates.',
-       '5. Local generation is evaluated on the same recordings for each backbone.',
-       '6. Training cost and native token exposure are in training_cost.json; inference costs are reported separately.',
-       '7. An ICME recommendation should use the complete matched results, uncertainty and cost together.']
+    lines+=['','## Musical understanding','',
+        '| Backbone | Relational within 50 ms | Tempo within 0.51 BPM | Complete bars exact | Beat position exact |',
+        '|---|---:|---:|---:|---:|']
+    def qa_group(m,panel,field):
+        group=[z for k,z in summaries[m].items() if k.split('|')[0]==panel and k.split('|')[1]=='A' and 'qa' in z]
+        return sum(z['n']*z['qa'][field] for z in group)/sum(z['n'] for z in group) if group else None
+    for m in models:
+        tempo=summaries[m].get('canonical5_official_features|A|overall_tempo',{}).get('qa',{}).get('within')
+        lines.append(f"| {m} | {pct(qa_group(m,'relational','within'))} | {pct(tempo)} | "
+                     f"{pct(qa_group(m,'meter96','exact'))} | {pct(qa_group(m,'phase96','exact'))} |")
+    lines+=['','## Conclusions and limits','',
+       '- **Generalization:** tracking and QA values above measure transfer through the native interface.',
+       '- **Capacity:** paired differences and 95% intervals are in paired_comparisons.json. '
+       'The 27B model also differs in pretraining and revision.',
+       '- **Smaller backbone:** compare Qwen4 against Qwen9 on both tracking and QA; matched examples do not imply matched compute.',
+       '- **Local generation:** the 30-second differences above compare the same recordings. '
+       'B uses local adaptation and generation after full-source encoding.']
+    if 'qwen27' in costs and 'qwen9' in costs and costs['qwen9']['gpu_seconds']:
+        ratio=costs['qwen27']['gpu_seconds']/costs['qwen9']['gpu_seconds']
+        lines.append(f'- **Compute:** Qwen27 used {ratio:.2f} times the training GPU seconds of Qwen9, excluding loading and evaluation.')
+    lines+=['- **ICME recommendation:** retain Qwen9 as the default unless paired tracking and musical QA gains justify the additional measured cost.',
+       '', 'TABLES.md contains task results; training_cost.json and inference cost files contain resource measurements. '
+       'Native tokenization, architecture and pretraining vary between families. O2 has a different training lineage. '
+       'The finite schedule does not establish convergence. Long tempo and bar results for B are aggregation proxies.']
     if len(models)<5:lines+=['','Some planned evaluations are missing. Conclusions about missing models remain open.']
     lines+=['','Protocol and limitations: PROTOCOL.md. Raw generations and stage records are compressed under artifacts/.']
     (D/'REPORT.md').write_text('\n'.join(lines)+'\n')
