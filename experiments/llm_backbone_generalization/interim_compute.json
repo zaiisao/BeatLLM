@@ -19,7 +19,7 @@
       ]
     },
     "qwen27": {
-      "source": "qwen27_train_1250.jsonl.gz",
+      "source": "qwen27_train_1500.jsonl.gz",
       "points": [
         {
           "step": 250,
@@ -50,6 +50,12 @@
           "mean_loss": 0.6349225996490568,
           "training_gpu_hours": 6.7548975839014425,
           "target_tokens": 4208
+        },
+        {
+          "step": 1500,
+          "mean_loss": 0.5984689288933296,
+          "training_gpu_hours": 8.087429381296193,
+          "target_tokens": 3875
         }
       ]
     }

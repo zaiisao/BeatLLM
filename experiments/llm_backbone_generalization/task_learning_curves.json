@@ -1126,163 +1126,219 @@
       },
       {
         "first_step": 1251,
-        "last_step": 1385,
+        "last_step": 1500,
         "task": "beat_list",
-        "examples": 15,
-        "target_tokens": 861,
-        "mean_example_loss": 0.2756454050540924
+        "examples": 21,
+        "target_tokens": 1155,
+        "mean_example_loss": 0.27503813945111777
       },
       {
         "first_step": 1251,
-        "last_step": 1385,
+        "last_step": 1500,
         "task": "beat_position",
-        "examples": 3,
-        "target_tokens": 8,
-        "mean_example_loss": 0.8592103521029154
+        "examples": 9,
+        "target_tokens": 20,
+        "mean_example_loss": 0.6312317815091875
       },
       {
         "first_step": 1251,
-        "last_step": 1385,
+        "last_step": 1500,
         "task": "beats_between_downbeats",
-        "examples": 3,
-        "target_tokens": 6,
-        "mean_example_loss": 0.21719790250062943
+        "examples": 6,
+        "target_tokens": 12,
+        "mean_example_loss": 0.3212366042037805
       },
       {
         "first_step": 1251,
-        "last_step": 1385,
+        "last_step": 1500,
         "task": "beats_per_complete_bar",
-        "examples": 15,
-        "target_tokens": 57,
-        "mean_example_loss": 0.5772887534461916
+        "examples": 25,
+        "target_tokens": 83,
+        "mean_example_loss": 0.47991764107719065
       },
       {
         "first_step": 1251,
-        "last_step": 1385,
+        "last_step": 1500,
         "task": "compare_tempo",
-        "examples": 6,
-        "target_tokens": 12,
-        "mean_example_loss": 0.002484736052186539
-      },
-      {
-        "first_step": 1251,
-        "last_step": 1385,
-        "task": "count_beats",
-        "examples": 7,
-        "target_tokens": 14,
-        "mean_example_loss": 0.5155277699232101
-      },
-      {
-        "first_step": 1251,
-        "last_step": 1385,
-        "task": "count_beats_and_downbeats",
-        "examples": 1,
-        "target_tokens": 11,
-        "mean_example_loss": 0.2477574348449707
-      },
-      {
-        "first_step": 1251,
-        "last_step": 1385,
-        "task": "count_downbeats",
-        "examples": 3,
-        "target_tokens": 6,
-        "mean_example_loss": 0.1494245082139969
-      },
-      {
-        "first_step": 1251,
-        "last_step": 1385,
-        "task": "downbeat_list",
         "examples": 8,
-        "target_tokens": 130,
-        "mean_example_loss": 0.939564011991024
+        "target_tokens": 18,
+        "mean_example_loss": 0.08566095244896132
       },
       {
         "first_step": 1251,
-        "last_step": 1385,
+        "last_step": 1500,
+        "task": "count_beats",
+        "examples": 11,
+        "target_tokens": 22,
+        "mean_example_loss": 0.5116265372119166
+      },
+      {
+        "first_step": 1251,
+        "last_step": 1500,
+        "task": "count_beats_and_downbeats",
+        "examples": 3,
+        "target_tokens": 34,
+        "mean_example_loss": 0.35794133444627124
+      },
+      {
+        "first_step": 1251,
+        "last_step": 1500,
+        "task": "count_downbeats",
+        "examples": 9,
+        "target_tokens": 18,
+        "mean_example_loss": 0.44860586937930846
+      },
+      {
+        "first_step": 1251,
+        "last_step": 1500,
+        "task": "downbeat_list",
+        "examples": 21,
+        "target_tokens": 306,
+        "mean_example_loss": 1.0882510188080015
+      },
+      {
+        "first_step": 1251,
+        "last_step": 1500,
         "task": "first_after",
-        "examples": 10,
-        "target_tokens": 47,
-        "mean_example_loss": 0.7122575831250287
-      },
-      {
-        "first_step": 1251,
-        "last_step": 1385,
-        "task": "is_downbeat",
-        "examples": 6,
-        "target_tokens": 12,
-        "mean_example_loss": 0.296753097170343
-      },
-      {
-        "first_step": 1251,
-        "last_step": 1385,
-        "task": "joint_list",
         "examples": 13,
-        "target_tokens": 917,
-        "mean_example_loss": 0.3170264053803224
+        "target_tokens": 62,
+        "mean_example_loss": 0.6761535088477942
       },
       {
         "first_step": 1251,
-        "last_step": 1385,
+        "last_step": 1500,
+        "task": "is_downbeat",
+        "examples": 8,
+        "target_tokens": 16,
+        "mean_example_loss": 0.38470578234409913
+      },
+      {
+        "first_step": 1251,
+        "last_step": 1500,
+        "task": "joint_list",
+        "examples": 25,
+        "target_tokens": 1729,
+        "mean_example_loss": 0.32667910754680635
+      },
+      {
+        "first_step": 1251,
+        "last_step": 1500,
         "task": "last_before",
+        "examples": 14,
+        "target_tokens": 70,
+        "mean_example_loss": 0.8027040404932839
+      },
+      {
+        "first_step": 1251,
+        "last_step": 1500,
+        "task": "last_before_is_downbeat",
+        "examples": 6,
+        "target_tokens": 32,
+        "mean_example_loss": 2.0437184969584146
+      },
+      {
+        "first_step": 1251,
+        "last_step": 1500,
+        "task": "local_tempo",
+        "examples": 8,
+        "target_tokens": 40,
+        "mean_example_loss": 0.6256711720488966
+      },
+      {
+        "first_step": 1251,
+        "last_step": 1500,
+        "task": "nearest",
         "examples": 5,
         "target_tokens": 25,
-        "mean_example_loss": 0.9796291828155518
+        "mean_example_loss": 1.2698232650756835
       },
       {
         "first_step": 1251,
-        "last_step": 1385,
-        "task": "last_before_is_downbeat",
+        "last_step": 1500,
+        "task": "not_downbeat",
+        "examples": 8,
+        "target_tokens": 16,
+        "mean_example_loss": 0.6969372369349003
+      },
+      {
+        "first_step": 1251,
+        "last_step": 1500,
+        "task": "overall_tempo",
+        "examples": 29,
+        "target_tokens": 167,
+        "mean_example_loss": 0.843586458214398
+      },
+      {
+        "first_step": 1251,
+        "last_step": 1500,
+        "task": "same_bar",
+        "examples": 13,
+        "target_tokens": 26,
+        "mean_example_loss": 0.010155342523760807
+      },
+      {
+        "first_step": 1251,
+        "last_step": 1500,
+        "task": "tempo_trend",
+        "examples": 8,
+        "target_tokens": 24,
+        "mean_example_loss": 0.6120574260130525
+      },
+      {
+        "first_step": 1501,
+        "last_step": 1508,
+        "task": "beat_list",
+        "examples": 1,
+        "target_tokens": 35,
+        "mean_example_loss": 0.5412537455558777
+      },
+      {
+        "first_step": 1501,
+        "last_step": 1508,
+        "task": "beats_per_complete_bar",
+        "examples": 1,
+        "target_tokens": 5,
+        "mean_example_loss": 1.6417776346206665
+      },
+      {
+        "first_step": 1501,
+        "last_step": 1508,
+        "task": "downbeat_list",
+        "examples": 1,
+        "target_tokens": 35,
+        "mean_example_loss": 0.5748721361160278
+      },
+      {
+        "first_step": 1501,
+        "last_step": 1508,
+        "task": "first_after",
         "examples": 2,
-        "target_tokens": 8,
-        "mean_example_loss": 1.695281207561493
+        "target_tokens": 10,
+        "mean_example_loss": 1.0654167979955673
       },
       {
-        "first_step": 1251,
-        "last_step": 1385,
-        "task": "local_tempo",
-        "examples": 4,
-        "target_tokens": 18,
-        "mean_example_loss": 0.2611303208395839
+        "first_step": 1501,
+        "last_step": 1508,
+        "task": "joint_list",
+        "examples": 1,
+        "target_tokens": 105,
+        "mean_example_loss": 0.3500576913356781
       },
       {
-        "first_step": 1251,
-        "last_step": 1385,
+        "first_step": 1501,
+        "last_step": 1508,
         "task": "nearest",
         "examples": 1,
         "target_tokens": 5,
-        "mean_example_loss": 1.4113967418670654
+        "mean_example_loss": 1.1021721363067627
       },
       {
-        "first_step": 1251,
-        "last_step": 1385,
-        "task": "not_downbeat",
-        "examples": 5,
-        "target_tokens": 10,
-        "mean_example_loss": 0.672273114323616
-      },
-      {
-        "first_step": 1251,
-        "last_step": 1385,
+        "first_step": 1501,
+        "last_step": 1508,
         "task": "overall_tempo",
-        "examples": 14,
-        "target_tokens": 79,
-        "mean_example_loss": 0.9312807236398969
-      },
-      {
-        "first_step": 1251,
-        "last_step": 1385,
-        "task": "same_bar",
-        "examples": 7,
-        "target_tokens": 14,
-        "mean_example_loss": 0.01432729379406997
-      },
-      {
-        "first_step": 1251,
-        "last_step": 1385,
-        "task": "tempo_trend",
-        "examples": 7,
-        "target_tokens": 21,
-        "mean_example_loss": 0.6783949530550412
+        "examples": 1,
+        "target_tokens": 4,
+        "mean_example_loss": 1.3263226747512817
       }
     ]
   }
