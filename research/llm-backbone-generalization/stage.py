@@ -25,9 +25,10 @@ def run(model,a,b,dev,name,step):
             if task.endswith('_list'):
                 ev,valid=parsed(z['text'],d,z['eos'],task)
                 met=track(ev,truth(r,cache),task)
-            else:valid=qa(z['text'],z['eos'],r)['valid'];met={}
+            else:answer=qa(z['text'],z['eos'],r);valid=answer['valid'];met={}
             rec=dict(index=entry['index'],panel=entry['panel'],task=task,recording_id=r['recording_id'],
                      valid=valid,metrics=met,**z)
+            if not task.endswith('_list'):rec['qa']=answer
             out.write(json.dumps(rec)+'\n');out.flush();scores.append(rec)
     tmp.replace(path)
     joint=[r for r in scores if r['panel']=='canonical5_official_features' and r['task']=='joint_list']

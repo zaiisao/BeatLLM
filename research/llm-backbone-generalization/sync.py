@@ -1,5 +1,5 @@
 """Publish completed stages and results incrementally to the dedicated branch."""
-import argparse, gzip, hashlib, json, shutil, subprocess, time
+import argparse, collections, gzip, hashlib, json, shutil, statistics, subprocess, time
 from pathlib import Path
 R=Path('/tmp/beatllm-backbone-study')
 D=Path('experiments/llm_backbone_generalization')
@@ -13,12 +13,34 @@ def gz(src,dest):
     tmp=dest.with_suffix(dest.suffix+'.tmp')
     with src.open('rb') as a,gzip.open(tmp,'wb',compresslevel=6) as b:shutil.copyfileobj(a,b)
     tmp.replace(dest)
+def stage_summary(src,dest):
+    groups=collections.defaultdict(list)
+    for line in src.open():
+        r=json.loads(line);groups[r['panel'],r['task']].append(r)
+    out={}
+    for key,rows in groups.items():
+        fields={'valid':lambda r:float(r['valid']),'eos':lambda r:float(r['eos'])}
+        if rows[0]['metrics']:
+            for metric in rows[0]['metrics']:
+                fields[metric]=lambda r,k=metric:r['metrics'][k]['f']
+        elif 'qa' in rows[0]:
+            fields['qa_within']=lambda r:float(r['qa']['within'])
+            fields['qa_exact']=lambda r:float(r['qa']['exact'])
+        z=dict(n=len(rows),recordings=len({r['recording_id'] for r in rows}),macro={})
+        for field,fn in fields.items():
+            by=collections.defaultdict(list)
+            for r in rows:by[r['recording_id']].append(fn(r))
+            z['macro'][field]=statistics.mean(statistics.mean(v) for v in by.values())
+        out['|'.join(key)]=z
+    dest.write_text(json.dumps(out,indent=2)+'\n')
 def sync(push):
     OUT.mkdir(exist_ok=True)
     changed=False
     for p in sorted((R/'logs').glob('stage_*.jsonl')):
         dest=OUT/(p.name+'.gz')
         if not dest.exists():gz(p,dest);changed=True
+        summary=D/(p.stem+'_summary.json')
+        if not summary.exists():stage_summary(p,summary);changed=True
     for folder in sorted((R/'checkpoints').glob('*')):
         name=folder.name
         for p in sorted(folder.glob('step-*.pt')):
