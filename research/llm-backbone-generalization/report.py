@@ -21,6 +21,18 @@ def main():
                 peak_gib=max((max(r['peak_gib']) for r in rs),default=0),
                 mean_grad_norm=avg([r['grad_norm'] for r in rs]),
                 clipping_fraction=avg([r['grad_norm']>1 for r in rs]))
+            interrupted={'qwen9':'qwen9_paused_after_553.jsonl',
+                         'qwen4':'qwen4_switched_gpu_aborted.jsonl'}.get(m)
+            extra=ROOT/'logs'/interrupted if interrupted else None
+            discarded=[]
+            if extra and extra.exists():
+                prior=read(extra)
+                discarded=prior[len(rs):] if m=='qwen9' else prior
+                # The archived Qwen9 log includes the first 500 matched updates.
+                if m=='qwen9':discarded=[r for r in prior if r['step']>500]
+            costs[m]['discarded_updates']=len(discarded)
+            costs[m]['discarded_gpu_seconds']=sum(r['seconds'] for r in discarded)
+            costs[m]['actual_training_gpu_seconds']=costs[m]['gpu_seconds']+costs[m]['discarded_gpu_seconds']
             curves[m]=[dict(step=i+len(rs[i:i+250]),mean_loss=avg([r['loss'] for r in rs[i:i+250]]),
                           mean_seconds=avg([r['seconds'] for r in rs[i:i+250]]))
                        for i in range(0,len(rs),250)]
