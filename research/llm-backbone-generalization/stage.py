@@ -16,7 +16,8 @@ def run(model,a,b,dev,name,step):
     path=ROOT/'logs'/f'stage_{name}_{step}.jsonl'
     if path.exists():raise RuntimeError(f'stage output already exists: {path}')
     a.eval();b.model.eval();cache={};scores=[]
-    with torch.inference_mode(),path.open('w') as out:
+    tmp=path.with_suffix('.partial')
+    with torch.inference_mode(),tmp.open('w') as out:
         for entry in selected:
             r=entry['row'];d=float(r['duration_s']);task=r['task']
             f=load_feature_cache(r['feature_cache'],device=dev)
@@ -28,6 +29,7 @@ def run(model,a,b,dev,name,step):
             rec=dict(index=entry['index'],panel=entry['panel'],task=task,recording_id=r['recording_id'],
                      valid=valid,metrics=met,**z)
             out.write(json.dumps(rec)+'\n');out.flush();scores.append(rec)
+    tmp.replace(path)
     joint=[r for r in scores if r['panel']=='canonical5_official_features' and r['task']=='joint_list']
     f=[r['metrics'][k]['f'] for r in joint for k in ('beat50','downbeat50')]
     stop=step==1000 and bool(joint) and not any(r['valid'] for r in joint) and statistics.mean(f)<.10

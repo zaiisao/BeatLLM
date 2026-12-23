@@ -46,6 +46,21 @@ def load(name):
     m=BeatLLM(a,b,AnchorConfig(),temporal_mode='explicit_anchor')
     return m,a,b,dev
 
+def response_loss(model,b,features,question,ids):
+    # Integer suffix selection keeps indices on the final layer's device when
+    # Accelerate places the output head on a different GPU from the input.
+    for module in b.model.modules():
+        if 'rope_deltas' in module.__dict__:module.__dict__['rope_deltas']=None
+    prompt=model.build_input(features,question)
+    target=b.embedding_layer(ids)
+    seq=torch.cat((prompt.inputs_embeds,target),dim=1)
+    mask=torch.cat((prompt.attention_mask,torch.ones_like(ids)),dim=1)
+    output=b.model(inputs_embeds=seq,attention_mask=mask,return_dict=True,
+                   use_cache=False,logits_to_keep=ids.shape[1]+1)
+    logits=output.logits[:,:-1,:]
+    return torch.nn.functional.cross_entropy(logits.float().reshape(-1,logits.shape[-1]),
+                                               ids.to(logits.device).reshape(-1)),prompt
+
 def seed_all(seed):
     random.seed(seed);np.random.seed(seed);torch.manual_seed(seed);torch.cuda.manual_seed_all(seed)
 
@@ -90,8 +105,7 @@ def main():
             target=b.tokenizer(row_target(r),add_special_tokens=False)['input_ids']+[b.eos_token_id]
             ids=torch.tensor([target],device=dev,dtype=torch.long)
             opt.zero_grad(set_to_none=True)
-            result=model(feat,row_question(r),ids,target_only_logits=True)
-            loss=result['loss']
+            loss,prompt=response_loss(model,b,feat,row_question(r),ids)
             if not torch.isfinite(loss):raise FloatingPointError(f'nonfinite loss at {i}')
             loss.backward()
             norm=torch.nn.utils.clip_grad_norm_(adapter.parameters(),1.)
@@ -99,11 +113,11 @@ def main():
             opt.step();sched.step()
             torch.cuda.synchronize(dev)
             rec=dict(step=i+1,loss=float(loss.detach()),grad_norm=float(norm),seconds=time.perf_counter()-t,
-                prompt_tokens=result['model_input'].inputs_embeds.shape[1],target_tokens=len(target),
+                prompt_tokens=prompt.inputs_embeds.shape[1],target_tokens=len(target),
                 recording_id=r['recording_id'],task=r['task'],duration_s=r['duration_s'],
                 peak_gib=[torch.cuda.max_memory_allocated(j)/2**30 for j in range(torch.cuda.device_count())])
             f.write(json.dumps(rec)+'\n');f.flush()
-            del result,loss,feat,ids
+            del prompt,loss,feat,ids
             if (i+1)%250==0 or i+1==a0.steps:
                 state=dict(adapter=adapter.state_dict(),step=i+1,model=a0.model,manifest_sha=sha(MANIFEST),steps=a0.steps)
                 dest=out/f'step-{i+1:06d}.pt'
