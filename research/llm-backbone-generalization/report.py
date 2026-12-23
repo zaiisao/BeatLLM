@@ -34,6 +34,28 @@ def main():
                 met=qa(r['text'],r['eos'],manifest[r['index']]['row'])
                 groups[r['panel']+'|'+r['task']+'|within'].append(met['within'])
         stages[path.stem]={k:dict(n=len(v),mean=avg(v)) for k,v in groups.items()}
+    # Express the same fixed development stages against measured training compute.
+    compute={}
+    for stage,groups in stages.items():
+        _,model,step=stage.split('_');step=int(step)
+        path=ROOT/'logs'/('train_'+model+'.jsonl')
+        if not path.exists():continue
+        updates=read(path)[:step]
+        seconds=sum(r['seconds'] for r in updates)*(2 if model=='qwen27' else 1)
+        joint=groups.get('canonical5_official_features|joint_list',{})
+        beat=joint.get('beat50',{}).get('mean');down=joint.get('downbeat50',{}).get('mean')
+        if beat is not None and down is not None:
+            compute.setdefault(model,[]).append(dict(step=step,training_gpu_hours=seconds/3600,
+                beat_f50=beat,downbeat_f50=down,mean_f50=(beat+down)/2))
+    for points in compute.values():points.sort(key=lambda z:z['step'])
+    shared={}
+    if len(compute)>1:
+        cap=min(max(p['training_gpu_hours'] for p in v) for v in compute.values())
+        shared=dict(max_common_gpu_hours=cap,latest_observed_by_model={
+            m:max((p for p in v if p['training_gpu_hours']<=cap+1e-9),
+                  key=lambda p:p['step'],default=None) for m,v in compute.items()},
+            note='Last observed stage within common training GPU time; exposure differs, no interpolation.')
+    dump(D/'compute_curves.json',dict(stages=compute,common_budget=shared))
     dump(D/'training_cost.json',costs);dump(D/'learning_curves.json',dict(training=curves,development=stages))
     for m in models:
         raw=sorted((ROOT/'logs').glob('eval_'+m+'_*.jsonl'))
@@ -94,7 +116,7 @@ def main():
         ratio=costs['qwen27']['gpu_seconds']/costs['qwen9']['gpu_seconds']
         lines.append(f'- **Compute:** Qwen27 used {ratio:.2f} times the training GPU seconds of Qwen9, excluding loading and evaluation.')
     lines+=['- **ICME recommendation:** retain Qwen9 as the default unless paired tracking and musical QA gains justify the additional measured cost.',
-       '', 'TABLES.md contains task results; training_cost.json and inference cost files contain resource measurements. '
+       '', 'TABLES.md contains task results; training_cost.json, compute_curves.json and inference cost files contain resource measurements. '
        'Native tokenization, architecture and pretraining vary between families. O2 has a different training lineage. '
        'The finite schedule does not establish convergence. Long tempo and bar results for B are aggregation proxies.']
     if len(models)<5:lines+=['','Some planned evaluations are missing. Conclusions about missing models remain open.']
