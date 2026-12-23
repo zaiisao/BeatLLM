@@ -64,10 +64,14 @@ def main():
         row=r['row'];d=float(row['duration_s']);task=row['task']
         modes=['A']+(['B'] if d>5 else [])
         if all((r['index'],m) in done for m in modes):continue
+        load_start=time.perf_counter()
         f=load_feature_cache(row['feature_cache'],device=dev)
+        torch.cuda.synchronize()
+        cache_seconds=time.perf_counter()-load_start
         with torch.inference_mode(),out.open('a') as stream:
             for mode in modes:
                 if (r['index'],mode) in done:continue
+                mode_start=time.perf_counter()
                 limit=1200 if d>=20 and task.endswith('_list') else 512 if task.endswith('_list') else 64
                 if mode=='A':
                     pred=one(model,b,f,row_question(row),limit);parts=None
@@ -88,6 +92,8 @@ def main():
                 rec=dict(index=r['index'],panel=r['panel'],mode=mode,task=task,
                          recording_id=row['recording_id'],duration_s=d,**pred)
                 if parts is not None:rec['windows']=parts
+                rec['cache_load_seconds']=cache_seconds
+                rec['cached_e2e_seconds']=cache_seconds+time.perf_counter()-mode_start
                 stream.write(json.dumps(rec)+'\n');stream.flush()
         if r['index']%50==0:print(a.model,a.step,r['index'],flush=True)
         del f

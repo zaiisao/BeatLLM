@@ -82,6 +82,8 @@ def main():
                 stats[mode]=dict(n_questions=len(rows),n_generations=len(parts),
                     latency_seconds=sum(v.get('seconds',0) for v in parts),
                     timed_generations=sum('seconds' in v for v in parts),
+                    cached_e2e_seconds=sum(r['cached_e2e_seconds'] for r in rows if 'cached_e2e_seconds' in r),
+                    cached_e2e_questions=sum('cached_e2e_seconds' in r for r in rows),
                     mean_input_tokens=avg([v['input_tokens'] for v in parts if 'input_tokens' in v]),
                     mean_output_tokens=avg([v['generated_tokens'] for v in parts if 'generated_tokens' in v]),
                     peak_gib=max((max(v.get('peak_gib',[0])) for v in parts),default=0))
