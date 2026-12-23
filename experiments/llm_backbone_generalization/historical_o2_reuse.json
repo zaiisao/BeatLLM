@@ -14,6 +14,8 @@
   "sources": {
     "experiments/retrieval_optimization_interference_audit/full_manifest.jsonl": "fe417a6314410a729f27bdf2f4db74a051e4cb36079b06c76ddf16583dc63608",
     "experiments/retrieval_optimization_interference_audit/full_predictions/O2_direct.jsonl": "83bdeabf2b610ea7e2df11bf4ecb25236f88e777422b84b0f9fb7e343ece5ac3",
+    "experiments/joint_tracking_mode_recovery/original_0.jsonl": "f6009417b5b0952a3ee820fc25cc5131273bb164b41233766e8497a8fb36d33a",
+    "experiments/overnight_rhythm_evidence/standalone_full.jsonl": "74eb99fddb9aac8ab4a253a0d409b2c2933e3e128e04bfd20fc434a19d68d110",
     "experiments/overnight_rhythm_evidence/windows_B.jsonl": "dc88d5b2d8616752f911fa24fa1379c99e57d2d71b7586fbf3f9448c7cb0a355",
     "experiments/overnight_rhythm_evidence/windows_B_10_all.jsonl": "117236dd5e3c254bad119fbe1bf3ee7ebe8ce567447aa1eb4b3d7a6551cba016",
     "experiments/overnight_rhythm_evidence/windows_B_20_all.jsonl": "3d9d70db9a91b5d564a3c55440d5b04f956c80e1df581e12e49e7f9f236e5135",
