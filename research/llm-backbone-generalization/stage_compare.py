@@ -31,6 +31,31 @@ def main():
             result['|'.join(key)]=dict(n_recordings=len(values),
                 difference=statistics.mean(values),ci95=ci(values))
         out[f'{model}_minus_qwen9_step{step}']=result
+    # Within-backbone changes use exactly the same frozen monitoring rows.
+    for model in sorted({m for m, _ in files}):
+        steps = sorted(step for m, step in files if m == model)
+        for earlier, later in zip(steps, steps[1:]):
+            arows, brows = files[model, later], files[model, earlier]
+            assert arows.keys() == brows.keys(), (model, earlier, later)
+            groups = collections.defaultdict(lambda: collections.defaultdict(list))
+            for index in sorted(arows):
+                a, b = arows[index], brows[index]
+                assert (a['recording_id'], a['panel'], a['task']) == (b['recording_id'], b['panel'], b['task'])
+                av = {k: v['f'] for k, v in a['metrics'].items()}
+                bv = {k: v['f'] for k, v in b['metrics'].items()}
+                av.update(valid=float(a['valid']), eos=float(a['eos']))
+                bv.update(valid=float(b['valid']), eos=float(b['eos']))
+                for k in ('within', 'exact'):
+                    if k in a.get('qa', {}) and k in b.get('qa', {}):
+                        av['qa_' + k], bv['qa_' + k] = float(a['qa'][k]), float(b['qa'][k])
+                for k in av.keys() & bv.keys():
+                    groups[a['panel'], a['task'], k][a['recording_id']].append(av[k] - bv[k])
+            result = {}
+            for key, by in sorted(groups.items()):
+                values = [statistics.mean(v) for v in by.values()]
+                result['|'.join(key)] = dict(n_recordings=len(values),
+                    difference=statistics.mean(values), ci95=ci(values))
+            out[f'{model}_step{later}_minus_{model}_step{earlier}'] = result
     # Historical O2 is an additional reference, not a matched fresh training run.
     historical=D/'historical_o2_partial_recordings.jsonl'
     if historical.exists():

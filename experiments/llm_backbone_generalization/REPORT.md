@@ -22,6 +22,10 @@ Differences are percentage points, with recording bootstrap 95% intervals (20,00
 - qwen27_step1000_minus_historical_o2, canonical5_official_features|joint_list|downbeat50: -67.61 [-89.21, -44.32], n=8 recordings.
 - qwen27_step1000_minus_historical_o2, matched30|joint_list|beat50: -25.27 [-40.42, -12.24], n=8 recordings.
 - qwen27_step1000_minus_historical_o2, matched30|joint_list|downbeat50: -58.43 [-81.70, -33.33], n=8 recordings.
+- qwen27_step1000_minus_qwen27_step250, canonical5_official_features|joint_list|beat50: +1.46 [-31.27, +32.77], n=8 recordings.
+- qwen27_step1000_minus_qwen27_step250, canonical5_official_features|joint_list|downbeat50: +15.13 [+2.78, +32.69], n=8 recordings.
+- qwen27_step1000_minus_qwen27_step250, matched30|joint_list|beat50: +17.89 [-1.33, +38.97], n=8 recordings.
+- qwen27_step1000_minus_qwen27_step250, matched30|joint_list|downbeat50: +1.44 [-2.41, +5.83], n=8 recordings.
 - qwen27_step250_minus_historical_o2, canonical5_official_features|joint_list|beat50: -43.17 [-61.26, -26.45], n=8 recordings.
 - qwen27_step250_minus_historical_o2, canonical5_official_features|joint_list|downbeat50: -82.74 [-100.00, -64.88], n=8 recordings.
 - qwen27_step250_minus_historical_o2, matched30|joint_list|beat50: -43.16 [-58.69, -26.96], n=8 recordings.
