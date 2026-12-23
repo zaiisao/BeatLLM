@@ -3,7 +3,9 @@
 Loss is per native target token. Across tokenizers it is not directly comparable.
 The source logs must contain contiguous updates in the common manifest order.
 """
+import argparse
 import collections
+import gzip
 import json
 import statistics
 from pathlib import Path
@@ -13,13 +15,24 @@ D = Path('experiments/llm_backbone_generalization')
 
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--published", action="store_true", help="Read archived checkpoint logs only")
+    args = parser.parse_args()
     models = {}
     reference = []
     for name in ('qwen9', 'qwen27', 'qwen4', 'mistral7'):
         path = ROOT / 'logs' / ('train_' + name + '.jsonl')
-        if not path.exists():
-            continue
-        with path.open() as f:
+        if args.published:
+            archives = list((D / 'artifacts').glob(name + '_train_*.jsonl.gz'))
+            if not archives:
+                continue
+            path = max(archives, key=lambda p: int(p.name.split('_train_')[1].split('.')[0]))
+            opener = gzip.open
+        else:
+            if not path.exists():
+                continue
+            opener = open
+        with opener(path, 'rt') as f:
             rows = [json.loads(line) for line in f if line.strip()]
         if not rows:
             continue
@@ -33,7 +46,7 @@ def main():
         for r in rows:
             groups[((r['step'] - 1) // 250, r['task'])].append(r)
         models[name] = [
-            dict(first_step=250 * window + 1, last_step=min(250 * (window + 1), len(rows)),
+            dict(source=path.name, first_step=250 * window + 1, last_step=min(250 * (window + 1), len(rows)),
                  task=task, examples=len(rs), target_tokens=sum(r['target_tokens'] for r in rs),
                  mean_example_loss=statistics.mean(r['loss'] for r in rs))
             for (window, task), rs in sorted(groups.items())
