@@ -41,9 +41,16 @@ def sync(push):
                             if i>=n:break
                             dst.write(line)
                     gz(tmp,dest);tmp.unlink();changed=True
+    campaign=R/'logs'/'campaign.jsonl'
+    finished=set()
+    if campaign.exists():
+        for line in campaign.read_text().splitlines():
+            try: event=json.loads(line)
+            except json.JSONDecodeError: continue
+            if event.get('event')=='diagnostic_finished':finished.add(event['model'])
     for p in sorted((R/'logs').glob('diagnostic_*.jsonl')):
-        dest=OUT/(p.name+'.gz')
-        if (R/'logs'/'campaign.jsonl').exists() and 'diagnostic_finished' in (R/'logs'/'campaign.jsonl').read_text() and not dest.exists():
+        model=p.stem.removeprefix('diagnostic_');dest=OUT/(p.name+'.gz')
+        if model in finished and not dest.exists():
             gz(p,dest);changed=True
     # Full generation files are safe to archive only after scoring succeeded.
     for name in ('qwen27','qwen9','qwen4','mistral7','o2'):
