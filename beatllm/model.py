@@ -68,8 +68,10 @@ class BeatLLM(nn.Module):
         return self.encoder(spect)
 
     def music_embeddings(self, streams):
-        frame, _, aux, aux_times = self.adapter(streams)
+        frame, frame_times, aux, aux_times = self.adapter(streams)
         n = len(frame)
+        expected_times = torch.arange(n, device=frame.device) / FPS
+        assert torch.allclose(frame_times, expected_times, atol=1e-5, rtol=0)
 
         frame_times = torch.arange(n, dtype=torch.float64, device=self.device) / FPS
 
@@ -174,7 +176,12 @@ def load_model(config):
     # Load the frozen feature encoder and language model on the requested device.
     encoder = load_encoder(**config["encoder"], device=device)
     llm_config = config["llm"]
-    llm, tokenizer = load_llm(**llm_config, device=device)
+    llm, tokenizer = load_llm(
+        name=llm_config["name"],
+        revision=llm_config.get("revision"),
+        loader=llm_config.get("loader", "causal"),
+        device=device,
+    )
 
     # Normalize each selected Transformer representation independently.
     adapter = RhythmAdapter(

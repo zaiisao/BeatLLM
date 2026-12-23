@@ -51,7 +51,7 @@ class BeatThisEncoder(nn.Module):
                 layer_outputs[layer_index] = output[0] if isinstance(output, tuple) else output
             handles.append(self.model.transformer_blocks.layers[index].register_forward_hook(capture))
         try:
-            self.model.transformer_blocks(self.model.frontend(spect[None]))
+            final_hidden = self.model.transformer_blocks(self.model.frontend(spect[None]))[0]
         finally:
             for handle in handles:
                 handle.remove()
@@ -59,7 +59,7 @@ class BeatThisEncoder(nn.Module):
         times = torch.arange(len(hidden), device=hidden.device, dtype=torch.float32) / FPS
         streams = {"transformer": Stream(hidden, times)}
         if "logits" in self.dimensions:
-            logits = self.model.task_heads(hidden[None])
+            logits = self.model.task_heads(final_hidden)
             streams["logits"] = Stream(torch.stack((logits["beat"][0], logits["downbeat"][0]), -1), times)
         return streams
 

@@ -111,8 +111,7 @@ path and set a sufficient generation budget.
 | beatllm/encoders.py | Load the frozen upstream trackers, extract feature streams |
 | beatllm/explore_features.py | Explore This V2 feature mathematics |
 | beatllm/adapter.py | Small trainable multistream Transformer |
-| beatllm/llm.py | Hugging Face loading and native chat templates |
-| beatllm/model.py | Timestamp interleaving, answer-only loss and generation |
+| beatllm/model.py | Hugging Face loading, timestamp interleaving, answer-only loss and generation |
 | beatllm/data.py, tasks.py | Upstream dataset wrapper and QA targets |
 | beatllm/inference.py | Local window ownership and event parsing |
 | beatllm/metrics.py, evaluate.py | Standard event evaluation |

@@ -20,17 +20,23 @@ class UpstreamTests(unittest.TestCase):
         torch.manual_seed(3)
         spec = torch.randn(250, 128)
         cases = [
-            ("beat_this", BeatThis, dict(transformer_dim=64, n_layers=1)),
+            ("beat_this", BeatThis, dict(transformer_dim=64, n_layers=1), [0]),
             ("explore_this", ExploreThis, dict(transformer_dim=256, n_layers=3,
-                                                max_subgrid_downbeat_meter=7)),
+                                                max_subgrid_downbeat_meter=7), [0, 1, 2, "pre_grid"]),
         ]
         with TemporaryDirectory() as directory:
-            for name, cls, hparams in cases:
+            for name, cls, hparams, transformer_layers in cases:
                 upstream = cls(**hparams).eval()
                 checkpoint = Path(directory) / (name + ".ckpt")
                 torch.save({"hyper_parameters": hparams,
                             "state_dict": {"model."+k: v for k,v in upstream.state_dict().items()}}, checkpoint)
-                encoder = load_encoder(name, str(checkpoint), device="cpu", include_logits=True)
+                encoder = load_encoder(
+                    name,
+                    str(checkpoint),
+                    device="cpu",
+                    transformer_layers=transformer_layers,
+                    include_logits=name == "beat_this",
+                )
                 streams = encoder(spec)
                 self.assertEqual(set(streams), set(encoder.dimensions))
                 for key, stream in streams.items():
