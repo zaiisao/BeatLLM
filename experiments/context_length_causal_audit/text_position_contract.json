@@ -1,0 +1,158 @@
+[
+  {
+    "id": "30|candombe/proyecto.1992_lobo_01",
+    "condition": "A1",
+    "visible_position_ids_equal": false,
+    "hidden_difference": {
+      "mae": [
+        0.0
+      ],
+      "maximum": [
+        0.0
+      ]
+    }
+  },
+  {
+    "id": "30|candombe/proyecto.1992_lobo_01",
+    "condition": "A2",
+    "visible_position_ids_equal": false,
+    "hidden_difference": {
+      "mae": [
+        0.0
+      ],
+      "maximum": [
+        0.0
+      ]
+    }
+  },
+  {
+    "id": "30|candombe/proyecto.1992_lobo_01",
+    "condition": "A3",
+    "visible_position_ids_equal": false,
+    "hidden_difference": {
+      "mae": [
+        0.0
+      ],
+      "maximum": [
+        0.0
+      ]
+    }
+  },
+  {
+    "id": "30|candombe/proyecto.1992_lobo_01",
+    "condition": "A4",
+    "visible_position_ids_equal": false,
+    "hidden_difference": {
+      "mae": [
+        0.0
+      ],
+      "maximum": [
+        0.0
+      ]
+    }
+  },
+  {
+    "id": "30|guitarset/03_SS3-84-Bb_comp_mix",
+    "condition": "A1",
+    "visible_position_ids_equal": false,
+    "hidden_difference": {
+      "mae": [
+        0.0
+      ],
+      "maximum": [
+        0.0
+      ]
+    }
+  },
+  {
+    "id": "30|guitarset/03_SS3-84-Bb_comp_mix",
+    "condition": "A2",
+    "visible_position_ids_equal": false,
+    "hidden_difference": {
+      "mae": [
+        0.0
+      ],
+      "maximum": [
+        0.0
+      ]
+    }
+  },
+  {
+    "id": "30|guitarset/03_SS3-84-Bb_comp_mix",
+    "condition": "A3",
+    "visible_position_ids_equal": false,
+    "hidden_difference": {
+      "mae": [
+        0.0
+      ],
+      "maximum": [
+        0.0
+      ]
+    }
+  },
+  {
+    "id": "30|guitarset/03_SS3-84-Bb_comp_mix",
+    "condition": "A4",
+    "visible_position_ids_equal": false,
+    "hidden_difference": {
+      "mae": [
+        0.0
+      ],
+      "maximum": [
+        0.0
+      ]
+    }
+  },
+  {
+    "id": "30|asap/Chopin_Etudes_op_10_1_MunA07M",
+    "condition": "A1",
+    "visible_position_ids_equal": false,
+    "hidden_difference": {
+      "mae": [
+        0.0
+      ],
+      "maximum": [
+        0.0
+      ]
+    }
+  },
+  {
+    "id": "30|asap/Chopin_Etudes_op_10_1_MunA07M",
+    "condition": "A2",
+    "visible_position_ids_equal": false,
+    "hidden_difference": {
+      "mae": [
+        0.0
+      ],
+      "maximum": [
+        0.0
+      ]
+    }
+  },
+  {
+    "id": "30|asap/Chopin_Etudes_op_10_1_MunA07M",
+    "condition": "A3",
+    "visible_position_ids_equal": false,
+    "hidden_difference": {
+      "mae": [
+        0.0
+      ],
+      "maximum": [
+        0.0
+      ]
+    }
+  },
+  {
+    "id": "30|asap/Chopin_Etudes_op_10_1_MunA07M",
+    "condition": "A4",
+    "visible_position_ids_equal": false,
+    "hidden_difference": {
+      "mae": [
+        0.0
+      ],
+      "maximum": [
+        0.0
+      ]
+    }
+  }
+]
