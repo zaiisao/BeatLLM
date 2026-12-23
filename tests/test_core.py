@@ -7,7 +7,6 @@ from torch import nn
 from beatllm.adapter import RhythmAdapter
 from beatllm.encoders import Stream, slice_features
 from beatllm.inference import parse_events, windows
-from beatllm.llm import LanguageModel
 from beatllm.metrics import event_scores, qa_scores
 from beatllm.model import BeatLLM
 from beatllm.tasks import targets
@@ -64,11 +63,11 @@ class CoreTests(unittest.TestCase):
         torch.manual_seed(0)
         encoder = TinyEncoder()
         adapter = RhythmAdapter({"transformer": 8}, 16, width=16, heads=4, layers=1)
-        language = LanguageModel(TinyLM(), Tokenizer(), {}, True)
-        model = BeatLLM(encoder, adapter, language).eval()
+        llm = TinyLM()
+        model = BeatLLM(encoder, adapter, llm, Tokenizer(), target_only_logits=True).eval()
         streams = model.encode(torch.randn(8, 4))
         loss = model(streams, "beats?", "0.02")
-        language.target_only_logits = False
+        model.target_only_logits = False
         torch.testing.assert_close(loss, model(streams, "beats?", "0.02"))
         model.train()
         self.assertFalse(model.encoder.training)
@@ -96,7 +95,7 @@ class CoreTests(unittest.TestCase):
                                num_heads=4, out_hidden_size=32, num_position_embeddings=16))
         llm = Qwen3_5ForConditionalGeneration(config)
         model = BeatLLM(TinyEncoder(), RhythmAdapter({"transformer": 8}, 32, width=16,
-                        heads=4, layers=1), LanguageModel(llm, Tokenizer(), {}, True)).eval()
+                        heads=4, layers=1), llm, Tokenizer(), target_only_logits=True).eval()
         streams = model.encode(torch.randn(8, 4))
         loss = model(streams, "beats?", "0.02")
         loss.backward()

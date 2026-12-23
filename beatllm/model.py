@@ -1,20 +1,41 @@
 """Continuous audio features, native timestamp tokens, and response-only CE."""
 import torch
+from transformers import AutoModelForCausalLM, AutoModelForMultimodalLM, AutoTokenizer
 from torch import nn
 from torch.nn import functional as F
 
 from .adapter import RhythmAdapter
 from .encoders import FPS, load_encoder
-from .llm import load_llm
+
+
+def load_llm(name, revision=None, device="cuda:0", loader="causal"):
+    tokenizer = AutoTokenizer.from_pretrained(name, revision=revision)
+    if tokenizer.pad_token_id is None:
+        tokenizer.pad_token = tokenizer.eos_token
+
+    if loader == "causal":
+        model_class = AutoModelForCausalLM
+    elif loader == "multimodal":
+        model_class = AutoModelForMultimodalLM
+    else:
+        raise ValueError(f"Unknown language model loader: {loader}")
+
+    model = model_class.from_pretrained(name, revision=revision, device_map=device)
+    model.requires_grad_(False).eval()
+    return model, tokenizer
 
 
 class BeatLLM(nn.Module):
-    def __init__(self, encoder, adapter, language):
+    def __init__(self, encoder, adapter, llm, tokenizer, template_kwargs=None,
+                 target_only_logits=False):
         super().__init__()
+
         self.encoder = encoder.requires_grad_(False).eval()
         self.adapter = adapter
-        self.language = language
-        self.llm = language.model.requires_grad_(False).eval()
+        self.llm = llm.requires_grad_(False).eval()
+        self.tokenizer = tokenizer
+        self.template_kwargs = template_kwargs or {}
+        self.target_only_logits = target_only_logits
 
     def train(self, mode=True):
         super().train(mode)
@@ -24,68 +45,119 @@ class BeatLLM(nn.Module):
 
     @property
     def device(self):
-        return self.language.embeddings.weight.device
+        return self.llm.get_input_embeddings().weight.device
+
+    @property
+    def embeddings(self):
+        return self.llm.get_input_embeddings()
+
+    def question_ids(self, question):
+        ids = self.tokenizer.apply_chat_template(
+            [{"role": "user", "content": question}], tokenize=True,
+            add_generation_prompt=True, **self.template_kwargs)
+        return torch.as_tensor(getattr(ids, "input_ids", ids), dtype=torch.long).flatten()
+
+    def reset_positions(self):
+        # Qwen multimodal rotary offsets persist between calls.
+        for module in self.llm.modules():
+            if "rope_deltas" in vars(module):
+                module.rope_deltas = None
 
     def encode(self, spect):
-        return self.encoder(spect.to(self.device, dtype=torch.float32))
+        spect = spect.to(self.device, dtype=torch.float32)
+        return self.encoder(spect)
 
     def music_embeddings(self, streams):
-        frame, frame_times, aux, aux_times = self.adapter(streams)
+        frame, _, aux, aux_times = self.adapter(streams)
         n = len(frame)
-        if not n or not torch.allclose(frame_times, torch.arange(n, device=frame.device) / FPS,
-                                       atol=1e-5, rtol=0):
-            raise ValueError("Expected contiguous crop-relative 50 Hz frames")
 
-        # Stable time order, retaining V2 float64 anchor and float32 auxiliary times.
-        timestamps = [f"{i / FPS:.2f}:" for i in range(n)]
-        groups = self.language.tokenizer(timestamps, add_special_tokens=False)["input_ids"]
-        ids = torch.tensor([t for group in groups for t in group], device=self.device)
-        anchors = self.language.embeddings(ids)
-        times = torch.tensor([i / FPS for i in range(n)], dtype=torch.float64, device=self.device)
-        anchor_times = times.repeat_interleave(torch.tensor([len(g) for g in groups], device=self.device))
-        keep = (aux_times >= -1e-6) & (aux_times < n / FPS - 1e-9)
-        coordinates = torch.cat((anchor_times, times, aux_times[keep].double()))
-        content = torch.cat((anchors, frame, aux[keep]))
-        return content[torch.argsort(coordinates, stable=True)][None]
+        frame_times = torch.arange(n, dtype=torch.float64, device=self.device) / FPS
+
+        timestamp_text = [f"{time:.2f}:" for time in frame_times.tolist()]
+        tokenized_timestamps = self.tokenizer(timestamp_text, add_special_tokens=False)
+
+        timestamp_groups = tokenized_timestamps["input_ids"]
+        timestamp_ids = torch.tensor(
+            [token_id for group in timestamp_groups for token_id in group],
+            dtype=torch.long, device=self.device
+        )
+
+        timestamp_embeddings = self.embeddings(
+            timestamp_ids
+        )
+        timestamp_times = frame_times.repeat_interleave(
+            torch.tensor([len(group) for group in timestamp_groups], device=self.device)
+        )
+
+        duration = n / FPS
+        keep = (aux_times >= -1e-6) & (aux_times < duration - 1e-9)
+        embeddings = torch.cat((timestamp_embeddings, frame, aux[keep]))
+        times = torch.cat((timestamp_times, frame_times, aux_times[keep].double()))
+        return embeddings[times.argsort(stable=True)][None]
 
     def prompt(self, streams, question):
         music = self.music_embeddings(streams)
-        question_ids = self.language.question_ids(question).to(self.device)
-        text = self.language.embeddings(question_ids)[None]
+        question_ids = self.question_ids(question).to(self.device)
+        text = self.embeddings(question_ids)[None]
         return torch.cat((music.to(text.dtype), text), dim=1)
 
     def forward(self, streams, question, answer):
         """One example; accumulation in train.py controls effective batch size."""
         prompt = self.prompt(streams, question)
-        target = self.language.answer_ids(answer).to(self.device)[None]
-        inputs = torch.cat((prompt, self.language.embeddings(target)), dim=1)
-        start = prompt.shape[1] - 1
-        mask = torch.ones(inputs.shape[:2], device=self.device, dtype=torch.long)
-        kwargs = {}
-        if self.language.target_only_logits:
-            out_device = self.llm.get_output_embeddings().weight.device
-            kwargs["logits_to_keep"] = torch.arange(start, start + target.shape[1], device=out_device)
-        self.language.reset_positions()
-        logits = self.llm(inputs_embeds=inputs, attention_mask=mask,
-                          use_cache=False, return_dict=True, **kwargs).logits
-        if not self.language.target_only_logits:
-            logits = logits[:, start:start + target.shape[1]]
-        return F.cross_entropy(logits.float().flatten(0, 1), target.flatten().to(logits.device))
+        answer_ids = self.tokenizer(answer, add_special_tokens=False)["input_ids"]
+        target_ids = torch.tensor(
+            answer_ids + [self.tokenizer.eos_token_id],
+            dtype=torch.long,
+            device=self.device,
+        )[None]
+
+        inputs = torch.cat((prompt, self.embeddings(target_ids)), dim=1)
+        target_start = prompt.shape[1] - 1
+        target_end = target_start + target_ids.shape[1]
+
+        attention_mask = torch.ones(inputs.shape[:2], dtype=torch.long, device=self.device)
+
+        model_args = {
+            "inputs_embeds": inputs,
+            "attention_mask": attention_mask,
+            "use_cache": False,
+            "return_dict": True,
+        }
+
+        if self.target_only_logits:
+            logits_device = self.llm.get_output_embeddings().weight.device
+            model_args["logits_to_keep"] = torch.arange(
+                target_start, target_end, device=logits_device
+            )
+
+        self.reset_positions()
+        logits = self.llm(**model_args).logits
+        if not self.target_only_logits:
+            logits = logits[:, target_start:target_end]
+
+        return F.cross_entropy(
+            logits.float().flatten(0, 1), target_ids.flatten().to(logits.device)
+        )
 
     @torch.no_grad()
     def generate(self, prompts, max_new_tokens=512):
         """Batch independent questions using left padding."""
         n = max(p.shape[1] for p in prompts)
+
         padded = prompts[0].new_zeros((len(prompts), n, prompts[0].shape[-1]))
         mask = torch.zeros((len(prompts), n), dtype=torch.long, device=self.device)
+
         for i, prompt in enumerate(prompts):
             padded[i, -prompt.shape[1]:] = prompt[0]
             mask[i, -prompt.shape[1]:] = 1
-        tok = self.language.tokenizer
-        self.language.reset_positions()
+
+        tok = self.tokenizer
+        self.reset_positions()
+
         outputs = self.llm.generate(inputs_embeds=padded, attention_mask=mask,
                                     max_new_tokens=max_new_tokens, do_sample=False,
                                     eos_token_id=tok.eos_token_id, pad_token_id=tok.pad_token_id)
+
         results = []
         for ids in outputs[:, -max_new_tokens:].tolist():
             terminated = tok.eos_token_id in ids
@@ -101,18 +173,26 @@ def load_model(config):
 
     # Load the frozen feature encoder and language model on the requested device.
     encoder = load_encoder(**config["encoder"], device=device)
-    llm = load_llm(**config["llm"], device=device)
+    llm_config = config["llm"]
+    llm, tokenizer = load_llm(**llm_config, device=device)
 
     # Normalize each selected Transformer representation independently.
     adapter = RhythmAdapter(
         dimensions=encoder.dimensions,
-        llm_dim=llm.embeddings.weight.shape[-1],
+        llm_dim=llm.get_input_embeddings().weight.shape[-1],
         transformer_chunks=len(encoder.transformer_layers),
         **config.get("adapter", {}),
     ).to(device)
 
     # Assemble the frozen base model and trainable adapter.
-    model = BeatLLM(encoder=encoder, adapter=adapter, language=llm)
+    model = BeatLLM(
+        encoder=encoder,
+        adapter=adapter,
+        llm=llm,
+        tokenizer=tokenizer,
+        template_kwargs=llm_config.get("template_kwargs"),
+        target_only_logits=llm_config.get("target_only_logits", False),
+    )
 
     if config.get("adapter_checkpoint"):
         # Checkpoints store the adapter state dict under the "adapter" key.
@@ -122,4 +202,5 @@ def load_model(config):
         # Loading on CPU keeps checkpoint deserialization independent of model placement.
         adapter_state_dict = checkpoint["adapter"]
         model.adapter.load_state_dict(adapter_state_dict, strict=True)
+
     return model.eval()
