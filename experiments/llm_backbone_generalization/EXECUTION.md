@@ -22,3 +22,5 @@ The initial Qwen4 launch on GPU 3 was stopped before its first checkpoint when G
 The running adaptive scheduler is `adaptive_campaign.py --qwen9-lease <pid> --qwen27-lease <pid>`. It waits for the existing training leases, evaluates Qwen9 and O2 on GPU 3, and assigns Qwen4 and Mistral to either GPU 1 or 3 using per-task locks. Start the postprocessor and final verifier as above.
 
 GPU 3 was released for the user’s PhysMARD smoke test. Qwen9 resumes from update 500 with its saved optimizer and RNG state; the interrupted updates through 553 are archived for provenance and excluded from the resumed training log. Do not reacquire GPU 3 until the user releases it. The independent Qwen27 lane continues on GPUs 0 and 2.
+
+Published compressed records can be restored for inspection with `python research/llm-backbone-generalization/restore_artifacts.py --root /tmp/beatllm-backbone-study-restored`. This does not restore optimizer state or overwrite existing files. Reporting scripts use the original study root; point a separate copy of the scripts at the restored root if needed.
