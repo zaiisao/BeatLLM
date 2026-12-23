@@ -12,3 +12,5 @@ The historical 59-recording 30 s O2 full path scored 63.96/57.34 beat/downbeat F
 Canonical O2-250 SHA-256: `36691be227b12124c60fefeb5540b2ab1abe30c06cd650c63712c7355900d35d`. Its saved lineage and historical predictions are separate from the fresh matched reference. The historical S1 path used 6,000 updates before O2 continuation; the fresh study uses 3,000 matched local examples and therefore cannot establish convergence or compare training efficiency directly with O2. The historical training lineage is documented in `docs/TRAINING_LINEAGE_20261205.md` and `docs/PUBLICATION_HANDOVER_20261206.md`.
 
 The native Viterbi and C001 results in the rhythm report are external comparators, not inputs or learned components in the backbone study. No evidence from the historical context audit establishes that scaling the LLM resolves the observed deficit.
+
+The older `artifacts/long_context_official/predictions_{5,10,20,30}s.jsonl` were checked against their accompanying `repro/run_long_context.py` and `repro/score_long_context.py`: they use S1-6000, not O2-250. They are not reused as O2 predictions.
