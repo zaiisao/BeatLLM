@@ -1,0 +1,16 @@
+# Execution
+
+Worktree: /tmp/beatllm-llm-backbone-generalization. GPU locks: /tmp/beatllm-gpu-leases/<GPU-UUID>.lock, held with exclusive flock for the entire subprocess. Check nvidia-smi before acquisition. Do not interrupt other processes. GPU 0 and 2 were initially idle; GPUs 1 and 3 had existing processes and were not used.
+
+Use the project Qwen Python environment:
+
+~~~sh
+export PY=/home/sogang/mnt/db_1/anaconda3/envs/qwen/bin/python
+export PYTHONPATH="$PWD" HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 OMP_NUM_THREADS=2
+"$PY" research/llm-backbone-generalization/lease.py --gpus 0,2 --min-free-mib 40000 --wait -- "$PY" -u research/llm-backbone-generalization/train.py --model qwen27
+"$PY" research/llm-backbone-generalization/lease.py --gpus 0 --min-free-mib 40000 --wait -- "$PY" -u research/llm-backbone-generalization/train.py --model qwen9
+"$PY" research/llm-backbone-generalization/lease.py --gpus 0 --min-free-mib 40000 --wait -- "$PY" -u research/llm-backbone-generalization/inference.py --model qwen9 --step 3000
+"$PY" research/llm-backbone-generalization/score.py --raw /tmp/beatllm-backbone-study/logs/eval_qwen9_3000_full.jsonl --name qwen9
+~~~
+
+For single GPU backbones use `--gpus 0`; for 27B use `--gpus 0,2`. Substitute model names as appropriate. Checkpoints, optimizer states and live logs are under /tmp/beatllm-backbone-study. Resume training with `--resume` from the most recent 250-update checkpoint; discard log lines beyond that checkpoint before resuming. Inference is resumable by index and mode. Copy completed logs and adapter-only checkpoints to the experiment artifact store before cleanup. Model weights are never copied into Git.

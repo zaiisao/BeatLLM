@@ -1,0 +1,8 @@
+{
+  "status": "running",
+  "branch": "research/llm-backbone-generalization",
+  "training_manifest_rows": 3000,
+  "current_run": "qwen27",
+  "completed_training_runs": [],
+  "completed_full_evaluations": []
+}

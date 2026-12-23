@@ -1,0 +1,16 @@
+{
+  "train": "eb0a4012d5cab498620c085c93a91ca95338c6976784a8a130ad55339d9e1150",
+  "development": "9cb8aa9c79b675b51f0fb24ba5da596a33ec9d47bcdc8696d90a9d03ca8e353b",
+  "diagnostic": "ea4521a7172b2eab26185721d2a9b44d257ce7f5707a78a24616d9ac8e02eb82",
+  "source": "fe417a6314410a729f27bdf2f4db74a051e4cb36079b06c76ddf16583dc63608",
+  "counts": {
+    "canonical5_official_features": 829,
+    "relational": 600,
+    "matched5": 177,
+    "matched10": 177,
+    "matched20": 177,
+    "matched30": 177,
+    "meter96": 96,
+    "phase96": 96
+  }
+}
