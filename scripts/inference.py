@@ -60,10 +60,12 @@ def windows(duration, length=5., overlap=1.):
 
 @torch.no_grad()
 def predict(model, spect, requests, length=5.,
-            overlap=1., batch_size=4, max_new_tokens=512):
+            overlap=1., batch_size=4, max_new_tokens=512,
+            full_adapter_context=False):
     """Predict several questions about one exact excerpt."""
     model.eval()
     features = model.encode(spect)
+    adapter_outputs = model.adapter(features) if full_adapter_context else None
     duration = len(spect) / FPS
     windows_by_request = [[] for _ in requests]
     if duration > length:
@@ -78,8 +80,16 @@ def predict(model, spect, requests, length=5.,
                 for start, end, _, _ in chunk:
                     span = (start, end)
                     if span not in music_by_span:
-                        streams = features if len(spans) == 1 else slice_features(features, start, end)
-                        music_by_span[span] = model.music_embeddings(streams)
+                        if adapter_outputs is None:
+                            streams = (
+                                features if len(spans) == 1
+                                else slice_features(features, start, end)
+                            )
+                            music_by_span[span] = model.music_embeddings(streams)
+                        else:
+                            music_by_span[span] = model.music_embeddings_from_adapter(
+                                adapter_outputs, start, end
+                            )
                     prompts.append(model.prompt_from_music(
                         music_by_span[span], request["question"]
                     ))

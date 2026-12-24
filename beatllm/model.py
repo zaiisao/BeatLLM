@@ -68,7 +68,18 @@ class BeatLLM(nn.Module):
         return self.encoder(spect)
 
     def music_embeddings(self, streams):
-        frame, frame_times, aux, aux_times = self.adapter(streams)
+        return self.music_embeddings_from_adapter(self.adapter(streams))
+
+    def music_embeddings_from_adapter(self, adapter_outputs, start=0., end=None):
+        frame, frame_times, aux, aux_times = adapter_outputs
+        if end is not None:
+            frame_keep = (frame_times >= start - 1e-6) & (frame_times < end - 1e-6)
+            aux_keep = (aux_times >= start - 1e-6) & (aux_times < end - 1e-6)
+            frame = frame[frame_keep]
+            frame_times = (frame_times[frame_keep] - start).clamp_min(0)
+            aux = aux[aux_keep]
+            aux_times = (aux_times[aux_keep] - start).clamp_min(0)
+
         n = len(frame)
         expected_times = torch.arange(n, device=frame.device) / FPS
         assert torch.allclose(frame_times, expected_times, atol=1e-5, rtol=0)
