@@ -9,26 +9,27 @@ from torch import Tensor, nn
 from .encoders import FPS, Stream
 
 
-def beat_meter_marginal(probabilities):
-    from explore_this.model.grid_space_embedding import get_state, space_size
+def beat_meter_marginal(probabilities, subgrid_processor):
+    from explore_this.model.grid_space_embedding import get_state
 
-    beat_space = space_size(4)
-    if probabilities.shape[-1] != beat_space * space_size(7):
+    if probabilities.shape[-1] != subgrid_processor.input_size:
         raise ValueError("Expected the 280-state Explore This posterior")
     index = torch.arange(probabilities.shape[-1], device=probabilities.device)
-    meter = get_state(index % beat_space)[:, 0]
+    beat_state, _ = subgrid_processor.split_combined_state(index)
+    meter = get_state(beat_state)[:, 0]
     return torch.stack([probabilities[..., meter == m].sum(-1)
                         for m in range(1, 5)], -1)
 
 
 def _v2_beat_features(grid_probabilities: Tensor, grid_frequencies_hz: Tensor,
                       joint_probabilities: Tensor, grid_times_s: Tensor,
-                      subgrid_times_s: Tensor, subgrid_mask: Tensor):
+                      subgrid_times_s: Tensor, subgrid_mask: Tensor,
+                      subgrid_processor):
     """Corrected V2 factorized beat-Hz, derivative, and reliability features."""
     device, dtype = grid_probabilities.device, grid_probabilities.dtype
     gp = grid_probabilities / grid_probabilities.sum(-1, keepdim=True).clamp_min(1e-12)
     pj = joint_probabilities / joint_probabilities.sum(-1, keepdim=True).clamp_min(1e-12)
-    pbeatmeter = beat_meter_marginal(pj)
+    pbeatmeter = beat_meter_marginal(pj, subgrid_processor)
     if grid_times_s.ndim == 1:
         grid_times_s = grid_times_s.unsqueeze(0).expand(grid_probabilities.shape[0], -1)
     if subgrid_times_s.ndim == 1:
@@ -102,14 +103,13 @@ def v2_features(model: nn.Module, spect: Tensor, transformer_layers):
     for name, module in (
         ("grid_head", model.grid_block.layers[2]),
         ("subgrid_hidden", model.subgrid_block.transformer),
-        ("subgrid_logits", model.subgrid_block.final_projection),
     ):
         handles.append(module.register_forward_hook(record(name)))
 
     try:
         pre_grid = model.pre_grid_forward(spect)
         grid = model.grid_forward(pre_grid)
-        model.subgrid_forward(pre_grid, grid)
+        subgrid = model.subgrid_forward(pre_grid, grid)
     finally:
         for handle in handles:
             handle.remove()
@@ -117,19 +117,20 @@ def v2_features(model: nn.Module, spect: Tensor, transformer_layers):
     layer_representations = [pre_grid if index == "pre_grid" else layers[index]
                              for index in transformer_layers]
     transformer = torch.cat(layer_representations, dim=-1)
-    probabilities = torch.softmax(captured["subgrid_logits"], dim=-1)
+    probabilities = subgrid.features.softmax(dim=-1)
     subgrid = torch.cat((probabilities, captured["subgrid_hidden"]), dim=-1)
     frames = torch.arange(pre_grid.shape[1], device=spect.device, dtype=pre_grid.dtype) / FPS
-    window = model.grid_processor.window_size
+    grid_processor = model.grid_block.grid_processor
+    window = grid_processor.window_size
     grid_times = (torch.arange(grid.features.shape[1], device=spect.device,
                                dtype=pre_grid.dtype) * window + window / 2) / FPS
-    gp = torch.softmax(grid.features[..., 0], dim=-1)
-    adjustment = 1 + torch.sigmoid(grid.features[..., 1]) * (model.grid_processor.bin_size - 1)
-    ftatum = model.grid_processor.bin_minimums.to(grid.features)[None, None, :] * adjustment * FPS
-    phase = grid.features[..., 2] * (2 * torch.pi)
+    gp = grid_processor.probabilities(grid.features)
+    ftatum = grid_processor.bin_frequencies(grid.features) * FPS
+    phase = grid_processor.phases(grid.features) * (2 * torch.pi)
     phase_sincos = torch.stack((phase.sin(), phase.cos()), dim=-1)
     fbeat, derivative, reliability = _v2_beat_features(
-        gp, ftatum, probabilities, grid_times, frames, grid.mask)
+        gp, ftatum, probabilities, grid_times, frames, grid.mask,
+        model.subgrid_block.subgrid_processor)
     beat_features = torch.stack((fbeat.clamp_min(1e-6).log(), derivative,
                                  reliability.to(gp.dtype)), dim=-1)
     grid_values = torch.cat((captured["grid_head"], gp, ftatum.clamp_min(1e-6).log(),

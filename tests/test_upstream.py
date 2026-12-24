@@ -8,7 +8,7 @@ import numpy as np
 import torch
 
 from beatllm.data import MusicQA
-from scripts.prepare_data import make_manifest
+from scripts.prepare_data import make_manifest, split_recordings
 from beatllm.encoders import load_encoder
 from beatllm.tasks import QUESTIONS
 
@@ -44,6 +44,22 @@ class UpstreamTests(unittest.TestCase):
                     self.assertTrue(torch.isfinite(stream.values).all())
                 self.assertEqual(len(streams["transformer"].times), 250)
                 self.assertTrue(all(not p.requires_grad for p in encoder.parameters()))
+                if name == "beat_this":
+                    from beat_this.inference import zeropad
+
+                    padded = zeropad(spec, left=6, right=6)
+                    with torch.no_grad():
+                        expected = encoder.model.transformer_blocks(
+                            encoder.model.frontend(padded[None])
+                        )[:, 6:6 + len(spec)][0]
+                    torch.testing.assert_close(streams["transformer"].values, expected)
+                else:
+                    partial = encoder(torch.randn(253, 128))
+                    self.assertEqual(len(partial["transformer"].times), 253)
+                    self.assertTrue(all(
+                        torch.all(stream.times < 253 / 50)
+                        for stream in partial.values()
+                    ))
 
     def test_dataset_and_partial_annotations(self):
         with TemporaryDirectory() as directory:
@@ -55,10 +71,14 @@ class UpstreamTests(unittest.TestCase):
                 anno = root / "annotations" / name
                 (anno / "annotations/beats").mkdir(parents=True)
                 (anno / "info.json").write_text(json.dumps({"has_downbeats": has_db}))
+                split = "train" if name == "complete" else "val"
+                (anno / "single.split").write_text(f"song\t{split}\n")
                 b = np.arange(9) * .5 + .103
                 np.savetxt(anno / "annotations/beats/song.beats",
                            np.column_stack((b, np.arange(9)%4+1)) if has_db else b)
             for name in ("beat_this", "explore_this"):
+                self.assertEqual(split_recordings(root, name, "train"), ["complete/song"])
+                self.assertEqual(split_recordings(root, name, "val"), ["beatonly/song"])
                 rows = list(make_manifest(root, name, ["complete/song", "beatonly/song"], 250, QUESTIONS))
                 self.assertEqual(len(rows), 7)
                 manifest = root / "examples.jsonl"

@@ -44,16 +44,32 @@ class BeatThisEncoder(nn.Module):
     def forward(self, spect):
         layer_outputs = {}
         handles = []
+        final_layer = len(self.model.transformer_blocks.layers) - 1
         for index in self.transformer_layers:
+            if index == final_layer:
+                continue
             def capture(module, inputs, output, layer_index=index):
-                layer_outputs[layer_index] = output[0] if isinstance(output, tuple) else output
-            handles.append(self.model.transformer_blocks.layers[index].register_forward_hook(capture))
+                layer_outputs[layer_index] = inputs[0] + output
+            feed_forward = self.model.transformer_blocks.layers[index][1]
+            handles.append(feed_forward.register_forward_hook(capture))
         try:
-            self.model.transformer_blocks(self.model.frontend(spect[None]))
+            from beat_this.inference import zeropad
+
+            padded_spect = zeropad(spect, left=6, right=6)
+            final_hidden = self.model.transformer_blocks(
+                self.model.frontend(padded_spect[None])
+            )
         finally:
             for handle in handles:
                 handle.remove()
-        hidden = torch.cat([layer_outputs[index] for index in self.transformer_layers], dim=-1)[0]
+
+        frame_count = len(spect)
+        final_hidden = final_hidden[:, 6:6 + frame_count]
+        representations = [
+            final_hidden if index == final_layer else layer_outputs[index][:, 6:6 + frame_count]
+            for index in self.transformer_layers
+        ]
+        hidden = torch.cat(representations, dim=-1)[0]
         times = torch.arange(len(hidden), device=hidden.device, dtype=torch.float32) / FPS
         return {"transformer": Stream(hidden, times)}
 
@@ -80,7 +96,21 @@ class ExploreThisEncoder(nn.Module):
     @torch.no_grad()
     def forward(self, spect):
         from .explore_features import v2_features
-        return v2_features(self.model, spect[None], self.transformer_layers)
+
+        frame_count = len(spect)
+        window_size = self.model.grid_block.window_size
+        padding = (-frame_count) % window_size
+        if padding:
+            spect = torch.nn.functional.pad(spect, (0, 0, 0, padding))
+
+        streams = v2_features(self.model, spect[None], self.transformer_layers)
+        if padding:
+            duration = frame_count / FPS
+            streams = {
+                name: Stream(stream.values[stream.times < duration], stream.times[stream.times < duration])
+                for name, stream in streams.items()
+            }
+        return streams
 
 
 def load_encoder(name, checkpoint, device="cuda:0", transformer_layers=None):

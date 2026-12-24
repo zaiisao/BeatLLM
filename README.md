@@ -31,17 +31,22 @@ Run the upstream preprocessing scripts for new audio. Use the upstream split
 files and a checked recording-level partition. The annotation submodule can
 serve as the `annotations` directory.
 
-BeatLLM uses explicit JSONL manifests. Use one upstream `corpus/recording` ID per
-line in `train.txt` and `dev.txt`, taken from your authorized split. Keep train,
-development and held-out benchmark recordings disjoint. Then build examples:
+BeatLLM uses explicit JSONL manifests. The default manifest command reads the
+upstream training and validation partitions, or an official fold when `--fold`
+is supplied. GTZAN remains excluded from both development partitions.
 
 ```sh
 export BEAT_DATA_ROOT=/path/to/data
-python -m scripts.prepare_data --data-root "$BEAT_DATA_ROOT" --items train.txt --output train.jsonl
-python -m scripts.prepare_data --data-root "$BEAT_DATA_ROOT" --items dev.txt --output dev.jsonl
+python -m scripts.prepare_data --data-root "$BEAT_DATA_ROOT" --split train --output train.jsonl
+python -m scripts.prepare_data --data-root "$BEAT_DATA_ROOT" --split val --output dev.jsonl
+# Add --fold 0 to use official fold 0 for validation.
 export TRAIN_MANIFEST="$PWD/train.jsonl"
 export DEV_MANIFEST="$PWD/dev.jsonl"
 ```
+
+For historical reproduction or custom experiments, pass `--items` with one
+explicit `corpus/recording` ID per line instead of `--split`. Existing manifests
+remain usable directly.
 
 One manifest row looks like this (illustrative IDs):
 
