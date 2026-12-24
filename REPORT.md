@@ -3,12 +3,13 @@
 ## Status
 
 The implementation, fold-0 data setup, and real-model preflight are complete.
-Both 6,000-update runs are active. As of 2026-12-24 10:43 UTC, the Transformer
-has reached step 2,071 and the TCN step 2,014. Both step-2,000 checkpoints are
+Both 6,000-update runs are active. As of 2026-12-24 10:55 UTC, the Transformer
+has reached step 2,317 and the TCN step 2,252. Both step-2,250 checkpoints are
 saved. Five-second evaluations at steps 250 and 1,000 are complete for both
 arms. The step-3,000 evaluation configs are prepared; the paired evaluation
-will start once both checkpoints are saved. Thirty-second and step-6,000
-evaluations remain pending, so no final adoption recommendation is made.
+will start once both step-3,000 checkpoints are saved. Thirty-second and
+step-6,000 evaluations remain pending, so no final adoption recommendation is
+made.
 
 ## Hypothesis and intervention
 
@@ -108,7 +109,7 @@ access, CUDA reports four RTX A6000s.
 The active jobs are running concurrently on separate RTX A6000s. Their observed
 wall throughput, including startup and periodic validation, is about 0.36
 updates/s for Transformer and 0.35 updates/s for TCN. Log snapshots through
-steps 2,071 and 2,014 are saved in `results/training-logs/`. The step-1,000
+steps 2,317 and 2,252 are saved in `results/training-logs/`. The step-1,000
 optimized evaluation took about 5 minutes for Transformer and 7 minutes for
 TCN on the full five-second panel. The historical O2-250 adapter checkpoint
 was not found in the searched experiment artifact directories, so its optional
