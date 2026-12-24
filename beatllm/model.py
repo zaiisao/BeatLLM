@@ -99,6 +99,9 @@ class BeatLLM(nn.Module):
 
     def prompt(self, streams, question):
         music = self.music_embeddings(streams)
+        return self.prompt_from_music(music, question)
+
+    def prompt_from_music(self, music, question):
         question_ids = self.question_ids(question).to(self.device)
         text = self.embeddings(question_ids)[None]
         return torch.cat((music.to(text.dtype), text), dim=1)

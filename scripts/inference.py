@@ -59,25 +59,72 @@ def windows(duration, length=5., overlap=1.):
 
 
 @torch.no_grad()
-def predict(model, spect, question, task="joint_list", length=5.,
+def predict(model, spect, requests, length=5.,
             overlap=1., batch_size=4, max_new_tokens=512):
+    """Predict several questions about one exact excerpt."""
     model.eval()
     features = model.encode(spect)
     duration = len(spect) / FPS
-    spans = windows(duration, length, overlap) if task in TRACKING else [(0., duration, 0., duration)]
-    outputs, events, valid = [], [], []
-    for i in range(0, len(spans), batch_size):
-        chunk = spans[i:i+batch_size]
-        # With a single window, keep the complete original feature stream.
-        prompts = [model.prompt(features if len(spans) == 1 else slice_features(features, s, e), question)
-                   for s, e, _, _ in chunk]
-        predictions = model.generate(prompts, max_new_tokens=max_new_tokens)
-        for (s, e, lo, hi), pred in zip(chunk, predictions):
-            outputs.append(dict(start=s, end=e, owned=[lo, hi], **pred))
-            if task in TRACKING:
-                parsed, strict = parse_events(pred["text"], task, e-s, pred["eos"])
-                events.extend((s+t, k) for t, k in parsed if lo <= s+t < hi)
+    windows_by_request = [[] for _ in requests]
+    if duration > length:
+        music_by_span = {}
+        for request_index, request in enumerate(requests):
+            spans = windows(duration, length, overlap) if request["task"] in TRACKING else [
+                (0., duration, 0., duration)
+            ]
+            for offset in range(0, len(spans), batch_size):
+                chunk = spans[offset:offset + batch_size]
+                prompts = []
+                for start, end, _, _ in chunk:
+                    span = (start, end)
+                    if span not in music_by_span:
+                        streams = features if len(spans) == 1 else slice_features(features, start, end)
+                        music_by_span[span] = model.music_embeddings(streams)
+                    prompts.append(model.prompt_from_music(
+                        music_by_span[span], request["question"]
+                    ))
+                predictions = model.generate(prompts, max_new_tokens=max_new_tokens)
+                for span_index, (span, prediction) in enumerate(zip(chunk, predictions), start=offset):
+                    start, end, owned_start, owned_end = span
+                    window = dict(start=start, end=end, owned=[owned_start, owned_end], **prediction)
+                    windows_by_request[request_index].append((span_index, window))
+    else:
+        music = model.music_embeddings(features)
+        batch_rows = [
+            (request_index, model.prompt_from_music(music, request["question"]))
+            for request_index, request in enumerate(requests)
+        ]
+        batch_rows.sort(key=lambda item: item[1].shape[1])
+        for offset in range(0, len(batch_rows), batch_size):
+            chunk = batch_rows[offset:offset + batch_size]
+            predictions = model.generate(
+                [prompt for _, prompt in chunk], max_new_tokens=max_new_tokens
+            )
+            for (request_index, _), prediction in zip(chunk, predictions):
+                window = dict(start=0., end=duration, owned=[0., duration], **prediction)
+                windows_by_request[request_index].append((0, window))
+
+    results = []
+    for request_index, request in enumerate(requests):
+        task = request["task"]
+        windows_for_request = [window for _, window in sorted(windows_by_request[request_index])]
+        events, valid = [], []
+        if task in TRACKING:
+            for window in windows_for_request:
+                parsed, strict = parse_events(
+                    window["text"], task, window["end"] - window["start"], window["eos"]
+                )
+                owned_start, owned_end = window["owned"]
+                events.extend(
+                    (window["start"] + time, kind)
+                    for time, kind in parsed
+                    if owned_start <= window["start"] + time < owned_end
+                )
                 valid.append(strict)
-    return {"events": sorted(events), "windows": outputs,
+        results.append({
+            "events": sorted(events),
+            "windows": windows_for_request,
             "strict_valid": all(valid) if task in TRACKING else None,
-            "text": "\n".join(p["text"] for p in outputs)}
+            "text": "\n".join(window["text"] for window in windows_for_request),
+        })
+    return results
