@@ -19,12 +19,30 @@ def evaluate(config, manifest, output):
     model = load_model(config)
     scores = defaultdict(lambda: defaultdict(list))
     excluded = defaultdict(int)
+    groups = defaultdict(list)
+    for index, row in enumerate(dataset.rows):
+        key = (row["recording_id"], row["start_frame"], row["frames"])
+        groups[key].append(index)
+
+    prepared_rows = [None] * len(dataset)
+    predictions = [None] * len(dataset)
+    for indices in groups.values():
+        items = [dataset[index] for index in indices]
+        requests = [
+            {"task": item["task"], "question": item["question"]}
+            for item in items
+        ]
+        group_predictions = predict(
+            model, items[0]["spect"], requests, **config.get("inference", {})
+        )
+        for index, item, prediction in zip(indices, items, group_predictions):
+            prepared_rows[index] = {key: value for key, value in item.items() if key != "spect"}
+            predictions[index] = prediction
+
     output = Path(output)
     output.parent.mkdir(parents=True, exist_ok=True)
     with output.open("x") as stream:
-        for row in dataset:
-            result = predict(model, row["spect"], row["question"], row["task"],
-                             **config.get("inference", {}))
+        for row, result in zip(prepared_rows, predictions):
             if row["task"] in TRACKING:
                 metrics = tracking_scores(result["events"], row["beats"], row["downbeats"], row["task"])
                 for kind, tolerances in metrics.items():
