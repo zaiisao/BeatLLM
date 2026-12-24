@@ -14,10 +14,11 @@ from beatllm.model import load_model
 
 
 def train(config):
+    data = config["data"]
     settings = config["training"]
     seed = settings["seed"]
     set_seed(seed)
-    data = config["data"]
+
     training = MusicQA(data["root"], data["train_manifest"])
     validation = MusicQA(data["root"], data["dev_manifest"])
     train_ids = {row["recording_id"] for row in training.rows}
@@ -26,54 +27,98 @@ def train(config):
         raise ValueError("Training and validation recordings overlap")
     if not len(training) or not len(validation):
         raise ValueError("Empty training or validation dataset")
-    loader = DataLoader(training, batch_size=None, shuffle=True,
-                        generator=torch.Generator().manual_seed(seed))
-    out = Path(settings["output_dir"])
-    out.mkdir(parents=True, exist_ok=False)
-    (out / "config.json").write_text(json.dumps(config, indent=2))
+
+    loader_generator = torch.Generator()
+    loader_generator.manual_seed(seed)
+    loader = DataLoader(
+        training,
+        batch_size=None,
+        shuffle=True,
+        generator=loader_generator,
+    )
+    output_dir = Path(settings["output_dir"])
+    output_dir.mkdir(parents=True, exist_ok=False)
+    config_path = output_dir / "config.json"
+    config_json = json.dumps(config, indent=2)
+    config_path.write_text(config_json)
+
     model = load_model(config)
-    optimizer = torch.optim.AdamW(model.adapter.parameters(), lr=settings["learning_rate"],
-                                  weight_decay=settings["weight_decay"])
+    optimizer = torch.optim.AdamW(
+        model.adapter.parameters(),
+        lr=settings["learning_rate"],
+        weight_decay=settings["weight_decay"],
+    )
     steps = settings["steps"]
-    accumulate = settings["gradient_accumulation"]
-    scheduler = get_cosine_schedule_with_warmup(optimizer, settings["warmup_steps"], steps)
+    scheduler = get_cosine_schedule_with_warmup(
+        optimizer,
+        num_warmup_steps=settings["warmup_steps"],
+        num_training_steps=steps,
+    )
     iterator = iter(loader)
     model.train()
 
     for step in range(1, steps + 1):
         optimizer.zero_grad(set_to_none=True)
-        losses = []
-        for _ in range(accumulate):
-            try:
-                row = next(iterator)
-            except StopIteration:
-                iterator = iter(loader)
-                row = next(iterator)
-            loss = model(model.encode(row["spect"]), row["question"], row["answer"])
-            if not torch.isfinite(loss):
-                raise FloatingPointError("Non-finite response loss")
-            (loss / accumulate).backward()
-            losses.append(float(loss.detach()))
-        grad = torch.nn.utils.clip_grad_norm_(model.adapter.parameters(),
-                                              settings["gradient_clip"],
-                                              error_if_nonfinite=True)
+        try:
+            training_row = next(iterator)
+        except StopIteration:
+            iterator = iter(loader)
+            training_row = next(iterator)
+
+        features = model.encode(training_row["spect"])
+        loss = model(features, training_row["question"], training_row["answer"])
+        if not torch.isfinite(loss):
+            raise FloatingPointError("Non-finite response loss")
+        loss.backward()
+
+        grad_norm = torch.nn.utils.clip_grad_norm_(
+            model.adapter.parameters(),
+            settings["gradient_clip"],
+            error_if_nonfinite=True,
+        )
         optimizer.step()
         scheduler.step()
-        print(json.dumps(dict(step=step, loss=float(mean(losses)), grad_norm=float(grad))), flush=True)
+
+        training_log = {
+            "step": step,
+            "loss": float(loss.detach()),
+            "grad_norm": float(grad_norm),
+        }
+        print(json.dumps(training_log), flush=True)
+
         if step % settings["save_every"] == 0 or step == steps:
             model.eval()
+            validation_losses = []
             with torch.no_grad():
-                values = [float(model(model.encode(r["spect"]), r["question"], r["answer"]))
-                          for r in validation]
-            checkpoint = out / f"step-{step:06d}.pt"
-            torch.save({"adapter": model.adapter.state_dict(), "step": step,
-                        "validation_loss": float(mean(values)), "config": config}, checkpoint)
-            print(json.dumps(dict(step=step, validation_loss=float(mean(values)),
-                                  checkpoint=str(checkpoint))), flush=True)
+                for validation_row in validation:
+                    features = model.encode(validation_row["spect"])
+                    validation_loss = model(
+                        features, validation_row["question"], validation_row["answer"]
+                    )
+                    validation_losses.append(float(validation_loss))
+
+            validation_loss = mean(validation_losses)
+            checkpoint_path = output_dir / f"step-{step:06d}.pt"
+            checkpoint = {
+                "adapter": model.adapter.state_dict(),
+                "step": step,
+                "validation_loss": validation_loss,
+                "config": config,
+            }
+            torch.save(checkpoint, checkpoint_path)
+
+            validation_log = {
+                "step": step,
+                "validation_loss": validation_loss,
+                "checkpoint": str(checkpoint_path),
+            }
+            print(json.dumps(validation_log), flush=True)
             model.train()
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("config")
-    train(load_config(parser.parse_args().config))
+    args = parser.parse_args()
+    config = load_config(args.config)
+    train(config)

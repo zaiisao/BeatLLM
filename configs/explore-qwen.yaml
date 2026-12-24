@@ -26,7 +26,6 @@ training:
   weight_decay: 0.01
   steps: 1000
   warmup_steps: 50
-  gradient_accumulation: 1
   gradient_clip: 1.0
   save_every: 250
   output_dir: runs/explore-qwen
