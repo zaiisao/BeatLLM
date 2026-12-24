@@ -117,6 +117,48 @@ class CoreTests(unittest.TestCase):
                 adapter.context(values), adapter.context(values, src_key_padding_mask=mask)
             )
 
+    def test_tcn_adapter_preserves_stream_coordinates(self):
+        frame_times = torch.arange(10, dtype=torch.float32) / 50
+        streams = {
+            "transformer": Stream(torch.randn(10, 8), frame_times),
+            "grid": Stream(torch.randn(1, 5), frame_times[[5]]),
+            "subgrid": Stream(torch.randn(2, 6), frame_times[[2, 9]]),
+        }
+        adapter = RhythmAdapter(
+            {"transformer": 8, "grid": 5, "subgrid": 6},
+            16,
+            width=16,
+            heads=4,
+            layers=1,
+            transformer_chunks=2,
+            contextualizer="tcn",
+        )
+
+        frame, times, auxiliary, auxiliary_times = adapter(streams)
+        self.assertEqual(frame.shape, (10, 16))
+        self.assertEqual(auxiliary.shape, (3, 16))
+        torch.testing.assert_close(times, frame_times)
+        torch.testing.assert_close(
+            auxiliary_times,
+            torch.cat((streams["grid"].times, streams["subgrid"].times)),
+        )
+
+        model = BeatLLM(
+            TinyEncoder(), adapter, TinyLM(), Tokenizer(), target_only_logits=True
+        )
+        loss = model(streams, "beats?", "0.02")
+        loss.backward()
+        self.assertTrue(
+            all(parameter.grad is not None for parameter in adapter.parameters())
+        )
+        self.assertTrue(
+            all(
+                parameter.grad is None
+                for module in (model.encoder, model.llm)
+                for parameter in module.parameters()
+            )
+        )
+
     def test_coordinates_and_windows(self):
         ts = torch.arange(1500) / 50
         streams = {"transformer": Stream(ts[:, None], ts)}
