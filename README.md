@@ -39,6 +39,8 @@ development partitions.
 export BEAT_DATA_ROOT=/path/to/data
 python -m scripts.prepare_data --data-root "$BEAT_DATA_ROOT" --split train --output train.jsonl
 python -m scripts.prepare_data --data-root "$BEAT_DATA_ROOT" --split val --output dev.jsonl
+# For official cross-validation fold 0, add --fold 0 to both commands.
+# python -m scripts.prepare_data --data-root "$BEAT_DATA_ROOT" --split val --fold 0 --output dev_fold0.jsonl
 export TRAIN_MANIFEST="$PWD/train.jsonl"
 export DEV_MANIFEST="$PWD/dev.jsonl"
 ```
