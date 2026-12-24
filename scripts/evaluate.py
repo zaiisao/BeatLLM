@@ -15,7 +15,7 @@ from beatllm.tasks import TRACKING
 
 
 def evaluate(config, manifest, output):
-    dataset = MusicQA(config["data"]["root"], config["encoder"]["name"], manifest)
+    dataset = MusicQA(config["data"]["root"], manifest)
     model = load_model(config)
     scores = defaultdict(lambda: defaultdict(list))
     excluded = defaultdict(int)

@@ -75,21 +75,20 @@ class UpstreamTests(unittest.TestCase):
                 b = np.arange(9) * .5 + .103
                 np.savetxt(anno / "annotations/beats/song.beats",
                            np.column_stack((b, np.arange(9)%4+1)) if has_db else b)
-            for name in ("beat_this", "explore_this"):
-                rows = list(make_manifest(root, name, "train"))
-                rows += list(make_manifest(root, name, "val"))
-                self.assertEqual(len(rows), 7)
-                self.assertEqual(
-                    {row["recording_id"] for row in rows},
-                    {"complete/song", "beatonly/song"},
-                )
-                manifest = root / "examples.jsonl"
-                manifest.write_text("\n".join(json.dumps(r) for r in rows))
-                dataset = MusicQA(root, name, manifest)
-                for row in dataset:
-                    self.assertEqual(row["spect"].shape, (250, 128))
-                    self.assertAlmostEqual(row["beats"][0], .103)
-                    self.assertEqual(row["downbeats"] is None, row["recording_id"].startswith("beatonly"))
+            rows = list(make_manifest(root, "train"))
+            rows += list(make_manifest(root, "val"))
+            self.assertEqual(len(rows), 7)
+            self.assertEqual(
+                {row["recording_id"] for row in rows},
+                {"complete/song", "beatonly/song"},
+            )
+            manifest = root / "examples.jsonl"
+            manifest.write_text("\n".join(json.dumps(r) for r in rows))
+            dataset = MusicQA(root, manifest)
+            for row in dataset:
+                self.assertEqual(row["spect"].shape, (250, 128))
+                self.assertAlmostEqual(row["beats"][0], .103)
+                self.assertEqual(row["downbeats"] is None, row["recording_id"].startswith("beatonly"))
 
 
 if __name__ == "__main__":

@@ -4,6 +4,7 @@ from pathlib import Path
 
 import numpy as np
 import torch
+from beat_this.dataset.dataset import BeatTrackingDataset, prepare_annotations
 from torch.utils.data import Dataset
 
 from .tasks import QUESTIONS, targets
@@ -13,25 +14,11 @@ def read_manifest(path):
     return [json.loads(line) for line in Path(path).read_text().splitlines() if line.strip()]
 
 
-def upstream_data_api(name):
-    if name == "beat_this":
-        from beat_this.dataset import dataset
-    else:
-        from explore_this.dataset import dataset
-    return dataset.BeatTrackingDataset, dataset.BeatDataModule, dataset.prepare_annotations
-
-
-def native_dataset(root, name, recordings):
-    dataset_class, _, prepare_annotations = upstream_data_api(name)
-    return dataset_class(sorted(set(recordings)), Path(root), train_length=None,
-                         deterministic=True, augmentations={}), prepare_annotations
-
-
 def recording_id(native_item):
     return Path(native_item["spect_path"]).parent.as_posix()
 
 
-def reference_times(item, start, frames, prepare_annotations, fps):
+def reference_times(item, start, frames, fps):
     annotations = prepare_annotations(item, start, start + frames, fps)
     beats = np.frombuffer(annotations[2], dtype=np.float64).tolist()
     downbeats = None
@@ -47,10 +34,13 @@ class MusicQA(Dataset):
     The manifest owns the experiment split and example selection.
     """
 
-    def __init__(self, data_root, encoder, manifest):
+    def __init__(self, data_root, manifest):
         self.rows = read_manifest(manifest)
         ids = {row["recording_id"] for row in self.rows}
-        self.native, self.prepare_annotations = native_dataset(data_root, encoder, ids)
+        self.native = BeatTrackingDataset(
+            sorted(ids), Path(data_root), train_length=None,
+            deterministic=True, augmentations={},
+        )
         self.index = {recording_id(item): i for i, item in enumerate(self.native.items)}
         if ids != self.index.keys():
             raise ValueError(f"Missing upstream recordings: {sorted(ids - self.index.keys())}")
@@ -68,7 +58,7 @@ class MusicQA(Dataset):
         if start < 0 or frames <= 0 or start + frames > len(spect):
             raise ValueError(f"Invalid crop: {row}")
         beats, downbeats = reference_times(
-            item, start, frames, self.prepare_annotations, self.native.fps
+            item, start, frames, self.native.fps
         )
         task = row["task"]
         definitions = targets(beats, downbeats, frames)

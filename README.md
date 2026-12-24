@@ -25,8 +25,9 @@ in the pinned submodules. We do not copy or maintain those implementations.
 
 ## Data
 
-Use the Beat This!/Explore This! native data layout, with preprocessed
-spectrograms in `audio/spectrograms/` and annotation datasets in `annotations/`.
+Both encoder choices use the Beat This upstream dataset API and its native data
+layout, with preprocessed spectrograms in `audio/spectrograms/` and annotation
+datasets in `annotations/`.
 Run the upstream preprocessing scripts for new audio. Use the upstream split
 files and a checked recording-level partition. The annotation submodule can
 serve as the `annotations` directory.

@@ -31,8 +31,8 @@ def train(config):
     if any(r.split("/")[0].lower() in excluded for r in train_ids | val_ids):
         raise ValueError("A sealed corpus appears in training or validation")
 
-    training = MusicQA(data["root"], config["encoder"]["name"], data["train_manifest"])
-    validation = MusicQA(data["root"], config["encoder"]["name"], data["dev_manifest"])
+    training = MusicQA(data["root"], data["train_manifest"])
+    validation = MusicQA(data["root"], data["dev_manifest"])
     if not len(training) or not len(validation):
         raise ValueError("Empty training or validation dataset")
     loader = DataLoader(training, batch_size=None, shuffle=True,
