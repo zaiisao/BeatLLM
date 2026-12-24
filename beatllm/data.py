@@ -14,22 +14,17 @@ def read_manifest(path):
 
 
 def upstream_data_api(name):
-    if name == "explore_this":
-        from explore_this.dataset.dataset import (
-            BeatDataModule,
-            BeatTrackingDataset,
-            prepare_annotations,
-        )
-    elif name == "beat_this":
-        from beat_this.dataset.dataset import (
-            BeatDataModule,
-            BeatTrackingDataset,
-            prepare_annotations,
-        )
+    if name == "beat_this":
+        from beat_this.dataset import dataset
     else:
-        raise ValueError(name)
+        from explore_this.dataset import dataset
+    return dataset.BeatTrackingDataset, dataset.BeatDataModule, dataset.prepare_annotations
 
-    return BeatTrackingDataset, BeatDataModule, prepare_annotations
+
+def native_dataset(root, name, recordings):
+    dataset_class, _, prepare_annotations = upstream_data_api(name)
+    return dataset_class(sorted(set(recordings)), Path(root), train_length=None,
+                         deterministic=True, augmentations={}), prepare_annotations
 
 
 def recording_id(native_item):
@@ -55,14 +50,7 @@ class MusicQA(Dataset):
     def __init__(self, data_root, encoder, manifest):
         self.rows = read_manifest(manifest)
         ids = {row["recording_id"] for row in self.rows}
-        dataset_class, _, self.prepare_annotations = upstream_data_api(encoder)
-        self.native = dataset_class(
-            sorted(ids),
-            Path(data_root),
-            train_length=None,
-            deterministic=True,
-            augmentations={},
-        )
+        self.native, self.prepare_annotations = native_dataset(data_root, encoder, ids)
         self.index = {recording_id(item): i for i, item in enumerate(self.native.items)}
         if ids != self.index.keys():
             raise ValueError(f"Missing upstream recordings: {sorted(ids - self.index.keys())}")
@@ -76,7 +64,8 @@ class MusicQA(Dataset):
         item = self.native.items[native_index]
         start = int(row["start_frame"])
         frames = int(row["frames"])
-        if start < 0 or frames <= 0 or start + frames > self.native.get_frame_count(native_index):
+        spect = self.native._get_spect(item)
+        if start < 0 or frames <= 0 or start + frames > len(spect):
             raise ValueError(f"Invalid crop: {row}")
         beats, downbeats = reference_times(
             item, start, frames, self.prepare_annotations, self.native.fps
@@ -94,10 +83,7 @@ class MusicQA(Dataset):
             # question and answer in a frozen manifest.
             answer = row["answer"]
         question = row["question"] if "question" in row else QUESTIONS[task]
-        spect = np.require(
-            self.native._get_spect(item)[start:start + frames], requirements="W"
-        )
         return {"recording_id": row["recording_id"], "start_frame": start,
                 "frames": frames, "task": task, "question": question, "answer": answer,
-                "spect": torch.as_tensor(spect, dtype=torch.float32),
+                "spect": torch.tensor(spect[start:start + frames], dtype=torch.float32),
                 "beats": beats, "downbeats": downbeats}

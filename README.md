@@ -32,21 +32,18 @@ files and a checked recording-level partition. The annotation submodule can
 serve as the `annotations` directory.
 
 BeatLLM uses explicit JSONL manifests. The default manifest command reads the
-upstream training and validation partitions, or an official fold when `--fold`
-is supplied. GTZAN remains excluded from both development partitions.
+upstream training and validation partitions. GTZAN remains excluded from both
+development partitions.
 
 ```sh
 export BEAT_DATA_ROOT=/path/to/data
 python -m scripts.prepare_data --data-root "$BEAT_DATA_ROOT" --split train --output train.jsonl
 python -m scripts.prepare_data --data-root "$BEAT_DATA_ROOT" --split val --output dev.jsonl
-# Add --fold 0 to use official fold 0 for validation.
 export TRAIN_MANIFEST="$PWD/train.jsonl"
 export DEV_MANIFEST="$PWD/dev.jsonl"
 ```
 
-For historical reproduction or custom experiments, pass `--items` with one
-explicit `corpus/recording` ID per line instead of `--split`. Existing manifests
-remain usable directly.
+Existing manifests remain usable directly for historical reproduction.
 
 One manifest row looks like this (illustrative IDs):
 

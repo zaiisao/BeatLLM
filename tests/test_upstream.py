@@ -8,9 +8,8 @@ import numpy as np
 import torch
 
 from beatllm.data import MusicQA
-from scripts.prepare_data import make_manifest, split_recordings
+from scripts.prepare_data import make_manifest
 from beatllm.encoders import load_encoder
-from beatllm.tasks import QUESTIONS
 
 
 class UpstreamTests(unittest.TestCase):
@@ -21,7 +20,7 @@ class UpstreamTests(unittest.TestCase):
         torch.manual_seed(3)
         spec = torch.randn(250, 128)
         cases = [
-            ("beat_this", BeatThis, dict(transformer_dim=64, n_layers=1), [0]),
+            ("beat_this", BeatThis, dict(transformer_dim=64, n_layers=1), None),
             ("explore_this", ExploreThis, dict(transformer_dim=256, n_layers=3,
                                                 max_subgrid_downbeat_meter=7), [0, 1, 2, "pre_grid"]),
         ]
@@ -77,10 +76,13 @@ class UpstreamTests(unittest.TestCase):
                 np.savetxt(anno / "annotations/beats/song.beats",
                            np.column_stack((b, np.arange(9)%4+1)) if has_db else b)
             for name in ("beat_this", "explore_this"):
-                self.assertEqual(split_recordings(root, name, "train"), ["complete/song"])
-                self.assertEqual(split_recordings(root, name, "val"), ["beatonly/song"])
-                rows = list(make_manifest(root, name, ["complete/song", "beatonly/song"], 250, QUESTIONS))
+                rows = list(make_manifest(root, name, "train"))
+                rows += list(make_manifest(root, name, "val"))
                 self.assertEqual(len(rows), 7)
+                self.assertEqual(
+                    {row["recording_id"] for row in rows},
+                    {"complete/song", "beatonly/song"},
+                )
                 manifest = root / "examples.jsonl"
                 manifest.write_text("\n".join(json.dumps(r) for r in rows))
                 dataset = MusicQA(root, name, manifest)
