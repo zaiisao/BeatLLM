@@ -3,8 +3,12 @@
 ## Status
 
 The implementation, fold-0 data setup, and real-model preflight are complete.
-The two 6,000-update runs and checkpoint evaluations have not started yet, so
-there are no performance results or adoption recommendation.
+Both 6,000-update runs are active. As of 2026-12-24 10:37 UTC, the Transformer
+has reached step 1,975 and the TCN step 1,922. Five-second evaluations at steps
+250 and 1,000 are complete for both arms. The step-3,000 evaluation configs are
+prepared; the paired evaluation will start once both checkpoints are saved.
+Thirty-second and step-6,000 evaluations remain pending, so no final adoption
+recommendation is made.
 
 ## Hypothesis and intervention
 
@@ -43,6 +47,14 @@ targets. The panels have no recording overlap with training. The 5-second panel
 is used for training validation; both panels are reserved for checkpoint
 evaluation.
 
+Both training processes use the same generated fold-0 training and validation
+manifests. SHA-256: training
+`e56457a116dd3d2ffd29b8862ba8b0b2c5971e79cf3bffdec65589a862199b56`, validation
+`b37f798435494eb53088634c385d0884c9660ad763a6e73a308f3863fb0aa0c5`. The
+development panel hashes are 5-second
+`f9fb28b07175874f1584136bde43bfda026d44f8c9e5b172b2d0f5f7619c8f0d` and
+30-second `eb5da8ec3bbe63a3c1953368a6208db09ff0a2219fb53ae6f68a5ca4a50462b8`.
+
 ## Checks completed
 
 - The existing unittest suite passed: 8 tests, including the new TCN stream
@@ -63,6 +75,28 @@ evaluation.
 - The original Transformer adapter retains all 49 state-dict keys and seeded
   initial values.
 
+## Checkpoint results so far
+
+Recording-macro standalone and joint tracking F1 at 50 ms on the paired
+five-second panel:
+
+| Step | Arm | Beat | Downbeat | Joint beat | Joint downbeat |
+| ---: | --- | ---: | ---: | ---: | ---: |
+| 250 | Transformer | 0.205 | 0.094 | 0.205 | 0.049 |
+| 250 | TCN | 0.315 | 0.090 | 0.263 | 0.023 |
+| 1,000 | Transformer | 0.584 | 0.476 | 0.545 | 0.286 |
+| 1,000 | TCN | 0.489 | 0.463 | 0.519 | 0.334 |
+
+At step 250, paired recording-level TCN-minus-Transformer deltas were +0.109
+for standalone beat F1 (59 recordings; approximate 95% normal CI +0.050 to
++0.169), −0.003 for standalone downbeat F1 (57; −0.043 to +0.037), +0.058 for
+joint beat F1 (59; +0.005 to +0.111), and −0.025 for joint downbeat F1 (57;
+−0.064 to +0.014). At step 1,000 the corresponding deltas were −0.094 (59;
+−0.166 to −0.023), −0.013 (57; −0.092 to +0.065), −0.026 (59; −0.097 to
++0.045), and +0.048 (57; −0.054 to +0.150). The reversal between checkpoints
+means these intermediate results do not establish an architecture winner.
+Complete raw predictions and summaries are saved in `results/`.
+
 The runs use the installed `beatlab-beat-transformer` environment with CUDA
 PyTorch 2.7.1 and Transformers 5.17.0. An existing Accelerate 1.7.0 package is
 exposed through a temporary `/tmp` overlay because the environment itself lacks
@@ -71,10 +105,12 @@ access, CUDA reports four RTX A6000s.
 
 ## Remaining work
 
-The expected training plus repeated 5-second validation is about 4.6 hours per
-arm at the measured smoke throughput; the arms can run on separate GPUs. The
-checkpoint-generation evaluation time will be measured from the first saved
-checkpoint. Full training, all eight checkpoint evaluations, paired metrics,
-efficiency results, and the final recommendation are still pending. The
-historical O2-250 adapter checkpoint was not found in the searched experiment
-artifact directories, so its optional reproduction check remains unverified.
+The active jobs are running concurrently on separate RTX A6000s. Their observed
+wall throughput, including startup and periodic validation, is about 0.36
+updates/s for Transformer and 0.35 updates/s for TCN. The step-1,000 optimized
+evaluation took about 5 minutes for Transformer and 7 minutes for TCN on the
+full five-second panel. The historical O2-250 adapter checkpoint was not found
+in the searched experiment artifact directories, so its optional reproduction
+check remains unverified. Full training, step-3,000 and step-6,000 results, the
+thirty-second comparison, final efficiency measurements, and the adoption
+recommendation are still pending.
