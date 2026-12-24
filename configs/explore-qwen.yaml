@@ -20,7 +20,6 @@ data:
   root: ${BEAT_DATA_ROOT}
   train_manifest: ${TRAIN_MANIFEST}
   dev_manifest: ${DEV_MANIFEST}
-  sealed_corpora: [gtzan]
 training:
   seed: 20261207
   learning_rate: 0.00002

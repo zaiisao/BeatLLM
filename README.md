@@ -34,7 +34,8 @@ serve as the `annotations` directory.
 
 BeatLLM uses explicit JSONL manifests. The default manifest command reads the
 upstream training and validation partitions. GTZAN remains excluded from both
-development partitions.
+development partitions by the upstream split module. Externally prepared
+manifests must respect the same held-out benchmark partition.
 
 ```sh
 export BEAT_DATA_ROOT=/path/to/data
