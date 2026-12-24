@@ -4,25 +4,26 @@ import math
 import re
 
 import numpy as np
+from mir_eval.onset import f_measure
 from mir_eval.util import match_events
 
 
 def event_scores(reference, prediction, tolerance):
     ref, pred = np.sort(reference), np.sort(prediction)
-    pairs = match_events(ref, pred, tolerance + 1e-9)
-    n = len(pairs)
-    return dict(
-        f1=2*n/(len(ref)+len(pred)) if len(ref)+len(pred) else 1.,
-        precision=n/len(pred) if len(pred) else float(not len(ref)),
-        recall=n/len(ref) if len(ref) else float(not len(pred)),
-        mae_ms=float(np.mean([abs(ref[i]-pred[j]) for i, j in pairs])*1000) if n else None,
-    )
+    f1, precision, recall = f_measure(ref, pred, window=tolerance)
+    pairs = match_events(ref, pred, tolerance)
+    errors = [abs(ref[i] - pred[j]) for i, j in pairs]
+    return dict(f1=f1, precision=precision, recall=recall,
+                mae_ms=float(np.mean(errors) * 1000) if errors else None)
 
 
 def tracking_scores(events, beats, downbeats, task):
     result = {}
     for kind, reference in (("beat", beats), ("downbeat", downbeats)):
-        if reference is None or task == "beat_list" and kind == "downbeat" or task == "downbeat_list" and kind == "beat":
+        if task == "beat_list" and kind == "downbeat" or task == "downbeat_list" and kind == "beat":
+            continue
+        if reference is None or len(reference) == 0:
+            result[kind] = None
             continue
         predicted = [t for t, label in events if kind == "beat" or label == "DB"]
         result[kind] = {str(ms): event_scores(reference, predicted, ms/1000) for ms in (20, 50, 70)}

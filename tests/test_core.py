@@ -1,13 +1,15 @@
 import unittest
 from types import SimpleNamespace
 
+import numpy as np
 import torch
 from torch import nn
+from mir_eval.util import match_events
 
 from beatllm.adapter import RhythmAdapter
 from beatllm.encoders import Stream, slice_features
 from scripts.inference import parse_events, windows
-from scripts.metrics import event_scores, qa_scores
+from scripts.metrics import event_scores, qa_scores, tracking_scores
 from beatllm.model import BeatLLM
 from beatllm.tasks import targets
 
@@ -136,8 +138,24 @@ class CoreTests(unittest.TestCase):
         self.assertEqual(a["overall_tempo"], "120.0")
         self.assertEqual(parse_events(a["joint_list"], "joint_list", 5, True)[1], True)
         self.assertEqual(parse_events("0.03: DB", "joint_list", 5, True)[1], False)
-        self.assertEqual(event_scores([.1], [.15], .05)["f1"], 1.)
-        self.assertEqual(event_scores([], [], .05)["f1"], 1.)
+        reference, prediction, tolerance = np.array([0., .1, .3]), np.array([.05, .14, .5]), .05
+        old_matches = match_events(reference, prediction, tolerance + 1e-9)
+        old_f1 = 2 * len(old_matches) / (len(reference) + len(prediction))
+        scores = event_scores(reference, prediction, tolerance)
+        self.assertEqual(scores["f1"], old_f1)
+        self.assertEqual(scores["precision"], len(old_matches) / len(prediction))
+        self.assertEqual(scores["recall"], len(old_matches) / len(reference))
+        self.assertAlmostEqual(scores["mae_ms"], 45.)
+        empty = event_scores([0.], [], .05)
+        self.assertEqual((empty["f1"], empty["precision"], empty["recall"]), (0., 0., 0.))
+        self.assertIsNone(empty["mae_ms"])
+        self.assertEqual(event_scores([], [], .05)["f1"], 0.)
+        excluded = tracking_scores([], [], None, "joint_list")
+        self.assertIsNone(excluded["beat"])
+        self.assertIsNone(excluded["downbeat"])
+        beat_only = tracking_scores([], [0.], [], "joint_list")
+        self.assertEqual(beat_only["beat"]["20"]["f1"], 0.)
+        self.assertIsNone(beat_only["downbeat"])
         self.assertTrue(qa_scores("overall_tempo", "120.0", "120.4 BPM")["within_0_51_bpm"])
 
 

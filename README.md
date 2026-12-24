@@ -99,9 +99,10 @@ python -m scripts.evaluate configs/explore-qwen.yaml dev.jsonl runs/predictions.
 This writes the raw generated windows, stitched events, references and
 per-example scores, with strict validity kept separate. Event F1 is computed
 against continuous reference seconds at 20, 50 and 70 ms using mir_eval's
-one-to-one matching. Both-empty F1 is one, as in the historical development
-audit. Matching-tie timing MAE may differ from the old minimum-error matcher.
-Summary metrics average examples per recording first, then recordings.
+one-to-one matching. Examples without reference events are excluded from the
+corresponding tracking metric and strict F1; their counts are saved in the
+summary JSON next to the prediction file. Summary metrics average examples per
+recording first, then recordings.
 Tempo uses absolute BPM error and ±0.51 BPM accuracy; bar counts use ordered
 exact, first and modal accuracy. MAE is conditional on valid matched values.
 Whole-excerpt QA uses a single prompt; local event stitching is used only for
