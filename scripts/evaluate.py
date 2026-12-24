@@ -6,7 +6,7 @@ from collections import defaultdict
 
 import numpy as np
 
-from scripts.config import load_config
+from beatllm.config import load_config
 from beatllm.data import MusicQA
 from scripts.inference import predict
 from scripts.metrics import qa_scores, tracking_scores

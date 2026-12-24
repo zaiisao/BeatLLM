@@ -122,7 +122,7 @@ as long as the excerpt and use a sufficient generation budget.
 | scripts/inference.py | Local window ownership and event parsing |
 | scripts/metrics.py, scripts/evaluate.py | Standard event evaluation |
 | scripts/train.py | Adapter training |
-| scripts/config.py | Load experiment YAML files |
+| beatllm/config.py | Load experiment YAML files |
 
 ## Verification and historical research
 
