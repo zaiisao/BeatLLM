@@ -1,0 +1,343 @@
+{
+  "beat_list/beat/20ms/f1": {
+    "recording_macro": 0.5903165701490605,
+    "recordings": 59,
+    "examples": 59
+  },
+  "beat_list/beat/20ms/precision": {
+    "recording_macro": 0.5881922193993637,
+    "recordings": 59,
+    "examples": 59
+  },
+  "beat_list/beat/20ms/recall": {
+    "recording_macro": 0.6161162231941393,
+    "recordings": 59,
+    "examples": 59
+  },
+  "beat_list/beat/20ms/mae_ms": {
+    "recording_macro": 8.441231169287567,
+    "recordings": 59,
+    "examples": 59
+  },
+  "beat_list/beat/strict_F20": {
+    "recording_macro": 0.5826801387838155,
+    "recordings": 59,
+    "examples": 59
+  },
+  "beat_list/beat/50ms/f1": {
+    "recording_macro": 0.7435936753429834,
+    "recordings": 59,
+    "examples": 59
+  },
+  "beat_list/beat/50ms/precision": {
+    "recording_macro": 0.741945617741883,
+    "recordings": 59,
+    "examples": 59
+  },
+  "beat_list/beat/50ms/recall": {
+    "recording_macro": 0.776808152538301,
+    "recordings": 59,
+    "examples": 59
+  },
+  "beat_list/beat/50ms/mae_ms": {
+    "recording_macro": 12.848140317844319,
+    "recordings": 59,
+    "examples": 59
+  },
+  "beat_list/beat/strict_F50": {
+    "recording_macro": 0.7333496820481427,
+    "recordings": 59,
+    "examples": 59
+  },
+  "beat_list/beat/70ms/f1": {
+    "recording_macro": 0.766194169268444,
+    "recordings": 59,
+    "examples": 59
+  },
+  "beat_list/beat/70ms/precision": {
+    "recording_macro": 0.7646275935652707,
+    "recordings": 59,
+    "examples": 59
+  },
+  "beat_list/beat/70ms/recall": {
+    "recording_macro": 0.8003536313097437,
+    "recordings": 59,
+    "examples": 59
+  },
+  "beat_list/beat/70ms/mae_ms": {
+    "recording_macro": 14.368082796029128,
+    "recordings": 59,
+    "examples": 59
+  },
+  "beat_list/beat/strict_F70": {
+    "recording_macro": 0.7557639215500606,
+    "recordings": 59,
+    "examples": 59
+  },
+  "downbeat_list/downbeat/20ms/f1": {
+    "recording_macro": 0.5839876459848565,
+    "recordings": 59,
+    "examples": 59
+  },
+  "downbeat_list/downbeat/20ms/precision": {
+    "recording_macro": 0.5728701705077583,
+    "recordings": 59,
+    "examples": 59
+  },
+  "downbeat_list/downbeat/20ms/recall": {
+    "recording_macro": 0.6176815445390834,
+    "recordings": 59,
+    "examples": 59
+  },
+  "downbeat_list/downbeat/20ms/mae_ms": {
+    "recording_macro": 8.315851112797683,
+    "recordings": 59,
+    "examples": 59
+  },
+  "downbeat_list/downbeat/strict_F20": {
+    "recording_macro": 0.5839876459848565,
+    "recordings": 59,
+    "examples": 59
+  },
+  "downbeat_list/downbeat/50ms/f1": {
+    "recording_macro": 0.6766963236157815,
+    "recordings": 59,
+    "examples": 59
+  },
+  "downbeat_list/downbeat/50ms/precision": {
+    "recording_macro": 0.6654690621240656,
+    "recordings": 59,
+    "examples": 59
+  },
+  "downbeat_list/downbeat/50ms/recall": {
+    "recording_macro": 0.7137482039581741,
+    "recordings": 59,
+    "examples": 59
+  },
+  "downbeat_list/downbeat/50ms/mae_ms": {
+    "recording_macro": 11.14260332425507,
+    "recordings": 59,
+    "examples": 59
+  },
+  "downbeat_list/downbeat/strict_F50": {
+    "recording_macro": 0.6766963236157815,
+    "recordings": 59,
+    "examples": 59
+  },
+  "downbeat_list/downbeat/70ms/f1": {
+    "recording_macro": 0.6854178595796947,
+    "recordings": 59,
+    "examples": 59
+  },
+  "downbeat_list/downbeat/70ms/precision": {
+    "recording_macro": 0.6746102300799081,
+    "recordings": 59,
+    "examples": 59
+  },
+  "downbeat_list/downbeat/70ms/recall": {
+    "recording_macro": 0.722613818703518,
+    "recordings": 59,
+    "examples": 59
+  },
+  "downbeat_list/downbeat/70ms/mae_ms": {
+    "recording_macro": 11.761709372889172,
+    "recordings": 59,
+    "examples": 59
+  },
+  "downbeat_list/downbeat/strict_F70": {
+    "recording_macro": 0.6854178595796947,
+    "recordings": 59,
+    "examples": 59
+  },
+  "joint_list/beat/20ms/f1": {
+    "recording_macro": 0.6016193691669461,
+    "recordings": 59,
+    "examples": 59
+  },
+  "joint_list/beat/20ms/precision": {
+    "recording_macro": 0.5914431012866042,
+    "recordings": 59,
+    "examples": 59
+  },
+  "joint_list/beat/20ms/recall": {
+    "recording_macro": 0.6366364152849455,
+    "recordings": 59,
+    "examples": 59
+  },
+  "joint_list/beat/20ms/mae_ms": {
+    "recording_macro": 8.377275192187726,
+    "recordings": 59,
+    "examples": 59
+  },
+  "joint_list/beat/strict_F20": {
+    "recording_macro": 0.5547207556676401,
+    "recordings": 59,
+    "examples": 59
+  },
+  "joint_list/beat/50ms/f1": {
+    "recording_macro": 0.7451075401406002,
+    "recordings": 59,
+    "examples": 59
+  },
+  "joint_list/beat/50ms/precision": {
+    "recording_macro": 0.7325988246399313,
+    "recordings": 59,
+    "examples": 59
+  },
+  "joint_list/beat/50ms/recall": {
+    "recording_macro": 0.790619257723245,
+    "recordings": 59,
+    "examples": 59
+  },
+  "joint_list/beat/50ms/mae_ms": {
+    "recording_macro": 12.599893965613685,
+    "recordings": 59,
+    "examples": 59
+  },
+  "joint_list/beat/strict_F50": {
+    "recording_macro": 0.6831509062553467,
+    "recordings": 59,
+    "examples": 59
+  },
+  "joint_list/beat/70ms/f1": {
+    "recording_macro": 0.7680969011006201,
+    "recordings": 59,
+    "examples": 59
+  },
+  "joint_list/beat/70ms/precision": {
+    "recording_macro": 0.7560173906099336,
+    "recordings": 59,
+    "examples": 59
+  },
+  "joint_list/beat/70ms/recall": {
+    "recording_macro": 0.8142588862797392,
+    "recordings": 59,
+    "examples": 59
+  },
+  "joint_list/beat/70ms/mae_ms": {
+    "recording_macro": 14.289001793968914,
+    "recordings": 59,
+    "examples": 59
+  },
+  "joint_list/beat/strict_F70": {
+    "recording_macro": 0.7028522732574968,
+    "recordings": 59,
+    "examples": 59
+  },
+  "joint_list/downbeat/20ms/f1": {
+    "recording_macro": 0.5479928632714196,
+    "recordings": 59,
+    "examples": 59
+  },
+  "joint_list/downbeat/20ms/precision": {
+    "recording_macro": 0.5624992450098939,
+    "recordings": 59,
+    "examples": 59
+  },
+  "joint_list/downbeat/20ms/recall": {
+    "recording_macro": 0.5574477428993897,
+    "recordings": 59,
+    "examples": 59
+  },
+  "joint_list/downbeat/20ms/mae_ms": {
+    "recording_macro": 8.007045132605358,
+    "recordings": 58,
+    "examples": 58
+  },
+  "joint_list/downbeat/strict_F20": {
+    "recording_macro": 0.501120782960935,
+    "recordings": 59,
+    "examples": 59
+  },
+  "joint_list/downbeat/50ms/f1": {
+    "recording_macro": 0.6652284951224977,
+    "recordings": 59,
+    "examples": 59
+  },
+  "joint_list/downbeat/50ms/precision": {
+    "recording_macro": 0.681403780749565,
+    "recordings": 59,
+    "examples": 59
+  },
+  "joint_list/downbeat/50ms/recall": {
+    "recording_macro": 0.6775281690284076,
+    "recordings": 59,
+    "examples": 59
+  },
+  "joint_list/downbeat/50ms/mae_ms": {
+    "recording_macro": 11.680849188509733,
+    "recordings": 58,
+    "examples": 58
+  },
+  "joint_list/downbeat/strict_F50": {
+    "recording_macro": 0.5980566764262888,
+    "recordings": 59,
+    "examples": 59
+  },
+  "joint_list/downbeat/70ms/f1": {
+    "recording_macro": 0.6757575397167885,
+    "recordings": 59,
+    "examples": 59
+  },
+  "joint_list/downbeat/70ms/precision": {
+    "recording_macro": 0.6922850906767578,
+    "recordings": 59,
+    "examples": 59
+  },
+  "joint_list/downbeat/70ms/recall": {
+    "recording_macro": 0.6877766694021844,
+    "recordings": 59,
+    "examples": 59
+  },
+  "joint_list/downbeat/70ms/mae_ms": {
+    "recording_macro": 12.555990232264062,
+    "recordings": 58,
+    "examples": 58
+  },
+  "joint_list/downbeat/strict_F70": {
+    "recording_macro": 0.6076171980181583,
+    "recordings": 59,
+    "examples": 59
+  },
+  "overall_tempo/exact": {
+    "recording_macro": 0.03389830508474576,
+    "recordings": 59,
+    "examples": 59
+  },
+  "overall_tempo/valid": {
+    "recording_macro": 1.0,
+    "recordings": 59,
+    "examples": 59
+  },
+  "overall_tempo/within_0_51_bpm": {
+    "recording_macro": 0.03389830508474576,
+    "recordings": 59,
+    "examples": 59
+  },
+  "overall_tempo/mae_bpm": {
+    "recording_macro": 39.82203389830509,
+    "recordings": 59,
+    "examples": 59
+  },
+  "beats_per_complete_bar/exact": {
+    "recording_macro": 0.0,
+    "recordings": 59,
+    "examples": 59
+  },
+  "beats_per_complete_bar/valid": {
+    "recording_macro": 0.3559322033898305,
+    "recordings": 59,
+    "examples": 59
+  },
+  "beats_per_complete_bar/first": {
+    "recording_macro": 0.2542372881355932,
+    "recordings": 59,
+    "examples": 59
+  },
+  "beats_per_complete_bar/modal": {
+    "recording_macro": 0.2542372881355932,
+    "recordings": 59,
+    "examples": 59
+  },
+  "excluded_examples": {}
+}
