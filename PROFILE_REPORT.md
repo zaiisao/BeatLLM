@@ -32,7 +32,7 @@ Batch-size measurements on eight representative five-second prompts:
 
 Batch 8 is the fastest of these isolated samples, but batch 4 was retained because it is the existing configured batch and its representative parity and memory use were verified, including the existing long-window chunking behavior. Short prompts with different lengths are sorted before batching so left padding is limited to similar prompt lengths. This affects generation grouping only; results are restored to their original rows.
 
-The profiled response-only forward loss took 435 ms; the first backward took 1.82 s and the optimizer update 22.5 ms. The backward timing includes cold-start effects and is not presented as a steady-state throughput measurement. No training path was changed, so there is no training before/after speed claim. The two original training processes remain active with their original configs and checkpoints.
+The profiled response-only forward loss took 435 ms; the first backward took 1.82 s and the optimizer update 22.5 ms. The backward timing includes cold-start effects and is not presented as a steady-state throughput measurement. No training path was changed, so there is no training before/after speed claim. At the current snapshot, the original runs had reached steps 1,855 (Transformer) and 1,802 (TCN) after about 85 minutes, or roughly 0.36 and 0.35 updates/s including startup and validation. Their log snapshots are in `results/training-logs/`; both original training processes remain active with their original configs and checkpoints.
 
 ## Changes and parity
 
