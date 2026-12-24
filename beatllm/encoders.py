@@ -50,7 +50,7 @@ class ExploreThisEncoder(nn.Module):
 
         self.model = load_model(checkpoint, device).requires_grad_(False).eval()
         self.transformer_layers = tuple(transformer_layers)
-        transformer_dimension = self.model.transformer_blocks.layers[0][1].linear1.in_features
+        transformer_dimension = self.model.frontend.linear.out_features
         self.dimensions = {
             "transformer": transformer_dimension * len(self.transformer_layers),
             "grid": 101,
